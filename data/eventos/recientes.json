@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-11-28T18:30:38.852219+00:00",
+  "created_utc": "2026-11-28T18:58:12.310132+00:00",
   "events": [
     {
       "id": "a-2a074f49bcae3f01e937",
@@ -226,6 +226,53 @@
       "motivos_seleccion": [
         "Actores relevantes: Perú",
         "Mención expresa al Perú"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-8c6c206da28d3e8eafea",
+      "fecha": "2026-11-28",
+      "titulo_fuente": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Seguridad y conflictos",
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "8c6c206da28d3e8eafea",
+          "titulo_original": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+          "titulo_es": "Rusia y Ucrania golpean la infraestructura energética, como los ataques matan 10",
+          "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-11-28T18:06:10+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
+          "resumen_es": "Los ataques Rusia-Ucrania se han vuelto más regulares e híbridos, ya que el quinto aniversario de los enfoques de invasión."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania",
+        "Ámbito: Energía y clima, Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -1338,52 +1385,6 @@
       "motivos_seleccion": [
         "Actores relevantes: Rusia, Ucrania",
         "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-f2f077107049bd8e5af8",
-      "fecha": "2026-11-27",
-      "titulo_fuente": "Latvia attempts to artificially hinder Russian grain exports to global markets",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "f2f077107049bd8e5af8",
-          "titulo_original": "Latvia attempts to artificially hinder Russian grain exports to global markets",
-          "titulo_es": "",
-          "url": "https://tass.com/politics/2226167",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-11-27T17:04:19+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "According to Maria Zakharova, the latest Latvian authorities' move involves inspections to check for 'products stolen from Ukraine' in Russian grain",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia",
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia, Ucrania",
-        "Ámbito: Comercio y finanzas"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -4776,6 +4777,136 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-55543cf597b262927435",
+      "fecha": "2026-11-28",
+      "titulo_fuente": "Netanyahu ready to become PM in rotation in unity cabinet — Ynet",
+      "region": "Oriente Medio",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "55543cf597b262927435",
+          "titulo_original": "Netanyahu ready to become PM in rotation in unity cabinet — Ynet",
+          "titulo_es": "Netanyahu listo para convertirse en PM en rotación en gabinete de unidad — Ynet",
+          "url": "https://tass.com/world/2226447",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-11-28T18:38:18+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Israeli Prime Minister agreed that Gadi Eisenkot should take the post of prime minister first",
+          "resumen_es": "El Primer Ministro israelí convino en que Gadi Eisenkot ocupara el cargo de primer ministro"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Israel"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Israel"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-b5d54d8e22d828ef9145",
+      "fecha": "2026-11-28",
+      "titulo_fuente": "Magnitude 5 earthquake hits Los Angeles area",
+      "region": "Estados Unidos",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "b5d54d8e22d828ef9145",
+          "titulo_original": "Magnitude 5 earthquake hits Los Angeles area",
+          "titulo_es": "Magnitud 5 terremotos en el área de Los Ángeles",
+          "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-11-28T18:29:42+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Fire department goes into earthquake mode and deploys teams from 106 stations to examine buildings for damage An earthquake of preliminary magnitude 5 hit the area of Manhattan Beach, California, on Saturday morning, according to the United States Geological Survey (USGS). There were no immediate reports of injuries or damage. The Los Angeles fire department went into earthquake mode, deploying personnel from 106 neighborhood fire stations to exa",
+          "resumen_es": "El departamento de bomberos entra en el modo de terremoto y despliega equipos de 106 estaciones para examinar edificios por daños Un terremoto de magnitud preliminar 5 golpeó la zona de Manhattan Beach, California, el sábado por la mañana, según el United"
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-7da2bef5ce71c0c2ef6d",
+      "fecha": "2026-11-28",
+      "titulo_fuente": "US civil rights group challenges ICE subpoenas as attack on speech",
+      "region": "Internacional",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "7da2bef5ce71c0c2ef6d",
+          "titulo_original": "US civil rights group challenges ICE subpoenas as attack on speech",
+          "titulo_es": "Grupo de derechos civiles de EE.UU. impugna las citaciones de ICE como ataque al discurso",
+          "url": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-11-28T18:27:22+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
+          "resumen_es": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-20b0f61a66eddb222d52",
       "fecha": "2026-11-28",
       "titulo_fuente": "Hamas blasts technocrat committee for inability to start governing Gaza",
@@ -6720,136 +6851,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Ámbito: Comercio y finanzas, Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-5f55340fd745467cc36b",
-      "fecha": "2026-11-28",
-      "titulo_fuente": "Pakistan plans to send first freight train to Russia by year-end",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "5f55340fd745467cc36b",
-          "titulo_original": "Pakistan plans to send first freight train to Russia by year-end",
-          "titulo_es": "",
-          "url": "https://tass.com/economy/2226399",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-11-28T12:11:00+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The parties intend to turn the pilot service into a permanent, regular service with stops in other countries and are inviting partners from third countries to join the project",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-78d4406c5a4620505247",
-      "fecha": "2026-11-28",
-      "titulo_fuente": "Deal with Epstein lawyer and accountant could block victims’ other claims, experts warn",
-      "region": "Internacional",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "78d4406c5a4620505247",
-          "titulo_original": "Deal with Epstein lawyer and accountant could block victims’ other claims, experts warn",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/us-news/2026/nov/28/epstein-lawyer-accountant-settlement",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-11-28T12:00:39+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Concern that settlement to resolve suit against pair may stymie legal claims that involve child sexual abuse material As the clock ticks toward final settlement for a sex-trafficking-related lawsuit against Jeffrey Epstein ’s accountant and attorney, some experts are expressing concern that the agreement might stymie survivors’ search for justice in other litigation involving child sexual abuse images. The suit involves Darren Indyke and Richard ",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-11b1dc5da55088537c72",
-      "fecha": "2026-11-28",
-      "titulo_fuente": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress",
-      "region": "Estados Unidos",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "11b1dc5da55088537c72",
-          "titulo_original": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-11-28T12:00:39+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Democrats pledge aggressive investigations into Trump-allied billionaires and how president’s policies have boosted their bottom lines For an elite circle of Donald Trump billionaire allies who lavished tens of millions of dollars on his campaign, vanity projects and crypto ventures, his second administration has boosted their bottom lines through lax oversight, tax breaks, federal contracts and other perks. But with Democrats winning control of ",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
