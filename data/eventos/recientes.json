@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-11-28T18:58:12.310132+00:00",
+  "created_utc": "2026-11-28T19:11:37.010342+00:00",
   "events": [
     {
       "id": "a-2a074f49bcae3f01e937",
@@ -226,6 +226,52 @@
       "motivos_seleccion": [
         "Actores relevantes: Perú",
         "Mención expresa al Perú"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-fd3668c5e0486ba48208",
+      "fecha": "2026-11-28",
+      "titulo_fuente": "Trump reversed GOP trade orthodoxy. Some in the party see a chance to flip it back. - Politico",
+      "region": "Estados Unidos",
+      "temas": [
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "fd3668c5e0486ba48208",
+          "titulo_original": "Trump reversed GOP trade orthodoxy. Some in the party see a chance to flip it back. - Politico",
+          "titulo_es": "Trump revirtió la ortodoxia del comercio de COP. Algunos de la fiesta ven la oportunidad de voltearlo. - Politico",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wbHN0WlIzUUhBTEhOZDlmcGF5UUtPNmpTZHNPZUpWaTgwWEdiWjBNZnRjcTcwU2hQMzloTVRNY3I4UFg5VzY3STdHdjFLZExjRnpvNGp6MVhqRVNTS1VmOTU5TFdScHhGNkVZWGFkbXZmOVBJWGYtZFFLT3JtWXc?oc=5",
+          "fuente": "POLITICO US",
+          "pais": "Estados Unidos",
+          "fecha": "2026-11-28T19:00:00+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Trump reversed GOP trade orthodoxy. Some in the party see a chance to flip it back. Politico",
+          "resumen_es": "Trump revirtió la ortodoxia del comercio de COP. Algunos de la fiesta ven la oportunidad de voltearlo. Politico"
+        }
+      ],
+      "fuentes": [
+        "POLITICO US"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Comercio y finanzas",
+        "Posible decisión institucional o negociación"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -1339,52 +1385,6 @@
         "Actores relevantes: Unión Europea",
         "Ámbito: Diplomacia",
         "Posible decisión institucional o negociación"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-b4ce43e6a3eae2a33352",
-      "fecha": "2026-11-27",
-      "titulo_fuente": "‘Bear trap’: Ukraine hails new operation as Russian casualties mount",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "b4ce43e6a3eae2a33352",
-          "titulo_original": "‘Bear trap’: Ukraine hails new operation as Russian casualties mount",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/news/2026/11/27/ukraine-rejects-unfavourable-compromises-as-it-frees-more-territory?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-11-27T17:13:46+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Russian assaults met with stout defence along the front as Western powers discuss ceasefire proposals.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera"
-      ],
-      "actores_mencionados": [
-        "Rusia",
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia, Ucrania",
-        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -4777,6 +4777,138 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-e8a1673be964b2f70d7e",
+      "fecha": "2026-11-28",
+      "titulo_fuente": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "e8a1673be964b2f70d7e",
+          "titulo_original": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
+          "titulo_es": "Médicos sin Fronteras condena un ataque que mató a 2 empleados en Gaza",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza",
+          "fuente": "Agência Brasil (EBC)",
+          "pais": "Brasil",
+          "fecha": "2026-11-28T19:02:00+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "A organização humanitária Médicos Sem Fronteiras (MSF) manifestou indignação após um ataque com drone israelense ter matado dois de seus funcionários que trabalhavam como guardas do lado de fora de uma clínica médica em Gaza. \"Nossas instalações estavam claramente identificadas com os logotipos da MSF, e sua localização havia sido comunicada e era de conhecimento das Forças Armadas israelenses\", afirmou a organização. \"Exigimos que os responsávei",
+          "resumen_es": "La organización humanitaria Médicos Sin Fronteras (MSF) manifestó indignación tras un ataque con drones israelíes haber matado a dos de sus empleados que trabajaban como guardias fuera de una clínica médica en Gaza. \"Nuestras instal"
+        }
+      ],
+      "fuentes": [
+        "Agência Brasil (EBC)"
+      ],
+      "actores_mencionados": [
+        "Palestina"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-556e58ab809fe0d02d06",
+      "fecha": "2026-11-28",
+      "titulo_fuente": "« En Chine, si je me tais, je vis heureux. Mais on est en cage » : Chiang Mai, en Thaïlande, paradis précaire pour intellectuels chinois",
+      "region": "Internacional",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "556e58ab809fe0d02d06",
+          "titulo_original": "« En Chine, si je me tais, je vis heureux. Mais on est en cage » : Chiang Mai, en Thaïlande, paradis précaire pour intellectuels chinois",
+          "titulo_es": "",
+          "url": "https://www.lemonde.fr/international/article/2026/11/28/en-chine-si-je-me-tais-je-vis-heureux-mais-on-est-en-cage-chiang-mai-en-thailande-paradis-precaire-pour-intellectuels-chinois_6816142_3210.html",
+          "fuente": "Le Monde",
+          "pais": "Francia",
+          "fecha": "2026-11-28T19:00:03+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Depuis la pandémie de Covid-19, en 2020, artistes et lettrés chinois ont afflué à Chiang Mai, la plus bohème des villes thaïlandaises, où ils se sentent incomparablement plus libres. Mais l’ombre croissante de Pékin obscurcit leur horizon.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Le Monde"
+      ],
+      "actores_mencionados": [
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: China"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-c6ae9c3324e6e4802a0e",
+      "fecha": "2026-11-28",
+      "titulo_fuente": "Israel’s Eisenkot offers immediate talks with Netanyahu to test seriousness",
+      "region": "Oriente Medio",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "c6ae9c3324e6e4802a0e",
+          "titulo_original": "Israel’s Eisenkot offers immediate talks with Netanyahu to test seriousness",
+          "titulo_es": "Eisenkot de Israel ofrece conversaciones inmediatas con Netanyahu para probar la seriedad",
+          "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-11-28T18:48:52+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Saturday night's offer comes after Netanyahu proposed rotating rotating the prime minister's office with Eisenkot.",
+          "resumen_es": "La oferta del sábado por la noche viene después de que Netanyahu propuso girar la oficina del primer ministro con Eisenkot."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Israel"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Israel"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-55543cf597b262927435",
       "fecha": "2026-11-28",
       "titulo_fuente": "Netanyahu ready to become PM in rotation in unity cabinet — Ynet",
@@ -6719,138 +6851,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: Rusia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-8561db125bf311ff24a4",
-      "fecha": "2026-11-28",
-      "titulo_fuente": "Taiwan opposition party wins re-election in Taipei mayoral race",
-      "region": "China",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "8561db125bf311ff24a4",
-          "titulo_original": "Taiwan opposition party wins re-election in Taipei mayoral race",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-11-28T12:36:19+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Voters across Taiwan have cast ballots for mayors, council members and other local leaders.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera"
-      ],
-      "actores_mencionados": [
-        "Taiwán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Taiwán"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-3b70a17b15e47dda43fc",
-      "fecha": "2026-11-28",
-      "titulo_fuente": "MSF ‘outraged’ as two workers killed in Israeli strike on Gaza - CNN",
-      "region": "Oriente Medio",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "3b70a17b15e47dda43fc",
-          "titulo_original": "MSF ‘outraged’ as two workers killed in Israeli strike on Gaza - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPTW10OWRySDlzNlJkLTFFSS14cnJuM0tNZmlRU1FmQXRxazJEMzR2dUVoeVcwalhMVlVVeUg3MHlUZnNWZklNUmpFS1lTLWR0WE5rWnBpUE1kMlRQZG03M3dNeGNLekdZNEEzWUJ1c0NqRXJfbjZ1LQ?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2026-11-28T12:23:52+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "MSF ‘outraged’ as two workers killed in Israeli strike on Gaza CNN",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "CNN"
-      ],
-      "actores_mencionados": [
-        "Israel",
-        "Palestina"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Israel"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-46c01c8f8d2e1a70391c",
-      "fecha": "2026-11-28",
-      "titulo_fuente": "UK charity honouring WWII veteran to be disbanded after financial controversy",
-      "region": "Europa",
-      "temas": [
-        "Seguridad y conflictos",
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "46c01c8f8d2e1a70391c",
-          "titulo_original": "UK charity honouring WWII veteran to be disbanded after financial controversy",
-          "titulo_es": "",
-          "url": "https://www.scmp.com/news/world/europe/article/3376142/uk-charity-honouring-wwii-veteran-be-disbanded-after-financial-controversy",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-11-28T12:17:18+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "A charity set up by the family of a British World War II veteran who raised tens of millions of pounds by walking laps of his garden during the coronavirus pandemic has applied to be disbanded, two years after the country’s charity watchdog found “repeated” financial misconduct. An application to have the charitable company created in honour of Captain Tom Moore removed appeared on Friday on the register of Companies House, the official UK govern",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Comercio y finanzas, Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
