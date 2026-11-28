@@ -1,13 +1,13 @@
 {
-  "actualizado_utc": "2026-11-28T20:30:33.619261+00:00",
+  "actualizado_utc": "2026-11-28T21:03:01.748521+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
       "cantidad_archivada": 3482,
-      "nuevas_24h": 58,
-      "anteriores_24h": 72,
+      "nuevas_24h": 57,
+      "anteriores_24h": 71,
       "dias_con_registros": 44,
       "fecha_ultima": "2026-11-28T20:00:00+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -259,7 +259,7 @@
       "titulo": "India y Asia-Pacífico",
       "cantidad_archivada": 2522,
       "nuevas_24h": 55,
-      "anteriores_24h": 72,
+      "anteriores_24h": 71,
       "dias_con_registros": 44,
       "fecha_ultima": "2026-11-28T17:23:28+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -509,13 +509,21 @@
     {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 2166,
-      "nuevas_24h": 41,
+      "cantidad_archivada": 2167,
+      "nuevas_24h": 40,
       "anteriores_24h": 36,
       "dias_con_registros": 44,
-      "fecha_ultima": "2026-11-28T20:04:23+00:00",
+      "fecha_ultima": "2026-11-28T20:56:07+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "ed4aa4111da35cdd81b0",
+          "fecha": "2026-11-28T20:56:07+00:00",
+          "titulo": "Saudi intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/saudi-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites/article71755751.ece",
+          "traducida": false
+        },
         {
           "id": "5cabad6a8b842b7f20da",
           "fecha": "2026-11-28T20:04:23+00:00",
@@ -747,13 +755,257 @@
           "fuente": "South China Morning Post",
           "url": "https://www.scmp.com/news/china/diplomacy/article/3376012/saudi-blockbuster-7-dogs-lands-china-cultural-ties-grow",
           "traducida": false
+        }
+      ]
+    },
+    {
+      "id": "union-europea",
+      "titulo": "Unión Europea y relaciones exteriores",
+      "cantidad_archivada": 916,
+      "nuevas_24h": 11,
+      "anteriores_24h": 17,
+      "dias_con_registros": 44,
+      "fecha_ultima": "2026-11-28T20:25:00+00:00",
+      "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
+      "publicaciones": [
+        {
+          "id": "38be7049fbbffe3762a9",
+          "fecha": "2026-11-28T20:25:00+00:00",
+          "titulo": "German gas storages much less full than in previous years — regulator",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2226459",
+          "traducida": false
         },
         {
-          "id": "57caf3a153305af3aa3b",
-          "fecha": "2026-11-28T07:35:52+00:00",
-          "titulo": "Saudi Arabia, Houthis trade attacks on rival capitals",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/saudi-arabia-houthis-trade-attacks-on-rival-capitals/article71753601.ece",
+          "id": "13292a312723838ad343",
+          "fecha": "2026-11-28T19:45:12+00:00",
+          "titulo": "Ukrainian taxation makes Berlin-Kiev drone talks difficult, newspaper reports",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2226453",
+          "traducida": false
+        },
+        {
+          "id": "db047636c7aaa691a6c1",
+          "fecha": "2026-11-28T18:04:31+00:00",
+          "titulo": "Palestine : huit pays, dont la France et le Royaume-Uni, appellent à l’organisation d’élections présidentielle et législatives « au premier trimestre 2027 »",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/28/palestine-huit-pays-dont-la-france-et-le-royaume-uni-appellent-a-l-organisation-d-elections-presidentielle-et-legislatives-au-premier-trimestre-2027_6816138_3210.html",
+          "traducida": false
+        },
+        {
+          "id": "d1782e21b56eb70d82fa",
+          "fecha": "2026-11-28T17:33:42+00:00",
+          "titulo": "Germany fears spread of Ukrainian conflict to Baltic region — Der Spiegel",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2226435",
+          "traducida": false
+        },
+        {
+          "id": "aeffb51b981aae06c653",
+          "fecha": "2026-11-28T16:32:27+00:00",
+          "titulo": "AfD deputy plans to go to Russia for talks in spring",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2226433",
+          "traducida": false
+        },
+        {
+          "id": "7647ddc2049d746b50ca",
+          "fecha": "2026-11-28T15:23:01+00:00",
+          "titulo": "Berlin intends to widen military-technical cooperation with Kiev — paper",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2226425",
+          "traducida": false
+        },
+        {
+          "id": "45e8a254376416858e6e",
+          "fecha": "2026-11-28T12:52:00+00:00",
+          "titulo": "Ukraine's expertise comes in handy for international drone alliances",
+          "fuente": "Deutsche Welle",
+          "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-world-4025-rdf",
+          "traducida": false
+        },
+        {
+          "id": "2855798e37d5131d1c89",
+          "fecha": "2026-11-28T10:29:52+00:00",
+          "titulo": "Spain’s PM Sanchez makes final bid to head off conservatives and far-right",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3376131/spains-pm-sanchez-makes-final-bid-head-conservatives-and-far-right",
+          "traducida": false
+        },
+        {
+          "id": "94a584035dcf969e6776",
+          "fecha": "2026-11-28T08:23:16+00:00",
+          "titulo": "West provides Ukraine with around $69.9 bln in financial support since start of 2026",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2226353",
+          "traducida": false
+        },
+        {
+          "id": "b88e4c954a8a97b0e4ac",
+          "fecha": "2026-11-28T06:00:34+00:00",
+          "titulo": "Palestinian tells of ‘devastating’ struggle after being made redundant by EU in Gaza",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/mohammad-baraka-palestinian-eu-gaza-redundancy-pay-access",
+          "traducida": false
+        },
+        {
+          "id": "0a792c60da7e62150d27",
+          "fecha": "2026-11-28T05:00:30+00:00",
+          "titulo": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+          "traducida": false
+        },
+        {
+          "id": "062eaa418f8fbbdf1088",
+          "fecha": "2026-11-27T17:59:33+00:00",
+          "titulo": "AfD calls for closing Germany’s borders to Ukrainian refugees",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2226237",
+          "traducida": false
+        },
+        {
+          "id": "0ed04c278259007f4596",
+          "fecha": "2026-11-27T17:37:58+00:00",
+          "titulo": "Some countries make ‘loud’ statements at EU summit — Czech PM",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2226215",
+          "traducida": false
+        },
+        {
+          "id": "205e4ebe0da7e9fcc0ff",
+          "fecha": "2026-11-27T17:27:05+00:00",
+          "titulo": "Shnaider hints at teaming up with Andreeva again at 2028 Olympics in US",
+          "fuente": "TASS",
+          "url": "https://tass.com/sports/2226203",
+          "traducida": false
+        },
+        {
+          "id": "f53be474bc7fc47c5952",
+          "fecha": "2026-11-27T15:54:15+00:00",
+          "titulo": "Brazil pushes back on Macron calling its meat 'doped'",
+          "fuente": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss",
+          "traducida": false
+        },
+        {
+          "id": "0603aacb00fd668f4b80",
+          "fecha": "2026-11-27T15:14:05+00:00",
+          "titulo": "French arrest warrant issued for German man supplying migrant smuggling boats",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3376097/french-arrest-warrant-issued-german-man-supplying-migrant-smuggling-boats",
+          "traducida": false
+        },
+        {
+          "id": "fa88f0b93b184ee3d24f",
+          "fecha": "2026-11-27T15:03:08+00:00",
+          "titulo": "EU may go down in history as main obstacle of climate efforts — Russian Foreign Ministry",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2226037",
+          "traducida": false
+        },
+        {
+          "id": "19eb670b7d637fe78c52",
+          "fecha": "2026-11-27T13:33:03+00:00",
+          "titulo": "EU budget summit collapses as row over money exposes clash over Europe's strategic tasks",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/2026/11/27/eu-budget-summit-collapses-as-row-over-money-exposes-clash-over-europes-strategic-tasks",
+          "traducida": false
+        },
+        {
+          "id": "b785ff97d834f465b0a9",
+          "fecha": "2026-11-27T11:06:00+00:00",
+          "titulo": "Indian workers fill Germany's labor gaps but face hurdles and risks",
+          "fuente": "Deutsche Welle",
+          "url": "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-world-4025-rdf",
+          "traducida": false
+        },
+        {
+          "id": "c53f94b53a1be893e9c3",
+          "fecha": "2026-11-27T10:30:40+00:00",
+          "titulo": "Golpe de Bruselas a la prioridad nacional de Vox: las medidas de vivienda aprobadas en Valencia vulneran la ley europea",
+          "fuente": "El País",
+          "url": "https://elpais.com/espana/comunidad-valenciana/2026-11-27/golpe-de-bruselas-a-la-prioridad-nacional-de-vox-las-medidas-de-vivienda-aprobadas-en-valencia-vulneran-la-ley-europea.html",
+          "traducida": false
+        },
+        {
+          "id": "340af565625916d0ce3e",
+          "fecha": "2026-11-27T10:24:24+00:00",
+          "titulo": "Clashes mar European games as Macron condemns violence",
+          "fuente": "BBC News",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c69q8y5x03ywo?at_medium=RSS&at_campaign=rss",
+          "traducida": false
+        },
+        {
+          "id": "4be2aaa22e439319d004",
+          "fecha": "2026-11-27T10:00:09+00:00",
+          "titulo": "Why Trump’s new tariff threats may spur Southeast Asia to rethink US trade deals",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/economics/article/3376040/why-trumps-new-tariff-threats-may-spur-southeast-asia-rethink-us-trade-deals",
+          "traducida": false
+        },
+        {
+          "id": "96693d5568421186659c",
+          "fecha": "2026-11-27T09:41:42+00:00",
+          "titulo": "Dépendance aux Big Tech américaines : où en est la France par rapport à ses voisins européens ?",
+          "fuente": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/ue-tech-americaine-dependance-souverainete-ia-cloud/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "traducida": false
+        },
+        {
+          "id": "ce5e8e787d713c717809",
+          "fecha": "2026-11-27T09:00:06+00:00",
+          "titulo": "EU seeks bigger Indian Ocean security role without rattling India",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/politics/article/3375969/eu-seeks-bigger-indian-ocean-security-role-without-rattling-india",
+          "traducida": false
+        },
+        {
+          "id": "79535595cc1a6cfbcdbf",
+          "fecha": "2026-11-27T08:59:14+00:00",
+          "titulo": "‘Islam is Sharia’: Germany’s far-right leader attacks Le Pen on Muslims and Europe",
+          "fuente": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/islam-sharia-germany-far-right-leader-alice-weidel-attacks-marine-le-pen-muslims-europe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "traducida": false
+        },
+        {
+          "id": "4872831dcb476b5f13eb",
+          "fecha": "2026-11-26T22:39:42+00:00",
+          "titulo": "Macron accuses ‘arrogant’ Le Pen of speaking as if she already won",
+          "fuente": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/macron-accuses-arrogant-marine-le-pen-criticism-eu-budget-negotiations/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "traducida": false
+        },
+        {
+          "id": "94926e6bd441f866c590",
+          "fecha": "2026-11-26T22:05:21+00:00",
+          "titulo": "Germany: Christmas markets open across the country amid tight security",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/video/2026/11/26/germany-christmas-markets-open-across-the-country-amid-tight-security",
+          "traducida": false
+        },
+        {
+          "id": "e959a4f1cb05469f7d33",
+          "fecha": "2026-11-26T21:31:24+00:00",
+          "titulo": "Depuis Bruxelles, Emmanuel Macron reproche à Marine Le Pen de faire preuve d’une « drôle d’arrogance de penser qu’elle serait déjà en charge du destin de la France »",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/11/26/emmanuel-macron-rabroue-marine-le-pen-et-sa-drole-d-arrogance_6815601_823448.html",
+          "traducida": false
+        },
+        {
+          "id": "5ad7bb02ea5578d84ebe",
+          "fecha": "2026-11-26T20:37:40+00:00",
+          "titulo": "Mérida y Jódar, nuevos vientos y unas semifinales contra Gran Bretaña",
+          "fuente": "El País",
+          "url": "https://elpais.com/deportes/tenis/2026-11-26/merida-y-jodar-nuevos-vientos-y-unas-semifinales-contra-gran-bretana.html",
+          "traducida": false
+        },
+        {
+          "id": "0861e4df4c0e176a0567",
+          "fecha": "2026-11-26T20:15:04+00:00",
+          "titulo": "La UE lucha por aprobar un presupuesto antes de la posible llegada de Le Pen al poder en Francia",
+          "fuente": "El País",
+          "url": "https://elpais.com/internacional/2026-11-26/la-ue-lucha-por-aprobar-un-presupuesto-antes-de-la-posible-llegada-de-le-pen-al-poder-en-francia.html",
           "traducida": false
         }
       ]
@@ -762,8 +1014,8 @@
       "id": "suramerica",
       "titulo": "Sudamérica: integración y política exterior",
       "cantidad_archivada": 433,
-      "nuevas_24h": 11,
-      "anteriores_24h": 3,
+      "nuevas_24h": 10,
+      "anteriores_24h": 4,
       "dias_con_registros": 44,
       "fecha_ultima": "2026-11-28T18:01:05+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -1006,258 +1258,6 @@
           "titulo": "Brazil lurches to the right as Lula falters in the first round of presidential election",
           "fuente": "The Hindu",
           "url": "https://www.thehindu.com/news/international/brazil-presidential-election-lula-bolsonaro/article71548352.ece",
-          "traducida": false
-        }
-      ]
-    },
-    {
-      "id": "union-europea",
-      "titulo": "Unión Europea y relaciones exteriores",
-      "cantidad_archivada": 915,
-      "nuevas_24h": 10,
-      "anteriores_24h": 18,
-      "dias_con_registros": 44,
-      "fecha_ultima": "2026-11-28T19:45:12+00:00",
-      "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
-      "publicaciones": [
-        {
-          "id": "13292a312723838ad343",
-          "fecha": "2026-11-28T19:45:12+00:00",
-          "titulo": "Ukrainian taxation makes Berlin-Kiev drone talks difficult, newspaper reports",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226453",
-          "traducida": false
-        },
-        {
-          "id": "db047636c7aaa691a6c1",
-          "fecha": "2026-11-28T18:04:31+00:00",
-          "titulo": "Palestine : huit pays, dont la France et le Royaume-Uni, appellent à l’organisation d’élections présidentielle et législatives « au premier trimestre 2027 »",
-          "fuente": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/28/palestine-huit-pays-dont-la-france-et-le-royaume-uni-appellent-a-l-organisation-d-elections-presidentielle-et-legislatives-au-premier-trimestre-2027_6816138_3210.html",
-          "traducida": false
-        },
-        {
-          "id": "d1782e21b56eb70d82fa",
-          "fecha": "2026-11-28T17:33:42+00:00",
-          "titulo": "Germany fears spread of Ukrainian conflict to Baltic region — Der Spiegel",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226435",
-          "traducida": false
-        },
-        {
-          "id": "aeffb51b981aae06c653",
-          "fecha": "2026-11-28T16:32:27+00:00",
-          "titulo": "AfD deputy plans to go to Russia for talks in spring",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226433",
-          "traducida": false
-        },
-        {
-          "id": "7647ddc2049d746b50ca",
-          "fecha": "2026-11-28T15:23:01+00:00",
-          "titulo": "Berlin intends to widen military-technical cooperation with Kiev — paper",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226425",
-          "traducida": false
-        },
-        {
-          "id": "45e8a254376416858e6e",
-          "fecha": "2026-11-28T12:52:00+00:00",
-          "titulo": "Ukraine's expertise comes in handy for international drone alliances",
-          "fuente": "Deutsche Welle",
-          "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-world-4025-rdf",
-          "traducida": false
-        },
-        {
-          "id": "2855798e37d5131d1c89",
-          "fecha": "2026-11-28T10:29:52+00:00",
-          "titulo": "Spain’s PM Sanchez makes final bid to head off conservatives and far-right",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3376131/spains-pm-sanchez-makes-final-bid-head-conservatives-and-far-right",
-          "traducida": false
-        },
-        {
-          "id": "94a584035dcf969e6776",
-          "fecha": "2026-11-28T08:23:16+00:00",
-          "titulo": "West provides Ukraine with around $69.9 bln in financial support since start of 2026",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226353",
-          "traducida": false
-        },
-        {
-          "id": "b88e4c954a8a97b0e4ac",
-          "fecha": "2026-11-28T06:00:34+00:00",
-          "titulo": "Palestinian tells of ‘devastating’ struggle after being made redundant by EU in Gaza",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/nov/28/mohammad-baraka-palestinian-eu-gaza-redundancy-pay-access",
-          "traducida": false
-        },
-        {
-          "id": "0a792c60da7e62150d27",
-          "fecha": "2026-11-28T05:00:30+00:00",
-          "titulo": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
-          "traducida": false
-        },
-        {
-          "id": "062eaa418f8fbbdf1088",
-          "fecha": "2026-11-27T17:59:33+00:00",
-          "titulo": "AfD calls for closing Germany’s borders to Ukrainian refugees",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226237",
-          "traducida": false
-        },
-        {
-          "id": "0ed04c278259007f4596",
-          "fecha": "2026-11-27T17:37:58+00:00",
-          "titulo": "Some countries make ‘loud’ statements at EU summit — Czech PM",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226215",
-          "traducida": false
-        },
-        {
-          "id": "205e4ebe0da7e9fcc0ff",
-          "fecha": "2026-11-27T17:27:05+00:00",
-          "titulo": "Shnaider hints at teaming up with Andreeva again at 2028 Olympics in US",
-          "fuente": "TASS",
-          "url": "https://tass.com/sports/2226203",
-          "traducida": false
-        },
-        {
-          "id": "f53be474bc7fc47c5952",
-          "fecha": "2026-11-27T15:54:15+00:00",
-          "titulo": "Brazil pushes back on Macron calling its meat 'doped'",
-          "fuente": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss",
-          "traducida": false
-        },
-        {
-          "id": "0603aacb00fd668f4b80",
-          "fecha": "2026-11-27T15:14:05+00:00",
-          "titulo": "French arrest warrant issued for German man supplying migrant smuggling boats",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3376097/french-arrest-warrant-issued-german-man-supplying-migrant-smuggling-boats",
-          "traducida": false
-        },
-        {
-          "id": "fa88f0b93b184ee3d24f",
-          "fecha": "2026-11-27T15:03:08+00:00",
-          "titulo": "EU may go down in history as main obstacle of climate efforts — Russian Foreign Ministry",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2226037",
-          "traducida": false
-        },
-        {
-          "id": "19eb670b7d637fe78c52",
-          "fecha": "2026-11-27T13:33:03+00:00",
-          "titulo": "EU budget summit collapses as row over money exposes clash over Europe's strategic tasks",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/2026/11/27/eu-budget-summit-collapses-as-row-over-money-exposes-clash-over-europes-strategic-tasks",
-          "traducida": false
-        },
-        {
-          "id": "b785ff97d834f465b0a9",
-          "fecha": "2026-11-27T11:06:00+00:00",
-          "titulo": "Indian workers fill Germany's labor gaps but face hurdles and risks",
-          "fuente": "Deutsche Welle",
-          "url": "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-world-4025-rdf",
-          "traducida": false
-        },
-        {
-          "id": "c53f94b53a1be893e9c3",
-          "fecha": "2026-11-27T10:30:40+00:00",
-          "titulo": "Golpe de Bruselas a la prioridad nacional de Vox: las medidas de vivienda aprobadas en Valencia vulneran la ley europea",
-          "fuente": "El País",
-          "url": "https://elpais.com/espana/comunidad-valenciana/2026-11-27/golpe-de-bruselas-a-la-prioridad-nacional-de-vox-las-medidas-de-vivienda-aprobadas-en-valencia-vulneran-la-ley-europea.html",
-          "traducida": false
-        },
-        {
-          "id": "340af565625916d0ce3e",
-          "fecha": "2026-11-27T10:24:24+00:00",
-          "titulo": "Clashes mar European games as Macron condemns violence",
-          "fuente": "BBC News",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c69q8y5x03ywo?at_medium=RSS&at_campaign=rss",
-          "traducida": false
-        },
-        {
-          "id": "4be2aaa22e439319d004",
-          "fecha": "2026-11-27T10:00:09+00:00",
-          "titulo": "Why Trump’s new tariff threats may spur Southeast Asia to rethink US trade deals",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/week-asia/economics/article/3376040/why-trumps-new-tariff-threats-may-spur-southeast-asia-rethink-us-trade-deals",
-          "traducida": false
-        },
-        {
-          "id": "96693d5568421186659c",
-          "fecha": "2026-11-27T09:41:42+00:00",
-          "titulo": "Dépendance aux Big Tech américaines : où en est la France par rapport à ses voisins européens ?",
-          "fuente": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/ue-tech-americaine-dependance-souverainete-ia-cloud/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "traducida": false
-        },
-        {
-          "id": "ce5e8e787d713c717809",
-          "fecha": "2026-11-27T09:00:06+00:00",
-          "titulo": "EU seeks bigger Indian Ocean security role without rattling India",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/week-asia/politics/article/3375969/eu-seeks-bigger-indian-ocean-security-role-without-rattling-india",
-          "traducida": false
-        },
-        {
-          "id": "79535595cc1a6cfbcdbf",
-          "fecha": "2026-11-27T08:59:14+00:00",
-          "titulo": "‘Islam is Sharia’: Germany’s far-right leader attacks Le Pen on Muslims and Europe",
-          "fuente": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/islam-sharia-germany-far-right-leader-alice-weidel-attacks-marine-le-pen-muslims-europe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "traducida": false
-        },
-        {
-          "id": "4872831dcb476b5f13eb",
-          "fecha": "2026-11-26T22:39:42+00:00",
-          "titulo": "Macron accuses ‘arrogant’ Le Pen of speaking as if she already won",
-          "fuente": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/macron-accuses-arrogant-marine-le-pen-criticism-eu-budget-negotiations/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "traducida": false
-        },
-        {
-          "id": "94926e6bd441f866c590",
-          "fecha": "2026-11-26T22:05:21+00:00",
-          "titulo": "Germany: Christmas markets open across the country amid tight security",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/video/2026/11/26/germany-christmas-markets-open-across-the-country-amid-tight-security",
-          "traducida": false
-        },
-        {
-          "id": "e959a4f1cb05469f7d33",
-          "fecha": "2026-11-26T21:31:24+00:00",
-          "titulo": "Depuis Bruxelles, Emmanuel Macron reproche à Marine Le Pen de faire preuve d’une « drôle d’arrogance de penser qu’elle serait déjà en charge du destin de la France »",
-          "fuente": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/11/26/emmanuel-macron-rabroue-marine-le-pen-et-sa-drole-d-arrogance_6815601_823448.html",
-          "traducida": false
-        },
-        {
-          "id": "5ad7bb02ea5578d84ebe",
-          "fecha": "2026-11-26T20:37:40+00:00",
-          "titulo": "Mérida y Jódar, nuevos vientos y unas semifinales contra Gran Bretaña",
-          "fuente": "El País",
-          "url": "https://elpais.com/deportes/tenis/2026-11-26/merida-y-jodar-nuevos-vientos-y-unas-semifinales-contra-gran-bretana.html",
-          "traducida": false
-        },
-        {
-          "id": "0861e4df4c0e176a0567",
-          "fecha": "2026-11-26T20:15:04+00:00",
-          "titulo": "La UE lucha por aprobar un presupuesto antes de la posible llegada de Le Pen al poder en Francia",
-          "fuente": "El País",
-          "url": "https://elpais.com/internacional/2026-11-26/la-ue-lucha-por-aprobar-un-presupuesto-antes-de-la-posible-llegada-de-le-pen-al-poder-en-francia.html",
-          "traducida": false
-        },
-        {
-          "id": "89d87bdf1b68f90a92b4",
-          "fecha": "2026-11-26T20:10:25+00:00",
-          "titulo": "Belgium: Farmers and tractors descend on Brussels to defend EU subsidies",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/video/2026/11/26/belgium-farmers-and-tractors-descend-on-brussels-to-defend-eu-subsidies",
           "traducida": false
         }
       ]
