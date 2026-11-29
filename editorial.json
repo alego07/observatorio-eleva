@@ -10820,5 +10820,140 @@
         }
       ]
     }
+  },
+  {
+    "id": "peru-ecuador-inundaciones-el-nino-2026-11-28",
+    "fecha": "2026-11-28",
+    "actualizado": "2026-11-29",
+    "titulo": "Inundaciones en Perú y Ecuador: El Niño y la coordinación regional de emergencias",
+    "region": "Perú / Ecuador",
+    "tipo": "Expediente de seguridad humana",
+    "profundidad": "profundo",
+    "importancia": "Las inundaciones simultáneas muestran vulnerabilidad compartida y riesgos para transporte, servicios y abastecimiento.",
+    "hecho": "El 27 de noviembre La República informó inundaciones urbanas en Piura y dificultades de drenaje. El 28 AP documentó desbordes en ambos países y afectación de la Panamericana en Tumbes. Andina recogió el anuncio del ministro de Defensa de enviar el BAP Tacna con 18 mil litros de agua potable a Piura; anuncio no equivale a entrega comprobada.",
+    "antecedentes": "El calentamiento del Pacífico tropical asociado a El Niño modifica patrones de precipitación. La exposición de viviendas, carreteras y servicios y la capacidad de drenaje condicionan el daño; el fenómeno meteorológico no explica por sí solo toda la vulnerabilidad.",
+    "actores": [
+      {
+        "nombre": "Autoridades peruanas",
+        "posicion": "Respuesta de emergencia y anuncio de transporte de agua.",
+        "interes": "Restablecer servicios y reducir daños; plausible por el envío anunciado y rescates reportados.",
+        "evidencia": "Andina y AP."
+      },
+      {
+        "nombre": "Autoridades ecuatorianas",
+        "posicion": "Evacuaciones y cambios de locales electorales reportados por AP.",
+        "interes": "Mantener seguridad y continuidad institucional; plausible por las medidas reportadas.",
+        "evidencia": "AP."
+      }
+    ],
+    "lectura": "La seguridad humana centra el análisis en protección de personas y servicios. El institucionalismo explica el incentivo a compartir pronósticos, información hidrológica y protocolos fronterizos: reduce incertidumbre y costos de coordinación. No se acredita un nuevo acuerdo bilateral.",
+    "peru": "En Perú, interrupciones de carreteras pueden encarecer transporte de alimentos y retrasar atención sanitaria. Cancillería puede coordinar ofertas internacionales de asistencia con las autoridades competentes, sin sustituir la respuesta operativa nacional. No se cuantifica impacto macroeconómico atribuible a estas inundaciones.",
+    "limitaciones": "AP y Guardian son una sola cadena; Al Jazeera combina AFP y AP. La República aporta cobertura local diferenciada. No se inspeccionaron partes primarios de INDECI, ENFEN ni autoridades ecuatorianas; cifras preliminares y entrega de ayuda pendientes de confirmación.",
+    "fuentes": [
+      {
+        "organismo": "Associated Press",
+        "tipo": "Reportaje del 28/11; cifras atribuidas a autoridades y cobertura regional",
+        "url": "https://apnews.com/article/004a80e269d4f28c882f583c4c42854b"
+      },
+      {
+        "organismo": "La República",
+        "tipo": "Cobertura local propia del 27/11",
+        "url": "https://larepublica.pe/sociedad/2026/11/27/piura-amanece-inundada-mtpe-recomienda-teletrabajo-ante-lluvias-e-indeci-cuestiona-demora-en-activar-motobombas-1302723"
+      },
+      {
+        "organismo": "Andina vía Notiperú",
+        "tipo": "Declaración ministerial reportada el 28/11; no comunicado primario inspeccionado",
+        "url": "https://www.notiperu.com.pe/peru/noticia-peru-bap-tacna-desplaza-piura-18-mil-litros-agua-afectados-nino-20261128182534.html"
+      },
+      {
+        "organismo": "Al Jazeera",
+        "tipo": "Síntesis AFP/AP del 28/11; no corroboración independiente adicional de cifras AP",
+        "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations"
+      },
+      {
+        "organismo": "The Guardian",
+        "tipo": "Reproducción de AP",
+        "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
+      }
+    ],
+    "cronologia": [
+      {
+        "fecha": "27 nov. 2026",
+        "evento": "Inundaciones urbanas reportadas en Piura.",
+        "fuentes": [
+          1
+        ]
+      },
+      {
+        "fecha": "28 nov. 2026",
+        "evento": "AP informa afectaciones en ambos países; Andina recoge anuncio de ayuda naval.",
+        "fuentes": [
+          0,
+          2
+        ]
+      }
+    ],
+    "detalles": [
+      {
+        "titulo": "Respuesta logística",
+        "texto": "El anuncio de agua potable evidencia una necesidad de abastecimiento; no acredita entrega efectiva.",
+        "fuentes": [
+          2
+        ]
+      }
+    ],
+    "juridico": [
+      {
+        "titulo": "Coordinación de asistencia",
+        "texto": "La cooperación internacional complementa las competencias nacionales de gestión del riesgo; no se ha acreditado un instrumento bilateral nuevo.",
+        "fuentes": [
+          0,
+          2
+        ]
+      }
+    ],
+    "teorias": [
+      {
+        "nombre": "Seguridad humana e institucionalismo",
+        "explicacion": "La exposición compartida crea incentivos para coordinar alertas y logística; el beneficio depende de ejecución efectiva.",
+        "fuentes": [
+          0,
+          1
+        ]
+      }
+    ],
+    "teoria": {
+      "nombre": "Seguridad humana",
+      "aplicacion": "Protección de población y continuidad de servicios ante riesgo climático."
+    },
+    "analisis_ia": {
+      "autor": "Interpretación ELEVA con asistencia de IA",
+      "actualizado": "2026-11-29",
+      "conclusiones": [
+        {
+          "titulo": "Riesgo compartido, cooperación todavía por verificar",
+          "evidencia": "Inundaciones y afectación vial reportadas en ambos países.",
+          "inferencia": "Compartir alertas y coordinar logística puede reducir costos de respuesta.",
+          "fundamento": "La continuidad de corredores y servicios depende de información oportuna y capacidad operativa.",
+          "teoria": "Institucionalismo y seguridad humana.",
+          "limite": "No se acredita acuerdo bilateral ni efecto económico cuantificado.",
+          "fuentes": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    "preguntas_abiertas": [
+      "¿Qué balances oficiales actualizados publican ambos países?",
+      "¿Se concretó la entrega de agua y la coordinación fronteriza?"
+    ],
+    "match_keywords": [
+      "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+      "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+      "Peru, Ecuador hit by El Nino-linked floods",
+      "El Nino floods hit Peru and Ecuador"
+    ]
   }
 ]
