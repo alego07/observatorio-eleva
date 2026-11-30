@@ -1,17 +1,397 @@
 {
-  "actualizado_utc": "2026-11-30T12:33:06.693165+00:00",
+  "actualizado_utc": "2026-11-30T23:43:53.146571+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
-      "id": "india-asia",
-      "titulo": "India y Asia-Pacífico",
-      "cantidad_archivada": 2582,
-      "nuevas_24h": 55,
-      "anteriores_24h": 11,
+      "id": "rusia-ucrania",
+      "titulo": "Guerra y diplomacia Rusia–Ucrania",
+      "cantidad_archivada": 3583,
+      "nuevas_24h": 97,
+      "anteriores_24h": 3,
       "dias_con_registros": 46,
-      "fecha_ultima": "2026-11-30T11:48:02+00:00",
+      "fecha_ultima": "2026-11-30T23:11:49+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "c1f6ecdda3ba7a422fe4",
+          "fecha": "2026-11-30T23:11:49+00:00",
+          "titulo": "Russia proposes local ceasefire to repair power line to Zaporizhzhia nuclear plant",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376358/russia-proposes-local-ceasefire-repair-power-line-zaporizhzhia-nuclear-plant",
+          "traducida": false
+        },
+        {
+          "id": "a1dcabb81d8b1cfb739a",
+          "fecha": "2026-11-30T23:09:34+00:00",
+          "titulo": "EN DIRECT, guerre en Ukraine : l’Estonie ferme sa frontière avec la Russie",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-estonie-ferme-sa-frontiere-avec-la-russie_6816226_3210.html",
+          "traducida": false
+        },
+        {
+          "id": "3d5ad2e6530d3397a184",
+          "fecha": "2026-11-30T23:09:25+00:00",
+          "titulo": "Ukraine delivered up to 790 drone strikes on Energodar near Zaporozhye NPP in past week",
+          "fuente": "TASS",
+          "url": "https://tass.com/society/2227199",
+          "traducida": false
+        },
+        {
+          "id": "f0576d29dffcc118e7d6",
+          "fecha": "2026-11-30T22:03:24+00:00",
+          "titulo": "Estonia's border shutdown with Russia poses dilemma for families",
+          "fuente": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+          "traducida": false
+        },
+        {
+          "id": "f00e2c32f6d6b8cd9cd1",
+          "fecha": "2026-11-30T20:58:43+00:00",
+          "titulo": "France, Spain, Italy oppose new visa restrictions against Russian nationals — media",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2227193",
+          "traducida": false
+        },
+        {
+          "id": "f7424bb5465832e429f0",
+          "fecha": "2026-11-30T20:51:23+00:00",
+          "titulo": "Estonian checkpoints on Russian border stop letting people through — TV",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2227191",
+          "traducida": false
+        },
+        {
+          "id": "2b32915b0200e48a0d34",
+          "fecha": "2026-11-30T20:41:28+00:00",
+          "titulo": "Russia ready to counter external interference in Caspian region — Russian diplomat",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2227189",
+          "traducida": false
+        },
+        {
+          "id": "1c02c87a798b46ebe30f",
+          "fecha": "2026-11-30T20:12:40+00:00",
+          "titulo": "Documents provided by Russia reveal new info on Kennedy’s assassination — US MP",
+          "fuente": "TASS",
+          "url": "https://tass.com/society/2227183",
+          "traducida": false
+        },
+        {
+          "id": "b78cefb797e9e36902ba",
+          "fecha": "2026-11-30T19:50:30+00:00",
+          "titulo": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "a5d6ce0be4a539a9fb4a",
+          "fecha": "2026-11-30T19:18:41+00:00",
+          "titulo": "Drunk driver jumps curb, strikes two pedestrians on sidewalk in Moscow",
+          "fuente": "TASS",
+          "url": "https://tass.com/emergencies/2227177",
+          "traducida": false
+        },
+        {
+          "id": "310fe2cbf706b4786ad5",
+          "fecha": "2026-11-30T18:57:54+00:00",
+          "titulo": "Putin signs law amending Budget Code as part of three-year budget package",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2227173",
+          "traducida": false
+        },
+        {
+          "id": "e642bfdb7223b335aa0c",
+          "fecha": "2026-11-30T18:55:53+00:00",
+          "titulo": "Blow to rights-based order in Shenzhen",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/opinion/op-ed/blow-to-rights-based-order-in-shenzhen/article71762556.ece",
+          "traducida": false
+        },
+        {
+          "id": "4311f2ea277582a55a22",
+          "fecha": "2026-11-30T18:39:19+00:00",
+          "titulo": "ICJ Myanmar Judgment: the question of genocidal intent and what it means for Israel",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/icj-myanmar-judgment-the-question-of-genocidal-intent-and-what-it-means-for-israel/article71761506.ece",
+          "traducida": false
+        },
+        {
+          "id": "fd0eb7355a6baa3a14ca",
+          "fecha": "2026-11-30T18:33:15+00:00",
+          "titulo": "Poland would declare war on Russia if it attacks the Baltics, say officials",
+          "fuente": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/poland-troops-baltic-states-russia-attack-nato-article-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "traducida": false
+        },
+        {
+          "id": "a3330ef913607c9d1d16",
+          "fecha": "2026-11-30T18:31:47+00:00",
+          "titulo": "Almost 1,700 Palestinians, including 360 children, killed during Gaza ceasefire",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2227165",
+          "traducida": false
+        },
+        {
+          "id": "530d57a753be8107f7c9",
+          "fecha": "2026-11-30T18:17:03+00:00",
+          "titulo": "Estonia to close border with Russia amid sabotage claims",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/estonia-to-close-border-with-russia-amid-sabotage-claims/article71762504.ece",
+          "traducida": false
+        },
+        {
+          "id": "f208bb463f9368f52919",
+          "fecha": "2026-11-30T18:14:32+00:00",
+          "titulo": "Russia-Oman tourist flow rises 8% in first nine months of 2026",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2227163",
+          "traducida": false
+        },
+        {
+          "id": "8b93f234429262fca75f",
+          "fecha": "2026-11-30T18:04:39+00:00",
+          "titulo": "NATO Supreme Allied Commander Europe discusses security guarantees for Ukraine in Kiev",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2227159",
+          "traducida": false
+        },
+        {
+          "id": "4b2d3e9040156976b230",
+          "fecha": "2026-11-30T17:59:11+00:00",
+          "titulo": "Russian stock indices decline as main trading session closes on Moscow Exchange",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2227155",
+          "traducida": false
+        },
+        {
+          "id": "ee31af8be33a88c8923d",
+          "fecha": "2026-11-30T17:58:57+00:00",
+          "titulo": "Ukraine says it is ready to compromise, but Russia’s Putin is not",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/30/ukraine-says-it-is-ready-to-compromise-but-russias-putin-is-not?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "cc169b60a816e37c6888",
+          "fecha": "2026-11-30T17:58:14+00:00",
+          "titulo": "Top Russian, Turkmen diplomats discuss key issues of bilateral relations",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2227157",
+          "traducida": false
+        },
+        {
+          "id": "308e719833be0e27ba38",
+          "fecha": "2026-11-30T17:48:28+00:00",
+          "titulo": "Linux flaw could expose Russian corporate servers to hacks — Positive Technologies",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2227151",
+          "traducida": false
+        },
+        {
+          "id": "0d21c4e802b1a66b5dce",
+          "fecha": "2026-11-30T17:45:15+00:00",
+          "titulo": "Estonia closes Russia border over Ukraine war, alleged sabotage",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376346/estonia-prepares-shut-russia-border-amid-ukraine-war-tensions",
+          "traducida": false
+        },
+        {
+          "id": "3c0846101a6670eac2ce",
+          "fecha": "2026-11-30T17:44:27+00:00",
+          "titulo": "Moldova’s ex-President Dodon calls on Europe to resume gas supplies via Ukraine",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2227149",
+          "traducida": false
+        },
+        {
+          "id": "d0afd6e9886fd9dee87c",
+          "fecha": "2026-11-30T17:34:08+00:00",
+          "titulo": "Head of Kherson Region’s Kakhovka district badly wounded in Ukraine’s attack",
+          "fuente": "TASS",
+          "url": "https://tass.com/emergencies/2227145",
+          "traducida": false
+        },
+        {
+          "id": "eef78c2fcd9ca3be2909",
+          "fecha": "2026-11-30T17:29:58+00:00",
+          "titulo": "Over 390 Russian evacuated from conflict zones abroad in 2026 — Emergencies Ministry",
+          "fuente": "TASS",
+          "url": "https://tass.com/emergencies/2227143",
+          "traducida": false
+        },
+        {
+          "id": "a63173c0652b95f06780",
+          "fecha": "2026-11-30T17:19:48+00:00",
+          "titulo": "Estonia prepares to close Russian border crossings, deepening rift",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "71bc8309592a137f064a",
+          "fecha": "2026-11-30T17:10:04+00:00",
+          "titulo": "Man sentenced to two years for threats against Zelensky on Telegram",
+          "fuente": "TASS",
+          "url": "https://tass.com/society/2227139",
+          "traducida": false
+        },
+        {
+          "id": "410ac9eb57d87429a373",
+          "fecha": "2026-11-30T16:58:17+00:00",
+          "titulo": "Berlin makes clear to Kiev that expanding conflict unacceptable — German chancellor",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2227131",
+          "traducida": false
+        },
+        {
+          "id": "1ca790bfde4bdf9ebdf7",
+          "fecha": "2026-11-30T16:46:45+00:00",
+          "titulo": "Russian government approves draft agreement on space partnership with Pakistan",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2227127",
+          "traducida": false
+        }
+      ]
+    },
+    {
+      "id": "india-asia",
+      "titulo": "India y Asia-Pacífico",
+      "cantidad_archivada": 2618,
+      "nuevas_24h": 68,
+      "anteriores_24h": 26,
+      "dias_con_registros": 46,
+      "fecha_ultima": "2026-11-30T18:10:34+00:00",
+      "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
+      "publicaciones": [
+        {
+          "id": "d5afe236b84aeeb3f16d",
+          "fecha": "2026-11-30T18:10:34+00:00",
+          "titulo": "Pakistan and India tussle over Netflix programming",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/pakistan-and-india-tussle-over-netflix-programming?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "bd43587dc3e4e4dde0ef",
+          "fecha": "2026-11-30T18:02:10+00:00",
+          "titulo": "Indian, Filipino officials discuss joint development of defence equipment",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/indian-filipino-officials-discuss-joint-development-of-defence-equipment/article71761575.ece",
+          "traducida": false
+        },
+        {
+          "id": "314381c1b79dd713a78b",
+          "fecha": "2026-11-30T16:54:57+00:00",
+          "titulo": "BCCI revises SMAT Super League match timings amid dew concerns - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS1Nock8wVXBJSFpadzBQQTdnaFNidGFIMV9NdGJUUGpGU1FvRXozNE15S2VYMFRKZ0NlMlJZYTk1cndfSjFWM0w0LXB0OEEyMHNMdDUzeW03TU5HMGJWWDJONWFUZERZaEtrYjdnZXZRMkNzUDQ1c2huM1J4SGdiX3NPeF95cXRkQ1Nhcm1QNkc2aEtraGozNDZ4Mml5dFN3Tkw2SkprenVfWm1pRlZIQ0NsWTJFRGc?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "f7c077f16834e4d4cd24",
+          "fecha": "2026-11-30T16:26:04+00:00",
+          "titulo": "Marco Jansen walks away from the IPL, and he may not be the last - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSG9DbHlFYUZFOWlrZ1U4VVlhbUNYSEtzb0p3Z1ZEX1h1Y0xlRnhGU0F2YUg5M3hGc3dkNlJ5aXhpdUNCaXZFbG5pVHk1cm93c0tiYkp5SjBtRWRIRFI0Qy1zRThrM0tFZU5TX19QMlJ2bU9rWWVycHZaRzdrSHNYcnpEamR3MnhoUlBpRkNxUkFuWVR6MzBxZVNqYWozdHd1eFloNUZtcGR2d2hmR3d6d1JHVdIBugFBVV95cUxQUng0ZTgwMXV6RlN2b0lsSmphMzc5LWVETWU4SmZqaFpTcWFjOTloNElhOHd0S1hETS1oVGxYbHpHeUZyWk1xR3laVDdGNzlIb3BJQW53eFhzd3pjZ1dsSTZrV3RsakZ6M29LVng1NlZCR2R6czNGbHBlc2lRZ1JCa0JQRHlOUTN0YnNBYnVJS1ZTWEVRNzFJWFdiLVJINVFWVUtLd3NnblplYnkyc04wTGVqOEQzRUpLbFE?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "b5fca38d488e42663da1",
+          "fecha": "2026-11-30T15:31:50+00:00",
+          "titulo": "Who is Darren England, the VAR who ruled Gyökeres’s handball was ‘tucked in’? - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMFRJaW1sdm9UakRQaW9NLWlXUk9ObWlXZEpHSzJWaU1zeTJDOGtRb25kYW1tZHpyWlRhQy02LW1KYjlYMXFjdnI4WDJJRVI4NkFOdFpLY2EtWTJjR2NobXJLT19sdERsOHJpVmV2U21xWk12RDA0cVZWZEhfb09ESFRZTjJfNzZhRzkzZTlBRGl0NzhtVnVmdTVPS19aZGZReU5BeVYwQVFmWUpXLWloWjdJUWVmNnZ5RXBj0gHCAUFVX3lxTE1lS3g2aC13bWRScGFwQ1NvUzc1TzU2bW5SQWNKeVNBYlB1dXZFYlQ2a0t1VF9FWnBzajhqbm13WENDS2l2M1hGLS1nSEV5UG8wWXdXWHNKSTRzRmhnRU5NR3VNWVdYSk1Oa2hYWXlYVXRmNDcxamdudTQ4WWJmcHktbUdtUldTX2FUajRNZWM3Wnl4SlQ3eDBlWGtxWS1CMTBOWXFoN3lZdW5VRktGal9VR1dpMDZkWEYtOEhGYThQYmRR?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "ca809906d4fa1e2271c9",
+          "fecha": "2026-11-30T15:31:32+00:00",
+          "titulo": "Major Indian fertilizer producer eyes higher imports from Russia",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2227111",
+          "traducida": false
+        },
+        {
+          "id": "3efad68ea351784aeaf1",
+          "fecha": "2026-11-30T15:27:40+00:00",
+          "titulo": "Congress ditched DMK. Now, amid delimitation debate, allies question why - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcW1tNWI4Q3hER2ZrLUwyYVFhdkJzUExtWFJKcjFFTmZ1R0hIa2xUYjRQR0tndDJ3WUpESVJxdGxXNWc2aGI1aXRfTGFNYzQxcDVBTEpqa0c1SUVZTnEyZUZfemxhU1BqR0tIbGJZdTlLZTJxdHhveGRzMmswcG5ibzhjRkM0bFo5alR5RVZiN0o4SjlqSHNsMlpVSXdtaXFYdnNtalNyeGVWNFZQdEpZUm5VT0w0UjJmenpJdFh30gHEAUFVX3lxTFAzVHFrTWg1T3hyTGFxSE5jVUhxZlNqV3JEblZrQUpyTjlyTndUUjRjd256X2xxNzYwb0g1ZWtyeDBmNEtzcjBLVTNZXzE2amRLOURBZlNiWWpicUEzNkJVV29TTDY1RnZnNzlXZHRQOUxLdzVPNWpkck1OS3ZNeXdEQXVnS3ZnQUQ4eEZISHVtVHNiSzZXbml4UnlMMVlqbmUzVDhHR2JXVDN6RlZTLV9aLVZxQktsUmkwaUpTOTlnb0tWbTY?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "e4eecbae5abe5a3da9fc",
+          "fecha": "2026-11-30T15:10:23+00:00",
+          "titulo": "SMAT: Andhra stun Mumbai, Baroda too strong for Delhi - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWWxpd2Z1LXhFS09RZ0tPUGxrS1p2YXA4WVZsQjRZaGh4SDl0UFBtdEVzV3V6YWVDLUtvaUlrbWZsUWlPNlVEN0tWT0o4Y0JkUVdpQ01WZ2lXZEdvUVJoM3paeGw1MmRYeUM1UVB1S21Ia1FnRTJuS2lYWG5XM0xUNmNGS0pCa2J0ZDlDMGFCc2FJSk9xaDBUTHhFbTFVMGdsM1hLdTc2X0tRQ2NXdEl0Yjd0M3Zyc3Ruamc?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "e51c593905de5fe96748",
+          "fecha": "2026-11-30T15:09:04+00:00",
+          "titulo": "Seventeenth Russia-India business dialogue to take place in Moscow on December 15",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2227105",
+          "traducida": false
+        },
+        {
+          "id": "b7df917c911d1264fbc5",
+          "fecha": "2026-11-30T14:35:59+00:00",
+          "titulo": "Hong Kong youngsters get D-minus for physical activity, lagging Singapore, study finds",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/education/article/3376335/hong-kong-children-get-d-minus-physical-activity-lagging-singapore-study-finds",
+          "traducida": false
+        },
+        {
+          "id": "17cb5a569234d34d8c05",
+          "fecha": "2026-11-30T14:32:48+00:00",
+          "titulo": "Atharva Taide: from thoughts of quitting to the SMAT’s second-highest run-scorer - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRFlOYWZSZXJGZHdEZ3M3LVc1aEt6ZGJQOHlMR3pJLW5JSzFOUW1ib2hMMEFFUVJGQ2k4cmlaMHkxaDZxX1FKaFFvdkFidWFjbTNJMmYtS2c2WXNiVlVfbnpmeTBXUWpNZ2l5T3RNTnBCYzUzMHNiS21QRUVYeGhlX25sZ3RCal9lUGVQNXFTMW9NZ2dZRlBvSGRLUEJ1eEdneG9qY2FJMUtCT2NiZUU1WUkwQ0EzZWRvU1Nqbjdod3nSAccBQVVfeXFMUERLMmxsd0MtbVRzSWliRERrYXBpazduZzluVk9vR2VISzd1TnJ2aU5PcmJmdzFlSV9BUGRrU1lWNF8wY09xb1ZfQ0MzWk9rcVlIZW9qelJGNUVreDVXUGIyU01sSTVBaGNEMTcyQV9Qc2x3MVAtZGg3anRDUk5VUm91SnVfZVhmcmZaaU1wWWdfTFNGNEdHaUExNUVLUWttUHZLbmtrT3RuN25sQzFoV3VUenN3YVkzLUxQUXFhdUhseUZoNHhXYw?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "b426c5d8298755d1f887",
+          "fecha": "2026-11-30T14:23:28+00:00",
+          "titulo": "Japan woman killed by train, Chinese student arrested for pushing her",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3376333/japan-woman-killed-train-chinese-student-arrested-pushing-her",
+          "traducida": false
+        },
+        {
+          "id": "523c991ff1800f32e4d9",
+          "fecha": "2026-11-30T12:54:55+00:00",
+          "titulo": "Rahul Gandhi, Priyanka’s emergency talks with Team Pawar over delimitation - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMHUwQVlZekt5Q2QtS203bDRZYzZHMnNMS3ZCUkxKZUR2VGpZV1dLYk1aeHRTQy1FZ0RUNDQ2bHVndkF4VWpsUy0xRERicVdYMHdOVWs0ZUhrWVp3ZnJkaUhselFYb05yeVYydEhUWTQtZThER2IyWDZtVEFLTF9GcENQVnZmN19iYVMtZzBmSGVYbFAyNm5YYU5QdVdLRHZCWnJUNWtsNEJQclRubkRoRWhhNVgxNF9fZzBURTVHX2hBUmZs0gHLAUFVX3lxTE9pdnhtM3JLZ1ZmU3JiYXFBTDJoaGYtd1pNTEFRd1YteXVYbEdiS1I5UWo4aE5KOFVHSGxGbjlURnpyZTd2Y25nendvQkRjZVB0U3oySW5OYVo4anNHVXB6TnRvNWFEd0hPaTE0bTlWUUhhdnJBcU8tWV9MWmZha3Mwbjc5bkJ0bzJpSmdXUmlreEU4dmItSnZWb083THQxNE0xZHZNdEpqSHprV2NRN1F5YjNodE5MLVJPZFBhM3g2ZUtMMmdBODZqZ0dj?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "067622222da7ef33c2ce",
+          "fecha": "2026-11-30T12:10:30+00:00",
+          "titulo": "Neymar reaches 500 career goals after scoring brace for Santos - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTEFRWU1QYXVUa2laR0NhSE5VNUZRMnB4X1VNVVZuN2tMWm85YWtEc2F3REItT01qaFNQT2VMZlB6U2NIUTM4Zm1hWDE5eU1tRVVjeE5HbnZCbkxsLXY0NUdUMVh2aHkyNzZKNjA3TWk4dmowZDliWGxUWGdZc3V1bmxQLXB3eExKTVh6SUNHRF9JWGU5bXVOYlBlS3pMVTVQMUdyT01sMkpuSGFL0gGzAUFVX3lxTE56MFRLU0xya0pCUWtIa2R2MHNfc3h3dmZVS0lSNlNBckVHaUlINWR0OWZFVEtBeHNEeWExYzVWMUZ3ZXpGNVZWcnBjdmlsSDhoYjRyYzNIVWlPRkpid3VKdWpDb3N6TDYtVVpwWDJGNFBBUXJncEZkVG5Vb0ZkeWtXdHd4SV9VWVUzck10Sm1XdzBhWnZfR0hvZ2RKbWFTLTZpTkxONE1kVVBLWC1vSmRZX3kw?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "f761f2ad1184c8e22750",
+          "fecha": "2026-11-30T12:04:26+00:00",
+          "titulo": "Today News Headlines for School Assembly, December 1, 2026: Centre introduces Delimitation Bill 2026 in Parliament; SC refuses to stay ‘Vande Mataram’ six stanza order - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQcFVXWVlyalBpai1KbmljQVBMOWs2enN0ZWYwak9GalNWX0xWb0FybnB3Q1ZKN3FBdFZURGVMVmwtZkpyRXdrRDN6Njk2Z0dWVE1vblY3YnFQcVIycTkxaEVuREZHdFZqNDJZejhMc2lKbmlXcE5iRkZxYloxaEY5c2NObEsyX0NveGZnUHppYVJvVlJqd2o4Q08tdzNtdWIyRzFBRThuVGt4aUxqUTlDUlBhRlNGTjc1MmlobzZpUjk2M25sMTR6UE1YT2JLSkFjdkxxTzdzRHU2SzM4V192ZEVxTlJYR1NxQ09Ndk9ZdmFuMk83UzNKMWVEN1NlMzBCUzhkRGI4Z19EdHoyNkZuRFVBQkNwQUE2WlMyWUpFSk5ZMzJIbkhsbUR0UERlVXZDbkVOMHdySXg3clHSAcICQVVfeXFMUGlfSnpCZ1NrcU12anMxSVUtZzZQUjdOaVZGYVVETmJCZ213Sm1oVDM2OTl2NkVqZ3E3NHpQQmpLYmpHWXd3bThPb2w5LWdEN2dtVS0wLWcwa2ZSck1IZE9nZ09naWNmU3pxZWU0clNNNWpJR2t1ZGI1VXY1bmtFdlNtaERCVnVsY2QzVmswVDc4TnB4eFFLTDNVZ21EQjNOek00TkRESGs5RlptekltWDVwTkV1WGg4OXR0elNDbWMwbHJ4eld4bWlDei1BaTlBTUdoWU5fZnhSc0haLThrb2dOU093MlFvWEtNOWlVdGh1c21EaFdhLV95MDIxZ1YyWEl4WVU3VXBDaUFtZXh3UUJoeVBpRmxGQkgxZWZUUTh1TW5qZTRBWS1kMmRhV3dMdmxjeUFWbVFiQzZPdld1U3h4QQ?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "cac5e9b55a057455f005",
+          "fecha": "2026-11-30T12:02:16+00:00",
+          "titulo": "Ranbir Kapoor danced for Alia Bhatt at wedding sangeet: ‘Neetu Kapoor planned the surprise’ - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdXJHckY0aXZwd3JoZ19MMFJmZUltc0hBNGlZd2FSUjdSTTdDTng2bDE2b1l6N0dxTEZ0NmZ3dHdQSUJCUzZhM2QybHNJNUZCRy1zTnhRY0Yteklxand2R0lWczRPc1B4RC05S1c4amlMaGNJZ2lGeUZmcTQxOFk3ajhpWi1VRmQzeHdIdWhDdUhsVW8zRkhMNldGVlhKSFJUejd3Tmlqd0xPeXg0eURxZjRfS0FSdkZ2R3BhMnBfQ2RpV1pYT0p4MzQ3WG9NcUk3ZlJLZ0d2cGpaMkxiTXpocnYwNNIB6gFBVV95cUxNNVQwbUlGLUc3U05qZTlqRU5Fdk5MMnpNWWY4ckl6SGRIRVY2aWZfT1VWdUR0R21acERvMXdnZG1oUnJxaTRSeUMxT2p6TUJ3TGhscDNUNmJVUms2Q1h6TjRNLVhjbEdwbjRneFpKSEtSSzgwTEtMNUZnZkYxTDNwSlhKWkdUbVc2YW9PTDJ1aGNUUkRLVVE0NmVzOWZldUxqNUE1YXotakRkYmRCdEM1cFhxMVZYS3VvNE9iTy1aaWFJT0hsVzZzSkhEbmZRTVhydjhabU1iQzA4eFl1MGFDS3RtaHNSZVowNkE?oc=5",
+          "traducida": false
+        },
         {
           "id": "c5b483cb1d5607ddd6ed",
           "fecha": "2026-11-30T11:48:02+00:00",
@@ -21,11 +401,35 @@
           "traducida": false
         },
         {
+          "id": "195a1c68951c94b919ba",
+          "fecha": "2026-11-30T11:36:01+00:00",
+          "titulo": "Calcutta High Court halts police verification of excluded SIR voters until tomorrow - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS1FUVTVCZk9hZHl4Ym5lQmllVmFMek5OYWFuQ083R2Q5WkdIc3ZtdHR3aElZWnQtY0JncnJ1Nld4VXlqTTh6M3M0THV2UGlGeWFmRXZzclpBbjcxNG41LXRFZG9LX1h6UnJhTmRWdkVVc1pNZXdISmFlNHRkYVZDZ29JMUl4NzBaMXRzMGc4cmkxUndnbEsyZ3ZibmtKRnNqMHdjdzBqeTFGdV85bGlVb9IBtwFBVV95cUxNcEdwbDRYbTk1aDVYeDJ5MW05MUdPSkljVnRaV2t4YzhTNzhHYjZObFJDT2g0QXk0dEVPNVpBS1dQUVF3ZkxOcTBYNllxUE9vdW1IVHQxX180OV9QbS1sOFppVTNUMFdIcmxoQjRwYVdhcGtJSTJSdjdXS2ZoTVU2M0J6UmZaYTFOZ2RrQkJCaTU4TmIyWlBTRU44LWNMQ0pmX1FqRVRLTmlkbFlUWWYtbmFOLVh1LWs?oc=5",
+          "traducida": false
+        },
+        {
           "id": "f3e10519409f2259945c",
           "fecha": "2026-11-30T11:29:21+00:00",
           "titulo": "Democrats prepare to question Nvidia CEO over China chip affair | First Thing",
           "fuente": "The Guardian",
           "url": "https://www.theguardian.com/us-news/2026/nov/30/first-thing-democrats-prepare-to-question-nvidia-ceo-over-china-chip-affair",
+          "traducida": false
+        },
+        {
+          "id": "9704990b653ecac97d97",
+          "fecha": "2026-11-30T11:28:57+00:00",
+          "titulo": "Before korma came qaliya: The forgotten history of two Indian culinary cousins - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRU56WUYtR0RPS2swZDNqR3V5X1Flc1RUTjRyWWROcEdhaERrUVZTRHZ2c3BJZ1M2T3hvLU5nR1F2cTZmOXl1WUoyYUZTWFZrSEpRVGFZanlaTmpwUmtKTzBDREpkZzVFcjVlUkJKR1lJeEs5NXc2RTgtbEhZc2FoVld6R21QUl9LekZGZXVHSFFRX2pVMTA3VnhSSTRDaXRUcmFvd2QwZlU5bjVrRHRfSk1hSdIBugFBVV95cUxNaGUzOXFTR3VWV0RRTzNXMFVmRGNJUDVJcFVIOTBKZUxrMUFNMWtDc2ttS3NiUl9yVzRuNTRvaFpFaGlpWENMZUFZZ1pnSUFPSERJWFN3VVpYUlZEU3VHT1N2RDNtbUpYY1ZoeUtPQmg0QjlIdnZzUGxXWFpTOER5YkkyNkZ6SWJPd3FDUEJOdGJ5MnNGaW56b1NVMHZpeTdrSzdqQjNFNTN3TG1ZQmVkT3laLXZTWEw0OHc?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "be3fca2e2837cb79c47f",
+          "fecha": "2026-11-30T10:47:31+00:00",
+          "titulo": "TVS power struggle: Lakshmi Venu gets HC approval to sue brother Sudarshan Venu - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbzZ2NFNsSVBhVTd2cXBOTkNhTEJhZFptZm5fTFRZMUtiVGhtaC1YUjlTTGlMdzVRMmcyQllQTFZYNGpXSVpDWjBjaWZzckVzZm5qM1VNUndvMmE0OVNXX281c29uOXZSWTVEaTlqc3ZBZTR2UXQwd2REWTgzc1doeW9BcFptRDlwVF9LMVlIVldJeDNlLVRJc1FxTU11ZlhnZU1XbVFkU2RxSEcxVWhuWjl3NldoT3Rj0gG_AUFVX3lxTE9vQlFUVW5oRGxrLXVFTHk2RlVuUWpNYmJTNU9veHRidGVlNDRoMTZTR0w0SVNRNzlrZ1A4QlJVSXFKMGtZb2JlLXkyRHlGY1ZDTU8tUGlCSDlzT255TnR6bEh2eUo5bTBNRXVsS0NUQ1F3dFFqdVNTZlpQVHFSNUgtZlVhdktqRU0tTjQtTGxtOGZ1QktGTlAwYUpkQ1Z4SUxRbzNmVHgzRERRX1V3Z1VXdEluUVZxUks0cWl3ODZN?oc=5",
           "traducida": false
         },
         {
@@ -45,11 +449,35 @@
           "traducida": false
         },
         {
+          "id": "3d88f00bd25bef1608ae",
+          "fecha": "2026-11-30T10:00:02+00:00",
+          "titulo": "‘BJP will finish you off’: Congress leader warns Sharad Pawar over Delimitation Bill day after apology - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNHVJYy1peDNqZFNoRXpKMmNVVFNhaFlqX2hYVmlEYmF2NEpBU2dlSElDancwTmNXeXhHVFNpYVdfSnFzSHNJM1duREt0cWM2YmdORGdZY2tYaEYxamZ3eDBDTi1zeUdDRzZfYTNTUnBnRkZHT21DdmYyQ1pid3dJUGlEWlVtZTlKQ3NqcTZvV1d2cHY5YzRwOTFSRndnN0JhWkZHdnFzWVZOOUhO0gGzAUFVX3lxTFA2X0RBN1FzYnNabzBXZlpBQ0xlRjMyR1hIa3dOYkJETVpKY0x3Zi1YODN1Qk5iNkQzTno1LXVZU2pOSFVPN0FwSUdTTnpEbUhvb1JVdF8zYnAxWDJoQVZJSFFQUlZHdTZKSmY2SExCMUw3QXNLY2xPdlNkYk1aTXl1emZLbHNPSHpUMkV4dGhraWd1ZEJFWmNsZUZPZ0JLeWppd1JvSDZ5bEFZbWFKWjFwU09V?oc=5",
+          "traducida": false
+        },
+        {
           "id": "d5cf310e2730e1109078",
           "fecha": "2026-11-30T09:50:49+00:00",
           "titulo": "One session at a time is India’s plan to overhaul world record target against New Zealand - The Indian Express",
           "fuente": "The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU0pnUF9CZzRjajhrUUt0bTRlTTUwZHBzQlRHV1ZoclZQcUhQMC1KVEh6aWF5b1pTX2lLMnVvSU56c1RnNEo3YU9fdkI5MG16SVc2MHVfbWZjZlpQUWczN25jM1ZnRy1WbVc4VkVrSmh1UFpCWFNOZlBja0ZIYWJpREhHUXhuQVFyVmxDZUFlaXBlT3hKTWNYQ2wzQjMyR2dDU3Yzcy1nV0VXNXZ0bkNCdmdWbk94VFZKQmxuckZ2eGtEeDNDVjdn0gHOAUFVX3lxTE5nU2xjblJNTG95ckZpdy1Zd3ZGemVZV042UERIQk1sMVE3Nm9fX2x1UFBvdFVyYWtVem1ndjlodGxmTmFBUDh2VkdVemJkVDZXUHE4NGJYTnBpWlJjZjRFUTNQX1V6cEpMUmVzWk1jc1Zmd0gybHl1MV80N3dWNlplb19ETmZkbjNERC11ZG5RZHBHVkF5T2NjR2ExMk5rMS1ueUZpQ1JmcGU2NDZXZ2EtdXdzX3dtNzJFLU94bDJEWnFHTjFZanpLeENyVG1R?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "f504cdb8492430bb4ac4",
+          "fecha": "2026-11-30T09:19:40+00:00",
+          "titulo": "Akhilesh Yadav’s delimitation zinger: ‘If Congress kept friendships…’ - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeEotX1RYM0Z5YXkwczBzaTVZUmhUbW5HSDREVmg4VUEzODZvS3pyV0k2WU94bEc4bUxhOU4zeXlVbUMzaFhHYzN4aWlJOWE1RThJcXFMZDdjMkhmTmVNWFNxS0pLam85OGxrN3Z2dFZMNjZZTF9VT2d2bHBLMFc2cWh3MjZYZDhHSU1LckdSZFpPMEtIeWdyS3ZiQXRsN2FveGxpb1dCYmlMWlRGOG1FaklWQWw3U3NwQWtDcDU4cmhaQdIByAFBVV95cUxOMnl5QWloNEdsNlNlVENOWndHYlp2MzNEa05JWWNmR0ZsbVdrUjIyZEFUcGxPUW95Y0NKd0Zvb29wMXZfSWl5WHdQS210RnpGS1RhOWxBMndXQTNGVnRJVWd2dmtaaDQ1NkJ6SktQR3VCT1ltWmF0VUVfb0Y0S0lFV2FRMGJoY1p1b0Rmazhuc0g1RktLZUttay1oUk1qTmJ5UF9VRXhWZ3hfUVc2SHdvZjdoM1J6V093X25kbmx2dVZ0LUd5UHRpTw?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "8e92bdbf946ed49e1ec7",
+          "fecha": "2026-11-30T09:05:27+00:00",
+          "titulo": "Rachin Ravindra and the straight drive that he learnt by copying Sachin Tendulkar - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNFBBZ0Y5SU1VYlU2NUhaUU1Da2lrZ1FPVnYyQ1F0bERTMXNTRVEyeDBkcEFqSVQxaGE1MmNGdXpaRzU5TFJLbVp2Q0hIelpmNWFKU2RUSUxxQlZsVS1DOGJ5aXlpU1RJcXJqNVBQanpuVVFLeF90QzRjb0xlOWtzTGdiLVdoZnlOSk41d3Fvcm9MdnJxcWlNdldaVmZ5S3NMVE5JVmZTYVFGQW02UFozZEMxRWs4VUJkSEN5SW5Edk5keHJESkluVGlTTnc3cnNsUUHSAdgBQVVfeXFMUExlMktsNzZzaXpIRmJTMTJYbnpEaGtBcjllYnZGM0htUXE4SHVLeFRSbHB4TjFOU1ZJTWE2REVUTHRtd1JmZnoyUkZoY1VaYUc2bUVJRGJTNUJJTjNQWDdLcXhjVEZ2THFFbFNwMXg1bjV1WU5VUGt0Y2o5SlU5aDNDUF9RcW5vX3pLVlFsdmV5ZmZqVmlzOFdndWM5b3Jwa1FtTWQ4TDFHV215ZFdLaHAzRDdWUEFFV1dVZlRma2hkVFhTa1FDWUh0cXVCU2NFRjV6SUVjTlBn?oc=5",
           "traducida": false
         },
         {
@@ -69,271 +497,459 @@
           "traducida": false
         },
         {
-          "id": "caa256fe3236f5959138",
-          "fecha": "2026-11-30T08:00:19+00:00",
-          "titulo": "Indonesia’s Papua spaceport plan faces clan revolt as Russia and India circle",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/week-asia/people/article/3376279/indonesias-papua-spaceport-plan-faces-clan-revolt-russia-and-india-circle",
-          "traducida": false
-        },
-        {
-          "id": "a6cc1ffae0c05f254bf5",
-          "fecha": "2026-11-30T07:58:42+00:00",
-          "titulo": "Marco Jansen retires from IPL days after being retained by Punjab Kings - The Indian Express",
+          "id": "15f60a4a6c27eb84fc07",
+          "fecha": "2026-11-30T08:28:00+00:00",
+          "titulo": "Hexed movie review: This Disney fantasy has magic, but little enchantment - The Indian Express",
           "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS0pFLXdiM0o2UnB1djdUS21XMEVmZHVpZ24weVVXSEtvUHVadndMOUhUTUVKTW50Rlk1U2p0WThxX1o5dzBfUUdnSzZZeWVsQ1VJcmh5WS1US1RncTRkeDZ5NUVpaGdPc2lPV2tRWVlodS1tQi1EUUwxLUs5aE5NeTNfZzM5T0wweTZUckVKYUFrekRWeUpTUjAwTTVnUE10WVAycHlMZkstY0R6RnRvSzd6Y1BpZ1VqdUduUUxPRF9aUWJheWVzMlUzREQxUUdkamhPQ25sV2U5T2NTUEN30gHmAUFVX3lxTE9UcmdCbTJZZE1DRG5YV3pucFlabGRMeU4yQVk2a3JpNEp1SWR3bVVwVEFzcndSOEE5Qm5PaTlEU2M1NTBmc2dvOUQ3Nzgybl95S293MDN1TmdFVlY0WU52Rm11RzQ4X1V1RjZqdzdzY3dMRzViaTNvNlpGYXJCbjctTlRFRVNWZ2w1bHJiN3JnTERUNndfckY4eWZ2R18wS3dFTWlJRUk4U0l5NWtBc0xUNFFRQUlnM2JSQ1J3V2oydk1pNWpvMkwzUmhocjVSSVpackExRXJiZ0tUckE2cVYyMlRSZHR3?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "2ae3c1c6844e7db1ced0",
-          "fecha": "2026-11-30T07:43:21+00:00",
-          "titulo": "NCP (SP) hit by first resignation over support for Delimitation Bill amid growing dissent - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEpvLTBxUjRoTEtoaFhFbHhIMHZmMHVFd2xnakRYTzJNYjBkYzg5SjI3YkJiMzdCWmVTRVN6bkxRTVJkanVFRWF5Sl8tbzcxVUxTNzhlSE5zVFQwZG9KSzhzdnpUX3JBeHY4ZFNURlBpVndsUG1QTzFCNXl0eWJsTlNyRF9XbnpZcDdzNTVrc0FwdWVhN3NXN3laX1VrbDR4c3d4V0o3RUJ3ZXlrNW9tSdIBtwFBVV95cUxQSGV5M1lZT2pMLUxpcDUwa1MxZGkyOTNaWDFzNkd0cmU4S0RZV3gzaElYNmNaaUV5RERTcTZLT0Z6TkM3T013V1NlaXJvZzhfVUVmVVV5b2VXSFlqRmdaWkF2Zy1FbWFlbkdOZW5wQ1NoWVpmSTJxNUs4T29fOGRjMmJvZGQ4UmhmbnRtcGxCb3pLRUJkeDhHcTJtRWtsOC1mYzNiM3Y1Umk4WnR6ZmI1WWo4bjlCWTQ?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "f82ff4ad243f04f9ae94",
-          "fecha": "2026-11-30T07:29:40+00:00",
-          "titulo": "Duterte trial a first for Asia: Why the International Criminal Court rarely tries leaders - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONXdPeVpyNUpSN053cjhhNmtjb0lXTlNwd2NjZFVzQXMyczJmaC1scEFKRkJXY2djT3haY3BJODc1aExyM0tPVW5yb2tRalctR3RaaU16Z1lBREpxd0hab1piM1YySEVMZzFJcnVxTUVhQ3ljVW10YkpFVWViQ09HSVN6NXdxRW9XNDBiSXNZaEtXbkV6cUNDMDR5RUJHN0RQT0E3SzVERGVpUHJfU1RqekgyVS1vMmIwZWtYUzd4OC1CWkk0aWRiU0FLMmlQZzJCc1Nz0gHaAUFVX3lxTE0yUlZhbkI1UG91NXRvZEFoaEtrLS00Q1NqWC1ZbkhuR2FBVWVqSXAxZlh5VHdsUW05Z2VHRG5PLTZSM2lvZUNJeXBxNDVyNlZxRVBlM2xTYVZtT1hJSWJMV3l3emlPcmpDNnFmUmx5VTN6cUFFb2g4cFlVQklGdmVJU3VsMlZTbEFodzFGaXpUU0hORk0zZjZzS2lnd3hVZGNjc1BrOGh2Y3dYeXJ3ZmlOUzRYbzdHU1ctYXNRYTB6ak9RN0ZMVlpEQlE2c0djSUFqRFRCVlVoRGZR?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "3eb2421a8f5c255cc474",
-          "fecha": "2026-11-30T07:02:11+00:00",
-          "titulo": "China looks set to unveil J-10CSE twin-seat export fighter at Zhuhai air show",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/military/article/3376268/china-looks-set-unveil-j-10cse-twin-seat-export-fighter-zhuhai-air-show",
-          "traducida": false
-        },
-        {
-          "id": "4f52dc91cdc7f0f8449c",
-          "fecha": "2026-11-30T06:58:59+00:00",
-          "titulo": "India’s Gandhi warns of ‘death of democracy’ over Modi’s parliament expansion",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3376267/indias-gandhi-warns-death-democracy-over-modis-parliament-expansion",
-          "traducida": false
-        },
-        {
-          "id": "5ed720ddd19e5e8af33e",
-          "fecha": "2026-11-30T06:04:54+00:00",
-          "titulo": "Supreme Court refuses to pause Centre’s Vande Mataram six-stanza order - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaUJxUzQ4bngyV3FabV9QOGlVX0s1Yklpa2VGbjZURGpVQnVWNThYVE8xWUdxVTV3UFNKaTY1eE9tTG5ja3c3a2JuOW5hQlhDYVVaeEI1NW5PaFYyZVRMY1JfQ1BadUR0NmVWYWdqbWpGNTNNMlBBdVNIWjdLU1UzQkdhenhXNV9PM181LTlseThOSzY1eXhqZUVNMTVfWENCVHNRTEdmcG9FbTYySzByWGtwZE8wZGxjcjBGc2RzallSbU5KY3hPTURocDVzUVhG0gHXAUFVX3lxTFAtX3NfQk5rRDI5VHM0X28xcDE5TGFSc25wOG9hQjFEZFBQamx6UEF3SHRBNElyQ3g0ZkpaRGFwYmYxbGUzQkg0UjY3VXl6amJyRXZCQWc4X3M0SlhhcXpmdjdQZ2w5bldaejhzRzd3amlQTG9veG96eXUyeXpINXhTLXBBaVJrU0FReWNvUjFYX1NCaG96NENhd0hnNXZyMWduX2xmX0dlUUVEN3ZvVEJIcmZGbUpHNWRVLTQtMUNiam5heGEyTC1FYWtqMlpfS29Hd0lzclN3?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "6d10714a24120918e950",
-          "fecha": "2026-11-30T05:45:48+00:00",
-          "titulo": "AAP, Jagan Reddy’s party snub INDIA bloc on delimitation, skip huddle - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbW93Z1ZYUkZyX1VONTV3QlJ3UG9hWW9wa3QxZl9QLXNZQVQwYVRSeHdmZFRXWG5xRGcxblkwZmkzcm5RLS1oNnVQcFE5Zjd0YTI3WUFpNnlBYl9Nd2dGeUl3OEN5a0tVWEgzZnYyVUJoYVZMUGRrU0FJcFNreGFBcDd0MzV3MHRHQzR6SlFyVU83aHdXdEVROHByX1BYbnI5R2hzWVNxV2hWYlJnTkFyY3BPa3gyYlkwYlY3SFY0NXVvTmYzZWVFeHNR0gHQAUFVX3lxTE9tVjNoQUs1cHlHTkdZNURsd2w0ZjVoTFEyS092ZDBqM0ZLOTk1TzBoQkpSRnhaRGdLZkVoYjV2RS1sRm9UZjNaZFM0WlROZ1dQeWZZd2JXTDVaRU9TZ0txVy1qaV9JYU8ybnJDLTA0UWtaYmhKVzRNcWc2Z2hJemJRdEI4YlVfWUFaaFlNOS05N1F4UWgxbnpiZXN6WjF2MS0xYUdsV2RETmM3TzNCaE43dTJiQmpLb3dCUmhscklWQ0tvaXZZU0pIbURzU0ljSHk?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "37e9901ce877c3d9edcb",
-          "fecha": "2026-11-30T05:30:37+00:00",
-          "titulo": "Home-cooked food and ‘80%’ eating: How Ramayana actor Indira Krishnan stays healthy at 52 - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeE9DVm80Vk13enpfdE95OThxaXFJMVEzRWRuNkFSQzJ0MHlkZ1JWVTF5bzBYc19hQTFGSzdaUUNrYzRfLTBOczdpaFo3a2N0VjZrR25pdzNmX3NqUnZzZHlJa1lQUjVMQ2Vpb090SGp2Vlc0d3Jwd0xVdko5MENoeUlIbm5hRkt0TldOVjROeENpM1Y2c2tUWWVDYm5OQnhKMDlNY3RzZ3JkRHBoYUJHY3ZaNTIwcjhoT2l6d1cwS1NsNWPSAcoBQVVfeXFMTnFWRHQ4ZEdRbENONGJxc0pqUG9vNDZoZWQ1dklJLWI3Ymw0WXA0RG1YRlRobVZFdkdKU2NfcEgyRjBnUU1Lc0twV1VGWEl2bGU2LV9nUmUxeU81R3pxaTUta3VNanNkZG1YdG45SUR3UzVkV2lPUjViMlpIT2hMYXR4bmRNZng5RUh5TWlOc1diVjBVazNHanFKRjZZaC1kRHBQRWFiV21ub3hsRklacDZBRjVMWUF3SXlRVVl0WXV1SzctMkRmRGtBZw?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "0e2519af7cbd5f2df556",
-          "fecha": "2026-11-30T05:00:05+00:00",
-          "titulo": "A New Delhi, « capitale la plus polluée au monde », le coût exorbitant de l’inaction",
-          "fuente": "Le Monde",
-          "url": "https://www.lemonde.fr/planete/article/2026/11/30/a-new-delhi-capitale-la-plus-polluee-au-monde-le-cout-exorbitant-de-l-inaction_6816594_3244.html",
-          "traducida": false
-        },
-        {
-          "id": "5ebc02a21436e2a251e1",
-          "fecha": "2026-11-30T04:11:36+00:00",
-          "titulo": "Copper thieves target Japan’s temples and shrines as metal prices surge",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
-          "traducida": false
-        },
-        {
-          "id": "108ecbbed6cfd7c3e475",
-          "fecha": "2026-11-30T03:59:05+00:00",
-          "titulo": "What are water purification tablets? - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdVAtZ3I1eUVSU0dOUVhrZV84UjA1azhJQU1NWVZfakVRdk5DNjdLT201UEdIR3pzVzZlaVZZSl9YSFgxdWU5TjhSYXlIRlNxdlN6cXRCdjdfWHNWUUc1MEZmdTU4QWZvQnZQenJCN2JhbmVzV1RqUXYxb2t1SWUtZHF6SnpOT2xCVHd2TERCYWlPUVYxM19WcE5yei1sclJWMUEtZUxITnFLdzI3OFc1aGliQUtYWHRDNE41NVljU0nSAccBQVVfeXFMT0dBRVZQLXZCVWh6cnVUMTU5NEtVWmVXdlR3MWthMEV3Q3VHQ20xVFlpdURqTFdwY0VEaGEtV3ZCRkJEb2JFWldfQWppaXpRd1p4M0N1UEJxWnZWRzhpZ1FUU0ZIYnBIQTdkR2FnQ0JtTmQ1N0MySlkxVVEzQXF5VXp2U1JhQVZrSnVLOVVQTkw2MWI4U0hUeFJwNjBETUNUZHVmRjJ2MmNLcEY4WFI4Qy1JTFZxUHk1M25uOEJfaUdNd1FxUXpxNA?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "757b9fb099e6c75244fd",
-          "fecha": "2026-11-30T03:54:00+00:00",
-          "titulo": "Five months after paper leak, Maharashtra TET has no date; 4.4 lakh teachers wait - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQmNUSmNRUlBJUXh0QzlTcjVnOTBlZ3RhYkFOSVJwX21OQ1JsNDF4akpTcXJLRHlOZ1lsS2tBeHJVcG5Ga2l0MVJqUUJoS3RxZENhaFlrSHl2eFpsMENkSUF3N0txV0YtcnN6S0FaZkdpVEpzQmtISzBGMGp2ZXhfMlJGSThXYWdmVE0yVXZzZnVwbmd2WnNhX0JTeEV5Q2s3anl3NzYxa1lqVUp2Rm1sNDFmSktNOTNPSkp3bzVpbWtwUkF2UUtoV0pOTmFDVXVsdlHSAdgBQVVfeXFMT29BTEtwY0V1NUxzanBNNThPQUk5cFJJVW1XQ3ktNjQ5RE1PY1lhTHN6UWJzWkdMaXVxYlM2Mm5vODRSbXUtQXJwNE8wTmZXRTBqOGl0RTRwRGcyZUM3ZjA0MDQ1UkxJbmVsWGNZX243cDUyTHV2Mjh3U1BFSmVNX3F1c0ppUVRzb0tOT0stYUt2bHNyNzlTR1RaMFNhbXFMWElIRVdCVnNyLXNGbGJwdlJMNHdGV3VSUlNvU0NNVE1XbzNVbnliSkFnYW9fWFJyLU9ZNWtSeWpj?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "0cd01447073341f2885f",
-          "fecha": "2026-11-30T03:31:45+00:00",
-          "titulo": "Magnitude 7.5 quake near Alaska’s Aleutian Islands triggers tsunami warning - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbzEweEJIUlpodjJBbVozRkstMUZRS0xTWk1ONVJJVVpqUHRRWnBJbFRoZXlYOEZDRmItR1FzeG90bHBpbkRNdzd6RHNiN1FhWUhLLXQ3V2xHcElOQUx3X3BwWFRUSmR5OFdvX1JlTlMya2ZsWndnYnc4cFZxa2dFMER5WmdtQXlCUmRNS2VKOG9IT2lOalhQN3dOaXNhclNvLU45eDBYRVdqa2V3QlVaMXJtTmVrTlM10gG_AUFVX3lxTE9iWUJvNVB6b2hPVnUtMGZGY0VieGVfRWU2NWpNT1JHak16akM5YXlHcFRkTjA1UFlBM3NBbHZES1loZm1uVVpRNW9MMkg3dDdwdjFHSHhUSXprb2dGZlVfbEFGWUR6NEVOUnNWQTBWNDRoNUVJTWlyWVp0NFJHbGdzQlJVMm1VQzJrQkp3SEsxQlJxeUZmdE5oN19GMS0tVnJCOXBnUV9lc1B1NVltREVmOGgzTTU0enFQN1NBSFBv?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "74f5f26c4d1e2556b944",
-          "fecha": "2026-11-30T02:30:25+00:00",
-          "titulo": "What causes air pollution at hotspots in Delhi? Government begins mapping process - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN2hfR29MVGI3d3FnQlRqVUR3TEdoX2MxNldlMEI1UG9xQThwVURfTWZKM2hyMUFDX3M1UE91UDR2emptYWx0STl4c3BSYm9jTWhyelFSdm5rM09tcDZnOVB6UTNBZ0ducW9WdVZRQ0M4bFRWRGowdGhtdXhTemRKdHV3b3BBTVVpc3lyclJSd28xTkJhUWxhQ3BXRHpVaUJFSVJJ0gGqAUFVX3lxTE1MSVFLNkpLT1RFOGFjaUFXM014blpfdkM4NVJ6UE9CWkdwZTNEbGxaVlBXX005UmhVYnJyenlmX1RSaTFUNmdaRDlQY2E3blRzUld3UnNzMGd1U3ZBU1JoZFR3c20tVVRneW50c1lFbXpQRmE2RlZtSktGTEFHZUV3QllNbkNxc3hjMUNsdDExcGVJeEZmclBzTFlkNkZtTWZPQ2QtOXFES0Fn?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "1e3ec1411a322f78db0f",
-          "fecha": "2026-11-30T02:20:07+00:00",
-          "titulo": "‘I’m a big Modi fan’: Trump praises PM’s leadership, India’s economy ahead of G20 meet - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNejNIWjVYcHh1bVlVd3ZuM3ZaaGJyZDNULWk4WFM3MTM1WE9mTktmSEd5WDRMUVVaOGVOMjdhMDdpY1lIN3Fxd3lmQXlqVHpxWll6R1YyWEVlRE56VHJvLS1wdjNobFBkWUVTdlpITUctWE44UEU2OGxuU1FRbm9YcDRWQlpUUUVYbkg5V1h3Q0tCRVhzNllNQWpJbDRfR0VrVDFiVWpmaFp1U3pRUkRCT0hkU1Q4RXUxSnhWRVdPSm5OUkdSVnfSAcwBQVVfeXFMTUlqN0ZvVmNCLVNnV3h2OVh3Z2tnNjRrbGxNU1ExYXFxVWFfbktLUk84U0V6OUxXX3gxRGV5NDI3Q1FsbXk1UVZBeFZ4SjdDdWtqd295a2cwWVl2VmNnUmtZZjQyOXE4aFVEaXNGV0dGYUc0MnFCRzA0SHBpZ2NPd1lXcUNxRHRld1VNa2NJY2lIeDBUQTFValVwRk5wb0ZSYzZlQmgyLU85WXJQU1RDdld5UU9aYVRBaHZ2Q3l4WmhiWTRzZ2dMNkJSWGFs?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "2d1bc3281cbdbf7ec501",
-          "fecha": "2026-11-30T01:41:33+00:00",
-          "titulo": "When prostate cancer grows silently: ‘I had no signs even after diagnosis’ - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNmlHYWJvMi1OR3U3LXVFZXdTcjhZbHNHV1FEcnNQZWRXR3FSalc0UllqQ1BreGVmTEp4UmwzQnBkSDlrQXJWWTRGYmlfbHJmSEJYdXQ3S05TcTFIM1B1VHNtcmpKclFka1ZTRGxVYXN2dTB3MGctbjF3NjVsSkhKMXpZVGhKNE45RDZzMlJEUTMyV0R5ZHlZU1V2dUtzTVpiVDBIbDBkMWN0SURHNEHSAbQBQVVfeXFMTlFzUkR2cHR5WVNyMU9iZjQyUG1lYXd5RWxCOXFfekRNSEtfVjFnZzk1SEdnemMwRkRyb0IzSE1aMXFEeHQ4Y3BZZUxEWUxHbFE0V242MmRuNzVlSGl4WFJ1RTZKX1NodUM1cV9tXy1Vbzd6VGF1U09DMGFWaFowbVYxeFlTcjdqRDM2a28wNDZnaVdLVElaQUJ6Ti1jWVlmRWw2V3pBUjlCNWJyTjdVcmh5TFcw?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "1c3234c83f7f66301fbb",
-          "fecha": "2026-11-30T01:23:34+00:00",
-          "titulo": "‘He doesn’t always come across as a game-breaker’: AB de Villiers on Mohammed Siraj - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOEduWVcxbGQyUHZnSkkzRlhoRW1CX3Ywc3pMWW9CQVdaQk5EWDBxbmlMOGFHOW1DajV2bUZfYTRmclAteV9fTHBPZXRNblNKOTc1dHhDZC0wUmc2Zng3NUxYX2VOSnFhRWNMdWRlVExrVGh5TVo1RkxxY2liNnpzMXM0RGFGcmRSejJFaW5GdzBobV9YVlRCZlFWSDJhMWxsaUI0MFVIVzIwVDIwdGVCSWc0aWUtMEIwbUZGOGZaWktFWkVKOUcxVnFKek5WN3djNnh6Q9IB2wFBVV95cUxQbGo3VmFHbHpxTk1MMV96SkUzTGpjZng0cC1Od25BbjJYaFVYVWkxSHhSTEp6ak1iZ0xZcXNpdjZ1T0FreTF5dW02SDBqYS1PM2pLOVhGbGtpNjJ6MF80Slp1M1EtTkNhSS1OeGRVd29VWDh5SVl4OFB0R0JQNEV6eVNOVDZfTEpIbDlBTGsxd3FWTlh4NGx2ZW1tenRrX1BLdHVZTWtZaWYzb1BpMjJFSmVweE1YbmxBY0M3VjZjTHJhalBqRXNwSENVbXlKTXN6NGliT0UyOEs3S0k?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "d9fd32b2586e75fe5d2c",
-          "fecha": "2026-11-30T00:45:28+00:00",
-          "titulo": "‘Jo Bachay Hain Sang Samait Lo’: Let them cross borders - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWHQ1eDVOeFRnbTRZTEFpNUJMWUJfWXJUU2psdXhHSTIteGo5Y1JaQlI2TEtNekNNM0VqZTRNSGpMMEgxLUF1SF9lc0hvUERZWDlBT29oUHQ5anB6d25BOU5GOWFvb09mUFJnQlc3cGJuSDBBUE9pTUNCc2hYR0FCazkwTFhSN3pFT3h3M0VBUTR2VGpYYk9HeTlIeG82TTDSAaYBQVVfeXFMUEI4VE9maUQwM29LbF9QTjUyV0NaMEJ4M3Byak0wQUp5b25ISDNmOUpsQkJKS0N0MGlkV2xkZ0l3WHNZYTRvd19KVmxKUWtCYmdWdzlRVXRHWW44QkxnSm5kWmh3UWpLbUs0eDN3bkJGM2ctYXVVT0ZpbzQ5Q21sUlpaU2dlQ2luN3ZLRFdzb1VQTVNaajlQOVpnN1ptT3hKVEJaVlQyZw?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "d07ef1f3b3fdfa553fce",
-          "fecha": "2026-11-30T00:00:16+00:00",
-          "titulo": "4 years, 48 meetings, 0 report from government panel set up after farm protest - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONkJMRFpXOGdjbi1hX1NhWElINElvVDBMODE4NTlYMldSUTZhVjZ1M3hHb2oyeGd6UWpOWjZ0R3FpZFRkWGtlcXpqMFltbUtvSVNUa3p3S3BreWFYWUxFV294dXlZVnMzYmVRZE9vT1JRZVdYS1FzaG5nS2lnTk40bnkzYlFKOG9zT2lSUW5xbGRCc3pyNXpYSVN6d3o5WGZLRWNMVHppNVN1V3l0V0ZFV3pn0gG4AUFVX3lxTFBZdk9oMFlGU01xTkFQZ1pyeHdrN1NDajdhb2RZc1NxZGlqdFVMRU91TkdJN19pbWptV0tHM0tUSG5RM1h0OExVOS00OTZCci1uaXNKQkhhdzhoeDRoMXh3Tk11Qy1VQUJyS1Z4Qi1ZMEI3cGQ0VzduaUl1LWhmckdubGdIMWFiMl9hUVRRX0NJckxadHU5b0phTGJ5WmlySnk1RWg4SU1oWXlidElJZHBwdWFWZm9JZ0k?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "9148f1a0a12ebc0fadb5",
-          "fecha": "2026-11-30T00:00:02+00:00",
-          "titulo": "After SCO, Pakistan minister’s wife misses flight; India facilitates return via Attari - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlZxT0V3RWpCampxS090ZnVVSkNXRTdWYm9UX1l4UGFleFJUUFlRc3NpUUY0dTRwV0hqMlgwb0ZzN3puZ09mdnpVQlFZWXdFQTgtNHpBMVZEMmMta21jbXVrMUtzTkl0YXJPSGxfTjRxUFlfMG9DWUdMbG10OVpQcjB2WmV5Ylh2X0p6Zk1fUHdtX0VwREtWRENPeWs5dVdXSGZZQ0NXNW91MkVsQkdyTUhvQdIBugFBVV95cUxPZC1KSE00bUlKTk9icUFDRFU5M21idF9WU2dzb1pYZGJDNTBGaTJIWWo2R0lzTXhldmpNSFZLYzBZUmdKZDVsZDRlX0RlWjFhUVRtSlIzNFhMb3hZZlZ3YmljQVZUeDQ4Z0RlSUtzYkotbFFYalRUX24wT0VVOGtHZTFBNU1Nb2Y5SE0tcGZKUEM4aG9TQ0NuNDcwQ3ppb2pmTFVkU3E1RmdueDk4R0JvbDRBTk5LNVhSX2c?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "12436f379aa01f375f01",
-          "fecha": "2026-11-29T23:58:50+00:00",
-          "titulo": "Is North Korea holding back on sending Russia more troops? - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYThlbHlidzY3eG1FRlo3TExLVnpHTTZfNExfdEt3ZWM1Q3hwelQtZTRoUTdzTWQtV2VkQnRocVR0NEhhZVhraS11MUxwcHFOLTFsZW5iZ3AtczJpeFBiRjJ5Y0lINE9XdmJuc0I1VTctQ1ZORUJyWldnWG96WWtUb2ZjQUZmZ1ZOZm4wUi1aelVSUFEzUDRnMGoxYl90RUppUS11YWF2WWZiWnfSAbIBQVVfeXFMTjZjZlNhaXMydlZ4SWNzMzJzY18xTEttaGVTc0R6azVCOEMtdTg0dk9xQmlfZUpZRmJGSWtHc2N5cHBaYTk5SXNKRFBDZnMwUXBycHNQbmdhbHlZaFhENS1xdEZkdlQta1FkYks5ZlJUcEZYeVVPT0xZSHowdEdpV0pjSnJPdlVRUUlFbkE4Z2hSQkFfbUhRQ2I5STNsb0hacXFRM0RUM0NGM1V3S0s0S2FYUQ?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "65889e945bbc1f91c36c",
-          "fecha": "2026-11-29T23:50:48+00:00",
-          "titulo": "A defeat, 38 MPs crossed, Bill rewritten: How delimitation vote shifted - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWjE3MktvdG92NVVCRWtqamVUVk5Tc1RDZm5Qb3I2R2RjX0diTlU4OUpja3l3dE5YNjdMQ1ZrckI1WmtYbm1SOTdldkE0SDc1T2VKWmdWRmdhbnhucl95OXA4Y2thSEt5bnkxQ2pUdGJGWjBseTdjeVpXdUQzZlo1cWtyQ2xPSHB0bE1WaXpxbXo1MzZ2WDJOZGpDSi1wQjY4Y0FDR2NjeTZkNnYxRnNCNENxVjBYRnI2ME1WX3NHXzVVUdIByAFBVV95cUxQQ2NxNVpNaExTT2w3LUM0eWYxUkNPa2NHQUlrdFRXQ2RTNkZ5dTVrWE1iUFlETFVodXdsSjZjRWRwalB3cWZQamRaeFZGdEhlNVlrcUVIZTlxekg1YjJZVXM2cFdsN3IwVFRPUnhiRm81TnpWbjNpaURMOGR5R0NSV28yamRVRDVYb2N5emhEZXE2eXM0VlBEb3V3S3R5ZFhxMjdOX2tYYjYyX3h0ZlJjMWo0S3doaHhaQ3hFSjJRNHp5R0dSVGdUQg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNDNBa09oMHByWC1WcXVLSWRMOU5GcEh5ZEVJUUhDTTVMcXRkX0RCUzVfZlRBdk5JS3Q1SVRGODJ1MXo5a1VnX2QxZGl5TXlPVkhjYzZCMjhLZjJNS0hNR25ISzY4YUJPOVBnREJmZ1VvdTNzYk5ndUFLQ3RKcExIWEc4M25RTF8xdG1rVTdDTHJYWXFkT3p6aHVCZ3hoeXJ3cHNnUWR3LTFaMkZxX0o4eDQ4THEyMHJXTG1mcy1Xb0Jfb3JDZTZFc0l2MlB4WGdRQ3fSAdgBQVVfeXFMT2hPdWZMWERxRktZdjVocDl1ZHNKbWNXYW5QRjhIYmxJNDlzaG4xLXJQeWlIRHhHZmh2dXVZZm1pUlVOM09WUzFzaW8tdVpYVW52MVlsV2NpcTY3dmxSZWcxcFN5aFNTNWtEdUpSLUl4SEQtV3YtYlhMZUMtTzctc09kUDZaSlE5cTZqSUZyUGNZTWY2OHJfb0ZORU5meEJTaU9rcW5nZE1Pd0dUZTB0VktSUzhtT0lPQW5ZaTNibHBDUjZCZ2wwdjhMcVNxUnFDZW9mUTVwZUl3?oc=5",
           "traducida": false
         }
       ]
     },
     {
-      "id": "rusia-ucrania",
-      "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 3529,
-      "nuevas_24h": 46,
-      "anteriores_24h": 20,
+      "id": "oriente-medio",
+      "titulo": "Oriente Medio: seguridad y diplomacia",
+      "cantidad_archivada": 2246,
+      "nuevas_24h": 57,
+      "anteriores_24h": 21,
       "dias_con_registros": 46,
-      "fecha_ultima": "2026-11-30T12:22:39+00:00",
+      "fecha_ultima": "2026-11-30T22:22:05+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
         {
-          "id": "ed40126fa1b23b99e83a",
-          "fecha": "2026-11-30T12:22:39+00:00",
-          "titulo": "Is North Korean leader Kim Jong-un’s China trip linked to the Xi-Trump summit?",
+          "id": "3843c202bdd4aa877286",
+          "fecha": "2026-11-30T22:22:05+00:00",
+          "titulo": "Did Palestine just lose its staunchest supporter in Europe?",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "b68311574f35ae3b9f03",
+          "fecha": "2026-11-30T22:21:07+00:00",
+          "titulo": "Jailed Erdogan rival Imamoglu gets new degree, reviving Turkey presidential hopes",
           "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3376313/north-korean-leader-kim-jong-uns-china-trip-linked-xi-trump-summit",
+          "url": "https://www.scmp.com/news/world/europe/article/3376356/jailed-erdogan-rival-imamoglu-gets-new-degree-reviving-turkey-presidential-hopes",
           "traducida": false
         },
         {
-          "id": "074ace2f50afa8c1276c",
-          "fecha": "2026-11-30T12:11:56+00:00",
-          "titulo": "Pakistani PM to meet Putin, Mishustin during visit to Russia — office",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226995",
+          "id": "38bdbffe41de91593d1e",
+          "fecha": "2026-11-30T21:34:19+00:00",
+          "titulo": "Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/iraq-denies-intention-to-suspend-opec-membership-dispute-with-saudi-arabia/article71762750.ece",
           "traducida": false
         },
         {
-          "id": "020b8e6f2dc168497f6b",
-          "fecha": "2026-11-30T12:10:03+00:00",
-          "titulo": "Russia, Kuwait stress need to ensure safety of international shipping — Foreign Ministry",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2226991",
+          "id": "2c819ec64d28794a521c",
+          "fecha": "2026-11-30T21:19:36+00:00",
+          "titulo": "A Gaza force, but what mission? - Politico",
+          "fuente": "POLITICO US",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLTN4a1c5WDZpOFA2SzkwbHhZMVE4VFc1ZWxaWmZMdVJRTFlDRlFFUUxiY2hMbGNhVnpIWGFwdlNVMUJCR1gwRGl0bVNib09JVVg3MlJ2LVJzeG5hYjVYejN5Tnp0c1JMd0lQR2tXN3k0Y3hLamVjZmxSekJvRzMwLTlEejg2T3ptRW81ZzJSTWk0NTdWRFJMMHd1Wk5ma2N5VHV4QU9wLWRrX1J4S1E?oc=5",
           "traducida": false
         },
         {
-          "id": "5585514a14ef33706b76",
-          "fecha": "2026-11-30T12:07:29+00:00",
-          "titulo": "Putin, Pakistani prime minister to discuss international, regional agenda",
+          "id": "1b9075ae1c1f08529648",
+          "fecha": "2026-11-30T21:03:21+00:00",
+          "titulo": "Fire breaks out at gas facility in Saudi Arabia after Houthi drone attack",
           "fuente": "TASS",
-          "url": "https://tass.com/politics/2226989",
+          "url": "https://tass.com/world/2227195",
           "traducida": false
         },
         {
-          "id": "df969ab35f8250f32d08",
-          "fecha": "2026-11-30T12:04:29+00:00",
-          "titulo": "Russian expert says another Russia-China-US summit possible before end of Trump’s term",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2226987",
+          "id": "d0c4dafae2b742cbe0b6",
+          "fecha": "2026-11-30T20:51:35+00:00",
+          "titulo": "US judge rules pro-Palestinian scholar Badar Khan Suri can be deported",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss",
           "traducida": false
         },
         {
-          "id": "573ceca0dab82b2d3be5",
-          "fecha": "2026-11-30T11:58:53+00:00",
-          "titulo": "Russian government extends ban on export of precious metal scrap until end of May 2027",
+          "id": "2b32915b0200e48a0d34",
+          "fecha": "2026-11-30T20:41:28+00:00",
+          "titulo": "Russia ready to counter external interference in Caspian region — Russian diplomat",
           "fuente": "TASS",
-          "url": "https://tass.com/politics/2226985",
+          "url": "https://tass.com/politics/2227189",
           "traducida": false
         },
         {
-          "id": "7aa6477f96b8849235c7",
-          "fecha": "2026-11-30T11:56:05+00:00",
-          "titulo": "Russia-Africa relations undergoing rapid revival — Russian Embassy in Ethiopia",
+          "id": "9f1970cf770e5963c076",
+          "fecha": "2026-11-30T20:29:19+00:00",
+          "titulo": "Israel’s attack on Iran without US green light to end Netanyahu’s ties with Trump — TV",
           "fuente": "TASS",
-          "url": "https://tass.com/politics/2226981",
+          "url": "https://tass.com/world/2227187",
           "traducida": false
         },
         {
-          "id": "0f10126f0ef2ffc6aa33",
-          "fecha": "2026-11-30T11:53:05+00:00",
-          "titulo": "Putin to hold talks with Pakistani PM on December 1",
+          "id": "405c1a23614a5055e4a3",
+          "fecha": "2026-11-30T20:19:40+00:00",
+          "titulo": "Lebanon expects that UN peacekeeping mission will be extended for 6 months — PM",
           "fuente": "TASS",
-          "url": "https://tass.com/politics/2226983",
+          "url": "https://tass.com/world/2227185",
           "traducida": false
         },
         {
-          "id": "c1cd36dcb55180a0a83d",
-          "fecha": "2026-11-30T11:38:01+00:00",
-          "titulo": "Russian forces disrupt Ukrainian command systems in Orekhov, Zaporozhye",
+          "id": "4299554f5afdc8b75172",
+          "fecha": "2026-11-30T20:04:56+00:00",
+          "titulo": "A Gaza, trois civils ont été tués lors de tirs israéliens, selon les secours",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/30/a-gaza-trois-civils-ont-ete-tues-lors-de-tirs-israeliens-selon-les-secours_6816686_3210.html",
+          "traducida": false
+        },
+        {
+          "id": "084521c0e41117d24b0b",
+          "fecha": "2026-11-30T19:33:56+00:00",
+          "titulo": "Board of Peace officials are briefing Trump and UN on Gaza developments",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376349/board-peace-officials-are-briefing-trump-and-un-gaza-developments",
+          "traducida": false
+        },
+        {
+          "id": "2f6460e44873d70a55b2",
+          "fecha": "2026-11-30T19:28:40+00:00",
+          "titulo": "Explosions heard at Chabahar, Jask ports in southern Iran — agency",
           "fuente": "TASS",
-          "url": "https://tass.com/politics/2226969",
+          "url": "https://tass.com/emergencies/2227181",
+          "traducida": false
+        },
+        {
+          "id": "5cf9017f697d2ebfbd86",
+          "fecha": "2026-11-30T18:46:47+00:00",
+          "titulo": "En Iran, une blogueuse condamnée à mort pour avoir partagé une photo de missile, selon des ONG",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/30/en-iran-une-blogueuse-condamnee-a-mort-pour-avoir-partage-une-photo-de-missile-selon-des-ong_6816679_3210.html",
+          "traducida": false
+        },
+        {
+          "id": "7643c67b0895d7ce97d0",
+          "fecha": "2026-11-30T18:41:40+00:00",
+          "titulo": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+          "fuente": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+          "traducida": false
+        },
+        {
+          "id": "4311f2ea277582a55a22",
+          "fecha": "2026-11-30T18:39:19+00:00",
+          "titulo": "ICJ Myanmar Judgment: the question of genocidal intent and what it means for Israel",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/icj-myanmar-judgment-the-question-of-genocidal-intent-and-what-it-means-for-israel/article71761506.ece",
+          "traducida": false
+        },
+        {
+          "id": "a3330ef913607c9d1d16",
+          "fecha": "2026-11-30T18:31:47+00:00",
+          "titulo": "Almost 1,700 Palestinians, including 360 children, killed during Gaza ceasefire",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2227165",
+          "traducida": false
+        },
+        {
+          "id": "6ff20d11c2972866d4d4",
+          "fecha": "2026-11-30T18:30:09+00:00",
+          "titulo": "Can Eisenkot break Israel’s political deadlock?",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "c5d5f9447133994160c4",
+          "fecha": "2026-11-30T18:22:18+00:00",
+          "titulo": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/foreign-peacekeepers-expected-to-enter-gaza-as-soon-as-january-sources-say/article71762525.ece",
+          "traducida": false
+        },
+        {
+          "id": "8a86671701980e1715e8",
+          "fecha": "2026-11-30T18:19:46+00:00",
+          "titulo": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "74e34f66085a131463c0",
+          "fecha": "2026-11-30T18:14:31+00:00",
+          "titulo": "The implications of Pakistan’s strategic support for Saudi Arabia",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/the-implications-of-pakistans-strategic-support-for-saudi-arabia/article71760848.ece",
+          "traducida": false
+        },
+        {
+          "id": "f538b53e5d687adae027",
+          "fecha": "2026-11-30T18:13:33+00:00",
+          "titulo": "Board of Peace officials due to brief Trump on Gaza stabilization force",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "717ee23dd8f30e70698a",
+          "fecha": "2026-11-30T17:44:09+00:00",
+          "titulo": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "f67aa08984313e6d2281",
+          "fecha": "2026-11-30T17:33:00+00:00",
+          "titulo": "Joint statement on the need to hold elections in Palestine",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/news/joint-statement-on-the-need-to-hold-elections-in-palestine",
+          "traducida": false
+        },
+        {
+          "id": "5c56a33a9560a3eaab0f",
+          "fecha": "2026-11-30T17:32:01+00:00",
+          "titulo": "MEP Rima Hassan convicted of glorifying ‘terrorism’ in social media post",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "11a45034a16b9efa64ea",
+          "fecha": "2026-11-30T17:23:53+00:00",
+          "titulo": "Iraq has no plans to leave OPEC — ministry",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2227141",
+          "traducida": false
+        },
+        {
+          "id": "95ed4cb4b982a6109404",
+          "fecha": "2026-11-30T17:14:24+00:00",
+          "titulo": "Did Netanyahu avoid clearing the International Stabilization Force?",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "f16e55777775a64c8272",
+          "fecha": "2026-11-30T16:47:05+00:00",
+          "titulo": "Iran calls seized Starlink gear 'lawful spoils', does not address reported military use",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/iran-calls-seized-starlink-gear-lawful-spoils-does-not-address-reported-military-use/article71762449.ece",
+          "traducida": false
+        },
+        {
+          "id": "0c9e1a57f4f1de1e9e23",
+          "fecha": "2026-11-30T15:16:56+00:00",
+          "titulo": "En Israël, les négociations pour un gouvernement d’union avec le parti de Benyamin Nétanyahou sont dans une « impasse », selon Gadi Eisenkot",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/30/en-israel-les-negociations-pour-un-gouvernement-d-union-avec-le-parti-de-benyamin-netanyahou-sont-dans-une-impasse-selon-gadi-eisenkot_6816647_3210.html",
+          "traducida": false
+        },
+        {
+          "id": "6a45adac09318344b06b",
+          "fecha": "2026-11-30T14:47:00+00:00",
+          "titulo": "Saudi Arabia rules out sending ground forces to Yemen — spokesman",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2227093",
+          "traducida": false
+        },
+        {
+          "id": "d6481aef501c9fa93a3b",
+          "fecha": "2026-11-30T14:22:00+00:00",
+          "titulo": "UK commits new support for Palestinian refugees as winter floods hit Gaza",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/news/uk-commits-new-support-for-palestinian-refugees-as-winter-floods-hit-gaza",
+          "traducida": false
+        }
+      ]
+    },
+    {
+      "id": "union-europea",
+      "titulo": "Unión Europea y relaciones exteriores",
+      "cantidad_archivada": 944,
+      "nuevas_24h": 28,
+      "anteriores_24h": 0,
+      "dias_con_registros": 45,
+      "fecha_ultima": "2026-11-30T20:58:43+00:00",
+      "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
+      "publicaciones": [
+        {
+          "id": "f00e2c32f6d6b8cd9cd1",
+          "fecha": "2026-11-30T20:58:43+00:00",
+          "titulo": "France, Spain, Italy oppose new visa restrictions against Russian nationals — media",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2227193",
+          "traducida": false
+        },
+        {
+          "id": "3a3ee0a3991324f18dca",
+          "fecha": "2026-11-30T20:54:51+00:00",
+          "titulo": "Greens to back Labor’s EU trade deal after a decade of talks with trading bloc",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
+          "traducida": false
+        },
+        {
+          "id": "e1d773fef45b34c336d1",
+          "fecha": "2026-11-30T20:54:00+00:00",
+          "titulo": "Macron to Trump: Don’t ‘interfere’ in French elections - Politico",
+          "fuente": "POLITICO US",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ2MtdUZ3ajRJRDdwbmxOWDVpYVNad3JzSzBGV3pmWldkU3dXeTNnUkJIVzA2RUdvQUl2aGFmaTZnRmZWeGliMUwtTzlYd1lwRHVGUXg4WmllMGlpS09FQ1dmcFl0UHpuWXE4ckVSenFkZXNFekZ1MUlpcXZTam1iQWFLSm1ONkxnSVhqTlpzU1RzaXl0WHZJSk42amp4TTVVdC1R?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "b78cefb797e9e36902ba",
+          "fecha": "2026-11-30T19:50:30+00:00",
+          "titulo": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "4311f2ea277582a55a22",
+          "fecha": "2026-11-30T18:39:19+00:00",
+          "titulo": "ICJ Myanmar Judgment: the question of genocidal intent and what it means for Israel",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/icj-myanmar-judgment-the-question-of-genocidal-intent-and-what-it-means-for-israel/article71761506.ece",
+          "traducida": false
+        },
+        {
+          "id": "8a86671701980e1715e8",
+          "fecha": "2026-11-30T18:19:46+00:00",
+          "titulo": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "dcce71f59c46e563ca65",
+          "fecha": "2026-11-30T17:53:03+00:00",
+          "titulo": "Germany, Luxembourg condemn attack on journalists in West Bank",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/germany-luxembourg-condemn-attack-on-journalists-in-west-bank/article71762289.ece",
+          "traducida": false
+        },
+        {
+          "id": "0d21c4e802b1a66b5dce",
+          "fecha": "2026-11-30T17:45:15+00:00",
+          "titulo": "Estonia closes Russia border over Ukraine war, alleged sabotage",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376346/estonia-prepares-shut-russia-border-amid-ukraine-war-tensions",
+          "traducida": false
+        },
+        {
+          "id": "3c0846101a6670eac2ce",
+          "fecha": "2026-11-30T17:44:27+00:00",
+          "titulo": "Moldova’s ex-President Dodon calls on Europe to resume gas supplies via Ukraine",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2227149",
+          "traducida": false
+        },
+        {
+          "id": "f67aa08984313e6d2281",
+          "fecha": "2026-11-30T17:33:00+00:00",
+          "titulo": "Joint statement on the need to hold elections in Palestine",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/news/joint-statement-on-the-need-to-hold-elections-in-palestine",
+          "traducida": false
+        },
+        {
+          "id": "a6c2862353150614d20e",
+          "fecha": "2026-11-30T17:30:11+00:00",
+          "titulo": "« Thierry Herzog fait semblant de ne pas comprendre d’où sort ce téléphone qu’il vient d’extraire de sa poche » : le policier de l’affaire Sarkozy-Kadhafi raconte dix ans d’enquête dans un livre",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/11/30/thierry-herzog-fait-semblant-de-ne-pas-comprendre-d-ou-sort-ce-telephone-qu-il-vient-d-extraire-de-sa-poche-le-policier-de-l-affaire-sarkozy-kadhafi-raconte-dix-ans-d-enquete-dans-un-livre_6816669_823448.html",
+          "traducida": false
+        },
+        {
+          "id": "ea5996210db2dc6b9317",
+          "fecha": "2026-11-30T17:29:30+00:00",
+          "titulo": "EU backs Netherlands in fight over US curbs on ASML’s China business: ‘agreed not imposed’",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376345/agreed-not-imposed-eu-backs-netherlands-fight-over-us-curbs-asmls-china-business",
+          "traducida": false
+        },
+        {
+          "id": "97196fe696d8553a5b5b",
+          "fecha": "2026-11-30T17:09:16+00:00",
+          "titulo": "Bruselas da un visto bueno parcial al último examen del plan de recuperación español",
+          "fuente": "El País",
+          "url": "https://elpais.com/economia/2026-11-30/bruselas-da-un-visto-bueno-parcial-al-ultimo-examen-del-plan-de-recuperacion-espanol.html",
+          "traducida": false
+        },
+        {
+          "id": "410ac9eb57d87429a373",
+          "fecha": "2026-11-30T16:58:17+00:00",
+          "titulo": "Berlin makes clear to Kiev that expanding conflict unacceptable — German chancellor",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2227131",
+          "traducida": false
+        },
+        {
+          "id": "9daa484ea53e4dba7616",
+          "fecha": "2026-11-30T16:57:13+00:00",
+          "titulo": "France prosecutors seek 17 years in prison for Islamic State propagandist",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3376343/france-prosecutors-seek-17-years-prison-islamic-state-propagandist",
+          "traducida": false
+        },
+        {
+          "id": "e971d6cc87ad57afcb13",
+          "fecha": "2026-11-30T16:52:00+00:00",
+          "titulo": "Corte de apelação de Paris mantém condenação de Sarkozy",
+          "fuente": "Agência Brasil (EBC)",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/corte-de-apelacao-de-paris-mantem-condenacao-de-sarkozy",
+          "traducida": false
+        },
+        {
+          "id": "30170e12f86edc7b50fc",
+          "fecha": "2026-11-30T15:07:00+00:00",
+          "titulo": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
+          "fuente": "Deutsche Welle",
+          "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-world-4025-rdf",
+          "traducida": false
+        },
+        {
+          "id": "f5cef9016981e00384a7",
+          "fecha": "2026-11-30T14:38:55+00:00",
+          "titulo": "Paris appeals court sentences former French President Sarkozy to five years in jail",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/paris-appeals-court-sentences-sarkozy-to-five-years-in-jail/article71761813.ece",
+          "traducida": false
+        },
+        {
+          "id": "b32e86c3a99f4cf055b5",
+          "fecha": "2026-11-30T13:43:59+00:00",
+          "titulo": "Europe’s far-right surge and China: why Beijing must look beyond pure pragmatism",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376329/europes-far-right-surge-and-china-why-beijing-must-look-beyond-pure-pragmatism",
+          "traducida": false
+        },
+        {
+          "id": "3ff7cb13773da3aabdd9",
+          "fecha": "2026-11-30T13:21:00+00:00",
+          "titulo": "Nicolas Sarkozy given 5-year sentence after conviction for criminal conspiracy upheld by Paris court - CNN",
+          "fuente": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRXp1U3BWVmhWRDA2V19EMHV6eUZzd0IxR21EdURBX1NZM2RvVk9XNk5MRjZUaWRnanF4akFyMEplN1hlaVNPTHlHUHFjLXg5OG5ZXzlXUzRweXBydzN3UFNtVDFyTk1WRmh5aWpwQWtHOElnd01hT3ZPM0xaUjJYR0RnZ2NvdmFFSE9Vcmkxc3FrbkhibDcwdA?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "204e07016f7be749a1c0",
+          "fecha": "2026-11-30T13:19:03+00:00",
+          "titulo": "Knitting cats and puppets bring Paris Christmas windows to life",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/video/2026/11/30/knitting-cats-and-puppets-bring-paris-christmas-windows-to-life",
+          "traducida": false
+        },
+        {
+          "id": "010644d059da82b3f3ab",
+          "fecha": "2026-11-30T12:22:43+00:00",
+          "titulo": "Chinese expert states 'slow-motion failure of EU project'",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2226997",
+          "traducida": false
+        },
+        {
+          "id": "01f0fc66667c23d84282",
+          "fecha": "2026-11-30T12:08:19+00:00",
+          "titulo": "Macron talks AI; Reflection AI’s Washington moment - Politico",
+          "fuente": "POLITICO US",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVTBqeGV2bEQ4bzlQaHRiWVBHa3JoS2Y3d1ZaWjJkbzI3cEhVWjFHeWFZM2c0Rnc5LWNvaUxJd1JibnNiMHdtM3FXQWhqWnFCU0N1MnlpcGFkWVEyRzc3bzVFd2hiZGpkX0hoenBnbzc2aVRRUGVNRDdFZjZLZjlBTHJ0U05Ocm5YdkNXUUFXcDlBcTJld2ZKQll6a3h2VEwxWU5GM0kwRENjWGFHVEw4eENaOXJhT1BhNWMxcmNaSUM3dkk?oc=5",
           "traducida": false
         },
         {
@@ -345,139 +961,11 @@
           "traducida": false
         },
         {
-          "id": "17648a1bfbe458bbc495",
-          "fecha": "2026-11-30T11:34:03+00:00",
-          "titulo": "Poland opposes extending EU-Ukraine ‘transport visa waiver’ — minister",
+          "id": "f9d86834620fe89c25a4",
+          "fecha": "2026-11-30T09:29:44+00:00",
+          "titulo": "Germany’s ruling coalition may face risk of collapse in early December — Bild",
           "fuente": "TASS",
-          "url": "https://tass.com/economy/2226971",
-          "traducida": false
-        },
-        {
-          "id": "9b0f0492a4f642968be3",
-          "fecha": "2026-11-30T11:27:59+00:00",
-          "titulo": "Estonia's border closure, Spanish election results: Kremlin briefing",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2226963",
-          "traducida": false
-        },
-        {
-          "id": "5a1a5ca6fe7dd04ff295",
-          "fecha": "2026-11-30T11:27:53+00:00",
-          "titulo": "Russian forces strike Ukrainian UAV assembly, launch sites over past day — top brass",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2226965",
-          "traducida": false
-        },
-        {
-          "id": "f95308159982eb950447",
-          "fecha": "2026-11-30T11:24:30+00:00",
-          "titulo": "Moscow court fines Wikipedia owner $130,000 for failing to remove prohibited content",
-          "fuente": "TASS",
-          "url": "https://tass.com/society/2226961",
-          "traducida": false
-        },
-        {
-          "id": "d1fc59fd1034b6163030",
-          "fecha": "2026-11-30T11:20:13+00:00",
-          "titulo": "Situation in Zaporozhye NPP area remains tense due to Ukrainian attacks — plant",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2226957",
-          "traducida": false
-        },
-        {
-          "id": "62193357d325efd87abc",
-          "fecha": "2026-11-30T11:06:56+00:00",
-          "titulo": "Russia-US-China summit showed Washington’s recognition of multipolar world order — expert",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226953",
-          "traducida": false
-        },
-        {
-          "id": "e31992f229966d1a49be",
-          "fecha": "2026-11-30T10:53:10+00:00",
-          "titulo": "Nearly all of Zelensky’s top managers may face corruption charges — agency",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226949",
-          "traducida": false
-        },
-        {
-          "id": "1bdbcc3855e03b3f553c",
-          "fecha": "2026-11-30T10:51:48+00:00",
-          "titulo": "Kiev’s intensive counterattack efforts at Kupyansk this week unsuccessful — expert",
-          "fuente": "TASS",
-          "url": "https://tass.com/defense/2226947",
-          "traducida": false
-        },
-        {
-          "id": "47c3192b66c66130f0b6",
-          "fecha": "2026-11-30T10:40:11+00:00",
-          "titulo": "Belarus takes note of EU's confrontational policy toward Russia — defense chief",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226943",
-          "traducida": false
-        },
-        {
-          "id": "81395b9d5bd64e76f34c",
-          "fecha": "2026-11-30T10:35:28+00:00",
-          "titulo": "Ukraine records 212 incidents at energy facilities over past week",
-          "fuente": "TASS",
-          "url": "https://tass.com/economy/2226937",
-          "traducida": false
-        },
-        {
-          "id": "1c030f2795bd5c471c12",
-          "fecha": "2026-11-30T10:28:14+00:00",
-          "titulo": "EN DIRECT, guerre en Ukraine : derniers passages entre l’Estonie et la Russie avant la fermeture de la frontière",
-          "fuente": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-sous-les-bombardements-russes-la-population-subit-coupures-d-electricite-et-temperatures-negatives_6816226_3210.html",
-          "traducida": false
-        },
-        {
-          "id": "380168b000d1b0b640b6",
-          "fecha": "2026-11-30T10:23:05+00:00",
-          "titulo": "Russia values ties with North Korea, intends to strengthen them — Kremlin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2226933",
-          "traducida": false
-        },
-        {
-          "id": "a14565ccfca5acd85bc4",
-          "fecha": "2026-11-30T10:16:05+00:00",
-          "titulo": "Moscow not intending to interfere in Madrid’s domestic affairs — Kremlin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2226929",
-          "traducida": false
-        },
-        {
-          "id": "08f433c63183ddd9bf65",
-          "fecha": "2026-11-30T10:04:44+00:00",
-          "titulo": "Democrats cannot change Washington's overall course on Ukraine — expert",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226921",
-          "traducida": false
-        },
-        {
-          "id": "d8b51383aa3640714f49",
-          "fecha": "2026-11-30T10:00:01+00:00",
-          "titulo": "Press review: EU, US split over Ukraine while Spain's new parliament may cut aid to Kiev",
-          "fuente": "TASS",
-          "url": "https://tass.com/pressreview/2226823",
-          "traducida": false
-        },
-        {
-          "id": "a79eadf177f243f3f4fa",
-          "fecha": "2026-11-30T09:48:53+00:00",
-          "titulo": "Battlegroup Center liberates nearly 50 square km at Dobropolye in DPR over week — expert",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2226903",
-          "traducida": false
-        },
-        {
-          "id": "ba009098694fa1729fd8",
-          "fecha": "2026-11-30T09:25:09+00:00",
-          "titulo": "Iranian diplomat praises Russia’s proposals on Persian Gulf security",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226875",
+          "url": "https://tass.com/world/2226895",
           "traducida": false
         },
         {
@@ -489,271 +977,35 @@
           "traducida": false
         },
         {
-          "id": "b24c6167bf7419184443",
-          "fecha": "2026-11-30T09:04:54+00:00",
-          "titulo": "Donbass Dome system repels 121 Ukrainian UAV attacks over past week — DPR head",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2226861",
-          "traducida": false
-        },
-        {
-          "id": "834d30784e4f58dd1e0a",
-          "fecha": "2026-11-30T08:55:39+00:00",
-          "titulo": "USAID funded Russian opposition media, bloggers through YouTube — top lawmaker",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2226859",
-          "traducida": false
-        }
-      ]
-    },
-    {
-      "id": "oriente-medio",
-      "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 2210,
-      "nuevas_24h": 36,
-      "anteriores_24h": 29,
-      "dias_con_registros": 46,
-      "fecha_ultima": "2026-11-30T12:26:23+00:00",
-      "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
-      "publicaciones": [
-        {
-          "id": "7c0c6886978fd93379af",
-          "fecha": "2026-11-30T12:26:23+00:00",
-          "titulo": "Iran has plans to counter US naval blockade, says Navy's commander",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226999",
-          "traducida": false
-        },
-        {
-          "id": "248364a20353170b2fa9",
-          "fecha": "2026-11-30T11:53:16+00:00",
-          "titulo": "Trump skeptical of Israeli claims Iran developing chemical weapons",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226979",
-          "traducida": false
-        },
-        {
-          "id": "23fbaf270a17b92a1de2",
-          "fecha": "2026-11-30T11:38:39+00:00",
-          "titulo": "Trump to Gaza: How will Spain’s right-wing win change its foreign policy?",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/trump-to-gaza-how-will-spains-right-wing-win-change-its-foreign-policy?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "c62b75f92076206d4e07",
-          "fecha": "2026-11-30T11:34:55+00:00",
-          "titulo": "Trump warns Israel against striking Iran before new government formed",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226973",
-          "traducida": false
-        },
-        {
-          "id": "4f1cba53949ba74aebbc",
-          "fecha": "2026-11-30T11:32:26+00:00",
-          "titulo": "Belgian university awards degree to jailed Erdoğan rival Ekrem İmamoğlu",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/2026/11/30/belgian-university-says-awards-degree-to-jailed-erdogan-rival-ekrem-imamoglu",
-          "traducida": false
-        },
-        {
-          "id": "3ea4a5fb1065f8c09cc6",
-          "fecha": "2026-11-30T11:13:25+00:00",
-          "titulo": "Houthis accuse Riyadh of ignoring peace initiative handed over by Oman",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226955",
-          "traducida": false
-        },
-        {
-          "id": "10524e4c21af9d660a61",
-          "fecha": "2026-11-30T10:53:11+00:00",
-          "titulo": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "431ea276dc808ceeaf5f",
-          "fecha": "2026-11-30T10:15:12+00:00",
-          "titulo": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "f7749ae21a9991b9c727",
-          "fecha": "2026-11-30T10:02:21+00:00",
-          "titulo": "Starlink terminals smuggled into Iran become a ‘lawful trophy’ — Foreign Ministry",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226919",
-          "traducida": false
-        },
-        {
-          "id": "60a56bc55ef806a38929",
-          "fecha": "2026-11-30T09:43:01+00:00",
-          "titulo": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "ba009098694fa1729fd8",
-          "fecha": "2026-11-30T09:25:09+00:00",
-          "titulo": "Iranian diplomat praises Russia’s proposals on Persian Gulf security",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226875",
-          "traducida": false
-        },
-        {
-          "id": "ec4bbbf801e066d28c19",
-          "fecha": "2026-11-30T09:13:29+00:00",
-          "titulo": "Israel probes alleged attacks on foreign journalists in West Bank",
+          "id": "75d24a604e32b20b63f1",
+          "fecha": "2026-11-30T05:27:19+00:00",
+          "titulo": "Gerrymandering: Meaning, history, and usage in politics",
           "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/israel-probes-alleged-attacks-on-foreign-journalists-in-west-bank/article71759906.ece",
+          "url": "https://www.thehindu.com/news/international/gerrymandering-meaning-explained-parliament-delimitation-politics-definition-usage-america-political-definition/article70872921.ece",
           "traducida": false
         },
         {
-          "id": "144ae5465ce76b688b51",
-          "fecha": "2026-11-30T09:07:26+00:00",
-          "titulo": "US, Board of Peace urge Israel to limit strikes in Gaza — media",
+          "id": "6e82267592d5c29414be",
+          "fecha": "2026-11-30T04:30:01+00:00",
+          "titulo": "Se buscan soldados: Alemania intenta captar a nuevos militares a través de ‘influencers’, ferias de videojuegos y redes sociales",
+          "fuente": "El País",
+          "url": "https://elpais.com/internacional/2026-11-30/se-buscan-soldados-alemania-intenta-captar-a-nuevos-militares-a-traves-de-influencers-ferias-de-videojuegos-y-redes-sociales.html",
+          "traducida": false
+        },
+        {
+          "id": "38be7049fbbffe3762a9",
+          "fecha": "2026-11-28T20:25:00+00:00",
+          "titulo": "German gas storages much less full than in previous years — regulator",
           "fuente": "TASS",
-          "url": "https://tass.com/world/2226867",
+          "url": "https://tass.com/economy/2226459",
           "traducida": false
         },
         {
-          "id": "236d4b630805752f2e62",
-          "fecha": "2026-11-30T08:54:33+00:00",
-          "titulo": "Iranian official reveals why Tehran did not respond to Vance’s proposal to resume talks",
+          "id": "13292a312723838ad343",
+          "fecha": "2026-11-28T19:45:12+00:00",
+          "titulo": "Ukrainian taxation makes Berlin-Kiev drone talks difficult, newspaper reports",
           "fuente": "TASS",
-          "url": "https://tass.com/world/2226855",
-          "traducida": false
-        },
-        {
-          "id": "080ea40fd96cbd993402",
-          "fecha": "2026-11-30T08:45:18+00:00",
-          "titulo": "Iran does not exclude Ukraine’s involvement in attack on Kuwait — Foreign Ministry",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226851",
-          "traducida": false
-        },
-        {
-          "id": "03140af0fa202150321f",
-          "fecha": "2026-11-30T08:33:00+00:00",
-          "titulo": "Iran’s top security official says they’re prepared to break US blockade - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX00yQmtDeTVNQnhpTTY0blJkaExYVmx3QlFvQmVNc0hqNEtYeXhhUmZBU2ZQQ1NVa1dKV2FrZGVLT0pEOWdMT1BOQlI0d1NLbzVRWDRXRXpPbXFVY3RWMEpNdFh4eEtKYzR6a0ZJVlMwX3UxTlBFY0hoQUtCSUVwMVlhSXZWNWxmbjN1di1kVGdOZkUyd21Oc0k3Z29Scnd1TFNYeGxRQjRVbEQyaWk2OEdOSnIwbjh5S21VQ2daSU1MZUdxcjk4?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "f05e83dc2292da972361",
-          "fecha": "2026-11-30T08:23:56+00:00",
-          "titulo": "Iran ready to break through US naval blockade — top security official",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226843",
-          "traducida": false
-        },
-        {
-          "id": "f0d99bd8ad0dba34581c",
-          "fecha": "2026-11-30T06:00:14+00:00",
-          "titulo": "Chinese diplomats step up peace efforts in Middle East and Horn of Africa",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3376240/chinese-diplomats-step-peace-efforts-middle-east-and-horn-africa",
-          "traducida": false
-        },
-        {
-          "id": "db3055620d888848a48d",
-          "fecha": "2026-11-30T05:01:30+00:00",
-          "titulo": "Exclusive: Iran’s top security official vows to inflict ‘economic crisis’ if US restarts conflict - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTFM5eGtTNVJXRWVYa1ZHNDI2Y0FvSThMTHZpcGFxQWpLN0tuX0pYdHlDbDBfNS04ZVBobVY5dHNiVHZSUVpSN3REN0Q2cDBWZ2hkOHhHODc4R3VJcndmT0U4aEdNLVZMTU9KUTMwWWtaQzlJRER5S0xqMWc2Ykdvc1pzaUw?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "cdf1bf8b368abf72f73b",
-          "fecha": "2026-11-30T04:35:19+00:00",
-          "titulo": "Exclusive: Iran’s top security official issues stark warning to the US - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0lmUXc4NGxBMWE0Z2xZaVU1WFJ1T0xHMkdqUWVtN3haUTNlOE9ycXZGRHM5YXpKQ0FrUmNkdnNHcnRIand4ZzY0YVk3dUxDdFl0eXZmcnQxMG00cmZGZ09lQmtMMjRsaGJ3dXZpUWRxajZWMXhEOHpGZzJkSFIzT1JYdm1xSDNTcVE?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "18224910bf41b1e4599c",
-          "fecha": "2026-11-30T03:52:01+00:00",
-          "titulo": "Israel approves international stabilisation force to enter Gaza",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3376235/israel-approves-international-stabilisation-force-enter-gaza",
-          "traducida": false
-        },
-        {
-          "id": "1e7e993e0c1e89c47a7b",
-          "fecha": "2026-11-30T01:44:52+00:00",
-          "titulo": "Cisjordanie : Israël ouvre deux enquêtes après des attaques de journalistes étrangers par des colons",
-          "fuente": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/30/cisjordanie-israel-ouvre-deux-enquetes-apres-des-attaques-de-journalistes-etrangers-par-des-colons_6816451_3210.html",
-          "traducida": false
-        },
-        {
-          "id": "f9646610df2a0ef46f59",
-          "fecha": "2026-11-29T22:58:00+00:00",
-          "titulo": "Direita espanhola vence eleições e pode governar com extrema-direita",
-          "fuente": "Agência Brasil (EBC)",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/direita-espanhola-vence-eleicoes-e-pode-governar-com-extrema-direita",
-          "traducida": false
-        },
-        {
-          "id": "f1e2da997fea4d464a0b",
-          "fecha": "2026-11-29T22:45:00+00:00",
-          "titulo": "Israel says it will accept international force in Gaza - Politico",
-          "fuente": "POLITICO US",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSE1lWjBpMF8wYlgyU29TcG5DUEhtRzdnQ2kyZi05NDNySDBpZER2VTRoamlZeFhLWk9tc3F0MFgxbVVfbC16a2xuaWNTeDEzc3d4dzZBTW1xQlhVYlNWaTVzb3BOU3gxU2ZFQVZhdXpfODEzOGF2dF9GVndacnQ2MjZDMmJjbGFyb0pNenZ2SWlUeTFOaFVIMU5B?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "945a41dc339748547763",
-          "fecha": "2026-11-29T21:23:03+00:00",
-          "titulo": "Bande de Gaza : Israël approuve un « déploiement pilote » de la Force internationale chargée de sécuriser le territoire palestinien",
-          "fuente": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/29/bande-de-gaza-israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-sur-le-territoire-palestinien_6816389_3210.html",
-          "traducida": false
-        },
-        {
-          "id": "d2ebe9d210eb344c8332",
-          "fecha": "2026-11-29T21:17:19+00:00",
-          "titulo": "Changed government in Israel ‘could happen any day now,’ former State Dept. official says - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMzFfMnRQR2RWdGQxcDRxSFRUVFhGQ0d0UExyLUVaZEN3elN1aC1scUtXakk1am9OUHF0UU8yOWtiZGprclNkZzdmZ1lTd0I4WGlkUFNFQzlkZWVRajduZFpKbUt3MmxKVG5zOFVOWFkwODFXTjFnMXh1aHBuWWlieFRObEtRdDFkZUZ6bFN4X0tKdnJZYmF4dFpiSkZqVGs5TkpGdTNoRnBRU0JmdUdKeA?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "6c405534d7dee1759455",
-          "fecha": "2026-11-29T21:17:19+00:00",
-          "titulo": "Changed government in Israel ‘could happen any day now,’ former State Dept. official says - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUzJyTnZoOEowSWx2NGY2R2tacTJ2TXZBUkhpb3N3VWg4WmRReUpVT1JjN0xOSmtzQ3p5dGQxdWFXdy1adGpBdm9rQ08tX0JXRTJpQWhiRWVrRlJ3ZmRTTFd6QWUtMG15N09RRDU3SHJzYjdnSUhoUHIzdFBKTTZBSDRCMzFYOFNsN0dOdlZ5V1FVcFJueDdlc0pXZk5uOTNVNjExN3RLakhRTFpmRnlvZWhLRTNUd1VaeEdadGZIN0UwbDIxcWI4YXUwU2lDaUp5MHkzYjBqYk1Vb1VmU2gw?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "a8619d66f9c22fd4337a",
-          "fecha": "2026-11-29T21:10:13+00:00",
-          "titulo": "Israel approves ‘pilot’ deployment of international stabilisation force in Gaza",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/israel-approves-pilot-deployment-of-international-stabilisation-force-in-gaza/article71758721.ece",
-          "traducida": false
-        },
-        {
-          "id": "183b171f5d34e722009c",
-          "fecha": "2026-11-29T18:30:00+00:00",
-          "titulo": "Incoming Democratic veterans call for end to Iran war — and Hegseth’s tenure - Politico",
-          "fuente": "POLITICO US",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3pEb3o5Z3QxdGZhblJiXzhoUGRLT0VMYzdtYkppVjlFdmhsaENmbjYzaTN1SlpZRmV4ZFB1d3dJLUN3UkVIbm1RZzM0ZjZqblBkRW1aQ1ZDVi0wVTM5NVVidGpDcnZ3VUtRb1N0RzlVYzlZd09NTDBQdW9GTDFWR0Zzb0ZjRUdvNzVtZ2pfNXJPVGYxNzF1b1BMdW10bktnY0tFNC1n?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "33fae5b48fb78e9b6965",
-          "fecha": "2026-11-29T17:36:38+00:00",
-          "titulo": "'Significant gaps' remain after talks on Israeli unity government conclude with no breakthrough - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOby1QRi1RTDhHb1luZXJGaWUyX0pmV2JtQUc1NERTVVBpR21HWkJwSU9ENXEtdHBKeElteXJDOXBiOVNCLTFtcnRURGlpd0huZXVfTmJPX3I5cmdULXk5d1pPdjQ1TFBxOUpkRklqYjJFT0ZibGNKRWEyVWk3WkFjYlAtQVJqYWhJS1NXM1Z3THBpX1ZkazFlNms1Z2tKLWNmWk80VEt3YlJhb2piYlFQMmpELWFSVVVEREhFc29DbHZfWllfOG1YbW5Oajk5ZF8yeGlzUmx4UjJYMmtFbDF1SDV4STZHNFk4dnZvQjRmWW5LTVU?oc=5",
+          "url": "https://tass.com/world/2226453",
           "traducida": false
         }
       ]
@@ -761,13 +1013,69 @@
     {
       "id": "eeuu-china",
       "titulo": "Competencia estratégica Estados Unidos–China",
-      "cantidad_archivada": 431,
-      "nuevas_24h": 9,
+      "cantidad_archivada": 438,
+      "nuevas_24h": 16,
       "anteriores_24h": 0,
       "dias_con_registros": 41,
-      "fecha_ultima": "2026-11-30T12:22:39+00:00",
+      "fecha_ultima": "2026-11-30T22:59:00+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "02476eb34c9b26e3515b",
+          "fecha": "2026-11-30T22:59:00+00:00",
+          "titulo": "Trump administration warns US companies that China has gotten riskier - Politico",
+          "fuente": "POLITICO US",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2t5ZlFLc2dacGFzZHBkM0VlVG9fOEhUcmp4TmdYTGx1b2lDNlZGamN5bWQ5V09PTDljZnFFMUFhaE9UczJsZmZjVEFWNGVNdWJHWmdlaGJRc2xZd25nLU1uNkFEcDl3WklseFVMZ2V0aUcwQmJTbXNJdUZBR3RhX2lsT3NnRjcxcHlveA?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "8bf7506828e88486528b",
+          "fecha": "2026-11-30T21:46:07+00:00",
+          "titulo": "Trump admin warns US companies about doing business with China amid Huang scandal - CNN",
+          "fuente": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13QUVqZDVCQmhsNTh0MjhmbU1iTkpFTURtQ2xiYU5RakpMMnJsRHFmd0RRRU1QQ1MzdWlrLVI4ajJWdVZDelV0bmhFNmh2QXJWaHVqWW8yWjhWbnd1NUczRDJDRm5xYXJxbkduR1g4ZV81czFjT2hV?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "e1aadddde55eea55e9f7",
+          "fecha": "2026-11-30T21:23:57+00:00",
+          "titulo": "Trump officials warn US companies of China risks amid Nvidia scandal",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+          "traducida": false
+        },
+        {
+          "id": "16f8066b981c702f7c08",
+          "fecha": "2026-11-30T21:19:07+00:00",
+          "titulo": "Trump administration issues new warning to U.S. companies about risks in China",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china/article71762744.ece",
+          "traducida": false
+        },
+        {
+          "id": "02d383217b9a84c4ea17",
+          "fecha": "2026-11-30T20:39:32+00:00",
+          "titulo": "Trump administration warns China could punish firms for complying with US laws",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376351/trump-administration-warns-china-could-punish-firms-complying-us-laws",
+          "traducida": false
+        },
+        {
+          "id": "e642bfdb7223b335aa0c",
+          "fecha": "2026-11-30T18:55:53+00:00",
+          "titulo": "Blow to rights-based order in Shenzhen",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/opinion/op-ed/blow-to-rights-based-order-in-shenzhen/article71762556.ece",
+          "traducida": false
+        },
+        {
+          "id": "b42a20086f08662fed61",
+          "fecha": "2026-11-30T14:00:11+00:00",
+          "titulo": "Lame-duck US Congress racing to pass China-related bills before Democrats take control",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376309/lame-duck-us-congress-racing-pass-china-related-bills-democrats-take-control",
+          "traducida": false
+        },
         {
           "id": "ed40126fa1b23b99e83a",
           "fecha": "2026-11-30T12:22:39+00:00",
@@ -951,313 +1259,257 @@
           "fuente": "The Hindu",
           "url": "https://www.thehindu.com/videos/trumps-tariff-plan-explained-which-countries-could-be-hit-and-why/article71743829.ece",
           "traducida": false
-        },
-        {
-          "id": "13a5c309c97ca523e358",
-          "fecha": "2026-11-25T14:55:39+00:00",
-          "titulo": "Chinese MFA describes US attempt to impose new tariffs as political manipulation",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2224777",
-          "traducida": false
-        },
-        {
-          "id": "ccfdfedf2c1c33d99f6f",
-          "fecha": "2026-11-25T14:03:18+00:00",
-          "titulo": "US proposes new tariffs on China a week after Trump-Xi summit",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3375801/us-proposes-new-20-tariffs-china-week-after-trump-xi-summit",
-          "traducida": false
-        },
-        {
-          "id": "e6f50467729d803d201f",
-          "fecha": "2026-11-25T13:39:44+00:00",
-          "titulo": "Could potential US tariffs put the US-China trade truce at risk?",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/economy/global-economy/article/3375790/could-potential-us-tariffs-put-us-china-trade-truce-risk",
-          "traducida": false
-        },
-        {
-          "id": "88961c16052481804ecb",
-          "fecha": "2026-11-25T13:27:50+00:00",
-          "titulo": "China calls on Netherlands to help safeguard industrial and supply chains",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3375796/china-calls-netherlands-help-safeguard-industrial-and-supply-chains",
-          "traducida": false
-        },
-        {
-          "id": "6a649892375ede894542",
-          "fecha": "2026-11-25T13:26:32+00:00",
-          "titulo": "Trump plans up to 40% tariffs on China; India, 13 other economies face fresh duties - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdDZQMVdqalNESmdZV2xBak5jVkFpUFBzTUxZV2JEWlMyT0cxZld6cDJMSDdpY3p5YWdBRm1jM1REWER4eEpoWGtCZWZoN01lUnNKeGRid21UQlFtbWk0QV9YQklGMHIxWVFETC1GZ2YxcVppUDRMelFBSl9rWDc5dGFJcnJPSjFPcTFJajBYeFJEeElSVUYwcGJIRkNXVUJoY0RZR2xKZ3h2clJaMjQ3a1hVM1JLREZDWG55X1lWb01UenF1Y1pwTFd1cTLSAdMBQVVfeXFMUEdXT0dFV1B0UzFxTnZ4eUdHaEtIb1hmejhwNFRkdDd5cm55bkU5dGZ6clI1ZGEwV3BObExxQ2o0cHZiT25zcTRLcXNmQnZXSDNRM3c5QjNXR3Z0b2puLS1MSDdzVWZ1cGFWQTVOUHVCQnl2QmdyeHRsUkprY2pMbEhYZ0VWT3ZBeWlWMnR5Y1JCOGlpMVd1TmNlVGw0eFUxWldheXV5Rml3dHhjQkJPZU5rRXNPY2gzbUZoWE5HVG1BRVdHTTJPSzlkOXdLTlJUajlfVQ?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "0020976803196d65ad06",
-          "fecha": "2026-11-25T13:14:55+00:00",
-          "titulo": "Trump targets China, EU in new round of tariffs - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5maU9qZ1VMR3l0TDI5UlgyQzBBLUF5a2UwYUUyQjFtZDY4QXdyTXg0cjNSajdVSThyS2xuSEIzMkZ4WEdRaHNTcjFnMjFYNXlmWEtvYjFYdWRjcWlUZUN2bXIweHlyaU0?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "ed52629838db8bba4b51",
-          "fecha": "2026-11-25T10:09:32+00:00",
-          "titulo": "U.S. set to slap tariffs on China, EU and others after probe on excess industrial capacity: report",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/trump-administration-set-to-unveil-new-tariffs-after-probeon-excess-factory-capacity-sources/article71740905.ece",
-          "traducida": false
         }
       ]
     },
     {
-      "id": "union-europea",
-      "titulo": "Unión Europea y relaciones exteriores",
-      "cantidad_archivada": 923,
+      "id": "onu",
+      "titulo": "Naciones Unidas y multilateralismo",
+      "cantidad_archivada": 115,
       "nuevas_24h": 7,
-      "anteriores_24h": 7,
-      "dias_con_registros": 45,
-      "fecha_ultima": "2026-11-30T12:22:43+00:00",
+      "anteriores_24h": 0,
+      "dias_con_registros": 38,
+      "fecha_ultima": "2026-11-30T21:41:49+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
         {
-          "id": "010644d059da82b3f3ab",
-          "fecha": "2026-11-30T12:22:43+00:00",
-          "titulo": "Chinese expert states 'slow-motion failure of EU project'",
+          "id": "50fab14c4fc0f325f30b",
+          "fecha": "2026-11-30T21:41:49+00:00",
+          "titulo": "This resolution provides a powerful package of measures to support Somalia and the wider region in their fight against Al-Shabaab: UK Explanation of Vote at the UN Security Council",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/this-resolution-provides-a-powerful-package-of-measures-to-support-somalia-and-the-wider-region-in-their-fight-against-al-shabaab-uk-explanation-of-vo",
+          "traducida": false
+        },
+        {
+          "id": "084521c0e41117d24b0b",
+          "fecha": "2026-11-30T19:33:56+00:00",
+          "titulo": "Board of Peace officials are briefing Trump and UN on Gaza developments",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376349/board-peace-officials-are-briefing-trump-and-un-gaza-developments",
+          "traducida": false
+        },
+        {
+          "id": "a3330ef913607c9d1d16",
+          "fecha": "2026-11-30T18:31:47+00:00",
+          "titulo": "Almost 1,700 Palestinians, including 360 children, killed during Gaza ceasefire",
           "fuente": "TASS",
-          "url": "https://tass.com/world/2226997",
+          "url": "https://tass.com/politics/2227165",
           "traducida": false
         },
         {
-          "id": "01f0fc66667c23d84282",
-          "fecha": "2026-11-30T12:08:19+00:00",
-          "titulo": "Macron talks AI; Reflection AI’s Washington moment - Politico",
-          "fuente": "POLITICO US",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVTBqeGV2bEQ4bzlQaHRiWVBHa3JoS2Y3d1ZaWjJkbzI3cEhVWjFHeWFZM2c0Rnc5LWNvaUxJd1JibnNiMHdtM3FXQWhqWnFCU0N1MnlpcGFkWVEyRzc3bzVFd2hiZGpkX0hoenBnbzc2aVRRUGVNRDdFZjZLZjlBTHJ0U05Ocm5YdkNXUUFXcDlBcTJld2ZKQll6a3h2VEwxWU5GM0kwRENjWGFHVEw4eENaOXJhT1BhNWMxcmNaSUM3dkk?oc=5",
+          "id": "a028cb149fbf7c91d867",
+          "fecha": "2026-11-30T18:11:21+00:00",
+          "titulo": "The United Kingdom remains steadfast in our commitment to a two-state solution, and to full implementation of Resolution 2803 as a pathway towards that goal: UK statement at the UN Security Council",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/the-united-kingdom-remains-steadfast-in-our-commitment-to-a-two-state-solution-and-to-full-implementation-of-resolution-2803-as-a-pathway-towards-that",
           "traducida": false
         },
         {
-          "id": "e6d0e19f7be4110c93c2",
-          "fecha": "2026-11-30T11:36:26+00:00",
-          "titulo": "IOC could reject Germany's Olympic bid over Russian hockey ban — sports minister",
+          "id": "64298803839081c19326",
+          "fecha": "2026-11-30T15:21:06+00:00",
+          "titulo": "Russia to develop cooperation with Pakistan — Security Council secretary",
           "fuente": "TASS",
-          "url": "https://tass.com/sports/2226967",
+          "url": "https://tass.com/politics/2227107",
           "traducida": false
         },
         {
-          "id": "f9d86834620fe89c25a4",
-          "fecha": "2026-11-30T09:29:44+00:00",
-          "titulo": "Germany’s ruling coalition may face risk of collapse in early December — Bild",
+          "id": "f05e83dc2292da972361",
+          "fecha": "2026-11-30T08:23:56+00:00",
+          "titulo": "Iran ready to break through US naval blockade — top security official",
           "fuente": "TASS",
-          "url": "https://tass.com/world/2226895",
+          "url": "https://tass.com/world/2226843",
           "traducida": false
         },
         {
-          "id": "06e2f0d483db2143c63c",
-          "fecha": "2026-11-30T09:14:13+00:00",
-          "titulo": "EU diplomats frustrated with Hungarian PM’s stance on Ukraine aid — media",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226871",
+          "id": "18224910bf41b1e4599c",
+          "fecha": "2026-11-30T03:52:01+00:00",
+          "titulo": "Israel approves international stabilisation force to enter Gaza",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3376235/israel-approves-international-stabilisation-force-enter-gaza",
           "traducida": false
         },
         {
-          "id": "75d24a604e32b20b63f1",
-          "fecha": "2026-11-30T05:27:19+00:00",
-          "titulo": "Gerrymandering: Meaning, history, and usage in politics",
+          "id": "1f729c1152f1849ef793",
+          "fecha": "2026-11-28T03:27:22+00:00",
+          "titulo": "Costa Rica bars UN-picked human rights expert on Palestinian territories",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/americas/article/3376110/costa-rica-bars-un-picked-human-rights-expert-palestinian-territories",
+          "traducida": false
+        },
+        {
+          "id": "5b3b6e8edc9659016998",
+          "fecha": "2026-11-27T05:40:01+00:00",
+          "titulo": "South Korea repatriates six North Koreans rescued from drifting boat",
           "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/gerrymandering-meaning-explained-parliament-delimitation-politics-definition-usage-america-political-definition/article70872921.ece",
+          "url": "https://www.thehindu.com/news/international/south-korea-repatriates-six-north-koreans-rescued-from-drifting-boat/article71749495.ece",
           "traducida": false
         },
         {
-          "id": "6e82267592d5c29414be",
-          "fecha": "2026-11-30T04:30:01+00:00",
-          "titulo": "Se buscan soldados: Alemania intenta captar a nuevos militares a través de ‘influencers’, ferias de videojuegos y redes sociales",
-          "fuente": "El País",
-          "url": "https://elpais.com/internacional/2026-11-30/se-buscan-soldados-alemania-intenta-captar-a-nuevos-militares-a-traves-de-influencers-ferias-de-videojuegos-y-redes-sociales.html",
-          "traducida": false
-        },
-        {
-          "id": "38be7049fbbffe3762a9",
-          "fecha": "2026-11-28T20:25:00+00:00",
-          "titulo": "German gas storages much less full than in previous years — regulator",
-          "fuente": "TASS",
-          "url": "https://tass.com/economy/2226459",
-          "traducida": false
-        },
-        {
-          "id": "13292a312723838ad343",
-          "fecha": "2026-11-28T19:45:12+00:00",
-          "titulo": "Ukrainian taxation makes Berlin-Kiev drone talks difficult, newspaper reports",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226453",
-          "traducida": false
-        },
-        {
-          "id": "db047636c7aaa691a6c1",
-          "fecha": "2026-11-28T18:04:31+00:00",
-          "titulo": "Palestine : huit pays, dont la France et le Royaume-Uni, appellent à l’organisation d’élections présidentielle et législatives « au premier trimestre 2027 »",
-          "fuente": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/28/palestine-huit-pays-dont-la-france-et-le-royaume-uni-appellent-a-l-organisation-d-elections-presidentielle-et-legislatives-au-premier-trimestre-2027_6816138_3210.html",
-          "traducida": false
-        },
-        {
-          "id": "d1782e21b56eb70d82fa",
-          "fecha": "2026-11-28T17:33:42+00:00",
-          "titulo": "Germany fears spread of Ukrainian conflict to Baltic region — Der Spiegel",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226435",
-          "traducida": false
-        },
-        {
-          "id": "aeffb51b981aae06c653",
-          "fecha": "2026-11-28T16:32:27+00:00",
-          "titulo": "AfD deputy plans to go to Russia for talks in spring",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226433",
-          "traducida": false
-        },
-        {
-          "id": "7647ddc2049d746b50ca",
-          "fecha": "2026-11-28T15:23:01+00:00",
-          "titulo": "Berlin intends to widen military-technical cooperation with Kiev — paper",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226425",
-          "traducida": false
-        },
-        {
-          "id": "45e8a254376416858e6e",
-          "fecha": "2026-11-28T12:52:00+00:00",
-          "titulo": "Ukraine's expertise comes in handy for international drone alliances",
-          "fuente": "Deutsche Welle",
-          "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-world-4025-rdf",
-          "traducida": false
-        },
-        {
-          "id": "2855798e37d5131d1c89",
-          "fecha": "2026-11-28T10:29:52+00:00",
-          "titulo": "Spain’s PM Sanchez makes final bid to head off conservatives and far-right",
+          "id": "cb6d82aaa2b061239ad4",
+          "fecha": "2026-11-26T12:38:35+00:00",
+          "titulo": "UN experts demand Vietnam explain ‘abduction’ of activists from Cambodia",
           "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3376131/spains-pm-sanchez-makes-final-bid-head-conservatives-and-far-right",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3375945/un-experts-demand-vietnam-explain-abduction-activists-cambodia",
           "traducida": false
         },
         {
-          "id": "94a584035dcf969e6776",
-          "fecha": "2026-11-28T08:23:16+00:00",
-          "titulo": "West provides Ukraine with around $69.9 bln in financial support since start of 2026",
+          "id": "b39c66905a4592d4908e",
+          "fecha": "2026-11-25T07:14:58+00:00",
+          "titulo": "WHO chief calls on U.S. to lift oil blockade on Cuba, citing health impact",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba-citing-health-impact/article71740941.ece",
+          "traducida": false
+        },
+        {
+          "id": "905f7aa85f79271571a7",
+          "fecha": "2026-11-24T19:57:54+00:00",
+          "titulo": "Iran determined to break blockade — Nationals Security Council chief",
           "fuente": "TASS",
-          "url": "https://tass.com/world/2226353",
+          "url": "https://tass.com/world/2224281",
           "traducida": false
         },
         {
-          "id": "b88e4c954a8a97b0e4ac",
-          "fecha": "2026-11-28T06:00:34+00:00",
-          "titulo": "Palestinian tells of ‘devastating’ struggle after being made redundant by EU in Gaza",
+          "id": "460fd320b249609c9a18",
+          "fecha": "2026-11-24T19:27:20+00:00",
+          "titulo": "Technology will not make peace for us, but used well, it can help us to build, protect and support it: UK statement at the UN Security Council",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/technology-will-not-make-peace-for-us-but-used-well-it-can-help-us-to-build-protect-and-support-it-uk-statement-at-the-un-security-council",
+          "traducida": false
+        },
+        {
+          "id": "0ca698662be174122701",
+          "fecha": "2026-11-24T17:04:36+00:00",
+          "titulo": "Insidious actors trying to undermine stability in Belarus — Security Council",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2224199",
+          "traducida": false
+        },
+        {
+          "id": "47e2e064a004650dd74d",
+          "fecha": "2026-11-24T08:30:05+00:00",
+          "titulo": "Cop31 illustrated what’s wrong with climate finance",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/opinion/world-opinion/article/3375456/cop31-illustrated-whats-wrong-climate-finance",
+          "traducida": false
+        },
+        {
+          "id": "c46145233e8d81202f2c",
+          "fecha": "2026-11-23T17:44:26+00:00",
+          "titulo": "Russia ready to help make up for potential grain shortages — envoy",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2223583",
+          "traducida": false
+        },
+        {
+          "id": "c3c25fc7ac82f26b2315",
+          "fecha": "2026-11-23T17:00:26+00:00",
+          "titulo": "Unable to achieve his objectives on the battlefield, President Putin is seeking to weaponise food and energy: UK statement at the UN Security Council",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/unable-to-achieve-his-objectives-on-the-battlefield-president-putin-is-seeking-to-weaponise-food-and-energy-uk-statement-at-the-un-security-council",
+          "traducida": false
+        },
+        {
+          "id": "16e825a38726b56c7fa9",
+          "fecha": "2026-11-22T18:04:45+00:00",
+          "titulo": "Major Cop meetings that ended in failure, deadlock or disappointment",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3375400/major-cop-meetings-ended-failure-deadlock-or-disappointment",
+          "traducida": false
+        },
+        {
+          "id": "17599e4c46b1759e547a",
+          "fecha": "2026-11-22T15:02:42+00:00",
+          "titulo": "Russian diplomat calls for reforming UN to ‘clean out filth, rot’ from its every corner",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2223039",
+          "traducida": false
+        },
+        {
+          "id": "e82d380a21676abe5ff2",
+          "fecha": "2026-11-20T05:00:24+00:00",
+          "titulo": "Race to be next UN secretary general exposes divisions among world powers",
           "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/nov/28/mohammad-baraka-palestinian-eu-gaza-redundancy-pay-access",
+          "url": "https://www.theguardian.com/world/2026/nov/20/race-to-be-next-un-secretary-general-exposes-divisions-among-world-powers",
           "traducida": false
         },
         {
-          "id": "0a792c60da7e62150d27",
-          "fecha": "2026-11-28T05:00:30+00:00",
-          "titulo": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+          "id": "1356bb459de6d5735756",
+          "fecha": "2026-11-19T14:26:00+00:00",
+          "titulo": "Quad statement to IAEA Board of Governors, November 2026",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/quad-statement-to-iaea-board-of-governors-november-2026",
           "traducida": false
         },
         {
-          "id": "062eaa418f8fbbdf1088",
-          "fecha": "2026-11-27T17:59:33+00:00",
-          "titulo": "AfD calls for closing Germany’s borders to Ukrainian refugees",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226237",
-          "traducida": false
-        },
-        {
-          "id": "0ed04c278259007f4596",
-          "fecha": "2026-11-27T17:37:58+00:00",
-          "titulo": "Some countries make ‘loud’ statements at EU summit — Czech PM",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226215",
-          "traducida": false
-        },
-        {
-          "id": "205e4ebe0da7e9fcc0ff",
-          "fecha": "2026-11-27T17:27:05+00:00",
-          "titulo": "Shnaider hints at teaming up with Andreeva again at 2028 Olympics in US",
-          "fuente": "TASS",
-          "url": "https://tass.com/sports/2226203",
-          "traducida": false
-        },
-        {
-          "id": "f53be474bc7fc47c5952",
-          "fecha": "2026-11-27T15:54:15+00:00",
-          "titulo": "Brazil pushes back on Macron calling its meat 'doped'",
-          "fuente": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss",
-          "traducida": false
-        },
-        {
-          "id": "0603aacb00fd668f4b80",
-          "fecha": "2026-11-27T15:14:05+00:00",
-          "titulo": "French arrest warrant issued for German man supplying migrant smuggling boats",
+          "id": "75461b97af9bbf674c64",
+          "fecha": "2026-11-19T11:52:05+00:00",
+          "titulo": "UN top court says Myanmar committed genocide against Rohingya",
           "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3376097/french-arrest-warrant-issued-german-man-supplying-migrant-smuggling-boats",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3375102/un-top-court-says-myanmar-committed-genocide-against-rohingya",
           "traducida": false
         },
         {
-          "id": "fa88f0b93b184ee3d24f",
-          "fecha": "2026-11-27T15:03:08+00:00",
-          "titulo": "EU may go down in history as main obstacle of climate efforts — Russian Foreign Ministry",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2226037",
+          "id": "2dc343dfeb3dd0dc0de8",
+          "fecha": "2026-11-19T06:58:34+00:00",
+          "titulo": "Xi-Putin-Trump trilateral: Why is it being compared to 1945 Yalta Conference?",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/us-china-russia-trump-xi-jinping-putin-meet-2026-yalta-conference-explained/article71716078.ece",
           "traducida": false
         },
         {
-          "id": "19eb670b7d637fe78c52",
-          "fecha": "2026-11-27T13:33:03+00:00",
-          "titulo": "EU budget summit collapses as row over money exposes clash over Europe's strategic tasks",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/2026/11/27/eu-budget-summit-collapses-as-row-over-money-exposes-clash-over-europes-strategic-tasks",
-          "traducida": false
-        },
-        {
-          "id": "b785ff97d834f465b0a9",
-          "fecha": "2026-11-27T11:06:00+00:00",
-          "titulo": "Indian workers fill Germany's labor gaps but face hurdles and risks",
-          "fuente": "Deutsche Welle",
-          "url": "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-world-4025-rdf",
-          "traducida": false
-        },
-        {
-          "id": "c53f94b53a1be893e9c3",
-          "fecha": "2026-11-27T10:30:40+00:00",
-          "titulo": "Golpe de Bruselas a la prioridad nacional de Vox: las medidas de vivienda aprobadas en Valencia vulneran la ley europea",
-          "fuente": "El País",
-          "url": "https://elpais.com/espana/comunidad-valenciana/2026-11-27/golpe-de-bruselas-a-la-prioridad-nacional-de-vox-las-medidas-de-vivienda-aprobadas-en-valencia-vulneran-la-ley-europea.html",
-          "traducida": false
-        },
-        {
-          "id": "340af565625916d0ce3e",
-          "fecha": "2026-11-27T10:24:24+00:00",
-          "titulo": "Clashes mar European games as Macron condemns violence",
-          "fuente": "BBC News",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c69q8y5x03ywo?at_medium=RSS&at_campaign=rss",
-          "traducida": false
-        },
-        {
-          "id": "4be2aaa22e439319d004",
-          "fecha": "2026-11-27T10:00:09+00:00",
-          "titulo": "Why Trump’s new tariff threats may spur Southeast Asia to rethink US trade deals",
+          "id": "2e5f9f0aec6540d2f0e2",
+          "fecha": "2026-11-19T06:42:23+00:00",
+          "titulo": "UN intellectual property agency pledges deeper cooperation with Hong Kong",
           "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/week-asia/economics/article/3376040/why-trumps-new-tariff-threats-may-spur-southeast-asia-rethink-us-trade-deals",
+          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3375029/un-intellectual-property-agency-pledges-deeper-cooperation-hong-kong",
           "traducida": false
         },
         {
-          "id": "96693d5568421186659c",
-          "fecha": "2026-11-27T09:41:42+00:00",
-          "titulo": "Dépendance aux Big Tech américaines : où en est la France par rapport à ses voisins européens ?",
-          "fuente": "POLITICO Europe",
-          "url": "https://www.politico.eu/article/ue-tech-americaine-dependance-souverainete-ia-cloud/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "id": "7542c47a1f9dc2d43760",
+          "fecha": "2026-11-18T16:28:41+00:00",
+          "titulo": "The UK further welcomes the strengthened cooperation between the Office of the Prosecutor and the Libyan authorities: UK statement at the UN Security Council",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/the-uk-further-welcomes-the-strengthened-cooperation-between-the-office-of-the-prosecutor-and-the-libyan-authorities-uk-statement-at-the-un-security-c",
+          "traducida": false
+        },
+        {
+          "id": "4820503f71570cebad9a",
+          "fecha": "2026-11-16T23:30:07+00:00",
+          "titulo": "Former Hong Kong leader CY Leung appeals for aid to help refugees in Djibouti",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3374636/former-hong-kong-leader-cy-leung-appeals-aid-help-refugees-djibouti",
+          "traducida": false
+        },
+        {
+          "id": "a5d1bff5c06f3ea933d1",
+          "fecha": "2026-11-16T23:16:38+00:00",
+          "titulo": "US agency’s rare AI chip disclaimer exposes rift in Trump administration: experts",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/article/3374656/us-agencys-rare-ai-chip-disclaimer-exposes-rift-trump-administration-experts",
+          "traducida": false
+        },
+        {
+          "id": "75f08d5e4098f6a3c6ef",
+          "fecha": "2026-11-16T18:34:29+00:00",
+          "titulo": "Lasting stability depends on an inclusive, representative and non-sectarian political process that protects the rights and reflects the diversity of all Syrians: UK statement at the UN Security Council",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/lasting-stability-depends-on-an-inclusive-representative-and-non-sectarian-political-process-that-protects-the-rights-and-reflects-the-diversity-of-al",
+          "traducida": false
+        },
+        {
+          "id": "5f496ee081f3f6972699",
+          "fecha": "2026-11-16T17:31:01+00:00",
+          "titulo": "Russia, UAE develop cooperation in air defense area — Russian Security Council",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2219121",
+          "traducida": false
+        },
+        {
+          "id": "4669e4125a7a3592adf8",
+          "fecha": "2026-11-16T17:08:41+00:00",
+          "titulo": "Russia grateful to UAE for mediating POW exchange with Ukraine — Shoigu",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2219113",
           "traducida": false
         }
       ]
@@ -1265,13 +1517,29 @@
     {
       "id": "suramerica",
       "titulo": "Sudamérica: integración y política exterior",
-      "cantidad_archivada": 438,
-      "nuevas_24h": 3,
-      "anteriores_24h": 7,
+      "cantidad_archivada": 440,
+      "nuevas_24h": 5,
+      "anteriores_24h": 0,
       "dias_con_registros": 45,
-      "fecha_ultima": "2026-11-30T10:22:20+00:00",
+      "fecha_ultima": "2026-11-30T21:45:37+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "c42a547d5c51b878a46e",
+          "fecha": "2026-11-30T21:45:37+00:00",
+          "titulo": "Chinese ambassador to Brazil denies ‘China shock’ as Brasilia steps up trade defences",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/article/3376354/chinese-ambassador-brazil-denies-china-shock-brasilia-steps-trade-defences",
+          "traducida": false
+        },
+        {
+          "id": "688ecb45eb8c5425c631",
+          "fecha": "2026-11-30T15:26:00+00:00",
+          "titulo": "Lula parabeniza Alberto Nuñez Feijóo após vitória da direita espanhola",
+          "fuente": "Agência Brasil (EBC)",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/lula-parabeniza-alberto-nunez-jeijoo-apos-vitoria-da-direita-espanhola",
+          "traducida": false
+        },
         {
           "id": "dfdfe0098a3beb9b9df8",
           "fecha": "2026-11-30T10:22:20+00:00",
@@ -1495,22 +1763,6 @@
           "fuente": "Agência Brasil (EBC)",
           "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-decide-que-embaixador-nao-deve-mais-voltar-argentina-de-milei",
           "traducida": false
-        },
-        {
-          "id": "9b18ac7dcf0b00d9d413",
-          "fecha": "2026-11-24T21:39:04+00:00",
-          "titulo": "Brazil’s ‘Lithium Valley’ makes its play for BYD as three states fight over new EV plant",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3375674/brazils-lithium-valley-makes-its-play-byd-three-states-fight-over-new-ev-plant",
-          "traducida": false
-        },
-        {
-          "id": "411c076777c53665bf7c",
-          "fecha": "2026-11-24T21:22:00+00:00",
-          "titulo": "ONU aprova proposta do Brasil de turismo amigável para muçulmanos",
-          "fuente": "Agência Brasil (EBC)",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/onu-aprova-proposta-do-brasil-de-turismo-amigavel-para-muculmanos",
-          "traducida": false
         }
       ]
     },
@@ -1519,7 +1771,7 @@
       "titulo": "China y Taiwán",
       "cantidad_archivada": 75,
       "nuevas_24h": 3,
-      "anteriores_24h": 3,
+      "anteriores_24h": 1,
       "dias_con_registros": 32,
       "fecha_ultima": "2026-11-30T05:53:11+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -1767,263 +2019,11 @@
       ]
     },
     {
-      "id": "onu",
-      "titulo": "Naciones Unidas y multilateralismo",
-      "cantidad_archivada": 110,
-      "nuevas_24h": 2,
-      "anteriores_24h": 0,
-      "dias_con_registros": 38,
-      "fecha_ultima": "2026-11-30T08:23:56+00:00",
-      "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
-      "publicaciones": [
-        {
-          "id": "f05e83dc2292da972361",
-          "fecha": "2026-11-30T08:23:56+00:00",
-          "titulo": "Iran ready to break through US naval blockade — top security official",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226843",
-          "traducida": false
-        },
-        {
-          "id": "18224910bf41b1e4599c",
-          "fecha": "2026-11-30T03:52:01+00:00",
-          "titulo": "Israel approves international stabilisation force to enter Gaza",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3376235/israel-approves-international-stabilisation-force-enter-gaza",
-          "traducida": false
-        },
-        {
-          "id": "1f729c1152f1849ef793",
-          "fecha": "2026-11-28T03:27:22+00:00",
-          "titulo": "Costa Rica bars UN-picked human rights expert on Palestinian territories",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/americas/article/3376110/costa-rica-bars-un-picked-human-rights-expert-palestinian-territories",
-          "traducida": false
-        },
-        {
-          "id": "5b3b6e8edc9659016998",
-          "fecha": "2026-11-27T05:40:01+00:00",
-          "titulo": "South Korea repatriates six North Koreans rescued from drifting boat",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/south-korea-repatriates-six-north-koreans-rescued-from-drifting-boat/article71749495.ece",
-          "traducida": false
-        },
-        {
-          "id": "cb6d82aaa2b061239ad4",
-          "fecha": "2026-11-26T12:38:35+00:00",
-          "titulo": "UN experts demand Vietnam explain ‘abduction’ of activists from Cambodia",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3375945/un-experts-demand-vietnam-explain-abduction-activists-cambodia",
-          "traducida": false
-        },
-        {
-          "id": "b39c66905a4592d4908e",
-          "fecha": "2026-11-25T07:14:58+00:00",
-          "titulo": "WHO chief calls on U.S. to lift oil blockade on Cuba, citing health impact",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba-citing-health-impact/article71740941.ece",
-          "traducida": false
-        },
-        {
-          "id": "905f7aa85f79271571a7",
-          "fecha": "2026-11-24T19:57:54+00:00",
-          "titulo": "Iran determined to break blockade — Nationals Security Council chief",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2224281",
-          "traducida": false
-        },
-        {
-          "id": "460fd320b249609c9a18",
-          "fecha": "2026-11-24T19:27:20+00:00",
-          "titulo": "Technology will not make peace for us, but used well, it can help us to build, protect and support it: UK statement at the UN Security Council",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/government/speeches/technology-will-not-make-peace-for-us-but-used-well-it-can-help-us-to-build-protect-and-support-it-uk-statement-at-the-un-security-council",
-          "traducida": false
-        },
-        {
-          "id": "0ca698662be174122701",
-          "fecha": "2026-11-24T17:04:36+00:00",
-          "titulo": "Insidious actors trying to undermine stability in Belarus — Security Council",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2224199",
-          "traducida": false
-        },
-        {
-          "id": "47e2e064a004650dd74d",
-          "fecha": "2026-11-24T08:30:05+00:00",
-          "titulo": "Cop31 illustrated what’s wrong with climate finance",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/opinion/world-opinion/article/3375456/cop31-illustrated-whats-wrong-climate-finance",
-          "traducida": false
-        },
-        {
-          "id": "c46145233e8d81202f2c",
-          "fecha": "2026-11-23T17:44:26+00:00",
-          "titulo": "Russia ready to help make up for potential grain shortages — envoy",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2223583",
-          "traducida": false
-        },
-        {
-          "id": "c3c25fc7ac82f26b2315",
-          "fecha": "2026-11-23T17:00:26+00:00",
-          "titulo": "Unable to achieve his objectives on the battlefield, President Putin is seeking to weaponise food and energy: UK statement at the UN Security Council",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/government/speeches/unable-to-achieve-his-objectives-on-the-battlefield-president-putin-is-seeking-to-weaponise-food-and-energy-uk-statement-at-the-un-security-council",
-          "traducida": false
-        },
-        {
-          "id": "16e825a38726b56c7fa9",
-          "fecha": "2026-11-22T18:04:45+00:00",
-          "titulo": "Major Cop meetings that ended in failure, deadlock or disappointment",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3375400/major-cop-meetings-ended-failure-deadlock-or-disappointment",
-          "traducida": false
-        },
-        {
-          "id": "17599e4c46b1759e547a",
-          "fecha": "2026-11-22T15:02:42+00:00",
-          "titulo": "Russian diplomat calls for reforming UN to ‘clean out filth, rot’ from its every corner",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2223039",
-          "traducida": false
-        },
-        {
-          "id": "e82d380a21676abe5ff2",
-          "fecha": "2026-11-20T05:00:24+00:00",
-          "titulo": "Race to be next UN secretary general exposes divisions among world powers",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/nov/20/race-to-be-next-un-secretary-general-exposes-divisions-among-world-powers",
-          "traducida": false
-        },
-        {
-          "id": "1356bb459de6d5735756",
-          "fecha": "2026-11-19T14:26:00+00:00",
-          "titulo": "Quad statement to IAEA Board of Governors, November 2026",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/government/speeches/quad-statement-to-iaea-board-of-governors-november-2026",
-          "traducida": false
-        },
-        {
-          "id": "75461b97af9bbf674c64",
-          "fecha": "2026-11-19T11:52:05+00:00",
-          "titulo": "UN top court says Myanmar committed genocide against Rohingya",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3375102/un-top-court-says-myanmar-committed-genocide-against-rohingya",
-          "traducida": false
-        },
-        {
-          "id": "2dc343dfeb3dd0dc0de8",
-          "fecha": "2026-11-19T06:58:34+00:00",
-          "titulo": "Xi-Putin-Trump trilateral: Why is it being compared to 1945 Yalta Conference?",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-china-russia-trump-xi-jinping-putin-meet-2026-yalta-conference-explained/article71716078.ece",
-          "traducida": false
-        },
-        {
-          "id": "2e5f9f0aec6540d2f0e2",
-          "fecha": "2026-11-19T06:42:23+00:00",
-          "titulo": "UN intellectual property agency pledges deeper cooperation with Hong Kong",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3375029/un-intellectual-property-agency-pledges-deeper-cooperation-hong-kong",
-          "traducida": false
-        },
-        {
-          "id": "7542c47a1f9dc2d43760",
-          "fecha": "2026-11-18T16:28:41+00:00",
-          "titulo": "The UK further welcomes the strengthened cooperation between the Office of the Prosecutor and the Libyan authorities: UK statement at the UN Security Council",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/government/speeches/the-uk-further-welcomes-the-strengthened-cooperation-between-the-office-of-the-prosecutor-and-the-libyan-authorities-uk-statement-at-the-un-security-c",
-          "traducida": false
-        },
-        {
-          "id": "4820503f71570cebad9a",
-          "fecha": "2026-11-16T23:30:07+00:00",
-          "titulo": "Former Hong Kong leader CY Leung appeals for aid to help refugees in Djibouti",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3374636/former-hong-kong-leader-cy-leung-appeals-aid-help-refugees-djibouti",
-          "traducida": false
-        },
-        {
-          "id": "a5d1bff5c06f3ea933d1",
-          "fecha": "2026-11-16T23:16:38+00:00",
-          "titulo": "US agency’s rare AI chip disclaimer exposes rift in Trump administration: experts",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/us/article/3374656/us-agencys-rare-ai-chip-disclaimer-exposes-rift-trump-administration-experts",
-          "traducida": false
-        },
-        {
-          "id": "75f08d5e4098f6a3c6ef",
-          "fecha": "2026-11-16T18:34:29+00:00",
-          "titulo": "Lasting stability depends on an inclusive, representative and non-sectarian political process that protects the rights and reflects the diversity of all Syrians: UK statement at the UN Security Council",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/government/speeches/lasting-stability-depends-on-an-inclusive-representative-and-non-sectarian-political-process-that-protects-the-rights-and-reflects-the-diversity-of-al",
-          "traducida": false
-        },
-        {
-          "id": "5f496ee081f3f6972699",
-          "fecha": "2026-11-16T17:31:01+00:00",
-          "titulo": "Russia, UAE develop cooperation in air defense area — Russian Security Council",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2219121",
-          "traducida": false
-        },
-        {
-          "id": "4669e4125a7a3592adf8",
-          "fecha": "2026-11-16T17:08:41+00:00",
-          "titulo": "Russia grateful to UAE for mediating POW exchange with Ukraine — Shoigu",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2219113",
-          "traducida": false
-        },
-        {
-          "id": "6c523d67aa55200c707b",
-          "fecha": "2026-11-16T11:47:55+00:00",
-          "titulo": "UN chief urges countries to rein in ‘killer robots’ on the battlefield",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3374616/un-chief-urges-countries-rein-killer-robots-battlefield",
-          "traducida": false
-        },
-        {
-          "id": "d5f06e3d4d58514012cb",
-          "fecha": "2026-11-15T19:18:19+00:00",
-          "titulo": "Russian Security Council secretary arrives in UAE",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2218391",
-          "traducida": false
-        },
-        {
-          "id": "06a38e3a331034b128c5",
-          "fecha": "2026-11-14T21:30:11+00:00",
-          "titulo": "For Bangladesh and others, climate disasters should not add to debt burdens",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/opinion/asia-opinion/article/3374115/bangladesh-and-others-climate-disasters-should-not-add-debt-burdens",
-          "traducida": false
-        },
-        {
-          "id": "c6c97fbe7d6e1914cb67",
-          "fecha": "2026-11-14T09:10:07+00:00",
-          "titulo": "South Sudan postpones first national elections until February",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/south-sudan-postpones-first-national-elections-until-february/article71701304.ece",
-          "traducida": false
-        },
-        {
-          "id": "ae850768bfab29bc41e5",
-          "fecha": "2026-11-14T00:30:00+00:00",
-          "titulo": "‘We’re not the United Nations’: Rubio blasts global elite in speech - Politico",
-          "fuente": "POLITICO US",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbS1VaE54cTQ4X2ZiMzA2aVhGdTNWWXlheVRIM0ZOWmJ2ZXdCRWZpVGFrZlhDa3l1MExMZ3dRZFdpaG44SkFBVVExLUFhbm9kQmtRSHRZYVViczJESU5JcDQ2c080aU5vVU1ERUVhS3J1QTZ4WmJsTkg3ZXFUeW5neW1vc24zWDJmWXF5ZGNwb21nS0VmM1FMTmh3dGRUVnFKVHlkRXk1d2NWVHliak5SR2pJVQ?oc=5",
-          "traducida": false
-        }
-      ]
-    },
-    {
       "id": "peru-mundo",
       "titulo": "Perú en el sistema internacional",
       "cantidad_archivada": 57,
       "nuevas_24h": 0,
-      "anteriores_24h": 2,
+      "anteriores_24h": 0,
       "dias_con_registros": 18,
       "fecha_ultima": "2026-11-28T21:47:53+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
