@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-01T02:59:02.590397+00:00",
+  "created_utc": "2026-12-01T03:58:07.136520+00:00",
   "events": [
     {
       "id": "a-c42a547d5c51b878a46e",
@@ -252,6 +252,78 @@
         "Cobertura de fuentes distintas",
         "Actores relevantes: Estados Unidos, Israel, ONU",
         "Ámbito: Organismos multilaterales"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-650fc9d4d69ab516c49f",
+      "fecha": "2026-12-01",
+      "titulo_fuente": "North Korea’s Kim heads to China for first state visit",
+      "region": "China",
+      "temas": [
+        "Diplomacia"
+      ],
+      "noticias": [
+        {
+          "id": "650fc9d4d69ab516c49f",
+          "titulo_original": "North Korea’s Kim heads to China for first state visit",
+          "titulo_es": "Kim de Corea del Norte se dirige a China para la primera visita estatal",
+          "url": "https://www.thehindu.com/news/international/north-korea-leader-kim-jong-un-china-visit-xi-jinping/article71763634.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2026-12-01T03:01:22+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Mr. Kim reportedly left Pyongyang by his private train on November 30 with top officials including senior Workers’ Party official Jo Yong Won and Foreign Minister Choe Son Hui",
+          "resumen_es": "Mr. Kim reportedly left Pyongyang por su tren privado el 30 de noviembre con altos funcionarios incluyendo al alto funcionario del Partido Obrero Jo Yong Won y el Ministro de Relaciones Exteriores Choe Son Hui"
+        },
+        {
+          "id": "f28464f24c8b1d38cf20",
+          "titulo_original": "North Korea’s Kim Jong-un takes overnight train to China for first state visit",
+          "titulo_es": "Kim Jong-un de Corea del Norte toma el tren de la noche a China para la primera visita estatal",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-01T02:09:16+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "North Korean leader Kim Jong-un departed Pyongyang ⁠by train on ⁠Monday evening for a visit to China at the invitation of Chinese President Xi Jinping, state news agency KCNA reported on Tuesday. He was accompanied by Jo Yong-won, a close ally and secretary of the ruling Workers’ Party of Korea, as well as the country’s foreign minister Choe Son-hui, the report said. A photo released by KCNA showing Kim on the platform at the railway station appe",
+          "resumen_es": "El líder norcoreano Kim Jong-un partió Pyongyang ⁠by train on ⁠Monday evening for a visit to China at the invitation of Chinese President Xi Jinping, state news agency KCNA reported on Tuesday. Fue acompañado por Jo Yong-won, un cercano"
+        },
+        {
+          "id": "430606413d5f2a5dffc7",
+          "titulo_original": "North Korea's Kim Jong Un heads to China for state visit",
+          "titulo_es": "Kim Jong de Corea del Norte Un heads to China for state visit",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-01T00:16:30+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "This would mark Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+          "resumen_es": "Esto marcaría la segunda reunión de Kim con Xi Jinping este año, después del viaje de Xi a Pyongyang en junio."
+        }
+      ],
+      "fuentes": [
+        "BBC News",
+        "South China Morning Post",
+        "The Hindu"
+      ],
+      "actores_mencionados": [
+        "China"
+      ],
+      "fuentes_independientes": 3,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Cobertura de fuentes distintas",
+        "Actores relevantes: China",
+        "Ámbito: Diplomacia"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -1792,65 +1864,6 @@
         "Cobertura de fuentes distintas",
         "Actores relevantes: Estados Unidos",
         "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-f28464f24c8b1d38cf20",
-      "fecha": "2026-12-01",
-      "titulo_fuente": "North Korea’s Kim Jong-un takes overnight train to China for first state visit",
-      "region": "China",
-      "temas": [
-        "Diplomacia"
-      ],
-      "noticias": [
-        {
-          "id": "f28464f24c8b1d38cf20",
-          "titulo_original": "North Korea’s Kim Jong-un takes overnight train to China for first state visit",
-          "titulo_es": "Kim Jong-un de Corea del Norte toma el tren de la noche a China para la primera visita estatal",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-01T02:09:16+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "North Korean leader Kim Jong-un departed Pyongyang ⁠by train on ⁠Monday evening for a visit to China at the invitation of Chinese President Xi Jinping, state news agency KCNA reported on Tuesday. He was accompanied by Jo Yong-won, a close ally and secretary of the ruling Workers’ Party of Korea, as well as the country’s foreign minister Choe Son-hui, the report said. A photo released by KCNA showing Kim on the platform at the railway station appe",
-          "resumen_es": "El líder norcoreano Kim Jong-un partió Pyongyang ⁠by train on ⁠Monday evening for a visit to China at the invitation of Chinese President Xi Jinping, state news agency KCNA reported on Tuesday. Fue acompañado por Jo Yong-won, un cercano"
-        },
-        {
-          "id": "430606413d5f2a5dffc7",
-          "titulo_original": "North Korea's Kim Jong Un heads to China for state visit",
-          "titulo_es": "Kim Jong de Corea del Norte Un heads to China for state visit",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-01T00:16:30+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "This would mark Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
-          "resumen_es": "Esto marcaría la segunda reunión de Kim con Xi Jinping este año, después del viaje de Xi a Pyongyang en junio."
-        }
-      ],
-      "fuentes": [
-        "BBC News",
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [
-        "China"
-      ],
-      "fuentes_independientes": 2,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 5,
-      "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
-        "Actores relevantes: China",
-        "Ámbito: Diplomacia"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -5081,231 +5094,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-81395b9d5bd64e76f34c",
-      "fecha": "2026-11-30",
-      "titulo_fuente": "Ukraine records 212 incidents at energy facilities over past week",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Energía y clima"
-      ],
-      "noticias": [
-        {
-          "id": "81395b9d5bd64e76f34c",
-          "titulo_original": "Ukraine records 212 incidents at energy facilities over past week",
-          "titulo_es": "",
-          "url": "https://tass.com/economy/2226937",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-11-30T10:35:28+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "In recent weeks, power outage schedules have been introduced daily in most regions of Ukraine due to damage to energy infrastructure",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia y gobernanza global",
-        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Ucrania",
-        "Ámbito: Energía y clima"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-5dcbf1d9faa05551fce8",
-      "fecha": "2026-11-30",
-      "titulo_fuente": "Why monetisation remains the missing piece in AI growth story",
-      "region": "China",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "5dcbf1d9faa05551fce8",
-          "titulo_original": "Why monetisation remains the missing piece in AI growth story",
-          "titulo_es": "",
-          "url": "https://www.scmp.com/business/markets/article/3376310/why-monetisation-remains-missing-piece-ai-growth-story",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-11-30T10:30:19+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Amid the artificial intelligence race between the US and China, the monetisation of AI – rather than infrastructure buildout or adoption – will be the key focus for markets in 2027, according to asset manager Amundi. “The world doesn’t have a problem with AI adoption, the world has a problem with AI monetisation,” said Aidan Yao, senior investment strategist for Asia at Amundi Investment Institute, during a press conference on its 2027 Investment",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [
-        "China"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: China",
-        "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-380168b000d1b0b640b6",
-      "fecha": "2026-11-30",
-      "titulo_fuente": "Russia values ties with North Korea, intends to strengthen them — Kremlin",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Diplomacia"
-      ],
-      "noticias": [
-        {
-          "id": "380168b000d1b0b640b6",
-          "titulo_original": "Russia values ties with North Korea, intends to strengthen them — Kremlin",
-          "titulo_es": "",
-          "url": "https://tass.com/politics/2226933",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-11-30T10:23:05+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Dmitry Peskov declined to comment on reports in foreign media about alleged tensions in relations between Moscow and Pyongyang",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia",
-        "Ámbito: Diplomacia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-dfdfe0098a3beb9b9df8",
-      "fecha": "2026-11-30",
-      "titulo_fuente": "El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap",
-      "region": "América Latina",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "dfdfe0098a3beb9b9df8",
-          "titulo_original": "El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-11-30T10:22:20+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Meanwhile, Australian authorities issue heatwave warning with temperatures as high as 45C forecast The powerful El Niño observed in the tropical Pacific Ocean this year has been a driving force behind dry conditions in northern and central parts of the Amazon in recent weeks, with drought affecting much of Roraima, Brazil’s northernmost Amazonian state. Though not as severe as the record-breaking drought event in 2023-24, the drier than normal co",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [
-        "Brasil"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Brasil",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-431ea276dc808ceeaf5f",
-      "fecha": "2026-11-30",
-      "titulo_fuente": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
-      "region": "Oriente Medio",
-      "temas": [
-        "Energía y clima"
-      ],
-      "noticias": [
-        {
-          "id": "431ea276dc808ceeaf5f",
-          "titulo_original": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-11-30T10:15:12+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Israel, with US support, pushes to end UNIFIL's mandate, but officials worry about vacuum in southern Lebanon.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera"
-      ],
-      "actores_mencionados": [
-        "Israel"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia y gobernanza global",
-        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Israel",
-        "Ámbito: Energía y clima"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-0d559c71d37c79c5363b",
       "fecha": "2026-12-01",
       "titulo_fuente": "Estonia shuts its border with Russia",
@@ -5476,6 +5264,219 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-d13fcf7f674a03b0ab73",
+      "fecha": "2026-12-01",
+      "titulo_fuente": "Disney and Visa's experience economy",
+      "region": "Internacional",
+      "temas": [
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "d13fcf7f674a03b0ab73",
+          "titulo_original": "Disney and Visa's experience economy",
+          "titulo_es": "Economía de experiencia de Disney y Visa",
+          "url": "https://www.scmp.com/presented/news/hong-kong/topics/disney-and-visas-experience-economy/article/3376370/disney-and-visas-experience-economy",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-01T03:56:14+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "[The content of this article has been produced by our advertising partner.] Luxury has long been associated with material possessions, from designer handbags and expensive watches to other symbols of wealth and status. The appeal has traditionally rested as much on the prestige of ownership as on the objects themselves. But the appeal of a memorable holiday, a concert or an exclusive event is increasingly competing for consumers' discretionary sp",
+          "resumen_es": "[El contenido de este artículo ha sido producido por nuestro socio publicitario.] El lujo se ha asociado desde hace mucho tiempo con posesiones materiales, desde bolsos de diseño y relojes caros a otros símbolos de riqueza y estatus. The appeal has tradit"
+        }
+      ],
+      "fuentes": [
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Comercio y finanzas"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-f0fdd1909f496b238772",
+      "fecha": "2026-12-01",
+      "titulo_fuente": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos",
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "f0fdd1909f496b238772",
+          "titulo_original": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+          "titulo_es": "Houthis ataque estación de gas saudí mientras lucha en Yemen desplaza 370.000",
+          "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-01T03:47:08+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Drone attack on Khamis Mushait comes as displaced families in Yemen's Taiz face worsening food shortages.",
+          "resumen_es": "El ataque contra Khamis Mushait viene como familias desplazadas en el Taiz de Yemen enfrentan empeorar la escasez de alimentos."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Energía y clima, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-c2f31884f7b4db12e0d4",
+      "fecha": "2026-12-01",
+      "titulo_fuente": "US, Ukraine bring security issue positions closer in overall settlement — US envoy",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "c2f31884f7b4db12e0d4",
+          "titulo_original": "US, Ukraine bring security issue positions closer in overall settlement — US envoy",
+          "titulo_es": "EE.UU., Ucrania acercan posiciones de seguridad en la solución general — enviado estadounidense",
+          "url": "https://tass.com/world/2227213",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-01T03:23:29+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Jared Kushner added that \"much work remains\" and that the sides will continue \"to work closely together\"",
+          "resumen_es": "Jared Kushner agregó que \"muchos restos de trabajo\" y que los lados continuarán \"trabajando de cerca\""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Ucrania"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-b4157dec9d454336b2b2",
+      "fecha": "2026-12-01",
+      "titulo_fuente": "Australia’s years-long housing boom is coming to an abrupt halt",
+      "region": "Internacional",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "b4157dec9d454336b2b2",
+          "titulo_original": "Australia’s years-long housing boom is coming to an abrupt halt",
+          "titulo_es": "El boom de la vivienda de largo tiempo de Australia está llegando a un abrupto paro",
+          "url": "https://www.scmp.com/news/asia/australasia/article/3376369/australias-years-long-housing-boom-coming-abrupt-halt",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-01T03:19:54+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Australia’s slump in home prices deepened in November after interest rate rises and tax changes condemned the market to its worst downturn in 40 years, with few signs the eight-month-long slide is nearing an end. Figures on Tuesday from property data firm Cotality showed national home prices fell 1.7 per cent in November from October, when they dropped by a downwardly revised 1.4 per cent. That left values 8.5 per cent below their ‌April peak, wi",
+          "resumen_es": "La caída de Australia en los precios caseros se agudizó en noviembre después de que aumentaran los tipos de interés y los cambios fiscales condenaron al mercado a su peor descenso en 40 años, con pocas señales de que la diapositiva de ocho meses de duración está llegando a su fin. Figuras el martes de pro"
+        }
+      ],
+      "fuentes": [
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-99b996f9bbeba2e3b78c",
+      "fecha": "2026-12-01",
+      "titulo_fuente": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "region": "Internacional",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "99b996f9bbeba2e3b78c",
+          "titulo_original": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+          "titulo_es": "Canadá advierte que algunos sitios web públicos pueden salir fuera de línea después de detectar ataques informáticos habilitados por AI",
+          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-01T03:19:08+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said the activity was detected over the past several weeks, a",
+          "resumen_es": "La intrusión en las redes digitales del país se encontró durante las últimas semanas y viene en medio de un aumento en las revelaciones de piratería impulsadas por AI. El gobierno canadiense ha dicho que ha detectado actividad no autorizada en sus redes digitales, appa"
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-89ef099ba1cd17bd833e",
       "fecha": "2026-12-01",
       "titulo_fuente": "Trump's Board of Peace proposes $2.45 billion blueprint to begin Gaza reconstruction",
@@ -5516,6 +5517,50 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-82e2d314f1ade7a834ab",
+      "fecha": "2026-12-01",
+      "titulo_fuente": "India vs New Zealand: 2nd Test ends in draw with Day 5 washed out - The Indian Express",
+      "region": "Asia-Pacífico",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "82e2d314f1ade7a834ab",
+          "titulo_original": "India vs New Zealand: 2nd Test ends in draw with Day 5 washed out - The Indian Express",
+          "titulo_es": "India vs Nueva Zelanda: 2a Finales de prueba en el empate con el Día 5 lavado - El Expreso Indio",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVE9henFoeWFPVmJ0VWtZQ0d4NXRyX0ZkbEEwcGFiY3JuM3JjY293dW5MSkdSYkRrM3dKVlJMQmtHaEs4dFplRG51QXJIVW52VzlleDdlUy1xek16UnR3MWtVSFpRbmtPenp2Y2oxanRsTEJUa1BKdDZSbno5TzNPd2t4YVlILVNsenoxdEluR21fMDVoQmlPLWdkRmRyLVhUTk1oVVFjSHA5TURDaFUyY0lQOHl1Sk82OGxYWVY3VldqU0oxRTk5MlJhYkVsWmNXeGZrSmlUS183N0FPcnhDQdIB5wFBVV95cUxNZ2dRc0NqbzJaZm4zTGdfN3ptdmlSN3Z0RzBHY0pSVC1mZVRjNnVNWDA0eDhtT1FzRVI5OERRV3J6YllXRGhIYU5hLTZuOWtqbkc0OWNuZm5jd0tDbDgtSjZoNjFqd2JKYzg3WHlLcG1OTGhLYkxQU0p0dEFQWEI3OTZwNElNTlZlcllOMDhvUmpWelNfLThLTnJ2WElIdjN4V0E1QXQyZGw0QTh0M0dkREV5aUZINjlPMlJMbHlOdnljR3N4c3M3ZWhyRXRlUng0cmlDU29RWlRMakQ0THVhRmRkclNQNW8?oc=5",
+          "fuente": "The Indian Express",
+          "pais": "India",
+          "fecha": "2026-12-01T02:48:10+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "India vs New Zealand: 2nd Test ends in draw with Day 5 washed out The Indian Express",
+          "resumen_es": "India vs Nueva Zelanda: 2a Finales de prueba en el empate con el Día 5 lavado fuera El Expreso Indio"
+        }
+      ],
+      "fuentes": [
+        "The Indian Express"
+      ],
+      "actores_mencionados": [
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: India"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -5664,14 +5709,14 @@
         {
           "id": "1e2f2b9a76fe39bedb7b",
           "titulo_original": "First Palestinian to face death penalty under new law",
-          "titulo_es": "",
+          "titulo_es": "Primer palestino para enfrentar la pena de muerte bajo nueva ley",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
           "fuente": "Al Jazeera",
           "pais": "Catar",
           "fecha": "2026-12-01T02:09:22+00:00",
           "estado": "publicación periodística; corroboración pendiente",
           "resumen_original": "Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.",
-          "resumen_es": ""
+          "resumen_es": "Israel busca la pena de muerte para el palestino Qadri Samara, acusado de matar a un colono israelí."
         }
       ],
       "fuentes": [
@@ -5693,6 +5738,50 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: Israel"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-1872719ef42361b8afab",
+      "fecha": "2026-12-01",
+      "titulo_fuente": "NY Times: Trump family’s ties to Nvidia draw questions and criticism - CNN",
+      "region": "Estados Unidos",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "1872719ef42361b8afab",
+          "titulo_original": "NY Times: Trump family’s ties to Nvidia draw questions and criticism - CNN",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82OU50Nkt6SndzYzhwaVZjTjUzd0JxcTlZLWdERzBFMGUydndSWXI2aHVZNWFsSmN3Ml9LYUtlYnlCMkxzcHVmejZ6cDg0akcwQ0FEQXlkclBFc0Racm9mcG9FQS1fbXNVaXZRYmlZLW0?oc=5",
+          "fuente": "CNN",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-01T02:06:44+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "NY Times: Trump family’s ties to Nvidia draw questions and criticism CNN",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "CNN"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -6503,18 +6592,6 @@
           "estado": "publicación periodística; corroboración pendiente",
           "resumen_original": "Entrée en vigueur lundi à 19 heures, la fermeture de cette frontière durera six mois. L’Estonie a annoncé sa décision il y a deux semaines, après une attaque de sabotage présumé contre une entreprise de défense estonienne que Tallinn impute à Moscou.",
           "resumen_es": ""
-        },
-        {
-          "id": "1c030f2795bd5c471c12",
-          "titulo_original": "EN DIRECT, guerre en Ukraine : derniers passages entre l’Estonie et la Russie avant la fermeture de la frontière",
-          "titulo_es": "",
-          "url": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-sous-les-bombardements-russes-la-population-subit-coupures-d-electricite-et-temperatures-negatives_6816226_3210.html",
-          "fuente": "Le Monde",
-          "pais": "Francia",
-          "fecha": "2026-11-30T10:28:14+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "L’Estonie laisse passer lundi les derniers voyageurs vers la Russie avant la fermeture de sa frontière orientale ; celle-ci a été décidée après qu’a été déjouée, début novembre, une tentative présumée de sabotage contre une usine de drones près de Tallinn, imputée à Moscou.",
-          "resumen_es": ""
         }
       ],
       "fuentes": [
@@ -6838,92 +6915,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Ámbito: Energía y clima"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-38bdbffe41de91593d1e",
-      "fecha": "2026-11-30",
-      "titulo_fuente": "Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
-      "region": "Oriente Medio",
-      "temas": [
-        "Energía y clima"
-      ],
-      "noticias": [
-        {
-          "id": "38bdbffe41de91593d1e",
-          "titulo_original": "Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
-          "titulo_es": "El Iraq niega la intención de suspender la adhesión de la OPEP, disputa con la Arabia Saudita",
-          "url": "https://www.thehindu.com/news/international/iraq-denies-intention-to-suspend-opec-membership-dispute-with-saudi-arabia/article71762750.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-11-30T21:34:19+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Mohsen al-Mandalawi, Iraq’s Deputy Prime Minister for Energy Affairs, said ​the country is in talks with OPEC to raise its oil production quota to 5.9 million barrels per day",
-          "resumen_es": "Mohsen al-Mandalawi, Viceprimer Ministro de Asuntos de Energía de Iraq, dijo que el país está en conversaciones con la OPEP para elevar su cuota de producción de petróleo a 5,9 millones de barriles por día"
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "Arabia Saudita"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia y gobernanza global",
-        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Energía y clima"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-da9ab28c12f03243a9ed",
-      "fecha": "2026-11-30",
-      "titulo_fuente": "Critics slam UK media over interviews with ex-BBC anchor convicted of child abuse images",
-      "region": "Europa",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "da9ab28c12f03243a9ed",
-          "titulo_original": "Critics slam UK media over interviews with ex-BBC anchor convicted of child abuse images",
-          "titulo_es": "Critics slam UK media sobre entrevistas con ex-BBC ancla condenado por imágenes de abuso infantil",
-          "url": "https://www.scmp.com/news/world/europe/article/3376353/critics-slam-uk-media-over-interviews-ex-bbc-anchor-convicted-child-abuse-images",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-11-30T21:09:25+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Sexual abuse survivors and prominent politicians have urged a British broadcaster not to air an interview with Huw Edwards, whose career as the BBC’s highest-paid television news anchor ended when he was charged with receiving child abuse images. Critics said the Channel 4 documentary Huw Edwards – Guilty gives a platform to an unrepentant abuser. The programme, set to be broadcast on Tuesday, follows Edwards after his conviction in July 2024. Pr",
-          "resumen_es": "Los sobrevivientes de abuso sexual y políticos destacados han instado a una emisora británica a no hacer una entrevista con Huw Edwards, cuya carrera como el ancla de noticias de televisión más alto pagado de la BBC terminó cuando fue acusado de recibir abuso infantil i"
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
