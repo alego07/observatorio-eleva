@@ -1,17 +1,25 @@
 {
-  "actualizado_utc": "2026-12-01T00:06:26.712393+00:00",
+  "actualizado_utc": "2026-12-01T00:25:43.377137+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 3583,
-      "nuevas_24h": 96,
+      "cantidad_archivada": 3584,
+      "nuevas_24h": 97,
       "anteriores_24h": 4,
-      "dias_con_registros": 46,
-      "fecha_ultima": "2026-11-30T23:11:49+00:00",
+      "dias_con_registros": 47,
+      "fecha_ultima": "2026-12-01T00:07:43+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "3d65057aef639c6e3189",
+          "fecha": "2026-12-01T00:07:43+00:00",
+          "titulo": "Pakistan agrees with Russia to increase oil, natural gas supplies — ambassador",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2227201",
+          "traducida": false
+        },
         {
           "id": "c1f6ecdda3ba7a422fe4",
           "fecha": "2026-11-30T23:11:49+00:00",
@@ -242,14 +250,6 @@
           "titulo": "Berlin makes clear to Kiev that expanding conflict unacceptable — German chancellor",
           "fuente": "TASS",
           "url": "https://tass.com/world/2227131",
-          "traducida": false
-        },
-        {
-          "id": "1ca790bfde4bdf9ebdf7",
-          "fecha": "2026-11-30T16:46:45+00:00",
-          "titulo": "Russian government approves draft agreement on space partnership with Pakistan",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2227127",
           "traducida": false
         }
       ]
@@ -509,13 +509,29 @@
     {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 2248,
-      "nuevas_24h": 59,
-      "anteriores_24h": 21,
-      "dias_con_registros": 46,
-      "fecha_ultima": "2026-11-30T23:46:48+00:00",
+      "cantidad_archivada": 2250,
+      "nuevas_24h": 61,
+      "anteriores_24h": 20,
+      "dias_con_registros": 47,
+      "fecha_ultima": "2026-12-01T00:16:30+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "841daafde967ea2a4639",
+          "fecha": "2026-12-01T00:16:30+00:00",
+          "titulo": "Eisenkot says Israel unity talks with Netanyahu break down",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/eisenkot-says-israel-unity-talks-with-netanyahu-break-down/article71763564.ece",
+          "traducida": false
+        },
+        {
+          "id": "c5810507a1d63be42589",
+          "fecha": "2026-12-01T00:00:00+00:00",
+          "titulo": "Iran war live: Gas facility hit in Saudi Arabia, Houthis claim attack",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+          "traducida": false
+        },
         {
           "id": "26781840026159365155",
           "fecha": "2026-11-30T23:46:48+00:00",
@@ -739,35 +755,27 @@
           "fuente": "Al Jazeera",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss",
           "traducida": false
-        },
-        {
-          "id": "f16e55777775a64c8272",
-          "fecha": "2026-11-30T16:47:05+00:00",
-          "titulo": "Iran calls seized Starlink gear 'lawful spoils', does not address reported military use",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/iran-calls-seized-starlink-gear-lawful-spoils-does-not-address-reported-military-use/article71762449.ece",
-          "traducida": false
-        },
-        {
-          "id": "0c9e1a57f4f1de1e9e23",
-          "fecha": "2026-11-30T15:16:56+00:00",
-          "titulo": "En Israël, les négociations pour un gouvernement d’union avec le parti de Benyamin Nétanyahou sont dans une « impasse », selon Gadi Eisenkot",
-          "fuente": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/30/en-israel-les-negociations-pour-un-gouvernement-d-union-avec-le-parti-de-benyamin-netanyahou-sont-dans-une-impasse-selon-gadi-eisenkot_6816647_3210.html",
-          "traducida": false
         }
       ]
     },
     {
       "id": "union-europea",
       "titulo": "Unión Europea y relaciones exteriores",
-      "cantidad_archivada": 944,
-      "nuevas_24h": 28,
+      "cantidad_archivada": 945,
+      "nuevas_24h": 29,
       "anteriores_24h": 0,
-      "dias_con_registros": 45,
-      "fecha_ultima": "2026-11-30T20:58:43+00:00",
+      "dias_con_registros": 46,
+      "fecha_ultima": "2026-12-01T00:15:00+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "cfa3b21f15f1ac4a63b0",
+          "fecha": "2026-12-01T00:15:00+00:00",
+          "titulo": "Présidentielle 2027 : Emmanuel Macron appelle Donald Trump de ne pas « s’ingérer » dans l’élection",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/01/presidentielle-2027-emmanuel-macron-appelle-donald-trump-de-ne-pas-s-ingerer-dans-l-election_6816748_3210.html",
+          "traducida": false
+        },
         {
           "id": "f00e2c32f6d6b8cd9cd1",
           "fecha": "2026-11-30T20:58:43+00:00",
@@ -999,14 +1007,6 @@
           "fuente": "TASS",
           "url": "https://tass.com/economy/2226459",
           "traducida": false
-        },
-        {
-          "id": "13292a312723838ad343",
-          "fecha": "2026-11-28T19:45:12+00:00",
-          "titulo": "Ukrainian taxation makes Berlin-Kiev drone talks difficult, newspaper reports",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2226453",
-          "traducida": false
         }
       ]
     },
@@ -1014,8 +1014,8 @@
       "id": "eeuu-china",
       "titulo": "Competencia estratégica Estados Unidos–China",
       "cantidad_archivada": 438,
-      "nuevas_24h": 16,
-      "anteriores_24h": 0,
+      "nuevas_24h": 15,
+      "anteriores_24h": 1,
       "dias_con_registros": 41,
       "fecha_ultima": "2026-11-30T22:59:00+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",

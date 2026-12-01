@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-01T00:06:26.654743+00:00",
+  "created_utc": "2026-12-01T00:25:43.335299+00:00",
   "events": [
     {
       "id": "a-c42a547d5c51b878a46e",
@@ -1714,6 +1714,52 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-927a5bdb4c9cdc35c54f",
+      "fecha": "2026-11-30",
+      "titulo_fuente": "Will Kim Jong Un's visit to China set up Trump meeting?",
+      "region": "China",
+      "temas": [
+        "Diplomacia"
+      ],
+      "noticias": [
+        {
+          "id": "927a5bdb4c9cdc35c54f",
+          "titulo_original": "Will Kim Jong Un's visit to China set up Trump meeting?",
+          "titulo_es": "",
+          "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "pais": "Reino Unido",
+          "fecha": "2026-11-30T09:12:54+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "BBC News"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: China, Estados Unidos",
+        "Ámbito: Diplomacia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-080ea40fd96cbd993402",
       "fecha": "2026-11-30",
       "titulo_fuente": "Iran does not exclude Ukraine’s involvement in attack on Kuwait — Foreign Ministry",
@@ -1760,84 +1806,24 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-f804501c545a6d2f4b0e",
+      "id": "a-dd26e75ccc96ac43ff4f",
       "fecha": "2026-11-30",
-      "titulo_fuente": "Russian tourist killed in South Africa hippo attack",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "f804501c545a6d2f4b0e",
-          "titulo_original": "Russian tourist killed in South Africa hippo attack",
-          "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-11-30T12:09:09+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
-          "resumen_es": ""
-        },
-        {
-          "id": "de76b4e70396814d5c42",
-          "titulo_original": "Russian tourist killed in hippo attack in South Africa",
-          "titulo_es": "",
-          "url": "https://tass.com/society/2226849",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-11-30T08:41:08+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The 42-year-old doctor was returning to her hotel with her husband on Saturday evening when the hippo attacked them",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "BBC News",
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia",
-        "Sudáfrica"
-      ],
-      "fuentes_independientes": 2,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 5,
-      "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
-        "Actores relevantes: Rusia",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-430606413d5f2a5dffc7",
-      "fecha": "2026-11-30",
-      "titulo_fuente": "Kim Jong Un to visit China, says state media",
+      "titulo_fuente": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
       "region": "China",
       "temas": [
         "Actualidad"
       ],
       "noticias": [
         {
-          "id": "430606413d5f2a5dffc7",
-          "titulo_original": "Kim Jong Un to visit China, says state media",
+          "id": "dd26e75ccc96ac43ff4f",
+          "titulo_original": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
           "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-11-30T09:53:36+00:00",
+          "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-rdf",
+          "fuente": "Deutsche Welle",
+          "pais": "Alemania",
+          "fecha": "2026-11-30T09:54:00+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+          "resumen_original": "It is the second time North Korea's Kim Jong Un will have visited China in recent months, but this would mark his first ever state visit.",
           "resumen_es": ""
         },
         {
@@ -1851,22 +1837,10 @@
           "estado": "publicación periodística; corroboración pendiente",
           "resumen_original": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries has reported, possibly leaving as soon as Monday, amid renewed speculation about a Trump-Kim meeting. Pyongyang’s official Korean Central News Agency said Kim’s trip to China would come “soon”, while China’s state news agency, Xinhua,",
           "resumen_es": ""
-        },
-        {
-          "id": "927a5bdb4c9cdc35c54f",
-          "titulo_original": "Will Kim Jong Un's visit to China set up Trump meeting?",
-          "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-11-30T09:12:54+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
-          "resumen_es": ""
         }
       ],
       "fuentes": [
-        "BBC News",
+        "Deutsche Welle",
         "The Guardian"
       ],
       "actores_mencionados": [
@@ -1886,6 +1860,188 @@
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
         "Actores relevantes: China, Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-3918e0143b5a009c9739",
+      "fecha": "2026-12-01",
+      "titulo_fuente": "China says reports of satellite activity during Pahalgam terror attack are ‘ill-motivated’",
+      "region": "China",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "3918e0143b5a009c9739",
+          "titulo_original": "China says reports of satellite activity during Pahalgam terror attack are ‘ill-motivated’",
+          "titulo_es": "China dice que los informes de la actividad satelital durante el ataque terrorista Pahalgam son “menos motivados ’",
+          "url": "https://www.thehindu.com/news/international/china-says-reports-of-satellite-activity-during-pahalgam-terror-attack-are-ill-motivated/article71763555.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2026-12-01T00:14:18+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The report — findings of which were published in a news website — identified several unusual orbital manoeuvres by Chinese satellites between April 15 and 30 last year",
+          "resumen_es": "El informe, cuyos resultados se publicaron en un sitio web de noticias, identificó varias maniobras orbitales inusuales de satélites chinos entre el 15 y el 30 de abril del año pasado."
+        }
+      ],
+      "fuentes": [
+        "The Hindu"
+      ],
+      "actores_mencionados": [
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: China",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-3d65057aef639c6e3189",
+      "fecha": "2026-12-01",
+      "titulo_fuente": "Pakistan agrees with Russia to increase oil, natural gas supplies — ambassador",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "3d65057aef639c6e3189",
+          "titulo_original": "Pakistan agrees with Russia to increase oil, natural gas supplies — ambassador",
+          "titulo_es": "Pakistán está de acuerdo con Rusia para aumentar el petróleo, el suministro de gas natural — embajador",
+          "url": "https://tass.com/economy/2227201",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-01T00:07:43+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Faisal Niaz Tirmizi made the statement following the 11th meeting of the Russian-Pakistani intergovernmental commission in Moscow",
+          "resumen_es": "Faisal Niaz Tirmizi hizo la declaración después de la 11a sesión de la comisión intergubernamental ruso-pakistani en Moscú"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia y gobernanza global",
+        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia",
+        "Ámbito: Energía y clima"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-85aed6077f7bc3eb91ce",
+      "fecha": "2026-12-01",
+      "titulo_fuente": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live",
+      "region": "Estados Unidos",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "85aed6077f7bc3eb91ce",
+          "titulo_original": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live",
+          "titulo_es": "El Congreso vuelve por delante de las audiencias de Nvidia y el voto de los demócratas por el líder del Senado – la política estadounidense vive",
+          "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-01T00:02:39+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Progressive senator from Maryland is running for Senate majority leader against Chuck Schumer Sign up for the Breaking News US email Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady’s Christmas decorations. This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee h",
+          "resumen_es": "Legisladores establecidos para una semana de trabajo en Washington con Jensen Huang preparado para rejas en Cámara y Senado Suscríbase al boletín de noticias EE.UU. La Agencia Central de Inteligencia (CIA) es acusada de una porción de décadas por el asesinato de"
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-c5810507a1d63be42589",
+      "fecha": "2026-12-01",
+      "titulo_fuente": "Iran war live: Gas facility hit in Saudi Arabia, Houthis claim attack",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos",
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "c5810507a1d63be42589",
+          "titulo_original": "Iran war live: Gas facility hit in Saudi Arabia, Houthis claim attack",
+          "titulo_es": "Irán la guerra en vivo: Gas instalación golpeada en Arabia Saudita, Houthis ataque de reclamo",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-01T00:00:00+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Yemen's Houthis claim responsibility for a drone attack that hits a private gas facility in southern Saudi Arabia.",
+          "resumen_es": "Los Houthis de Yemen reclaman la responsabilidad de un ataque con drones que golpea una instalación de gas privado en el sur de Arabia Saudita."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Irán",
+        "Arabia Saudita"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Irán",
+        "Ámbito: Energía y clima, Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -3970,6 +4126,52 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-f804501c545a6d2f4b0e",
+      "fecha": "2026-11-30",
+      "titulo_fuente": "Russian tourist killed in South Africa hippo attack",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "f804501c545a6d2f4b0e",
+          "titulo_original": "Russian tourist killed in South Africa hippo attack",
+          "titulo_es": "",
+          "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "pais": "Reino Unido",
+          "fecha": "2026-11-30T12:09:09+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "BBC News"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Sudáfrica"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-573ceca0dab82b2d3be5",
       "fecha": "2026-11-30",
       "titulo_fuente": "Russian government extends ban on export of precious metal scrap until end of May 2027",
@@ -5413,51 +5615,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-4882fa20cc87bf5116af",
-      "fecha": "2026-11-30",
-      "titulo_fuente": "Ukraine’s draft offices suggest companies ‘buy back’ employees facing mobilization",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "4882fa20cc87bf5116af",
-          "titulo_original": "Ukraine’s draft offices suggest companies ‘buy back’ employees facing mobilization",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2226847",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-11-30T08:40:37+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "According to Andrey Marochko, Ukrainian commanders intend to use the \"buyback\" money to set up new military draft offices abroad",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Ucrania",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-e9c002289f77bf63a49a",
       "fecha": "2026-11-30",
       "titulo_fuente": "We are a nation of laws: U.S. Judge pauses planned execution of Fort Hood shooter",
@@ -5623,6 +5780,151 @@
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
         "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-430606413d5f2a5dffc7",
+      "fecha": "2026-12-01",
+      "titulo_fuente": "North Korea's Kim Jong Un heads to China for state visit",
+      "region": "China",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "430606413d5f2a5dffc7",
+          "titulo_original": "North Korea's Kim Jong Un heads to China for state visit",
+          "titulo_es": "Kim Jong de Corea del Norte Un heads to China for state visit",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-01T00:16:30+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "This would mark Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+          "resumen_es": "Esto marcaría la segunda reunión de Kim con Xi Jinping este año, después del viaje de Xi a Pyongyang en junio."
+        },
+        {
+          "id": "430606413d5f2a5dffc7",
+          "titulo_original": "Kim Jong Un to visit China, says state media",
+          "titulo_es": "",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "pais": "Reino Unido",
+          "fecha": "2026-11-30T09:53:36+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "BBC News"
+      ],
+      "actores_mencionados": [
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: China"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-841daafde967ea2a4639",
+      "fecha": "2026-12-01",
+      "titulo_fuente": "Eisenkot says Israel unity talks with Netanyahu break down",
+      "region": "Oriente Medio",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "841daafde967ea2a4639",
+          "titulo_original": "Eisenkot says Israel unity talks with Netanyahu break down",
+          "titulo_es": "Eisenkot dice que la unidad de Israel habla con Netanyahu derribar",
+          "url": "https://www.thehindu.com/news/international/eisenkot-says-israel-unity-talks-with-netanyahu-break-down/article71763564.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2026-12-01T00:16:30+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Netanyahu announced that he would attend a rally with allies outside parliament on December 1, 2026 as he raised the spectre of Mr. Eisenkot relying on the Arab minority to govern.",
+          "resumen_es": "Netanyahu anunció que asistiría a un mitin con aliados fuera del parlamento el 1 de diciembre de 2026 cuando planteó el espectro del Sr. Eisenkot contando con la minoría árabe para gobernar."
+        }
+      ],
+      "fuentes": [
+        "The Hindu"
+      ],
+      "actores_mencionados": [
+        "Israel"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Israel"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-cfa3b21f15f1ac4a63b0",
+      "fecha": "2026-12-01",
+      "titulo_fuente": "Présidentielle 2027 : Emmanuel Macron appelle Donald Trump de ne pas « s’ingérer » dans l’élection",
+      "region": "Estados Unidos",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "cfa3b21f15f1ac4a63b0",
+          "titulo_original": "Présidentielle 2027 : Emmanuel Macron appelle Donald Trump de ne pas « s’ingérer » dans l’élection",
+          "titulo_es": "",
+          "url": "https://www.lemonde.fr/international/article/2026/12/01/presidentielle-2027-emmanuel-macron-appelle-donald-trump-de-ne-pas-s-ingerer-dans-l-election_6816748_3210.html",
+          "fuente": "Le Monde",
+          "pais": "Francia",
+          "fecha": "2026-12-01T00:15:00+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Le président français a fait valoir, auprès du média américain « Politico », qu’il ne s’était « jamais ingéré dans la politique américaine ».",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Le Monde"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "Francia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -5857,48 +6159,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: China"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-5be92df71155f69f1245",
-      "fecha": "2026-11-30",
-      "titulo_fuente": "US judge delays firing squad execution of Fort Hood shooter Nidal Hasan",
-      "region": "Internacional",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "5be92df71155f69f1245",
-          "titulo_original": "US judge delays firing squad execution of Fort Hood shooter Nidal Hasan",
-          "titulo_es": "El juez estadounidense retrasa la ejecución del escuadrón de fusilamiento del tirador de Fort Hood Nidal Hasan",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376357/us-judge-delays-firing-squad-execution-fort-hood-shooter-nidal-hasan",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-11-30T22:57:31+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "A federal judge in Kansas on Monday temporarily halted this week’s scheduled execution of Nidal Hasan, the former US Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, in what would have been the first US military execution after a court martial conviction since 1961. At a hearing in Kansas City, US District Judge Anthony Mattivi made ‌the ruling after Hasan requested additional time to pursue a legal challenge to his execut",
-          "resumen_es": "Un juez federal en Kansas el lunes detuvo temporalmente la ejecución programada de esta semana de Nidal Hasan, el ex comandante del ejército estadounidense condenado por matar a 13 personas en 2009 en Fort Hood en Texas, en lo que habría sido el primer ejecutivo militar estadounidense"
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -6638,262 +6898,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-c463b80855f0bd5bd313",
-      "fecha": "2026-11-30",
-      "titulo_fuente": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
-      "region": "Perú",
-      "temas": [
-        "Energía y clima"
-      ],
-      "noticias": [
-        {
-          "id": "c463b80855f0bd5bd313",
-          "titulo_original": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-11-30T19:48:14+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Writer and broadcaster speaks out against environmental impacts of such developments and risks of AI She may have taught the nation to boil an egg, but now Delia Smith is hoping she can turn down the heat on climate change. The veteran food writer and broadcaster has joined campaigners in a fight against a £1.2bn datacentre in Norfolk. If approved, construction would begin on the Norwich Apex datacentre in autumn 2027, about half a mile from the ",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia y gobernanza global",
-        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Energía y clima"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-3b938735ac8aab2dff81",
-      "fecha": "2026-11-30",
-      "titulo_fuente": "Au Royaume-Uni, les abonnés aux plateformes de streaming pourraient devoir payer la redevance pour financer la BBC",
-      "region": "Internacional",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "3b938735ac8aab2dff81",
-          "titulo_original": "Au Royaume-Uni, les abonnés aux plateformes de streaming pourraient devoir payer la redevance pour financer la BBC",
-          "titulo_es": "",
-          "url": "https://www.lemonde.fr/economie/article/2026/11/30/au-royaume-uni-les-abonnes-aux-plateformes-de-streaming-pourraient-devoir-payer-la-redevance-pour-financer-la-bbc_6816684_3234.html",
-          "fuente": "Le Monde",
-          "pais": "Francia",
-          "fecha": "2026-11-30T19:46:36+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Selon la presse britannique, le gouvernement travailliste envisage de faire payer la redevance audiovisuelle publique aux utilisateurs de services de streaming, comme Netflix et Amazon Prime, en plus de leurs abonnements.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Le Monde"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-f7073056e03e9ddec6fc",
-      "fecha": "2026-11-30",
-      "titulo_fuente": "Armenia, US complete talks on Trump Route project’s managing company",
-      "region": "Estados Unidos",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "f7073056e03e9ddec6fc",
-          "titulo_original": "Armenia, US complete talks on Trump Route project’s managing company",
-          "titulo_es": "",
-          "url": "https://tass.com/economy/2227179",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-11-30T19:27:39+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Armenia and the United States intend to take steps to ensure the prompt completion of all domestic procedures necessary for the signing and entry into force of the shareholders' agreement",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-0ce4627d4e59a4eb755c",
-      "fecha": "2026-11-30",
-      "titulo_fuente": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
-      "region": "Internacional",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "0ce4627d4e59a4eb755c",
-          "titulo_original": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-11-30T19:27:23+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Authorities warn residents to take precautions as heavy rain brings potentially dangerous flash flooding to region.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-a5d6ce0be4a539a9fb4a",
-      "fecha": "2026-11-30",
-      "titulo_fuente": "Drunk driver jumps curb, strikes two pedestrians on sidewalk in Moscow",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "a5d6ce0be4a539a9fb4a",
-          "titulo_original": "Drunk driver jumps curb, strikes two pedestrians on sidewalk in Moscow",
-          "titulo_es": "",
-          "url": "https://tass.com/emergencies/2227177",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-11-30T19:18:41+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "First responders said the vehicle involved was BMW X3",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-2f33da9ad417c2242a83",
-      "fecha": "2026-11-30",
-      "titulo_fuente": "Rightward shift: on Spain’s election results",
-      "region": "Internacional",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "2f33da9ad417c2242a83",
-          "titulo_original": "Rightward shift: on Spain’s election results",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/opinion/editorial/rightward-shift-on-spains-election-results/article71761694.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-11-30T19:16:49+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Spain has voted out a government that had great moral clarity",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
