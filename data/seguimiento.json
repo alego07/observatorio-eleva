@@ -1,17 +1,193 @@
 {
-  "actualizado_utc": "2026-12-02T09:32:13.045510+00:00",
+  "actualizado_utc": "2026-12-02T11:09:28.190115+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 3705,
-      "nuevas_24h": 109,
-      "anteriores_24h": 94,
+      "cantidad_archivada": 3728,
+      "nuevas_24h": 111,
+      "anteriores_24h": 104,
       "dias_con_registros": 48,
-      "fecha_ultima": "2026-12-02T09:28:20+00:00",
+      "fecha_ultima": "2026-12-02T11:03:31+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "07bf1388ffd68fccceb7",
+          "fecha": "2026-12-02T11:03:31+00:00",
+          "titulo": "Russia starts wheat supplies to Thai market this year — ambassador",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2228193",
+          "traducida": false
+        },
+        {
+          "id": "0a605b64d6700d7b18e5",
+          "fecha": "2026-12-02T10:59:30+00:00",
+          "titulo": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dénonce la « terreur russe pour la terreur » après un bombardement meurtrier à Kharkiv",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-terreur-russe-pour-la-terreur-apres-un-bombardement-meurtrier-a-kharkiv_6816226_3210.html",
+          "traducida": false
+        },
+        {
+          "id": "ea4a8443aca24d0c5d31",
+          "fecha": "2026-12-02T10:58:20+00:00",
+          "titulo": "No proof provided of any damage to British ambassador’s residence in Kiev — Russian MFA",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2228189",
+          "traducida": false
+        },
+        {
+          "id": "9d093f4d65384132d150",
+          "fecha": "2026-12-02T10:51:45+00:00",
+          "titulo": "Moscow court fines Google $45,761 for failing to remove prohibited content",
+          "fuente": "TASS",
+          "url": "https://tass.com/society/2228185",
+          "traducida": false
+        },
+        {
+          "id": "8cf02b1adfb037648f24",
+          "fecha": "2026-12-02T10:48:04+00:00",
+          "titulo": "UK to sanction 'Russia's answer' to Starlink satellite system",
+          "fuente": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+          "traducida": false
+        },
+        {
+          "id": "7d2926275f5a4b3f6c32",
+          "fecha": "2026-12-02T10:44:02+00:00",
+          "titulo": "China recently conducted space-based weapons system test, Pentagon says",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says",
+          "traducida": false
+        },
+        {
+          "id": "aad0f244a3501a2a8b51",
+          "fecha": "2026-12-02T10:42:49+00:00",
+          "titulo": "EU still unwilling to discuss security architecture with Russia — foreign policy chief",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2228183",
+          "traducida": false
+        },
+        {
+          "id": "163c038aefd41fac0d2c",
+          "fecha": "2026-12-02T10:42:19+00:00",
+          "titulo": "Ukraine has turned out to be 'failed state' — Russian MFA",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2228181",
+          "traducida": false
+        },
+        {
+          "id": "785c3551bed2cdc32bd7",
+          "fecha": "2026-12-02T10:40:46+00:00",
+          "titulo": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+          "traducida": false
+        },
+        {
+          "id": "0573be6f7fe16c44f257",
+          "fecha": "2026-12-02T10:37:37+00:00",
+          "titulo": "Russia preparing to launch digital trade pilot project with Vietnam, Iran",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2228177",
+          "traducida": false
+        },
+        {
+          "id": "c6c4045f35752ea5f7cf",
+          "fecha": "2026-12-02T10:31:53+00:00",
+          "titulo": "Rubio warns of growing risk of Ukraine war spilling over into Nato soil",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376598/rubio-warns-growing-risk-ukraine-war-spilling-over-nato-soil",
+          "traducida": false
+        },
+        {
+          "id": "99f1170cf3f5bc4adad3",
+          "fecha": "2026-12-02T10:28:25+00:00",
+          "titulo": "Moscow court fines TikTok $120,700 for failure to remove content on gender transition",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2228173",
+          "traducida": false
+        },
+        {
+          "id": "42f75d1b611bc6a27b00",
+          "fecha": "2026-12-02T10:20:35+00:00",
+          "titulo": "NATO to discuss ways to prevent Ukraine conflict from spreading — top US diplomat",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2228165",
+          "traducida": false
+        },
+        {
+          "id": "3ad7460197541f4aabc8",
+          "fecha": "2026-12-02T10:20:02+00:00",
+          "titulo": "Russia develops AI-based Obereg system to counter drones",
+          "fuente": "TASS",
+          "url": "https://tass.com/defense/2228161",
+          "traducida": false
+        },
+        {
+          "id": "ab2ee9d957b3104beecd",
+          "fecha": "2026-12-02T10:12:47+00:00",
+          "titulo": "Russia interested in normalized Pakistan-Afghanistan relations — Deputy PM Overchuk",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2228157",
+          "traducida": false
+        },
+        {
+          "id": "046c53340e52bf9fcef7",
+          "fecha": "2026-12-02T10:10:15+00:00",
+          "titulo": "Rubio warns of growing threat of Ukraine war spilling over",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece",
+          "traducida": false
+        },
+        {
+          "id": "37ce4be49cb8afb50056",
+          "fecha": "2026-12-02T10:06:14+00:00",
+          "titulo": "Kiev seeking to exert pressure on Moscow by striking vehicles — Russian diplomat",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2228151",
+          "traducida": false
+        },
+        {
+          "id": "c5b989680d6b577b0257",
+          "fecha": "2026-12-02T10:03:39+00:00",
+          "titulo": "Cambodia investigates viral plea from man forced to fight in Ukraine war",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376593/cambodia-investigates-viral-plea-man-forced-fight-ukraine-war",
+          "traducida": false
+        },
+        {
+          "id": "bcb48b6f3335b7ec61c7",
+          "fecha": "2026-12-02T10:02:36+00:00",
+          "titulo": "NATO allies split on proposal to shoot down missiles over Ukraine",
+          "fuente": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/nato-allies-split-over-proposal-to-shoot-down-missiles-over-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "traducida": false
+        },
+        {
+          "id": "35a94a19c1367f5c416b",
+          "fecha": "2026-12-02T10:00:01+00:00",
+          "titulo": "Press review: Turkey's F-35 bid may strain Russia ties as Kiev's allies form defense bank",
+          "fuente": "TASS",
+          "url": "https://tass.com/pressreview/2228027",
+          "traducida": false
+        },
+        {
+          "id": "8a0f526f8478fd712a7a",
+          "fecha": "2026-12-02T09:43:48+00:00",
+          "titulo": "Injured in Ukrainian attack on Moscow-Simferopol bus in stable condition",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2228131",
+          "traducida": false
+        },
+        {
+          "id": "e63ccb5faf2b783bd2e4",
+          "fecha": "2026-12-02T09:39:41+00:00",
+          "titulo": "Moscow court fines developer of Counter-Strike game $72,000",
+          "fuente": "TASS",
+          "url": "https://tass.com/society/2228119",
+          "traducida": false
+        },
         {
           "id": "5d50f2923a8d99fb919b",
           "fecha": "2026-12-02T09:28:20+00:00",
@@ -53,6 +229,14 @@
           "traducida": false
         },
         {
+          "id": "ecb51b2f4b85ec2cd450",
+          "fecha": "2026-12-02T09:08:20+00:00",
+          "titulo": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss",
+          "traducida": false
+        },
+        {
           "id": "e2054c20d3bbb4229849",
           "fecha": "2026-12-02T08:58:08+00:00",
           "titulo": "Armenian PM heading to Russia on working visit — spokeswoman",
@@ -67,203 +251,35 @@
           "fuente": "TASS",
           "url": "https://tass.com/politics/2228069",
           "traducida": false
-        },
-        {
-          "id": "8bb925ab193039c18fb1",
-          "fecha": "2026-12-02T08:53:44+00:00",
-          "titulo": "Cargo ship carrying Russian corn sinks in Iranian port, 15 missing — media",
-          "fuente": "TASS",
-          "url": "https://tass.com/emergencies/2228071",
-          "traducida": false
-        },
-        {
-          "id": "2f64765ac1e78490010f",
-          "fecha": "2026-12-02T08:41:09+00:00",
-          "titulo": "Russia knows our red lines, Nato chief says as foreign ministers meet in Brussels – Europe live",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-          "traducida": false
-        },
-        {
-          "id": "74512ce88e7157114646",
-          "fecha": "2026-12-02T08:34:39+00:00",
-          "titulo": "No plans to close border with Russia, says Norway’s foreign minister",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2228059",
-          "traducida": false
-        },
-        {
-          "id": "7ae6b98e196e7ecdb74c",
-          "fecha": "2026-12-02T08:26:12+00:00",
-          "titulo": "Air defenses destroy 393 Ukrainian UAVs over Russia’s borderline Bryansk Region",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2228057",
-          "traducida": false
-        },
-        {
-          "id": "f0ec464c8851bf52c3a4",
-          "fecha": "2026-12-02T08:23:00+00:00",
-          "titulo": "Azerbaijan between Ukraine and Russia: a risky balancing act?",
-          "fuente": "Deutsche Welle",
-          "url": "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-world-4025-rdf",
-          "traducida": false
-        },
-        {
-          "id": "dffa83622a904b0cc9a6",
-          "fecha": "2026-12-02T08:15:00+00:00",
-          "titulo": "FSB seizes 456 kilograms of hashish smuggled from EU in Moscow Region — press office",
-          "fuente": "TASS",
-          "url": "https://tass.com/society/2228055",
-          "traducida": false
-        },
-        {
-          "id": "abd3422364d5ab39b418",
-          "fecha": "2026-12-02T08:13:47+00:00",
-          "titulo": "Pakistani PM to travel to St. Petersburg for series of meetings — Russian envoy",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2228053",
-          "traducida": false
-        },
-        {
-          "id": "4c99dbd8d68c7d6a5286",
-          "fecha": "2026-12-02T08:07:45+00:00",
-          "titulo": "Russia sends data on Ukrainian attacks to UN to preserve historical truth — diplomat",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2228051",
-          "traducida": false
-        },
-        {
-          "id": "eb2812db8e366c376935",
-          "fecha": "2026-12-02T08:05:34+00:00",
-          "titulo": "Russians send almost 850,000 questions for Putin’s Q&A session",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2228049",
-          "traducida": false
-        },
-        {
-          "id": "f42284309d9267582b65",
-          "fecha": "2026-12-02T07:52:46+00:00",
-          "titulo": "Russian tourist traffic to Turkey to approach pre-COVID level of 7 mln in 2026 — ATOR",
-          "fuente": "TASS",
-          "url": "https://tass.com/economy/2228045",
-          "traducida": false
-        },
-        {
-          "id": "da53a283ae794b5312ac",
-          "fecha": "2026-12-02T07:42:03+00:00",
-          "titulo": "UK imposes sanctions on Togolese company over alleged cooperation with Russia",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2228039",
-          "traducida": false
-        },
-        {
-          "id": "0211a1f232401f29408a",
-          "fecha": "2026-12-02T07:41:53+00:00",
-          "titulo": "Bank of Russia buys 15.1 bln rubles worth of yuan with December 1 settlement",
-          "fuente": "TASS",
-          "url": "https://tass.com/economy/2228041",
-          "traducida": false
-        },
-        {
-          "id": "2121295e98666c58c06c",
-          "fecha": "2026-12-02T07:36:01+00:00",
-          "titulo": "Russian stocks turn higher in early trading",
-          "fuente": "TASS",
-          "url": "https://tass.com/economy/2228037",
-          "traducida": false
-        },
-        {
-          "id": "c6b1a7a405dc2be3856e",
-          "fecha": "2026-12-02T07:23:56+00:00",
-          "titulo": "Russia’s Battlegroup North eliminates about 60 Ukrainian combatants at Kharkov, Sumy",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2228031",
-          "traducida": false
-        },
-        {
-          "id": "85e59f321257fe7767a7",
-          "fecha": "2026-12-02T07:16:35+00:00",
-          "titulo": "Ukrainian army targets over 400 buses since start of 2026 — Russian diplomat",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2228033",
-          "traducida": false
-        },
-        {
-          "id": "a0f875196494f04285fc",
-          "fecha": "2026-12-02T07:05:25+00:00",
-          "titulo": "Damaged vessels in Azov port, burnt kindergarten in central Russia: drone attack aftermath",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2228019",
-          "traducida": false
-        },
-        {
-          "id": "9ce1b4ca9457f57631fa",
-          "fecha": "2026-12-02T06:42:38+00:00",
-          "titulo": "IN BRIEF: Russian strikes hit Ukrainian data center, logistics hubs, locomotive",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2228009",
-          "traducida": false
-        },
-        {
-          "id": "abc332addb9b13152c4c",
-          "fecha": "2026-12-02T06:41:35+00:00",
-          "titulo": "Russia launches mass production of Aeroscope-120 multirole UAV",
-          "fuente": "TASS",
-          "url": "https://tass.com/defense/2228007",
-          "traducida": false
-        },
-        {
-          "id": "b02faa765a512c92cbb7",
-          "fecha": "2026-12-02T06:34:48+00:00",
-          "titulo": "Ukrainian drone attack kills three people in Russia’s western Bryansk Region",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2228005",
-          "traducida": false
-        },
-        {
-          "id": "543bc5abf8d9e161db5f",
-          "fecha": "2026-12-02T06:20:10+00:00",
-          "titulo": "EN DIRECT, guerre en Ukraine : l’émissaire américain Jared Kushner évoque des « avancées positives » dans les échanges avec les Européens et les Ukrainiens",
-          "fuente": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-l-emissaire-americain-jared-kushner-evoque-des-avancees-positives-dans-les-echanges-avec-les-europeens-et-les-ukrainiens_6816226_3210.html",
-          "traducida": false
-        },
-        {
-          "id": "fc595467ac20dac888f5",
-          "fecha": "2026-12-02T06:14:33+00:00",
-          "titulo": "Over 400 drones detected heading toward Moscow since Tuesday evening — mayor",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2227995",
-          "traducida": false
-        },
-        {
-          "id": "6885bcb1a6181cdd79b6",
-          "fecha": "2026-12-02T06:02:38+00:00",
-          "titulo": "Pakistan seeks to deepen economic cooperation with Russia as Shehbaz Sharif meets Vladimir Putin in Moscow",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/pakistan-seeks-to-deepen-economic-cooperation-with-russia-as-shehbaz-sharif-meets-vladimir-putin-in-moscow/article71768006.ece",
-          "traducida": false
-        },
-        {
-          "id": "5410fdd892ee3bda41cf",
-          "fecha": "2026-12-02T06:02:02+00:00",
-          "titulo": "Russia: list of designations and sanctions notices",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/guidance/russia-list-of-designations-and-sanctions-notices",
-          "traducida": false
         }
       ]
     },
     {
       "id": "india-asia",
       "titulo": "India y Asia-Pacífico",
-      "cantidad_archivada": 2753,
-      "nuevas_24h": 71,
-      "anteriores_24h": 89,
+      "cantidad_archivada": 2757,
+      "nuevas_24h": 63,
+      "anteriores_24h": 93,
       "dias_con_registros": 48,
-      "fecha_ultima": "2026-12-02T07:27:55+00:00",
+      "fecha_ultima": "2026-12-02T10:36:25+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "e294faa082c3079811fc",
+          "fecha": "2026-12-02T10:36:25+00:00",
+          "titulo": "Back to December: Gaganjeet Bhullar’s Indonesian magic, 11 titles, one family connection - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN2Z4bWp6RDdTc294UG0wTkJJcFpLOHhZOWlERlJ3LTlaU3NkS2VGaUxSZVJBVHJMXzVHZTlOY3hTWGc3UVdib1NCNTdPN0VIX0ptWWhReVI4OWFGR2tfM0tPbGtYNGFYLWRGX3FKdWhkbWFEVkpUdmJNaVlGbHhsbWtsS3gtckotUHZXcTFLcS00RW5EQjhmdllCc1R2Wk9KS3R6STJEZ9IBrgFBVV95cUxQRndsRFNXbXdPX0lPVUtoUkhLSWFUR0N5TGc1T1I0akttR2xRX0ZQdlJEVk9KMkRfbWNmWDVVTGNNME16RHZTQnJtYnNubGNtWlp5R1F3Smh1R0ZWc3dOa2tkanUxMVFsZFJIYXRRTmVsT1FhSnoxbnIwYjZyUkxZMWU5U3NjWkd6cm9lT3NfazNmTTgzMVd4TkpnaTVuQzZGaEV1bVFEX28zX0RGWEE?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "1442e2c3fdee77d5e78f",
+          "fecha": "2026-12-02T09:30:33+00:00",
+          "titulo": "I ate makhana every evening for a month: What happens to blood sugar levels? - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUXMyaWx1TWlodXYtSk53WDRHYnZHZDZLX2dSaXlyQzhlNV80Uzc2OUNjWEEySWxvOFNFZE94ZlZjcGpxSUdxSFFHRW1hRWJvZG9STXdFcEhHLWlhYWpVeTBVelkyY01tcFJOZkxaVDZkTjZCempnMGZUSlFYM1pXM2J6ZURCS3MyV0tSTTBSZGlXc3NXeVRpVW9tYlZIdm1xRi0zR2pNcXdiRWhuRjBZX3JZQ2LSAbsBQVVfeXFMTUM2OVhFUzJlZ0hDcUhscFBPQ3VqcFVWdW9ySG9VNHlFNV9IVks2dmtZLXpjSGR6a3lZblJMZElkZV90VTBhQ0hKQmhURG5kWkd0UVNSbTJ4U1ZiNjdaMWpEQjJqa3k3T002N0UzLUFmQmdIS251RlBkN2RuX05Fek1CT2xTQ2xnenhLTmh1X21jYnNnekFKVjZBa1h4d19tOS1UREljWVQzVjRkNWJVc1ZKMmpFai10RmJncw?oc=5",
+          "traducida": false
+        },
         {
           "id": "c8b8ce7fb01f4673f53b",
           "fecha": "2026-12-02T07:27:55+00:00",
@@ -401,6 +417,14 @@
           "traducida": false
         },
         {
+          "id": "2238980370fd079861b8",
+          "fecha": "2026-12-02T00:04:22+00:00",
+          "titulo": "Mini Crossword - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWc3ZkhyN0pKNW03cHJzVmJLX0tpZXZMWC1YNVd1eXFRV21wOTN5dUVqZkF0VnZpQnNnZEZIX2xXZzU4bHVTVEN6U3B1ZkIxci1YMk96VlA3czU4ZEdlUHRVT1B5RC1ER1B0N1E0bW9iMzZ3V2FjVGltSVdEZ1BCZGZB?oc=5",
+          "traducida": false
+        },
+        {
           "id": "a7a31b4ab281594111db",
           "fecha": "2026-12-02T00:00:16+00:00",
           "titulo": "What’s behind Japanese crown prince Akishino’s retirement hint?",
@@ -479,43 +503,123 @@
           "fuente": "The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbTFoTHJiOU1lSVVpRXVjRENKR0ZSczdPU3dTX1ZkQTEtQ0lFNlpDWlpCb2wwRXZBcndPb0tCMnIzZGlRb2c5cl9kdVA0N2VHWXdfbWtzVElyM3k1bHAwX1VYNTZqZmhXYTdlVkJQOUU3QUMxdWRZZmQ5enRRZmg2X19sN0VKdEhjUHNLUHV2bnVYSm5EQUpvdVE4c3BzOW1YdkNFZ1FhRFBNLUxhRTZGc2NoTFg5dkRvTUdXVE5RRdIBxgFBVV95cUxNQ2FMQk5hRW5iUTVkVlZVRzFjajRrT1dTdXZoVjRwTUk4VlI2UzRGZmxSb1VmenF4cFNqYmJoVDN4Z2FHNHFNa1dvMkxYejNKS3E1QjYzSlJLOHJhNFJmVExQVnh1aGh0cmdBSkgtS1M5SEhwbGxZTFd0QTc4MTN6X1Y2OFo1OFB0OVhadzdXbVlET3RkeVliYmxHUVR0Y2xFemtvWGlqQWM4MjB5VERLaGJ4a201RWZXQkVZS3piQ3cycTdaMHc?oc=5",
           "traducida": false
-        },
-        {
-          "id": "61a21b563f18063daca3",
-          "fecha": "2026-12-01T17:30:59+00:00",
-          "titulo": "A landmark passage in Lok Sabha and challenges on road ahead - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYnBXYzM5UnBGSG96UUJDemVOdk5kYzZiWWhQM2NPbnNPbmVvazJHRC1LVm04RE5lQU5PRDdjdGFsQ21aR1JhX253Vllhanp1dGFLX0JXbDZhMGVTdkdGV21sR0pBXzAyeE5mWU9ZOEhFbzRKbm11aV9BR2tPaTJqQTdJbDFDNjRHT1FQNGhCSW8tMmVkTnEtX3Njbl9tT1g0QWxXZHk4TzlzcG9RLVgwWE4tTVZIazdTenY4Z1U1cW1qNUpUVjNzZ0RnRkhDWUxXRF9EdFFfRUvSAd8BQVVfeXFMTl9HNFYweWFQYTN6YzB2ZTV3Q21rR21rT19wMXVwazBBZkhZaHZmcXctUkFVYU1pTE84V2JrV2doelcxQjlPSE1MYzF0WjBuX2cxVW5ZeTVDQS1IRlJReDRvVV9mMG1ESTFjUnZ0dk1sRDNEOGNFOHpRZjBueGtjUXdVNVNhM3BrQmE1V0VEVkgxY2FzNVcxQzNBLXZXYzJmeDJTTnI4TWlqQ2x4cktwNkpJbGlqMzNZZUVmRnRoVHB0Tzg2aXFubEdXSTViMHlReVk2SVNyT1p2bjBkODhiWQ?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "d261c3eecf8dad1b765f",
-          "fecha": "2026-12-01T17:30:48+00:00",
-          "titulo": "TMC sources: Party will move to disqualify Kirti Azad - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeTRWNi1obnBpdmtzTUF3dDRuLVBQSGw4eDR6Sjl6blVSdTduR3NFZE5HY0hPT1hENzE0MmQyem1OS0VLdU5ROFhxdnJON3dWMUo1NF9EeHpxUEtFRW5uWG9tSHk5S29nX0laTGVLWGUzQ3Z3RkxFaHNJZnNHQno0UkxHcVNndWpjUmFHZG1pbUc1QXllZEFfTTRoU0NLUHZRS0pNU9IBqwFBVV95cUxNa01SWEt1T3FESTVaRUtBMWExWmRhN1FuYkhGdFlJaHB1QVl3QkhiR0VOWmZQU1JnY1RYZ0F2U0pibHJxcHhzaUp5UmV5MWdWeVhXVDV3SkFkdy1QVHdobExtdkNySUh0djlPSDB3QlVJZ2ZsaDFFdnhzVHMwSnFXVncyVy02YTFReExMdTBWZEx0VjZWZzd6THgtbnJYd2lyM2gwMkw1WXJWaUU?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "c043f1e7fcc685cd66df",
-          "fecha": "2026-12-01T17:21:57+00:00",
-          "titulo": "Michael Caine, the beloved Alfred in Batman franchise, dies at 93 - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa2xVZ0tWaHROV3I0OXNGczR6M1BWLXpHMktocXVKUWdRLU1zR0d6U29fLUdvNUY3WFNJcGFzeURRTFowQkd1Wjl4LTF0YWVMU0ZkS2xicGY2dHJ3QzRyei1XQ3dqY25zRnlvS1J1LVpwQ2IxRjNpeUMwR0ZxREVRZ0R6WTBRSVg2RU1nbm9xUjM4WFRkMTl3R1llY2FiLWk2eDduMTEwRk52RzF5VTdYSmplT0w4cTVoY25NanZCX09iZ3pkWGUtVTRwQTh1eTRFMWlNT1FJUdIB3gFBVV95cUxPd0FsNlZXMUlBTmVOQWtPbUlzT29BQkhxOWRWaWhWNWZ4ZklPNEh4SW5XZmRPdF8zUkZtVzdreUtaOS14SHNrTXpicktsc0FPbDRRQzlocE55aHVhVUUxS25ZZmhWdzlRbHZTUVhaNGIyVTJEUXdoQlB2V08tM0ZLRUcwWW40eEMzbnJNbTc2LWhKR1ZYcmFPNThtY1lLZnItdEhVOVcza2tMTkVtQ0lVZDNzVGNTNzJzYVdwcGN5aEpmSmdvQWZJcjRQUVhtNDJmSi1kNk1TSktjZnRzVUE?oc=5",
-          "traducida": false
         }
       ]
     },
     {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 2325,
-      "nuevas_24h": 56,
-      "anteriores_24h": 70,
+      "cantidad_archivada": 2338,
+      "nuevas_24h": 61,
+      "anteriores_24h": 73,
       "dias_con_registros": 48,
-      "fecha_ultima": "2026-12-02T08:59:25+00:00",
+      "fecha_ultima": "2026-12-02T11:00:10+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "2f60b69fb6436963ee9f",
+          "fecha": "2026-12-02T11:00:10+00:00",
+          "titulo": "L’ONG israélienne B’Tselem accuse l’Etat hébreu d’avoir délibérément détruit le secteur éducatif de la bande de Gaza afin d’entraver le retour à la vie",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/02/l-ong-israelienne-b-tselem-accuse-l-etat-hebreu-d-avoir-deliberement-detruit-le-secteur-educatif-de-la-bande-de-gaza-afin-d-entraver-le-retour-a-la-vie_6817533_3210.html",
+          "traducida": false
+        },
+        {
+          "id": "92d0028f9d57e41de001",
+          "fecha": "2026-12-02T10:55:00+00:00",
+          "titulo": "International efforts intensify to revive stalled Libya talks",
+          "fuente": "Deutsche Welle",
+          "url": "https://www.dw.com/en/international-efforts-intensify-to-revive-stalled-libya-talks/a-80108729?maca=en-rss-en-world-4025-rdf",
+          "traducida": false
+        },
+        {
+          "id": "0573be6f7fe16c44f257",
+          "fecha": "2026-12-02T10:37:37+00:00",
+          "titulo": "Russia preparing to launch digital trade pilot project with Vietnam, Iran",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2228177",
+          "traducida": false
+        },
+        {
+          "id": "25ebc13241e60409d3ff",
+          "fecha": "2026-12-02T10:33:12+00:00",
+          "titulo": "Pope slams ‘racist’ attacks on churches in West Bank",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
+          "traducida": false
+        },
+        {
+          "id": "4947234dd41cf8cdbd81",
+          "fecha": "2026-12-02T10:22:45+00:00",
+          "titulo": "Iranian drone that killed six soldiers in Kuwait evaded US defences, Army inquiry says",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/2026/12/02/iranian-drone-that-killed-six-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says",
+          "traducida": false
+        },
+        {
+          "id": "bdcbac683e277dd06503",
+          "fecha": "2026-12-02T10:14:57+00:00",
+          "titulo": "Tusk says Israeli spyware firm had ‘full access’ to Polish surveillance data",
+          "fuente": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/poland-donald-tusk-israel-spyware-firm-full-access-surveillance-data/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "traducida": false
+        },
+        {
+          "id": "8dd75db14fe842bf287d",
+          "fecha": "2026-12-02T10:10:35+00:00",
+          "titulo": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "bead0d88080bf35ee646",
+          "fecha": "2026-12-02T10:00:29+00:00",
+          "titulo": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
+          "traducida": false
+        },
+        {
+          "id": "07c0c272321a0efede24",
+          "fecha": "2026-12-02T10:00:22+00:00",
+          "titulo": "Le Maroc veut produire du matériel militaire à grande échelle avec l’appui d’Israël",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/02/le-maroc-veut-produire-du-materiel-militaire-a-grande-echelle-avec-l-appui-d-israel_6817523_3212.html",
+          "traducida": false
+        },
+        {
+          "id": "35a94a19c1367f5c416b",
+          "fecha": "2026-12-02T10:00:01+00:00",
+          "titulo": "Press review: Turkey's F-35 bid may strain Russia ties as Kiev's allies form defense bank",
+          "fuente": "TASS",
+          "url": "https://tass.com/pressreview/2228027",
+          "traducida": false
+        },
+        {
+          "id": "fff2397341ebdcbdf445",
+          "fecha": "2026-12-02T09:50:00+00:00",
+          "titulo": "Senators get serious on Iran war curbs - Politico",
+          "fuente": "POLITICO US",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmx1M3lDTUhuNXRUWWdhR2hRRDdKLV9kZDNXWHNhbXd1LTBoSkVnRThVMHpoT1pjSmY4cll3MUhtcklTUll4eFZCUHdOVXNmRE9xaGRxWV9rMlQtMzZXMmhtS3g4MlYwcGJsQ0NyZEtPYXZ6ZFZMcGlIdEFEOFRnajNwZ2ZPNXl0QTBZTzlaWDJ2Wk85dzBVY0UtRFRLb2NmRFZrR3E0SUYyVjdwT2J4cQ?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "484f37dee7b0a2f2fb58",
+          "fecha": "2026-12-02T09:45:04+00:00",
+          "titulo": "La scandaleuse déshumanisation des Palestiniens",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/02/la-scandaleuse-deshumanisation-des-palestiniens_6817519_3232.html",
+          "traducida": false
+        },
+        {
+          "id": "c2d310f92ea86e4ba6aa",
+          "fecha": "2026-12-02T09:45:00+00:00",
+          "titulo": "A triumphant Chuck Schumer dives into Iran funding brawl - Politico",
+          "fuente": "POLITICO US",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRFJ6OHB5XzhMbUpvY2dJVWdZN0paSTdwQnhlRlM0RFBaQ1JUM3owLWJPTnNUSTl2THZubkszQXU2d2NueDEwM2d6dVdjU0c5YXlfRmJ4cExTYlNzZGpVOExDTTkzbDBoM3lSNlk4SF9NMXNqMTRQcUx1Q1dtQ3JXMDJpQnhEYXM?oc=5",
+          "traducida": false
+        },
         {
           "id": "1bc29c49ee84833c0d7a",
           "fecha": "2026-12-02T08:59:25+00:00",
@@ -651,123 +755,43 @@
           "fuente": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement?traffic_source=rss",
           "traducida": false
-        },
-        {
-          "id": "fc2277e1775c99e841bf",
-          "fecha": "2026-12-02T02:25:20+00:00",
-          "titulo": "US air defenses failed to detect Iranian drone that killed six troops in attack — WP",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2227957",
-          "traducida": false
-        },
-        {
-          "id": "49d8f4fe10e8f61567fc",
-          "fecha": "2026-12-01T23:55:31+00:00",
-          "titulo": "Trump says Turkey agreed to get rid of Russian S-400 defences so it can buy F-35s",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376497/trump-says-turkey-agreed-get-rid-russian-s-400-defences-so-it-can-buy-f-35s",
-          "traducida": false
-        },
-        {
-          "id": "1a02b44adcf234165bf9",
-          "fecha": "2026-12-01T22:53:04+00:00",
-          "titulo": "After key deal, Gadi Eisenkot says he's close to forming new Israeli government",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/after-key-deal-gadi-eisenkot-says-hes-close-to-forming-new-israeli-government/article71766953.ece",
-          "traducida": false
-        },
-        {
-          "id": "51690fad20d607e02bbf",
-          "fecha": "2026-12-01T20:39:46+00:00",
-          "titulo": "U.S. not looking for agreement with Iran: Trump",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-not-looking-for-agreement-with-iran-trump/article71766769.ece",
-          "traducida": false
-        },
-        {
-          "id": "f2604083d6a93e5bd1f3",
-          "fecha": "2026-12-01T20:14:02+00:00",
-          "titulo": "Trump says he and Israel’s Eisenkot are on 'same wavelength' on Iran",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/trump-says-he-and-israels-eisenkot-are-on-same-wavelength-on-iran/article71766746.ece",
-          "traducida": false
-        },
-        {
-          "id": "4f294829baed814f4fb1",
-          "fecha": "2026-12-01T19:30:34+00:00",
-          "titulo": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks",
-          "traducida": false
-        },
-        {
-          "id": "71e1497d1ab579e64e12",
-          "fecha": "2026-12-01T19:16:00+00:00",
-          "titulo": "Trump says he and Israel’s Eisenkot on ‘same wavelength’ as he appears poised to replace Netanyahu - Politico",
-          "fuente": "POLITICO US",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4azVjcUhNN1o3UUdhOHBRLWxDS2tPNWJxTlNqMVRuU0tTcVpGWF9BWFVpdFRrSzlPZFdfWU4tS215cXJ0dVpWMUI0Y2VnYm00dzlTb3JnLXRocHN2QTZvTVJNa21QUDAzeWh1OUFGS0Q1TkJp?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "0028670bfb028052317f",
-          "fecha": "2026-12-01T19:05:05+00:00",
-          "titulo": "Inside a West Bank church set on fire by Israeli extremists",
-          "fuente": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
-          "traducida": false
-        },
-        {
-          "id": "0cb464149440e6a10396",
-          "fecha": "2026-12-01T18:16:11+00:00",
-          "titulo": "Why the ICJ’s genocide ruling is historic",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/opinion/op-ed/why-the-icjs-genocide-ruling-is-historic/article71766518.ece",
-          "traducida": false
-        },
-        {
-          "id": "d3922a33a4f666f3f524",
-          "fecha": "2026-12-01T17:47:29+00:00",
-          "titulo": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-          "fuente": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-          "traducida": false
-        },
-        {
-          "id": "c102d8ee02c910043210",
-          "fecha": "2026-12-01T17:33:14+00:00",
-          "titulo": "Israeli settler attacks on West Bank churches spark outcry",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/israeli-settler-attacks-on-west-bank-churches-spark-outcry/article71766451.ece",
-          "traducida": false
-        },
-        {
-          "id": "10281c84b554b1f2c8e2",
-          "fecha": "2026-12-01T16:22:54+00:00",
-          "titulo": "Netanyahu backed off from striking Iran after failing to get U.S. support, officials say",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/netanyahu-backed-off-from-striking-iran-after-failing-to-get-us-support-officials-say/article71766397.ece",
-          "traducida": false
-        },
-        {
-          "id": "0dc8859a258a5a4d678d",
-          "fecha": "2026-12-01T15:13:02+00:00",
-          "titulo": "Qatar working on reviving the US-Iran peace negotiations",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/2026/12/01/qatar-working-on-reviving-the-us-iran-peace-negotiations",
-          "traducida": false
         }
       ]
     },
     {
       "id": "union-europea",
       "titulo": "Unión Europea y relaciones exteriores",
-      "cantidad_archivada": 983,
-      "nuevas_24h": 33,
-      "anteriores_24h": 31,
+      "cantidad_archivada": 987,
+      "nuevas_24h": 36,
+      "anteriores_24h": 32,
       "dias_con_registros": 47,
-      "fecha_ultima": "2026-12-02T09:21:57+00:00",
+      "fecha_ultima": "2026-12-02T10:40:46+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "785c3551bed2cdc32bd7",
+          "fecha": "2026-12-02T10:40:46+00:00",
+          "titulo": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+          "traducida": false
+        },
+        {
+          "id": "3dfce14bf76840881730",
+          "fecha": "2026-12-02T10:26:18+00:00",
+          "titulo": "Au siège de l’OTAN, Jean-Noël Barrot dénonce l’intention de Jean-Luc Mélenchon et de Marine Le Pen de quitter l’Alliance",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/02/au-siege-de-l-otan-jean-noel-barrot-denonce-l-intention-de-jean-luc-melenchon-et-de-marine-le-pen-de-quitter-l-alliance_6817529_823448.html",
+          "traducida": false
+        },
+        {
+          "id": "046c53340e52bf9fcef7",
+          "fecha": "2026-12-02T10:10:15+00:00",
+          "titulo": "Rubio warns of growing threat of Ukraine war spilling over",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece",
+          "traducida": false
+        },
         {
           "id": "73be8c2566b7a0614e4b",
           "fecha": "2026-12-02T09:21:57+00:00",
@@ -846,6 +870,14 @@
           "titulo": "Christmas is coming but there won’t be a miracle for France’s centrists",
           "fuente": "POLITICO Europe",
           "url": "https://www.politico.eu/article/france-presidential-election-2027-moderate-candidates/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "traducida": false
+        },
+        {
+          "id": "4802004fd958e703c3ec",
+          "fecha": "2026-12-02T01:12:46+00:00",
+          "titulo": "Anduril’s co-founder calls France irrelevant in tech space - Politico",
+          "fuente": "POLITICO US",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPazYzNFVfNGI1YkJOMU5IMlR5bVoyWWplNGYxcEtibkxJUzhYR2JHZDdPQkZYbWZsU3JULTZQdzFLN2NuYy04bFJmeV9MOUhNb2tSQlNyeHBrcWRfMWd2RDhkNHFjZkh4cGxNQUpzRnNBRkVMRm51OUU0cHdBZVdkRE9WSUFoekJWa2JWMk9GS2JzSDBjOEYxb2UwUzAzYTlndjk4OGVQNjhlbWs?oc=5",
           "traducida": false
         },
         {
@@ -975,38 +1007,6 @@
           "fuente": "POLITICO US",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUUktSUQxSlZJOW85Rkw0aEJQb0F3X0JkSHJIZlF1STV5ZzB1Y3A2YkxhWi1VTy1SZ3l0VEVxLVRmZVd2OGRJbWVoTFViUzROd2l1ZVJkZEEwX3RKcDIyTWVzb2dMZVVOcTJfN25PX1BxVkhVRktJdlFIWmN2UzJYUFdpNWRIWXFQdUotOTNLRGdjdnl0c29yVHlROE1RY1d4czNWZE4tNU5FYk9vaG9pdGs4cm1Qdw?oc=5",
           "traducida": false
-        },
-        {
-          "id": "7274b6da089d5b5eed80",
-          "fecha": "2026-12-01T11:49:30+00:00",
-          "titulo": "Sarkozy conviction to hurt France’s standing globally — foreign minister",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2227463",
-          "traducida": false
-        },
-        {
-          "id": "5efeb1d72831885f7610",
-          "fecha": "2026-12-01T11:38:59+00:00",
-          "titulo": "France travel advice",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/foreign-travel-advice/france",
-          "traducida": false
-        },
-        {
-          "id": "ab1c58dc62df573e493d",
-          "fecha": "2026-12-01T11:36:06+00:00",
-          "titulo": "Germany travel advice",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/foreign-travel-advice/germany",
-          "traducida": false
-        },
-        {
-          "id": "4684954d2be34e6131e2",
-          "fecha": "2026-12-01T11:31:51+00:00",
-          "titulo": "Ancient Chinese bronzes flagged as looted relics pulled from Bonhams Paris auction",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3376457/ancient-chinese-bronzes-flagged-looted-relics-pulled-bonhams-paris-auction",
-          "traducida": false
         }
       ]
     },
@@ -1014,8 +1014,8 @@
       "id": "eeuu-china",
       "titulo": "Competencia estratégica Estados Unidos–China",
       "cantidad_archivada": 454,
-      "nuevas_24h": 13,
-      "anteriores_24h": 14,
+      "nuevas_24h": 12,
+      "anteriores_24h": 13,
       "dias_con_registros": 43,
       "fecha_ultima": "2026-12-02T06:28:52+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -1267,7 +1267,7 @@
       "titulo": "Sudamérica: integración y política exterior",
       "cantidad_archivada": 446,
       "nuevas_24h": 4,
-      "anteriores_24h": 5,
+      "anteriores_24h": 4,
       "dias_con_registros": 46,
       "fecha_ultima": "2026-12-01T22:44:38+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
