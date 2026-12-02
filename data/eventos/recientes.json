@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-02T11:09:28.137401+00:00",
+  "created_utc": "2026-12-02T11:54:04.519432+00:00",
   "events": [
     {
       "id": "a-8cf02b1adfb037648f24",
@@ -311,6 +311,100 @@
         "Cobertura de fuentes distintas",
         "Actores relevantes: Estados Unidos, Irán, Israel",
         "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-8f56c9612a9a1b3599bb",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "Russian forces pound Ukrainian army’s transport, energy sites over past day — top brass",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Seguridad y conflictos",
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "8f56c9612a9a1b3599bb",
+          "titulo_original": "Russian forces pound Ukrainian army’s transport, energy sites over past day — top brass",
+          "titulo_es": "Las fuerzas rusas golpean el transporte del ejército ucraniano, sitios energéticos durante el pasado día — latón superior",
+          "url": "https://tass.com/politics/2228197",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-02T11:17:46+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Russia’s Battlegroup Center inflicted more than 345 casualties on Ukrainian troops and destroyed five enemy armored combat vehicles in its area of responsibility over the past 24 hours, the Defense Ministry reported",
+          "resumen_es": "Grupo de batalla de Rusia Center inflicted more than 345 casualties on Ukrainian troops and destroyed five enemy armored combat vehicles in its area of responsibility over the past 24 hours, the Defense Ministry reported"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania",
+        "Ámbito: Energía y clima, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-9c178268380d75e5e613",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "Russia, Pakistan can increase bilateral trade severalfold through joint efforts — PM",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Comercio y finanzas",
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "9c178268380d75e5e613",
+          "titulo_original": "Russia, Pakistan can increase bilateral trade severalfold through joint efforts — PM",
+          "titulo_es": "Rusia, Pakistán puede aumentar el comercio bilateral varias veces a través de esfuerzos conjuntos — PM",
+          "url": "https://tass.com/economy/2228195",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-02T11:14:46+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Russian Prime Minister Mikhail Mishustin identified joint projects in energy, industry, agriculture, and the chemical and pharmaceutical sectors as promising",
+          "resumen_es": "El primer ministro ruso Mikhail Mishustin identificó proyectos conjuntos en energía, industria, agricultura y los sectores químico y farmacéutico como prometedores"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia",
+        "Ámbito: Comercio y finanzas, Energía y clima",
+        "Posible decisión institucional o negociación"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -1735,52 +1829,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-d45ef9578779d3e8c7ba",
-      "fecha": "2026-12-01",
-      "titulo_fuente": "Russian day-time missile strikes on Kyiv kill at least five",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Energía y clima"
-      ],
-      "noticias": [
-        {
-          "id": "d45ef9578779d3e8c7ba",
-          "titulo_original": "Russian day-time missile strikes on Kyiv kill at least five",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/russian-day-time-missile-strikes-on-kyiv-kill-at-least-five/article71766601.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-01T17:46:24+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Russia is seeking a local truce with Ukraine to repair the sole external power line supplying Zaporizhzhia nuclear plant, held by Moscow since 2022, Russian nuclear energy provider Rosatom confirmed to AFP",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "Rusia",
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia y gobernanza global",
-        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia, Ucrania",
-        "Ámbito: Energía y clima"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-679e263c570a86a541e0",
       "fecha": "2026-12-01",
       "titulo_fuente": "Trump and Aliyev sign Strategic Charter as US ends 34-year restrictions on Azerbaijan",
@@ -1900,6 +1948,187 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-1f2f7abca85d748fc3e1",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "China and North Korea draw closer as leaders pledge deeper cooperation",
+      "region": "China",
+      "temas": [
+        "Diplomacia",
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "1f2f7abca85d748fc3e1",
+          "titulo_original": "China and North Korea draw closer as leaders pledge deeper cooperation",
+          "titulo_es": "China y Corea del Norte se acercan más a medida que los líderes prometen una cooperación más profunda",
+          "url": "https://www.euronews.com/2026/12/02/china-and-north-korea-draw-closer-as-leaders-pledge-deeper-cooperation",
+          "fuente": "Euronews",
+          "pais": "Unión Europea",
+          "fecha": "2026-12-02T11:50:10+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "China and North Korea are seeking closer trade and political ties as Kim Jong-un rare state visit to Beijing continues. South Korea hopes their exchanges will support peace and stability, but neither country’s account of Tuesday’s summit mentioned the North’s nuclear programme.",
+          "resumen_es": "China y Corea del Norte están buscando vínculos comerciales y políticos más estrechos mientras Kim Jong-un rara visita estatal a Beijing continúa. Corea del Sur espera que sus intercambios apoyen la paz y la estabilidad, pero ni el relato del país de la cumbre del martes"
+        }
+      ],
+      "fuentes": [
+        "Euronews"
+      ],
+      "actores_mencionados": [
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: China",
+        "Ámbito: Comercio y finanzas, Diplomacia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-6d08b6ec96f20a1def7e",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "Ukraine deliberately overlooks its three non-nuclear principles — Russian MFA",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "6d08b6ec96f20a1def7e",
+          "titulo_original": "Ukraine deliberately overlooks its three non-nuclear principles — Russian MFA",
+          "titulo_es": "Ucrania pasa por alto deliberadamente sus tres principios no nucleares: el MFA ruso",
+          "url": "https://tass.com/politics/2228217",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-02T11:48:03+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Russian Foreign Ministry Spokeswoman Maria Zakharova highlighted that Section 9 of the Declaration of State Sovereignty of Ukraine, adopted on June 16, 1990, clearly states the nation's \"solemn intention to become a permanently neutral state in the future\"",
+          "resumen_es": "Russian Foreign Ministry Spokeswoman María Zakharova destacó que el artículo 9 de la Declaración de Soberanía Estatal de Ucrania, adoptada el 16 de junio de 1990, establece claramente la \"supuesta intención de la nación de convertirse en una condición permanentemente neutral"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-48389e465b1b163f0fb3",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "Russia to boost oil, gas supplies to Pakistan at Islamabad's request — Energy Minister",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "48389e465b1b163f0fb3",
+          "titulo_original": "Russia to boost oil, gas supplies to Pakistan at Islamabad's request — Energy Minister",
+          "titulo_es": "Rusia para aumentar el petróleo, el suministro de gas a Pakistán a petición de Islamabad — Ministro de Energía",
+          "url": "https://tass.com/economy/2228209",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-02T11:44:02+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Prices and volumes are discussed directly between Russian and Pakistani companies, Sergey Tsivilyov noted",
+          "resumen_es": "Los precios y volúmenes se discuten directamente entre empresas rusas y paquistaníes, señaló Sergey Tsivilyov"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia y gobernanza global",
+        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia",
+        "Ámbito: Energía y clima"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-89213a8c4d52196c695e",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China – US politics live",
+      "region": "China",
+      "temas": [
+        "Organismos multilaterales"
+      ],
+      "noticias": [
+        {
+          "id": "89213a8c4d52196c695e",
+          "titulo_original": "Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China – US politics live",
+          "titulo_es": "El legislador dice que Jensen Huang admitió que los chips de Nvidia fueron desviados a China – política estadounidense en vivo",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-02T11:36:30+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Members of Congress say the Nvidia chief failed to answer key questions and accused him of ‘wilful blindness’ Josiah Bates for the Trace Before winning a seat in the US Senate, Abdul El-Sayed led public health agencies in Detroit and Wayne county, Michigan. Now he’ll bring that public health experience with gun violence prevention policy to the federal level. Continue reading...",
+          "resumen_es": "Los miembros del Congreso dicen que el jefe de Nvidia no respondió a las preguntas clave y lo acusó de ‘cereza feroz’ Josiah Bates por el rastro Antes de ganar un asiento en el Senado de Estados Unidos, Abdul El-Sayed dirigió agencias de salud pública en Detroit y Wayne"
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Institucionalismo liberal",
+        "pregunta": "¿Qué reglas, mecanismos de cooperación y límites institucionales afectan la decisión?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: China",
+        "Ámbito: Organismos multilaterales"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-07bf1388ffd68fccceb7",
       "fecha": "2026-12-02",
       "titulo_fuente": "Russia starts wheat supplies to Thai market this year — ambassador",
@@ -1940,6 +2169,51 @@
       "motivos_seleccion": [
         "Actores relevantes: Rusia",
         "Ámbito: Comercio y finanzas"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-dfbdddbf75ce206f5b7c",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "Abdul El-Sayed takes his gun violence prevention agenda to Washington",
+      "region": "Estados Unidos",
+      "temas": [
+        "Organismos multilaterales"
+      ],
+      "noticias": [
+        {
+          "id": "dfbdddbf75ce206f5b7c",
+          "titulo_original": "Abdul El-Sayed takes his gun violence prevention agenda to Washington",
+          "titulo_es": "Abdul El-Sayed lleva su agenda de prevención de la violencia armada a Washington",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/abdul-el-sayed-gun-violence-prevention-agenda-washington",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-02T11:00:28+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Michigan’s new senator, a doctor and epidemiologist, sees gun violence as a public health issue. But competing demands could make it hard to move his ideas into policy This story was originally published by the Trace , a nonprofit newsroom covering gun violence in America. Sign up for its newsletters here. Before winning a seat in the US Senate, Abdul El-Sayed led public health agencies in Detroit and Wayne county, Michigan. Now he’ll bring that ",
+          "resumen_es": "El nuevo senador de Michigan, médico y epidemiólogo, ve la violencia armada como un problema de salud pública. Pero las demandas competitivas podrían dificultar el traslado de sus ideas a la política Esta historia fue publicada originalmente por el Trace, una sala de noticias sin fines de lucro"
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Institucionalismo liberal",
+        "pregunta": "¿Qué reglas, mecanismos de cooperación y límites institucionales afectan la decisión?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Organismos multilaterales"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -2937,6 +3211,51 @@
       "motivos_seleccion": [
         "Actores relevantes: China",
         "Ámbito: Comercio y finanzas"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-ba8411d020d722a9e8ad",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "When Warren Buffett shared his unusual food choices: ‘Habits of a 6-year-old’ - The Indian Express",
+      "region": "Asia-Pacífico",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "ba8411d020d722a9e8ad",
+          "titulo_original": "When Warren Buffett shared his unusual food choices: ‘Habits of a 6-year-old’ - The Indian Express",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQenFzZWZ1Y3RXc1l3YlRJQTdOY1lha2Znbnp2XzdLd0R4dmctV1Y3b25CNmlwRmZDV2dNNWxjeU56ajgtX1Z0ZFp0eXRiVXJBN0VRQm9pdllPWVd0YnViR1c3VlpMNWZXVUhkZ0p5S2owSmV6ZW9IbzdVQkhrT0xqUFpUVDFfOXMzODgzbE1XVl8za25zRl9TeXhXQzBnR2pucldlWWFuZmlFUmV2dGhEcFYtMzluMTJlbGgxdzhuSW52M21ockFKOGRVTFFPRXlvYkE0N2cxY9IB3gFBVV95cUxQVFQwZkVNbHI5MVU5T01LZElBc0xPczJuNndkYlozZ2o0Y0FPekY1VWwwNV9MMkRqTUstdGtZS2VHMWh6U0dpNHA2WWpYQ3NFQUZfanZsZGFORlQtcWRsWUdUODJjVzkzSHExc29kcTBXVTNZMmRtMVh6UnpleDZuXzlpcllPbGZRTENMME9uQlJiR1hPRWhIYk4tU192RUxoS01YcjV5U0YxMnc1aHpsTnFSRXBiZW9VN0U3Ty1qVUZBUTZWclgzTEwzWlUtVXN1LVJONzhLOE1xZjdlbkE?oc=5",
+          "fuente": "The Indian Express",
+          "pais": "India",
+          "fecha": "2026-12-02T08:27:38+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "When Warren Buffett shared his unusual food choices: ‘Habits of a 6-year-old’ The Indian Express",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Indian Express"
+      ],
+      "actores_mencionados": [
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: India",
+        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -5293,322 +5612,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-0028670bfb028052317f",
-      "fecha": "2026-12-01",
-      "titulo_fuente": "Inside a West Bank church set on fire by Israeli extremists",
-      "region": "Oriente Medio",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "0028670bfb028052317f",
-          "titulo_original": "Inside a West Bank church set on fire by Israeli extremists",
-          "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-01T19:05:05+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "BBC News"
-      ],
-      "actores_mencionados": [
-        "Israel"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Israel",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-07c1916d487ad9d80780",
-      "fecha": "2026-12-01",
-      "titulo_fuente": "Kim Jong-un, reçu avec faste en Chine, joue sur la concurrence entre grandes puissances",
-      "region": "Estados Unidos",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "07c1916d487ad9d80780",
-          "titulo_original": "Kim Jong-un, reçu avec faste en Chine, joue sur la concurrence entre grandes puissances",
-          "titulo_es": "",
-          "url": "https://www.lemonde.fr/international/article/2026/12/01/recu-avec-faste-a-pekin-kim-jong-un-joue-sur-la-concurrence-entre-grandes-puissances_6817276_3210.html",
-          "fuente": "Le Monde",
-          "pais": "Francia",
-          "fecha": "2026-12-01T18:30:36+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Le dictateur nord-coréen a été accueilli le 1ᵉʳ décembre par le président chinois Xi Jinping avec les honneurs d’une visite d’Etat, alors que le président américain Donald Trump lui fait des appels du pied. Chacun des dirigeants sait que la dénucléarisation de la Corée du Nord n’est plus d’actualité.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Le Monde"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "China"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: China, Estados Unidos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-bde624e6b85b79de304e",
-      "fecha": "2026-12-01",
-      "titulo_fuente": "Nvidia’s Jensen Huang tells House panels he did not believe woman with whom he had affair was spy",
-      "region": "Estados Unidos",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "bde624e6b85b79de304e",
-          "titulo_original": "Nvidia’s Jensen Huang tells House panels he did not believe woman with whom he had affair was spy",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-plans-to-apologise-for-affairs/article71766144.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-01T18:23:21+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Jensen Huang, who arrived for the first of back-to-back hearings, also planned to use his testimony to wade into a debate central to the AI race, arguing his views against strict U.S. export controls",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-bff784492a434e21eeac",
-      "fecha": "2026-12-01",
-      "titulo_fuente": "Gukesh fights scoreboard, clock, history & inspired Sindarov in troubled defence - The Indian Express",
-      "region": "Europa",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "bff784492a434e21eeac",
-          "titulo_original": "Gukesh fights scoreboard, clock, history & inspired Sindarov in troubled defence - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbTFoTHJiOU1lSVVpRXVjRENKR0ZSczdPU3dTX1ZkQTEtQ0lFNlpDWlpCb2wwRXZBcndPb0tCMnIzZGlRb2c5cl9kdVA0N2VHWXdfbWtzVElyM3k1bHAwX1VYNTZqZmhXYTdlVkJQOUU3QUMxdWRZZmQ5enRRZmg2X19sN0VKdEhjUHNLUHV2bnVYSm5EQUpvdVE4c3BzOW1YdkNFZ1FhRFBNLUxhRTZGc2NoTFg5dkRvTUdXVE5RRdIBxgFBVV95cUxNQ2FMQk5hRW5iUTVkVlZVRzFjajRrT1dTdXZoVjRwTUk4VlI2UzRGZmxSb1VmenF4cFNqYmJoVDN4Z2FHNHFNa1dvMkxYejNKS3E1QjYzSlJLOHJhNFJmVExQVnh1aGh0cmdBSkgtS1M5SEhwbGxZTFd0QTc4MTN6X1Y2OFo1OFB0OVhadzdXbVlET3RkeVliYmxHUVR0Y2xFemtvWGlqQWM4MjB5VERLaGJ4a201RWZXQkVZS3piQ3cycTdaMHc?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-01T17:59:31+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Gukesh fights scoreboard, clock, history & inspired Sindarov in troubled defence The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: India",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-d3922a33a4f666f3f524",
-      "fecha": "2026-12-01",
-      "titulo_fuente": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "region": "Oriente Medio",
-      "temas": [
-        "Seguridad y conflictos",
-        "Migración y DD. HH."
-      ],
-      "noticias": [
-        {
-          "id": "d3922a33a4f666f3f524",
-          "titulo_original": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-          "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-01T17:47:29+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "BBC News"
-      ],
-      "actores_mencionados": [
-        "Israel"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Israel",
-        "Ámbito: Migración y DD. HH., Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-ba4f415114286838b29f",
-      "fecha": "2026-12-01",
-      "titulo_fuente": "‘Ajit Pawar’s ACB inquiry launched by NCP, not Congress’: Prithviraj Chavan hits back at Supriya Sule - The Indian Express",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "ba4f415114286838b29f",
-          "titulo_original": "‘Ajit Pawar’s ACB inquiry launched by NCP, not Congress’: Prithviraj Chavan hits back at Supriya Sule - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZ3VOZlNma2hESmg1S0dRcm5VdlNPTkZMRFpqb3NOQ1lLSU1TemFoWklTSDdqZFVRWGc1V1hVUFN2Z3FGSy05Y3loZ0dfenZOUkhrZURJXzNlNjd2a1gtY1JlQTZlUmZ2bEZZenFBLVE3T1ZiWGJmUGlDbUF0X3VyTG5zQVRXN2xPSldrUXRELVJibkQ1Q0YwX1V5TEx5NXl5NGRBN1l3a0pXcFdUSDJnVDExSDBPLUVibnlGZnZxSFFLSllaMHhCLWN5UHdGdEpweW1oWFd4VXZzSkwwOUFSVHYxYmRKbUVR0gHvAUFVX3lxTE5qeGR6cFdjdGMxUFNvb0RWSXIya2JuTDg4Z1hzNnB6Y19laVpRdWhMQUQzSnh1U1hOSkNPdk0wTWxQWkdsaXVYTHpkN05PbDlFNXozMDdYYjFfV3dXMGQzWDhqR3MyUzFRbktOa0R6d2JOcExhYkdBNlJxdHNOMWNxelprcXJmZWZVd0UyWVFNakl2WDRqelpGZlhDY1ZOZkJNQ0NoajJaNHh4eUxOSW1IbzF0T0d3ZDg0MXcwblpLbDlYd2d4aVE1Mlo5ZTJ5cGY4TktqT2NiTzRqcGZTdkdLV1J3QThVNUFmUG1ZRmtz?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-01T17:36:29+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "‘Ajit Pawar’s ACB inquiry launched by NCP, not Congress’: Prithviraj Chavan hits back at Supriya Sule The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: India",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-c102d8ee02c910043210",
-      "fecha": "2026-12-01",
-      "titulo_fuente": "Israeli settler attacks on West Bank churches spark outcry",
-      "region": "Oriente Medio",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "c102d8ee02c910043210",
-          "titulo_original": "Israeli settler attacks on West Bank churches spark outcry",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/israeli-settler-attacks-on-west-bank-churches-spark-outcry/article71766451.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-01T17:33:14+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Tuesday's violence drew a relatively rare rebuke from Israeli caretaker Prime Minister Benjamin Netanyahu, who called on law enforcement to track down those responsible for the grave crimes",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "Israel"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Israel",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-2aee871d9143cbecb025",
       "fecha": "2026-12-02",
       "titulo_fuente": "US Supreme Court to hear cases against assault weapon bans: What we know",
@@ -5841,6 +5844,62 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-3937bcebbc86d6e29ac1",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "US business leaders pay tribute to legendary investor Warren Buffett",
+      "region": "Internacional",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "3937bcebbc86d6e29ac1",
+          "titulo_original": "US business leaders pay tribute to legendary investor Warren Buffett",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-02T02:30:39+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Bill Gates and Tim Cook lead tributes to 'Oracle of Omaha'.",
+          "resumen_es": ""
+        },
+        {
+          "id": "699507aa5d55e6b9487b",
+          "titulo_original": "Legendary investor Warren Buffett dies at 96 | CNN Business - CNN",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMjNLZWIydUtPYW9yTTdUOWl4T3ZKM284SU5INDRHaVJGbUxuekV6X01lSTFFZ0ZVOEI5emRxaUdGYWpRc2w1LXE5TFYzSm5kOURLSDhEQmZWanFlT1dveDRTaTgwdDJEellaQ0ppajlOa09xTk11NjEyckV2YmQxNTFKTDMwWnFxN2dv?oc=5",
+          "fuente": "CNN",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-02T01:51:00+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Legendary investor Warren Buffett dies at 96 | CNN Business CNN",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera",
+        "CNN"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 2,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 3,
+      "motivos_seleccion": [
+        "Cobertura de fuentes distintas",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-f824ca03cb10c3d17885",
       "fecha": "2026-12-01",
       "titulo_fuente": "American investor Warren Buffett dies at age 96 — TV",
@@ -5891,6 +5950,352 @@
       "prioridad_orientativa": 3,
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-425e7e681b7af0ae87ef",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "Gas reserves in Europe shrinking at fastest pace in decade — Bloomberg",
+      "region": "Europa",
+      "temas": [
+        "Seguridad y conflictos",
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "425e7e681b7af0ae87ef",
+          "titulo_original": "Gas reserves in Europe shrinking at fastest pace in decade — Bloomberg",
+          "titulo_es": "Las reservas de gas en Europa disminuyen a un ritmo más rápido en la década — Bloomberg",
+          "url": "https://tass.com/economy/2228213",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-02T11:45:22+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The war in the Middle East rattled stockpiling efforts this summer, the agency said",
+          "resumen_es": "La guerra en el Medio Oriente ha frustrado los esfuerzos de almacenamiento este verano, dijo la agencia"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Energía y clima, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-4a16e3dc36d38f8301b6",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "NATO could sustain Ukraine 'year after year,' secretary general says",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "4a16e3dc36d38f8301b6",
+          "titulo_original": "NATO could sustain Ukraine 'year after year,' secretary general says",
+          "titulo_es": "La OTAN podría sostener Ucrania 'año tras año', dice el secretario general",
+          "url": "https://tass.com/world/2228211",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-02T11:43:43+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Mark Rutte reiterated his claim that NATO was \"a defensive alliance\"",
+          "resumen_es": "Mark Rutte reiteró su afirmación de que la OTAN era \"una alianza defensiva\""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Ucrania"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-aecee85b0e1bc0ec48b4",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "Pressure on Hezbollah as Beirut refers explosives case to Judicial Council",
+      "region": "Oriente Medio",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "aecee85b0e1bc0ec48b4",
+          "titulo_original": "Pressure on Hezbollah as Beirut refers explosives case to Judicial Council",
+          "titulo_es": "Presión sobre Hezbollah como Beirut remite caso explosivo al Consejo Judicial",
+          "url": "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-02T11:31:45+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Hezbollah is under pressure from Israel and the Lebanese government, who have restricted their freedom of movement.",
+          "resumen_es": "Hezbollah está bajo presión de Israel y el gobierno libanés, que han restringido su libertad de circulación."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Israel"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Israel"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-67394a958affd7577cb6",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "Teen faces ‘long road’ to recovery after mauling by grizzly bear in Montana",
+      "region": "Internacional",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "67394a958affd7577cb6",
+          "titulo_original": "Teen faces ‘long road’ to recovery after mauling by grizzly bear in Montana",
+          "titulo_es": "Teen se enfrenta a ‘carretera larga’ a la recuperación después de mauling por oso grizzly en Montana",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/teen-mauling-grizzly-bear-montana",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-02T11:30:29+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Bear mauled college student while he was hunting in relatively rare attack, lacerating his face, neck and head A teenaged college student is said to be facing a long recovery after a grizzly bear mauled him – lacerating his face, neck and head – while hunting in Montana recently. Details of the bear attack endured by Dawson Hoaglin, 19, were relayed by his relatives to Montana’s Bozeman Daily Chronicle – as well as at an online fundraising campai",
+          "resumen_es": "Bear mauled college student while he was hunting in relatively rare attack, lacerating his face, neck and head Un estudiante de universidad adolescente se dice que se enfrenta a una larga recuperación después de que un oso grizzly le mauled – lacerando su cara, cuello y h"
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-c0650e59681770d6b6b5",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "« L’Espagne va rallier le camp des Européens qui considèrent la mollesse en politique étrangère comme une preuve d’existence »",
+      "region": "Europa",
+      "temas": [
+        "Organismos multilaterales"
+      ],
+      "noticias": [
+        {
+          "id": "c0650e59681770d6b6b5",
+          "titulo_original": "« L’Espagne va rallier le camp des Européens qui considèrent la mollesse en politique étrangère comme une preuve d’existence »",
+          "titulo_es": "",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/02/l-espagne-va-rallier-le-camp-des-europeens-qui-considerent-la-mollesse-en-politique-etrangere-comme-une-preuve-d-existence_6817536_3232.html",
+          "fuente": "Le Monde",
+          "pais": "Francia",
+          "fecha": "2026-12-02T11:30:09+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Le rapprochement entre la droite et l’extrême droite pour gouverner dans plusieurs pays, dont le dernier exemple pourrait se situer en Espagne, risque d’enterrer les objectifs d’Europe puissance et d’autonomie stratégique, explique, dans sa chronique, Gilles Paris, éditorialiste au « Monde »",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Le Monde"
+      ],
+      "actores_mencionados": [
+        "Francia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Institucionalismo liberal",
+        "pregunta": "¿Qué reglas, mecanismos de cooperación y límites institucionales afectan la decisión?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Organismos multilaterales"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-2cee17c1c8919a5bb4f0",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "Fifteen judokas on Russia’s national team for 2026 Grand Slam Judo stage in Tokyo",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "2cee17c1c8919a5bb4f0",
+          "titulo_original": "Fifteen judokas on Russia’s national team for 2026 Grand Slam Judo stage in Tokyo",
+          "titulo_es": "Quince judokas en el equipo nacional de Rusia para la etapa 2026 Grand Slam Judo en Tokio",
+          "url": "https://tass.com/sports/2228203",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-02T11:26:20+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Judokas from more than 70 countries are competing in the tournament, including up to 40 athletes ranked among the Top-10 of the International Judo Federation Rankings in various weight categories",
+          "resumen_es": "Judokas de más de 70 países están compitiendo en el torneo, incluyendo hasta 40 atletas clasificados entre los Top-10 de la Federación Internacional de Judo Rankings en varias categorías de peso"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Japón"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-93f7e80b73d96e3dd57b",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "Minsk ready to build good neighborly relations with its Western neighbors — diplomat",
+      "region": "Internacional",
+      "temas": [
+        "Diplomacia"
+      ],
+      "noticias": [
+        {
+          "id": "93f7e80b73d96e3dd57b",
+          "titulo_original": "Minsk ready to build good neighborly relations with its Western neighbors — diplomat",
+          "titulo_es": "Minsk listo para construir buenas relaciones con sus vecinos occidentales — diplomático",
+          "url": "https://tass.com/world/2228201",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-02T11:24:05+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Ruslan Varankov still noted that some people seem to be hostile to the idea of a security zone along the shared border",
+          "resumen_es": "Ruslan Varankov todavía señaló que algunas personas parecen ser hostiles a la idea de una zona de seguridad a lo largo de la frontera común"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Diplomacia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-364e7961759684bae141",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "US expects NATO countries to boost national defense industries — secretary of state",
+      "region": "Internacional",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "364e7961759684bae141",
+          "titulo_original": "US expects NATO countries to boost national defense industries — secretary of state",
+          "titulo_es": "EE.UU. espera que los países de la OTAN aumenten las industrias nacionales de defensa - secretario de estado",
+          "url": "https://tass.com/world/2228199",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-02T11:20:11+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "According to Marco Rubio, allies are not just increasing co-production with American companies, but also \"utilizing their own factories and their own defense industrial base\"",
+          "resumen_es": "Según Marco Rubio, los aliados no sólo están aumentando la coproducción con las empresas americanas, sino también \"utilizando sus propias fábricas y su propia base industrial de defensa\""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
         "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
@@ -6545,392 +6950,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: Rusia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-92e15fd78c9c1ce610e2",
-      "fecha": "2026-12-02",
-      "titulo_fuente": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-      "region": "África",
-      "temas": [
-        "Migración y DD. HH."
-      ],
-      "noticias": [
-        {
-          "id": "92e15fd78c9c1ce610e2",
-          "titulo_original": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-          "titulo_es": "Varios heridos en incendios en las instalaciones de la República Centroafricana albergan migrantes deportados por los Estados Unidos",
-          "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-02T10:12:34+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
-          "resumen_es": "Cientos de migrantes han sido deportados de Estados Unidos a países africanos de terceros con los que no tienen vínculos."
-        }
-      ],
-      "fuentes": [
-        "BBC News"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Derecho internacional y constructivismo",
-        "pregunta": "¿Qué normas, identidades y obligaciones internacionales invocan los actores?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Migración y DD. HH."
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-d269950f72b1730c1685",
-      "fecha": "2026-12-02",
-      "titulo_fuente": "French foreign minister slams Mélenchon and Le Pen for pitching NATO exit",
-      "region": "Internacional",
-      "temas": [
-        "Diplomacia"
-      ],
-      "noticias": [
-        {
-          "id": "d269950f72b1730c1685",
-          "titulo_original": "French foreign minister slams Mélenchon and Le Pen for pitching NATO exit",
-          "titulo_es": "",
-          "url": "https://www.politico.eu/article/frances-barrot-slams-melenchon-le-pen-for-pitching-nato-exit/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "fuente": "POLITICO Europe",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-02T10:10:30+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "\"These are two candidates who are stuck in the 1970s,” says Jean-Noël Barrot.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "POLITICO Europe"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Diplomacia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-bcb48b6f3335b7ec61c7",
-      "fecha": "2026-12-02",
-      "titulo_fuente": "NATO allies split on proposal to shoot down missiles over Ukraine",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "bcb48b6f3335b7ec61c7",
-          "titulo_original": "NATO allies split on proposal to shoot down missiles over Ukraine",
-          "titulo_es": "",
-          "url": "https://www.politico.eu/article/nato-allies-split-over-proposal-to-shoot-down-missiles-over-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "fuente": "POLITICO Europe",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-02T10:02:36+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Poland has asked NATO allies to down projectiles before they reach its borders, but some worry about the risks of escalation.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "POLITICO Europe"
-      ],
-      "actores_mencionados": [
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Ucrania"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-18116b934c0ab446f014",
-      "fecha": "2026-12-02",
-      "titulo_fuente": "Greek students solve housing problems by becoming ‘refugees’",
-      "region": "Internacional",
-      "temas": [
-        "Migración y DD. HH."
-      ],
-      "noticias": [
-        {
-          "id": "18116b934c0ab446f014",
-          "titulo_original": "Greek students solve housing problems by becoming ‘refugees’",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/news/2026/12/2/greece-housing-challenges-students?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-12-02T10:02:28+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "A century-old refugee housing estate is coming back to life as Greek property rentals soar out of reach of students.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Derecho internacional y constructivismo",
-        "pregunta": "¿Qué normas, identidades y obligaciones internacionales invocan los actores?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Migración y DD. HH."
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-cc188bb3a454d7e380cb",
-      "fecha": "2026-12-02",
-      "titulo_fuente": "Victims’ commissioner welcomes move not to air Huw Edwards documentary",
-      "region": "Internacional",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "cc188bb3a454d7e380cb",
-          "titulo_original": "Victims’ commissioner welcomes move not to air Huw Edwards documentary",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/media/2026/dec/02/victims-commissioner-welcomes-move-not-air-huw-edwards-documentary-channel-4",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-02T10:02:01+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Claire Waxman says Channel 4’s decision took too long and ‘caused further upset and distress to victims and survivors’ Channel 4’s decision to withdraw a documentary about the disgraced broadcaster Huw Edwards has been welcomed by the victims’ commissioner for England and Wales, but she said it was “deeply disappointing” that it took so long. Claire Waxman said the broadcaster’s delay in doing so was “avoidable and has only caused further upset a",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-07c0c272321a0efede24",
-      "fecha": "2026-12-02",
-      "titulo_fuente": "Le Maroc veut produire du matériel militaire à grande échelle avec l’appui d’Israël",
-      "region": "Oriente Medio",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "07c0c272321a0efede24",
-          "titulo_original": "Le Maroc veut produire du matériel militaire à grande échelle avec l’appui d’Israël",
-          "titulo_es": "",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/02/le-maroc-veut-produire-du-materiel-militaire-a-grande-echelle-avec-l-appui-d-israel_6817523_3212.html",
-          "fuente": "Le Monde",
-          "pais": "Francia",
-          "fecha": "2026-12-02T10:00:22+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Premier importateur d’armes en Afrique entre 2021 et 2025, le royaume s’est lancé dans l’industrie de défense. Il ambitionne de générer près de 4,5 milliards d’euros de revenus avec la production locale d’armement d’ici à 2035. Israel Aerospace Industries et Elbit Systems, deux géants israéliens de l’armement, ont annoncé soutenir cette stratégie.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Le Monde"
-      ],
-      "actores_mencionados": [
-        "Israel"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Israel"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-ff9e0b88b7e0101a7a01",
-      "fecha": "2026-12-02",
-      "titulo_fuente": "China teases new stealth ‘loyal wingman’ drone ahead of Zhuhai air show",
-      "region": "China",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "ff9e0b88b7e0101a7a01",
-          "titulo_original": "China teases new stealth ‘loyal wingman’ drone ahead of Zhuhai air show",
-          "titulo_es": "",
-          "url": "https://www.scmp.com/news/china/military/article/3376582/china-teases-new-stealth-loyal-wingman-drone-ahead-zhuhai-air-show",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-02T10:00:18+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "A new type of stealth drone – which could be a reconnaissance platform or “loyal wingman” – will make its debut at China’s Zhuhai air show next week, according to state broadcaster CCTV. Footage released by CCTV on Tuesday showed the aircraft – bearing the insignia of the PLA Air Force on its fuselage – arriving at the exhibition grounds in Zhuhai in southern Guangdong province, ahead of the air show’s December 7 opening. The biennial event is sc",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [
-        "China"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: China"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-cf17d24dc9b0dba7789f",
-      "fecha": "2026-12-02",
-      "titulo_fuente": "Chinese delivery riders help bedridden woman with chores, buy her wheelchair, earn boss praise",
-      "region": "China",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "cf17d24dc9b0dba7789f",
-          "titulo_original": "Chinese delivery riders help bedridden woman with chores, buy her wheelchair, earn boss praise",
-          "titulo_es": "",
-          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3376580/chinese-delivery-riders-help-bedridden-woman-chores-buy-her-wheelchair-earn-boss-praise",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-02T10:00:17+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "A 57-year-old woman in China who lives alone and was left unable to move after a road accident has been cared for by two food delivery riders for more than 40 days. They learned of her situation from a note she had left with her order. On two days in early October, food delivery riders Kang Yangkun and Sun Jiahao, who work for the e-commerce platform Jingdong in Ningbo, Zhejiang province, received orders from the same customer. Each order include",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [
-        "China"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: China"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-5da3307ebd9289c083cc",
-      "fecha": "2026-12-02",
-      "titulo_fuente": "Malaysia’s king orders Anthony Loke to resume transport minister duties",
-      "region": "Internacional",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "5da3307ebd9289c083cc",
-          "titulo_original": "Malaysia’s king orders Anthony Loke to resume transport minister duties",
-          "titulo_es": "",
-          "url": "https://www.scmp.com/week-asia/politics/article/3376575/malaysias-king-orders-anthony-loke-resume-transport-minister-duties",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-02T10:00:15+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Malaysia’s king has decreed that senior leader Anthony Loke return to his post as transport minister, adding a fresh spin to the political intrigue that has plagued Prime Minister Anwar Ibrahim’s administration for much of this year. Anwar’s cabinet was shaken last month after Loke followed through with his pledge to resign from office should corruption-tainted former prime minister Najib Razak be allowed to serve out the rest of his jail term un",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
