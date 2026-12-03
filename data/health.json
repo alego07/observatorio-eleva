@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-02T12:43:20.548566+00:00",
+  "updated_utc": "2026-12-03T12:51:59.279880+00:00",
   "results": [
     {
       "source_id": "f16",
@@ -11,13 +11,13 @@
       "source_id": "f25",
       "source_name": "BBC News",
       "status": "ok",
-      "count_recent": 28
+      "count_recent": 33
     },
     {
       "source_id": "f26",
       "source_name": "Deutsche Welle",
       "status": "ok",
-      "count_recent": 13
+      "count_recent": 11
     },
     {
       "source_id": "f27",
@@ -70,20 +70,20 @@
     {
       "source_id": "f47",
       "source_name": "The Indian Express",
-      "status": "ok",
-      "count_recent": 49
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
     },
     {
       "source_id": "f64",
       "source_name": "The Guardian",
       "status": "ok",
-      "count_recent": 39
+      "count_recent": 42
     },
     {
       "source_id": "f66",
       "source_name": "Noticias del Consejo de la UE",
       "status": "ok",
-      "count_recent": 12
+      "count_recent": 20
     },
     {
       "source_id": "f67",
@@ -101,7 +101,7 @@
       "source_id": "f75",
       "source_name": "POLITICO US",
       "status": "ok",
-      "count_recent": 50
+      "count_recent": 48
     },
     {
       "source_id": "f76",
@@ -113,7 +113,7 @@
       "source_id": "f77",
       "source_name": "The Diplomat",
       "status": "ok",
-      "count_recent": 34
+      "count_recent": 31
     },
     {
       "source_id": "f78",
@@ -125,7 +125,7 @@
       "source_id": "f79",
       "source_name": "The Economist",
       "status": "ok",
-      "count_recent": 1
+      "count_recent": 2
     },
     {
       "source_id": "f80",
