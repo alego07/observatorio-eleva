@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-03T13:24:45.610819+00:00",
+  "created_utc": "2026-12-03T13:55:54.265600+00:00",
   "events": [
     {
       "id": "a-cbc10221e37883af2f04",
@@ -48,62 +48,47 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-3b355d446a3a1bc5ca42",
-      "fecha": "2026-12-02",
-      "titulo_fuente": "Rubio warns Ukraine war risks spreading into other countries",
+      "id": "a-77ee0b47727252f25cab",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "Four killed in Russian attack on Kyiv shopping centre",
       "region": "Rusia-Ucrania",
       "temas": [
-        "Diplomacia",
         "Seguridad y conflictos"
       ],
       "noticias": [
         {
-          "id": "3b355d446a3a1bc5ca42",
-          "titulo_original": "Rubio warns Ukraine war risks spreading into other countries",
-          "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-02T23:41:16+00:00",
+          "id": "77ee0b47727252f25cab",
+          "titulo_original": "Four killed in Russian attack on Kyiv shopping centre",
+          "titulo_es": "Cuatro muertos en el ataque ruso al centro comercial Kyiv",
+          "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-03T13:15:18+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-          "resumen_es": ""
-        },
-        {
-          "id": "a10834367cc9fb5f8eb4",
-          "titulo_original": "Rubio warns of ‘unimaginable’ dangers of Ukraine war spreading - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGFhVkRaYWtaeS00MlAzUkd6bHRGb0YtMnNsakFZdzdRUWVGSURTOEFCMmVtQ2pLQThzSXc3XzJXZmUyY28zbUpTTGY1bHNlVDRfYkFUR3hwbWhNeVI5OG5YWUhCWENQOGZVMTFZQ3NYeDJRR2FYVVl4NlFud0xvRW42YnQ?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-02T14:58:13+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Rubio warns of ‘unimaginable’ dangers of Ukraine war spreading CNN",
-          "resumen_es": ""
+          "resumen_original": "Missile hits roof of a shopping centre in Obolon in northern Kyiv after days of deadly Russian attacks on the capital.",
+          "resumen_es": "Missile golpea el techo de un centro comercial en Obolon en el norte de Kiev después de días de ataques rusos mortales en la capital."
         }
       ],
       "fuentes": [
-        "BBC News",
-        "CNN"
+        "Al Jazeera"
       ],
       "actores_mencionados": [
-        "Ucrania",
-        "Unión Europea"
+        "Rusia",
+        "Ucrania"
       ],
-      "fuentes_independientes": 2,
+      "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
       "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
       },
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 7,
+      "prioridad_orientativa": 6,
       "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
-        "Actores relevantes: Ucrania, Unión Europea",
-        "Ámbito: Diplomacia, Seguridad y conflictos"
+        "Actores relevantes: Rusia, Ucrania",
+        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -1186,6 +1171,53 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-3b355d446a3a1bc5ca42",
+      "fecha": "2026-12-02",
+      "titulo_fuente": "Rubio warns Ukraine war risks spreading into other countries",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Diplomacia",
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "3b355d446a3a1bc5ca42",
+          "titulo_original": "Rubio warns Ukraine war risks spreading into other countries",
+          "titulo_es": "",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-02T23:41:16+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "BBC News"
+      ],
+      "actores_mencionados": [
+        "Ucrania",
+        "Unión Europea"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Ucrania, Unión Europea",
+        "Ámbito: Diplomacia, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-74f15f49745bf2ee5193",
       "fecha": "2026-12-02",
       "titulo_fuente": "Russian attack on bus station in Kharkiv kills 6 people, Ukrainian officials say",
@@ -1228,6 +1260,231 @@
       "motivos_seleccion": [
         "Actores relevantes: Rusia, Ucrania",
         "Ámbito: Energía y clima, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-a85c2b7eec7f9bb06e97",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "Amid conflict in Ukraine the West is preparing provocations in Kaliningrad, expert says",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "a85c2b7eec7f9bb06e97",
+          "titulo_original": "Amid conflict in Ukraine the West is preparing provocations in Kaliningrad, expert says",
+          "titulo_es": "En medio del conflicto en Ucrania Occidente está preparando provocaciones en Kaliningrad, dice experto",
+          "url": "https://tass.com/world/2229085",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-03T13:49:28+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The West is using the Ukrainian conflict as a smokescreen to prepare a provocation under the Ukrainian flag, Andrey Marochko stated",
+          "resumen_es": "Occidente está usando el conflicto ucraniano como una cortina de humo para preparar una provocación bajo la bandera ucraniana, dijo Andrey Marochko"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Ucrania",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-325bf1c6e061b9773121",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "Russia threatens Poland over proposal to shoot down missiles over Ukraine",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "325bf1c6e061b9773121",
+          "titulo_original": "Russia threatens Poland over proposal to shoot down missiles over Ukraine",
+          "titulo_es": "",
+          "url": "https://www.politico.eu/article/russia-threatens-poland-over-proposal-to-shoot-down-missiles-over-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "fuente": "POLITICO Europe",
+          "pais": "Unión Europea",
+          "fecha": "2026-12-03T13:40:53+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "“This would be a highly confrontational move,” says Kremlin spokesperson.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "POLITICO Europe"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-47dd374ab3985088e167",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "Syria refused to recognize debts to Russia, Iran",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "47dd374ab3985088e167",
+          "titulo_original": "Syria refused to recognize debts to Russia, Iran",
+          "titulo_es": "Siria se negó a reconocer deudas a Rusia, Irán",
+          "url": "https://tass.com/world/2229079",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-03T13:38:16+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "According to World Bank data, Syria's debt to Russia amounted to around $1.2 bln at the end of 2024",
+          "resumen_es": "Según datos del Banco Mundial, la deuda de Siria con Rusia ascendió a alrededor de 1,2 libras al final de 2024"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Irán, Rusia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-1b42348a0edf1a593c1d",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "UN warns ‘strongest El Nino on record’ to persist well into next year",
+      "region": "Perú",
+      "temas": [
+        "Seguridad y conflictos",
+        "Organismos multilaterales",
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "1b42348a0edf1a593c1d",
+          "titulo_original": "UN warns ‘strongest El Nino on record’ to persist well into next year",
+          "titulo_es": "ONU advierte que \"el más fuerte récord de El Nino\" persiste bien en el próximo año",
+          "url": "https://www.scmp.com/news/world/article/3376765/un-warns-strongest-el-nino-record-persist-well-next-year",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-03T13:30:10+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations has warned. The naturally occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems would be felt long afterwards, the UN’s World Meteorological Organization (WMO) said, urging countries to get ready and protect citizens. The WMO weather and climate agency said there was a near-100 per",
+          "resumen_es": "El actual El Nino, el más fuerte jamás registrado, está fijado para alcanzar su máximo en diciembre-enero y luego se ejecuta bien en 2027, las Naciones Unidas han advertido. El impacto del fenómeno meteorológico natural en temperaturas, precipitaciones y eco marino"
+        }
+      ],
+      "fuentes": [
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [
+        "ONU"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: ONU",
+        "Ámbito: Energía y clima, Organismos multilaterales"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-d3cc4be21495fdcfdd09",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "EAEU trade with Pakistan could grow by $1-2 bln if two ink deal",
+      "region": "Asia-Pacífico",
+      "temas": [
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "d3cc4be21495fdcfdd09",
+          "titulo_original": "EAEU trade with Pakistan could grow by $1-2 bln if two ink deal",
+          "titulo_es": "El comercio de EAEU con Pakistán podría crecer por 1-2 libras si se trata de dos tintas",
+          "url": "https://tass.com/economy/2229059",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-03T13:24:44+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "According to Minister in charge of Trade of the Eurasian Economic Commission Andrey Slepnev, the current trade volume does not match the scale of the sides' economies",
+          "resumen_es": "Según el Ministro encargado del Comercio de la Comisión Económica de Eurasia, Andrey Slepnev, el volumen comercial actual no coincide con la escala de las economías de las partes"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Ámbito: Comercio y finanzas",
+        "Posible decisión institucional o negociación"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -3580,6 +3837,51 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-a5f17ed6fd97035c5d6d",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "Rep. Neal calls reports of Trump demanding stake in Nvidia China sales ‘stunning’ - CNN",
+      "region": "China",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "a5f17ed6fd97035c5d6d",
+          "titulo_original": "Rep. Neal calls reports of Trump demanding stake in Nvidia China sales ‘stunning’ - CNN",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaE5IUEpfNmsxc2Q3U0J6VGV4cGRibjJwbUoxLXZaWE53VmVBSG10ZWxUYmtQa3hJVFFuRzdyUE9uc0NRalZ2cnhxMFA3anZ5R0Y1LUNlYW5mRlJJRUt5YzNNUkVZVlhwYzhkZ2pYUWxsV0hMaFg4dWdJWjVJLXM0M3RreHB4OXZlakphU1BlQkl3YXdNSmtBSm1WbDZzZUZONGEyZGFOWExPNkRsWEE?oc=5",
+          "fuente": "CNN",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-03T00:46:19+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Rep. Neal calls reports of Trump demanding stake in Nvidia China sales ‘stunning’ CNN",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "CNN"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: China, Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-dc7eea024eec38d13f9f",
       "fecha": "2026-12-03",
       "titulo_fuente": "Warren Buffett pursued wealth, and gave it away too - The Indian Express",
@@ -3897,140 +4199,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-5f24f8f1e1efd099bbe8",
-      "fecha": "2026-12-02",
-      "titulo_fuente": "Iran’s leaders vow to break US naval blockade as government braces for protests",
-      "region": "Oriente Medio",
-      "temas": [
-        "Seguridad y conflictos",
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "5f24f8f1e1efd099bbe8",
-          "titulo_original": "Iran’s leaders vow to break US naval blockade as government braces for protests",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-02T16:12:06+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Regime nervous about unrest at anniversary of January’s fatal protests amid strait of Hormuz stalemate Iran’s leaders have vowed to break the US naval blockade in the strait of Hormuz as the government braces itself for possible street protests triggered by the anniversary of the 2026 uprising, runaway inflation and a “no war, no peace” stalemate with the US that has left its economy in the vice of sanctions. The Iranian parliament speaker, Moham",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán",
-        "Ámbito: Comercio y finanzas, Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-0b3140774a2f7bbd499d",
-      "fecha": "2026-12-02",
-      "titulo_fuente": "US and Mexico closing in on interim trade deal - Politico",
-      "region": "América Latina",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "0b3140774a2f7bbd499d",
-          "titulo_original": "US and Mexico closing in on interim trade deal - Politico",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVm94c2JrOWkyR2dOOTRieHZ0YWhRa3RlYVh4OFBFT2cxaUQxMnZpamQ5aFhTUzhnNWhJTG94RmtLd19COFVrdWJ5b2xpNGI5RE02RmtOTnY3WVpVR3J1NkFhME82X2NxcldJdXU1dURQcjIxWEJHZlAwN01WUEQwZXB0UFpJQ0ZEVHNZYTBWSlR1aFZ2VEdYQ3lpdjdJQQ?oc=5",
-          "fuente": "POLITICO US",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-02T15:26:00+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "US and Mexico closing in on interim trade deal Politico",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "POLITICO US"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Ámbito: Comercio y finanzas",
-        "Posible decisión institucional o negociación"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-111367aad3d1bc50da25",
-      "fecha": "2026-12-02",
-      "titulo_fuente": "Will India's election map reform tilt the political playing field?",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "111367aad3d1bc50da25",
-          "titulo_original": "Will India's election map reform tilt the political playing field?",
-          "titulo_es": "",
-          "url": "https://www.dw.com/en/will-india-s-election-map-reform-tilt-the-political-playing-field/a-80118942?maca=en-rss-en-world-4025-rdf",
-          "fuente": "Deutsche Welle",
-          "pais": "Alemania",
-          "fecha": "2026-12-02T14:35:00+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "A plan to expand parliament and redraw constituencies has prompted warnings from opposition politicians that election maps could be rigged to favor one side.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Deutsche Welle"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: India",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-3f7e2782b913d46ae070",
       "fecha": "2026-12-03",
       "titulo_fuente": "‘Strongest El Nino on record’ to peak in December-January, UN warns",
@@ -4145,47 +4313,77 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-d70d969db89d00a48b3d",
-      "fecha": "2026-12-02",
-      "titulo_fuente": "Heavy rain floods tents, hospitals in war-battered Gaza",
-      "region": "Oriente Medio",
+      "id": "a-186cfe4dc4ce30a1ccf7",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "Trump stands by Hegseth as scrutiny of the Pentagon chief grows - Politico",
+      "region": "Estados Unidos",
       "temas": [
-        "Seguridad y conflictos"
+        "Actualidad"
       ],
       "noticias": [
         {
-          "id": "d70d969db89d00a48b3d",
-          "titulo_original": "Heavy rain floods tents, hospitals in war-battered Gaza",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/heavy-rain-floods-tents-hospitals-in-war-battered-gaza/article71770524.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-02T17:22:19+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The Hamas-run Gaza government media office said more than 20,000 ‌tents had been flooded or damaged by the rain and strong winds",
-          "resumen_es": ""
-        },
+          "id": "186cfe4dc4ce30a1ccf7",
+          "titulo_original": "Trump stands by Hegseth as scrutiny of the Pentagon chief grows - Politico",
+          "titulo_es": "Trump representa a Hegseth como escrutinio del jefe del Pentágono crece - Politico",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTDBlM2VkcWtlcjdMeml4RGlHVlhKaG5jdVg5dy13T0txY19MRkhnMlBuVGgyclBaV2FJa2Zvd1NsNDlXbHAyT1JNRGx2cTBsYnVnVUJweHpsYWxzYmNWUlhFUldPZmJwRzF2NUZxQmg5MnRwQW56X2IybEhLMnJ4Umh3?oc=5",
+          "fuente": "POLITICO US",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-03T13:52:00+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Trump stands by Hegseth as scrutiny of the Pentagon chief grows Politico",
+          "resumen_es": "Trump representa a Hegseth como escrutinio del jefe del Pentágono crece político"
+        }
+      ],
+      "fuentes": [
+        "POLITICO US"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-041a07f7d303cda2360b",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "Indonesia rights group urges restraint after deadly Papua riots",
+      "region": "Asia-Pacífico",
+      "temas": [
+        "Seguridad y conflictos",
+        "Migración y DD. HH."
+      ],
+      "noticias": [
         {
-          "id": "d76fedfb555dea7c2265",
-          "titulo_original": "Heavy rain floods tents of displaced Palestinian families in Gaza Strip",
+          "id": "041a07f7d303cda2360b",
+          "titulo_original": "Indonesia rights group urges restraint after deadly Papua riots",
           "titulo_es": "",
-          "url": "https://www.euronews.com/video/2026/12/02/heavy-rain-floods-tents-of-displaced-palestinian-families-in-gaza-strip",
-          "fuente": "Euronews",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-02T16:19:25+00:00",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376768/indonesia-rights-group-urges-restraint-after-deadly-papua-riots",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-03T13:42:29+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Heavy rain flooded tents sheltering displaced families in Gaza, leaving children cold and belongings soaked, as residents struggled to clear the water.",
+          "resumen_original": "Indonesia’s human rights commission urged restraint on Thursday following the deaths of at least 13 people, including a policeman, in riots linked to the independence ambitions of the country’s easternmost Papua island. Violence has been reported in Papua and elsewhere in Indonesia in recent days following an attack on a university residence in Kendari on Sulawesi island. The residence was set alight on Tuesday, killing one student from Papua and",
           "resumen_es": ""
         }
       ],
       "fuentes": [
-        "Euronews",
-        "The Hindu"
+        "South China Morning Post"
       ],
-      "actores_mencionados": [
-        "Palestina"
-      ],
-      "fuentes_independientes": 2,
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
       "marco_teorico": {
         "nombre": "Realismo y dilema de seguridad",
@@ -4194,10 +4392,224 @@
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 3,
+      "prioridad_orientativa": 2,
       "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
+        "Ámbito: Migración y DD. HH., Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-92e5cfdc4ff07660016e",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "Pakistan: Two rare white lion cubs steal the show at Peshawar Zoo",
+      "region": "Asia-Pacífico",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "92e5cfdc4ff07660016e",
+          "titulo_original": "Pakistan: Two rare white lion cubs steal the show at Peshawar Zoo",
+          "titulo_es": "Pakistán: Dos cachorros de león blanco raro roban el espectáculo en el zoológico de Peshawar",
+          "url": "https://www.euronews.com/video/2026/12/03/pakistan-two-rare-white-lion-cubs-steal-the-show-at-peshawar-zoo",
+          "fuente": "Euronews",
+          "pais": "Unión Europea",
+          "fecha": "2026-12-03T13:38:01+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Two rare white lion cubs are charming visitors at Peshawar Zoo in northwestern Pakistan. The two-month-old brothers were filmed playfully wrestling and following their mother around their enclosure.",
+          "resumen_es": "Dos raros cachorros de león blanco son visitantes encantadores en el zoológico de Peshawar en el noroeste de Pakistán. Los hermanos de dos meses de edad fueron filmados peleando y siguiendo a su madre alrededor de su recinto."
+        }
+      ],
+      "fuentes": [
+        "Euronews"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
         "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-63bc9a37c745d205ccdf",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "Kaliningrad in regular contact with Moscow amid leaked Burnham-Macron talk — authorities",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "63bc9a37c745d205ccdf",
+          "titulo_original": "Kaliningrad in regular contact with Moscow amid leaked Burnham-Macron talk — authorities",
+          "titulo_es": "Kaliningrad en contacto regular con Moscú en medio de la charla Burnham-Macron filtrada — autoridades",
+          "url": "https://tass.com/politics/2229065",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-03T13:35:22+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "In particular, the transcript discusses seizing Kaliningrad and Crimea",
+          "resumen_es": "En particular, la transcripción discute la toma de Kaliningrad y Crimea"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Francia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-27b3dbd7d3afa5824a96",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "Au Ghana, une cyberattaque paralyse le système financier du pays",
+      "region": "Internacional",
+      "temas": [
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "27b3dbd7d3afa5824a96",
+          "titulo_original": "Au Ghana, une cyberattaque paralyse le système financier du pays",
+          "titulo_es": "",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/03/au-ghana-une-cyberattaque-paralyse-le-systeme-financier-du-pays_6817884_3212.html",
+          "fuente": "Le Monde",
+          "pais": "Francia",
+          "fecha": "2026-12-03T13:34:11+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Depuis une semaine, applications bancaires et services de mobile money sont perturbés au Ghana. La Banque centrale a fini par reconnaître une cyberattaque, qu’elle attribue à des « essaims d’agents d’intelligence artificielle ».",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Le Monde"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Comercio y finanzas"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-0c1205d47eeae2b8b8d2",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "Cyberattaques : le Royaume-Uni interdit aux écoles et aux hôpitaux de payer des rançons",
+      "region": "Internacional",
+      "temas": [
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "0c1205d47eeae2b8b8d2",
+          "titulo_original": "Cyberattaques : le Royaume-Uni interdit aux écoles et aux hôpitaux de payer des rançons",
+          "titulo_es": "",
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/cyberattaques-le-royaume-uni-interdit-aux-ecoles-et-aux-hopitaux-de-payer-des-rancons_6817883_3210.html",
+          "fuente": "Le Monde",
+          "pais": "Francia",
+          "fecha": "2026-12-03T13:30:52+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "L’annonce du gouvernement britannique s’inscrit dans un plan plus large de lutte contre la cybercriminalité, qui sera dévoilé plus tard en décembre.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Le Monde"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia y gobernanza global",
+        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Energía y clima"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-3728e049a1d9d9e715cd",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "World central banks purchased 40 tons of gold in October — WGC",
+      "region": "China",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "3728e049a1d9d9e715cd",
+          "titulo_original": "World central banks purchased 40 tons of gold in October — WGC",
+          "titulo_es": "Bancos centrales mundiales compraron 40 toneladas de oro en octubre — WGC",
+          "url": "https://tass.com/economy/2229057",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-03T13:21:25+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The most active buyers in October were the central banks of China and Poland, WGC reported",
+          "resumen_es": "Los compradores más activos en octubre fueron los bancos centrales de China y Polonia, informó WGC"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: China"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -4240,6 +4652,48 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Ámbito: Diplomacia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-5b268aef655d07991327",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "Boss of Great Britain’s grid operator resigns amid concern over power blackouts",
+      "region": "Europa",
+      "temas": [
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "5b268aef655d07991327",
+          "titulo_original": "Boss of Great Britain’s grid operator resigns amid concern over power blackouts",
+          "titulo_es": "El operador de red del Jefe de Gran Bretaña renuncia en medio de preocupación por los apagones de energía",
+          "url": "https://www.theguardian.com/business/2026/dec/03/neso-grid-operator-fintan-slye-resigns-concern-power-blackouts",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-03T13:19:34+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Fintan Slye resigns weeks after investigation finds ‘cultural, governance and control issues’ at Neso Business live – latest updates The boss of Great Britain’s power grid operator will leave his role with immediate effect amid growing concerns about the country’s growing risk of blackouts. The chair of the National Energy System Operator (Neso) said the board had accepted the resignation of the chief executive, Fintan Slye , with immediate effec",
+          "resumen_es": "Fintan Slye renunció semanas después de la investigación encuentra “problemas culturales, de gobernanza y de control” en Neso Business live – últimas actualizaciones El jefe del operador de red eléctrica de Gran Bretaña dejará su papel con efecto inmediato en medio del creciente conc"
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia y gobernanza global",
+        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Energía y clima"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -4329,6 +4783,50 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: Rusia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-8db57d55334e1ff654db",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "‘Very insulting and humiliating’: Kirmani slams Gambhir for recent comments - The Indian Express",
+      "region": "Asia-Pacífico",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "8db57d55334e1ff654db",
+          "titulo_original": "‘Very insulting and humiliating’: Kirmani slams Gambhir for recent comments - The Indian Express",
+          "titulo_es": "‘Very insulting and humiliating’: Kirmani golpea Gambhir para comentarios recientes - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQajhBdC1pNzUtSlhLcG1sYWZhUzJFcWRFdVRqREZFR3dMSE50a1I1YnpIOUNkSzVfRDMxRFFtMWZuLWFxRjNad0UwNWVNMHJJUkhSbEh0bWNvV19QZVd3WHRxRnM3UllFbU1rUDJ2Tll1YzRDX3F0MmdTWUdCamhwT0RncGtCZlZBOUt4dHlfTXJiUUhkVHlTS0x4S2hkTjJ3MTg3bWdrWXdMUzlWVFpudGs2MHV3RVFCT0FV0gHCAUFVX3lxTE5PSXh1d292bkI1bVNqUFpLZXVUZEgySkFSZ0JmTUhhRUxMWlVBRGwtXzlfYTdscHl2R3Fzd05BQ2taVHpKZ0c1Mk1xbjBfUnBfYWJJdlNDSERlZC1wYnYwZU9ZZTZ4R0ZkdXFYNkpxYkJNLUlNTVNjTW9JcGNjX3JnajhPTlQ1eUpFbzEzbHJEZ3lENVpnSllfbFJjVHRkc2taTU0zMkNSTkl3b1RFLU8wYjFLTE9HbmZuQ2xCdzBNcjlB?oc=5",
+          "fuente": "The Indian Express",
+          "pais": "India",
+          "fecha": "2026-12-03T13:07:48+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "‘Very insulting and humiliating’: Kirmani slams Gambhir for recent comments The Indian Express",
+          "resumen_es": "“Muy insultante y humillante”: Kirmani golpea Gambhir para comentarios recientes The Indian Express"
+        }
+      ],
+      "fuentes": [
+        "The Indian Express"
+      ],
+      "actores_mencionados": [
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: India"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -5772,6 +6270,48 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-f932a0616da36632a414",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "Publicités frauduleuses sur Facebook et Instagram : la Commission européenne dénonce une modération insuffisante de Meta",
+      "region": "Internacional",
+      "temas": [
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "f932a0616da36632a414",
+          "titulo_original": "Publicités frauduleuses sur Facebook et Instagram : la Commission européenne dénonce une modération insuffisante de Meta",
+          "titulo_es": "",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/03/publicites-frauduleuses-sur-facebook-et-instagram-la-commission-europeenne-denonce-une-moderation-insuffisante-de-meta_6817862_4408996.html",
+          "fuente": "Le Monde",
+          "pais": "Francia",
+          "fecha": "2026-12-03T11:00:01+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Le groupe américain est régulièrement accusé de ne pas agir efficacement contre les millions de publicités trompeuses diffusées sur ses plateformes, parmi lesquelles figurent des arnaques financières.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Le Monde"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Comercio y finanzas"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-175566f306410809a5df",
       "fecha": "2026-12-03",
       "titulo_fuente": "UK statement to the OSCE Ministerial Council 2026: Lord Wood of Anfield",
@@ -5816,6 +6356,50 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-e765d6a2fcf4c952f342",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "‘Image of Indian cricket took beating’: Gavaskar laments behaviour by U19 team - The Indian Express",
+      "region": "Asia-Pacífico",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "e765d6a2fcf4c952f342",
+          "titulo_original": "‘Image of Indian cricket took beating’: Gavaskar laments behaviour by U19 team - The Indian Express",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX3RhYUJnX3lTU0wtS1EwNHR2emQ4SUpXcjh5enNhY0VpTEFZZlJ3UmlwTDM2bDc2Ukk3NEdDdF9nUUpUU1VoV1BmckFPdUhLNUxNZ01uNE5RR3c0d0pEdnBVVTR6VTdzaDFMWkpqNDJ1UDNpXzJ2UllOMm90ZHZGLWdYZHJKVWV1S2hsMzc5RzNXenptOW8ySzFvOXRiVEhTX0JlTzFrT0prTGtfblNDbll3QXJQYWvSAb4BQVVfeXFMTWR4R2FrSzdUd2U3WlRmZHBacmFUQzZla0dkRnA5dWFnZnpuQmhyMnFCVmdOYWxQNjZHWUpKRWVTZWFGNlFET3ItN08zTzhQZVB1TkhnRTZLQmI1NkgxeXdic3EyN3p4RURSVEFoLUE0S19DVmVBZldnMmY2Q2hNTk9XX2lkbW1uSDdPWTlQWWQ0VnNTSGJfa01FM21nZVZZOWZPNDdhSE9Mc0tqQnh4YXl0dGhMTGFHRlczdFZQUQ?oc=5",
+          "fuente": "The Indian Express",
+          "pais": "India",
+          "fecha": "2026-12-03T10:58:49+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "‘Image of Indian cricket took beating’: Gavaskar laments behaviour by U19 team The Indian Express",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Indian Express"
+      ],
+      "actores_mencionados": [
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: India"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-af55a975da928b2d4419",
       "fecha": "2026-12-03",
       "titulo_fuente": "Tech companies issue urgent call for advanced security over AI threat",
@@ -5853,6 +6437,50 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-0bba7cb93d36185753ec",
+      "fecha": "2026-12-03",
+      "titulo_fuente": "Kevin Pietersen wonders whether a foreign coach will serve India better - The Indian Express",
+      "region": "Asia-Pacífico",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "0bba7cb93d36185753ec",
+          "titulo_original": "Kevin Pietersen wonders whether a foreign coach will serve India better - The Indian Express",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOajRpR19NYWRSdUpZVmpRSkRTN2ZQWFZCR3AydElZX3dpOEVtcDdjOTQ1cllHUFV2Y1ZHaHVVZnlTTXlYVFJFSUNiNlpGMTFzYXhsU1VwSGR1NDI3d1NGcUlwNUVvMl92dkFWM05adTVZNHBpQTd4TVJFS1BUS0ZFOEJHOUl5Sm55RHdGMGxjM0hxYnZ0Y2VPVUpZRmt1elRFWXY4ME1QTmp2WlFOZGRjRWI0UXBZRWhUdnk0adIBwwFBVV95cUxPczcwUEdEWXVOZ25aTEFxMG5LZVhaWEdQdjIyYWdMbU10XzhzaVY0S3VTclJBRTlSWlFOZjFUbnRUVGpMTERyZGxxT0hOaGNpOFRsYVkxdnlZcWhVSWFrdWpwYWNXTlFSNENlNm5LcTA0c0JBSHV2VmpsR010OTlkejlBaFZoSEY5bEgzN1JlNEVsTUM4UF9rZE1KN1J5c09xQ3RGbmlRQ2FYWjJhU0VzS0g1SWI1cE1RY1J5RnZ6aGlyZ3M?oc=5",
+          "fuente": "The Indian Express",
+          "pais": "India",
+          "fecha": "2026-12-03T10:49:11+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Kevin Pietersen wonders whether a foreign coach will serve India better The Indian Express",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Indian Express"
+      ],
+      "actores_mencionados": [
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: India"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -6111,654 +6739,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: India"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-daf4fbdd3e07feb4d6c8",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Poll reveals Americans’ trust in Army down to record low",
-      "region": "Internacional",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "daf4fbdd3e07feb4d6c8",
-          "titulo_original": "Poll reveals Americans’ trust in Army down to record low",
-          "titulo_es": "",
-          "url": "https://tass.com/society/2228839",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-03T10:26:29+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The poll was conducted on November 4-12 among 2,508 US citizens",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-131de0a3dfdc2f0a0396",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Indonesia’s Prabowo defends tough reforms, warns of more firings in anti-corruption drive",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "131de0a3dfdc2f0a0396",
-          "titulo_original": "Indonesia’s Prabowo defends tough reforms, warns of more firings in anti-corruption drive",
-          "titulo_es": "",
-          "url": "https://www.scmp.com/week-asia/people/article/3376742/indonesias-prabowo-defends-tough-reforms-warns-more-firings-anti-corruption-drive",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-03T10:20:59+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Indonesia’s President Prabowo Subianto on Thursday mounted the strongest defence yet of his policies, including explaining his recent spate of firings of top officials, even as he warned that more such moves were on the cards. More than two years at the helm had taught him to put aside personal feelings and come down hard on officials to weed out corruption and inefficiency, he said. “I have fired a four-star police general. I don’t know how many",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-1dff0333c380764a4857",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "region": "China",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "1dff0333c380764a4857",
-          "titulo_original": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-          "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-03T10:18:30+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "BBC News"
-      ],
-      "actores_mencionados": [
-        "China"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: China"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-30db7f6557c3bbd90c31",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Asio warns Jewish communities face ‘heightened’ terrorism threat as Hanukah begins",
-      "region": "Europa",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "30db7f6557c3bbd90c31",
-          "titulo_original": "Asio warns Jewish communities face ‘heightened’ terrorism threat as Hanukah begins",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/03/asio-warns-jewish-communities-face-heightened-threat-period-for-terrorism-as-hanukah-begins-ntwnfb",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-03T10:07:42+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "National spy agency issues new threat assessment as anniversary of Bondi terror attack approaches Get our breaking news email , free app or daily news podcast Australia faces a “heightened terrorist threat” as the Jewish community prepares to mark the first day of Hanukah on Friday, the national security and domestic intelligence agency has warned. A threat assessment circulated by the Australian Security Intelligence Organisation (Asio) on Thurs",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-e020bfaacc200327e9af",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Detention of Russian journalist in US violates international acts — rights council chief",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "e020bfaacc200327e9af",
-          "titulo_original": "Detention of Russian journalist in US violates international acts — rights council chief",
-          "titulo_es": "",
-          "url": "https://tass.com/society/2228791",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-03T10:05:04+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Valery Fadeyev said that correspondent Mikhail Akinchenko had all the necessary documents to stay in the US legally and work as a journalist",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-f9b6f7be9376f7dd4b51",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Pakistan to give military response to Houthi attacks on Saudi Arabia — defense minister",
-      "region": "Oriente Medio",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "f9b6f7be9376f7dd4b51",
-          "titulo_original": "Pakistan to give military response to Houthi attacks on Saudi Arabia — defense minister",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2228773",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-03T10:02:11+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "According to Khawaja Asif, Pakistan has obligations to protect Saudi Arabia, and doing so is also a religious duty",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Arabia Saudita"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-e1d1be98b2385fb2a274",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Rachat de Theon par Safran : « La vision nocturne, enjeu majeur du champ de bataille, met en lumière la rivalité croissante entre Thales et Safran »",
-      "region": "Internacional",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "e1d1be98b2385fb2a274",
-          "titulo_original": "Rachat de Theon par Safran : « La vision nocturne, enjeu majeur du champ de bataille, met en lumière la rivalité croissante entre Thales et Safran »",
-          "titulo_es": "",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/03/rachat-de-theon-par-safran-la-vision-nocturne-enjeu-majeur-du-champ-de-bataille-met-en-lumiere-la-rivalite-croissante-entre-thales-et-safran_6817856_3234.html",
-          "fuente": "Le Monde",
-          "pais": "Francia",
-          "fecha": "2026-12-03T10:00:15+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "La course à l’optronique est un marqueur important de la compétition à laquelle se livrent les deux géants français de la défense, constate Isabelle Chaperon, chroniqueuse au service Economie du « Monde ».",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Le Monde"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-35c2e757842d14fb6819",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Price of Bitcoin down by more than 5% below $56,000",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "35c2e757842d14fb6819",
-          "titulo_original": "Price of Bitcoin down by more than 5% below $56,000",
-          "titulo_es": "",
-          "url": "https://tass.com/economy/2228761",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-03T09:51:15+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "As of 10:31 a.m. Moscow time the price of Bitcoin was down by 5.21% at $55,866",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-2ed7e371f3141212e164",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Record-breaking El Niño pushes global temperatures to new heights",
-      "region": "Perú",
-      "temas": [
-        "Energía y clima"
-      ],
-      "noticias": [
-        {
-          "id": "2ed7e371f3141212e164",
-          "titulo_original": "Record-breaking El Niño pushes global temperatures to new heights",
-          "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-03T09:49:12+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "BBC News"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia y gobernanza global",
-        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Energía y clima"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-f6c3d7d619f62a5481ee",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "El único mensaje que la UCO incluye de Sánchez hace referencia a un informe de 17 páginas de carácter político",
-      "region": "Europa",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "f6c3d7d619f62a5481ee",
-          "titulo_original": "El único mensaje que la UCO incluye de Sánchez hace referencia a un informe de 17 páginas de carácter político",
-          "titulo_es": "",
-          "url": "https://elpais.com/espana/2026-12-03/el-unico-mensaje-que-la-uco-incluye-de-sanchez-hace-referencia-a-un-informe-de-17-paginas-de-caracter-politico.html",
-          "fuente": "El País",
-          "pais": "España",
-          "fecha": "2026-12-03T09:47:06+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "El documento que el presidente del Gobierno compartió con Cerdán hace referencias a los presupuestos, a la Unión Europea o a la necesidad de que los ministros se dieran a conocer",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "El País"
-      ],
-      "actores_mencionados": [
-        "Unión Europea"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Unión Europea"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-9d0f18b7df7670ea0cf6",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "‘We’re concerned about turnout:’ Republicans struggle over Trump question in Louisiana runoff - Politico",
-      "region": "Estados Unidos",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "9d0f18b7df7670ea0cf6",
-          "titulo_original": "‘We’re concerned about turnout:’ Republicans struggle over Trump question in Louisiana runoff - Politico",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZjVtZWszVzRxLWNFaVhuLUVoYkpma2JwRS14ajlLTWRNdElma2xZZ1NvMmZWTndSZ1lUN1RjaWlQQk5rWGo0TXhwOVp0WUdHN2RnLTl6dmhtYVNGMEtFSVdkOG55MThKWmp4d2JReS05QkxpTlp1VTIwemlEQUlRRVpWMUdsblFWWXc?oc=5",
-          "fuente": "POLITICO US",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-03T09:45:00+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "‘We’re concerned about turnout:’ Republicans struggle over Trump question in Louisiana runoff Politico",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "POLITICO US"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-4a39676e0fc53cf059d9",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "‘Where do you go?’: Pakistan’s farm workers hold economy up without rights",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "4a39676e0fc53cf059d9",
-          "titulo_original": "‘Where do you go?’: Pakistan’s farm workers hold economy up without rights",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/news/2026/12/3/where-do-you-go-pakistans-farm-workers-hold-economy-up-without-rights?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-12-03T09:36:05+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Millions work in Pakistan’s fields, but many remain outside labour laws and social protection, a new HRW report says.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-baf5123fb766ac5b63a3",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Walking for 10 minutes after every meal for a week: What it can do to blood sugar - The Indian Express",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "baf5123fb766ac5b63a3",
-          "titulo_original": "Walking for 10 minutes after every meal for a week: What it can do to blood sugar - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1VOajdvZVgxMnM3Mzk4dV9wdEdJZ3BURW9GYUtBOHRSMnlRNzNuNENXVS1vSUJiN0RDdlQtQWdjYWg1cV9sNTV0ZGRFSjUxd1R6d2F4cFZ3ZDBaTVBZWXRPNUt2dU9oV2NtUDBWUW5hSDlEcFdVdUNZbTA1UnUyQVJEWnhTZC1ZR1Y4VkFZOW9uV3JRRkdKTllWcGZVdnp0Y2F4MnZlVVppdW9y0gGzAUFVX3lxTE00elFtaXMyZS1ZVHVsbFh0amxJR005WmlmV1ljWEpFWjBqejJZZVlTX1htTG8wNC1uYjNLVUtqSGZDeUdudFdxcXZNaDBmMUVFNlZLMjM5cHl5V3RnTXF5NGJ1S09fSlFITE05V0xRT1RUbmZUekUzbTRkY3c5allENXZOamU3SnNPUDJXWFZqVjQtcDF3NnNxTmJENUFhd3dEVkxaLUtCRTdzdmdvUmc3aDRV?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-03T09:29:55+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Walking for 10 minutes after every meal for a week: What it can do to blood sugar The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: India"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-c7e3563f353e09e95e4f",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Behind Devdutt’s Padikkal’s New Zealand splendour: Practising in rain, facing wind ball that swung more - The Indian Express",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "c7e3563f353e09e95e4f",
-          "titulo_original": "Behind Devdutt’s Padikkal’s New Zealand splendour: Practising in rain, facing wind ball that swung more - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOGdqVFZ2SEp6RFBWdjVTdktSTHYwaG9YYzJUUmZnYThIU0tDa1luUTBZTThXbDJCRU9QOWpkWGRGajdYUi1sSFhyUmFVY0pLRi1ldUdGNHpIYjlqcmNGRl9mWnRSM3ZOWFdBY1FmRzI5X0U2bUwwMkpGNkZBOW13akZRMUtYMmZnc0xVN3RKVDY3UC1FdGpZSFJqUnhWeUt1UUNOUXIzSmtqRnl5eG50MTc4WG42eHM5X3lWZ0M1MXJqS2MyYThlSk130gHQAUFVX3lxTFBad2pGRVZ4S2VzSVl1VWw0Vk14ZWhJUC1BbThvTF9keU5MeHZUWmVZc1RCWnkySWpkVHNjbWFPS2V5dUJIaEQxOUlGQUhoUlZRZFl2ZjlhQ3V0Sk01b1JYYzExTl9OQlVRdUNYQVJCbjYxTjlRYi1Rc1U2MHZJZXlRMGQ0eXZXdkc0TFZvUkRUa1hrMXdaakd6Yi02dS0tWkRpOUJYeElxemtEZXBXcHpnTGl6cENvMlFCUTYwTnNQQ3pFcmZMOFFLQkQ2cE5zMHE?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-03T09:26:45+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Behind Devdutt’s Padikkal’s New Zealand splendour: Practising in rain, facing wind ball that swung more The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: India"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-7e7baa44fd0e376259e8",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Russian diagnostical tests showed high efficiency in Uganda — official",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "7e7baa44fd0e376259e8",
-          "titulo_original": "Russian diagnostical tests showed high efficiency in Uganda — official",
-          "titulo_es": "",
-          "url": "https://tass.com/society/2228743",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-03T09:17:06+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Uganda coped with the epidemiological situation, Anna Popova added",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
