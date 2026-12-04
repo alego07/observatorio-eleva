@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-04T21:06:12.183048+00:00",
+  "updated_utc": "2026-12-04T21:31:08.623283+00:00",
   "results": [
     {
       "source_id": "f16",
       "source_name": "CNN",
-      "status": "ok",
-      "count_recent": 50
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
     },
     {
       "source_id": "f25",
@@ -83,7 +83,7 @@
       "source_id": "f66",
       "source_name": "Noticias del Consejo de la UE",
       "status": "ok",
-      "count_recent": 18
+      "count_recent": 19
     },
     {
       "source_id": "f67",
@@ -100,8 +100,8 @@
     {
       "source_id": "f75",
       "source_name": "POLITICO US",
-      "status": "ok",
-      "count_recent": 50
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
     },
     {
       "source_id": "f76",

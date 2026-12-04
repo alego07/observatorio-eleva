@@ -1,17 +1,41 @@
 {
-  "actualizado_utc": "2026-12-04T21:08:33.474989+00:00",
+  "actualizado_utc": "2026-12-04T21:32:40.065653+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 3906,
-      "nuevas_24h": 66,
-      "anteriores_24h": 92,
+      "cantidad_archivada": 3909,
+      "nuevas_24h": 68,
+      "anteriores_24h": 93,
       "dias_con_registros": 50,
-      "fecha_ultima": "2026-12-04T20:44:14+00:00",
+      "fecha_ultima": "2026-12-04T21:20:00+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "2b9e4fe088060f091480",
+          "fecha": "2026-12-04T21:20:00+00:00",
+          "titulo": "Ukraine: Statement by the High Representative on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine",
+          "fuente": "Noticias del Consejo de la UE",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/ukraine-statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-continued-attacks-against-civilians-and-civilian-infrastructure-in-ukraine/",
+          "traducida": false
+        },
+        {
+          "id": "32267ee9572436f3337a",
+          "fecha": "2026-12-04T21:15:54+00:00",
+          "titulo": "US envoys discuss recent consultations with Russia with EU, Ukraine officials",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2229987",
+          "traducida": false
+        },
+        {
+          "id": "42aea844ff819dfbe803",
+          "fecha": "2026-12-04T21:09:15+00:00",
+          "titulo": "Russia says insinuations about its plans to launch nuclear weapons into space baseless",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2229983",
+          "traducida": false
+        },
         {
           "id": "c54e7b140927396e9121",
           "fecha": "2026-12-04T20:44:14+00:00",
@@ -226,30 +250,6 @@
           "titulo": "Russia concerned over situation around Kaliningrad — senior diplomat",
           "fuente": "TASS",
           "url": "https://tass.com/politics/2229891",
-          "traducida": false
-        },
-        {
-          "id": "525f07c38021978232b0",
-          "fecha": "2026-12-04T16:53:07+00:00",
-          "titulo": "Russian charge d’affaires discusses Macron-Burnham call leak at French MFA",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2229885",
-          "traducida": false
-        },
-        {
-          "id": "af4cfb3ed384f4993665",
-          "fecha": "2026-12-04T16:46:11+00:00",
-          "titulo": "Russia, some CIS states confirm commitment to principle of equal security in Europe",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2229883",
-          "traducida": false
-        },
-        {
-          "id": "99bdffb0efb2b403a43a",
-          "fecha": "2026-12-04T16:44:30+00:00",
-          "titulo": "NATO AWACS aircraft conducts further reconnaissance along Polish-Ukrainian border",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2229881",
           "traducida": false
         }
       ]

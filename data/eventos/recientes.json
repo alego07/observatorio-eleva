@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-04T21:08:33.420753+00:00",
+  "created_utc": "2026-12-04T21:32:40.004264+00:00",
   "events": [
     {
       "id": "a-3022601a9a45040ae6ed",
@@ -292,6 +292,52 @@
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
         "Actores relevantes: Estados Unidos",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-2b9e4fe088060f091480",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Ukraine: Statement by the High Representative on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "2b9e4fe088060f091480",
+          "titulo_original": "Ukraine: Statement by the High Representative on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine",
+          "titulo_es": "Ucrania: Declaración del Alto Representante en nombre de la UE sobre los continuos ataques de Rusia contra civiles e infraestructura civil en Ucrania",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/ukraine-statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-continued-attacks-against-civilians-and-civilian-infrastructure-in-ukraine/",
+          "fuente": "Noticias del Consejo de la UE",
+          "pais": "Unión Europea",
+          "fecha": "2026-12-04T21:20:00+00:00",
+          "estado": "declaración de la fuente; corroboración independiente pendiente",
+          "resumen_original": "The High Representative issued a statement on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine.",
+          "resumen_es": "El Alto Representante emitió una declaración en nombre de la UE sobre los continuos ataques de Rusia contra civiles e infraestructura civil en Ucrania."
+        }
+      ],
+      "fuentes": [
+        "Noticias del Consejo de la UE"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania",
         "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
@@ -1242,6 +1288,96 @@
         "Actores relevantes: India",
         "Ámbito: Diplomacia",
         "Posible decisión institucional o negociación"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-32267ee9572436f3337a",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "US envoys discuss recent consultations with Russia with EU, Ukraine officials",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "32267ee9572436f3337a",
+          "titulo_original": "US envoys discuss recent consultations with Russia with EU, Ukraine officials",
+          "titulo_es": "Los enviados de Estados Unidos discuten consultas recientes con Rusia con la UE, funcionarios de Ucrania",
+          "url": "https://tass.com/world/2229987",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-04T21:15:54+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Jared Kushner stated that the sides \"aligned on next steps\"",
+          "resumen_es": "Jared Kushner declaró que los lados \"alinearon en los próximos pasos\""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-42aea844ff819dfbe803",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Russia says insinuations about its plans to launch nuclear weapons into space baseless",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "42aea844ff819dfbe803",
+          "titulo_original": "Russia says insinuations about its plans to launch nuclear weapons into space baseless",
+          "titulo_es": "Rusia dice insinuaciones acerca de sus planes para lanzar armas nucleares en el espacio sin base",
+          "url": "https://tass.com/politics/2229983",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-04T21:09:15+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Foreign Ministry Spokeswoman Maria Zakharova said that the US allegations are being made to justify the huge costs of military space adventures",
+          "resumen_es": "Portavoz del Ministerio de Relaciones Exteriores Maria Zakharova dijo que se están haciendo acusaciones de Estados Unidos para justificar los enormes costos de las aventuras espaciales militares"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia",
+        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -4569,6 +4705,134 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-7472de3c4dda27616864",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Why Nvidia and Jensen Huang should brace for further barrage of investigations",
+      "region": "China",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "7472de3c4dda27616864",
+          "titulo_original": "Why Nvidia and Jensen Huang should brace for further barrage of investigations",
+          "titulo_es": "¿Por qué Nvidia y Jensen Huang deben apoyarse para continuar con las investigaciones?",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-04T21:07:50+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled Nvidia CEO Jensen Huang for more than three hours on Thursday. He sits at the center of an international espionage scandal involving a romantic affair with an alleged Chinese spy and accusations that the company was party to a chip-",
+          "resumen_es": "El escándalo ha provocado una rara unidad bipartidista y furia – esto puede ser sólo el comienzo de la acción del Congreso Los seis momentos más grandes de la parrilla de Jensen Huang en el Congreso Un comité de senadores estadounidenses asistía al CEO de Nvidia Jensen Huan"
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: China"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-2fb07b8ba82a1670703e",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Montana college student’s bear mauling was ‘surprise, close encounter’",
+      "region": "Internacional",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "2fb07b8ba82a1670703e",
+          "titulo_original": "Montana college student’s bear mauling was ‘surprise, close encounter’",
+          "titulo_es": "El mauling de oso de la universidad de Montana fue ‘sorpresa, encuentro cercano ’",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/bear-attack-montana",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-04T21:06:28+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Finding by state authorities shows Dawson Hoaglin, 19, inadvertently came within 7 yards of hidden animal A college student who was severely mauled by a grizzly bear while hunting in Montana inadvertently came within a few yards of the creature where it lay hidden in the woods, according to a statement from authorities providing additional details about what they portrayed as a rare, “surprise” attack. Based in part on interviews that Montana wil",
+          "resumen_es": "Encontrar por las autoridades estatales muestra Dawson Hoaglin, 19, inadvertidamente llegó dentro de 7 yardas de animales ocultos Un estudiante universitario que fue severamente mutilado por un oso grizzly mientras cazaba en Montana inadvertidamente llegó a unos pocos metros del pliegue"
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-5d7f1921f035ebef0ee9",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "At least 23 African migrants die after boat sinks off Tunisia",
+      "region": "África",
+      "temas": [
+        "Migración y DD. HH."
+      ],
+      "noticias": [
+        {
+          "id": "5d7f1921f035ebef0ee9",
+          "titulo_original": "At least 23 African migrants die after boat sinks off Tunisia",
+          "titulo_es": "Al menos 23 migrantes africanos mueren después de que el barco se hunda de Túnez",
+          "url": "https://www.thehindu.com/news/international/several-african-migrants-die-after-boat-sinks-off-tunisia-updates/article71778822.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2026-12-04T21:05:16+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Fifteen others had been ‌rescued, ⁠while searches were underway ⁠for possible missing persons",
+          "resumen_es": "Quince personas habían sido rescatadas, mientras que las búsquedas estaban en marcha para posibles personas desaparecidas"
+        }
+      ],
+      "fuentes": [
+        "The Hindu"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Derecho internacional y constructivismo",
+        "pregunta": "¿Qué normas, identidades y obligaciones internacionales invocan los actores?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Migración y DD. HH."
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-71b86324082d303c6700",
       "fecha": "2026-12-04",
       "titulo_fuente": "Trump’s Reagan test - Politico",
@@ -6700,264 +6964,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Ámbito: Energía y clima, Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-9d232bf62a2ed3e590f0",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
-      "region": "Oriente Medio",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "9d232bf62a2ed3e590f0",
-          "titulo_original": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
-          "titulo_es": "",
-          "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-world-4025-rdf",
-          "fuente": "Deutsche Welle",
-          "pais": "Alemania",
-          "fecha": "2026-12-04T17:30:00+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Iran-backed Hezbollah is upset after explosives were seized and members arrested. Protesters gathered outside mosques across the country, while police and demonstrators clashed in the south of Beirut, a Hezbollah hub.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Deutsche Welle"
-      ],
-      "actores_mencionados": [
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-5519b25f94c18aed344b",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
-      "region": "Internacional",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "5519b25f94c18aed344b",
-          "titulo_original": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-04T17:12:59+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Issue rises to top of government agenda as King Charles calls for ‘real urgency’ at palace event with tech leaders Government officials are scrambling to update Andy Burnham’s 10-year plan to include more policy on artificial intelligence after a week in which the prime minister warned the world was at a “tipping point” on AI safety and King Charles said we had “little time to lose”. Sources have told the Guardian that those close to the drafting",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-e490825f35ba207f21cd",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
-      "region": "Oriente Medio",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "e490825f35ba207f21cd",
-          "titulo_original": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-04T17:11:00+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Artist condemns decision to place notice beside her film at Hayward Gallery exhibition in London Nan Goldin has described the Southbank Centre’s decision to place a political disclaimer beside her film about Gaza in her new exhibition at the Hayward Gallery as “outrageous and unnecessary”. The 73-year-old American photographer and activist said she was “upset” that the disclaimer was prominently displayed while her own statement about the work ha",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [
-        "Palestina"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-6ebd53def966b32a1cd8",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Shreyas Iyer loses India ODI vice-captaincy. Is his World Cup spot at risk? - The Indian Express",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "6ebd53def966b32a1cd8",
-          "titulo_original": "Shreyas Iyer loses India ODI vice-captaincy. Is his World Cup spot at risk? - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLUYwTUtVSUNsaGRINVNsSnBSMG1ZbkRNQVJnR1dkNXhzVlNOR2p5Y3BQdWhFZ1NBSHJzcXRuV3FkM2liaGl1QUtfazlmdk9FalF2RHhoREg2QW91X2lJLWxxOHl4SjVXalZrMmtaZU5mX1VxYUc3S2htSGVQWlBjR2I4WUFtLXJqYm53cWJMZ0FWZGVoUm9PMEpsMngzOElRMFd3NlVUMjh5U1hKQVYxQTJOaXNUTnRJTGl3ZXBYd9IBxgFBVV95cUxQQTQ1MjRLODJqZ3drd0hmUXhUR19feENjWDAwUlVqU2dUblhHWHZ0S3pQNVhYcHZ3LVpDVkVRa3dqY1IyX1R1aTctcWp1VVo2NXBOeXFVenRSM2lKZ2FhOFA2WTlmXy1fYmhjQjNVNEFObG9LVmliQkpGUU1xZHpRdXBpWHQxaldnQ1VIQUpPeWNaQkdMY2lPRE85aUJOMGVka1FTSlJ6cHVoWEN6Y0tXWTgyVEhqanhUVjFidDI3YzdxV184Umc?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-04T17:08:34+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Shreyas Iyer loses India ODI vice-captaincy. Is his World Cup spot at risk? The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: India"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-fd35f9f7bd69819d4225",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Forward look: 7 - 20 December 2026",
-      "region": "Internacional",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "fd35f9f7bd69819d4225",
-          "titulo_original": "Forward look: 7 - 20 December 2026",
-          "titulo_es": "",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/forward-look-2026/",
-          "fuente": "Noticias del Consejo de la UE",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-04T17:05:00+00:00",
-          "estado": "declaración de la fuente; corroboración independiente pendiente",
-          "resumen_original": "Overview of the main subjects to be discussed at meetings of the Council of the EU over the next two weeks and upcoming media events.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Noticias del Consejo de la UE"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-167e772d0e450ecc40c6",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Au Ghana, une nouvelle plateforme favorise l’accès au dépistage du VIH en toute confidentialité",
-      "region": "Perú",
-      "temas": [
-        "Energía y clima"
-      ],
-      "noticias": [
-        {
-          "id": "167e772d0e450ecc40c6",
-          "titulo_original": "Au Ghana, une nouvelle plateforme favorise l’accès au dépistage du VIH en toute confidentialité",
-          "titulo_es": "",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/04/au-ghana-une-nouvelle-plateforme-favorise-l-acces-au-depistage-du-vih-en-toute-confidentialite_6818277_3212.html",
-          "fuente": "Le Monde",
-          "pais": "Francia",
-          "fecha": "2026-12-04T17:00:13+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Dans un pays où le climat est de plus en plus hostile à la communauté LGBT+, l’ouverture d’un site qui permet de recevoir chez soi un kit d’autotest évite les risques de discrimination envers les personnes séropositives ou présumées telles.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Le Monde"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia y gobernanza global",
-        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Energía y clima"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
