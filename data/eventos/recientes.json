@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-04T19:28:18.659318+00:00",
+  "created_utc": "2026-12-04T19:44:51.787321+00:00",
   "events": [
     {
       "id": "a-ea03f75ee068ef4a44a7",
@@ -215,6 +215,52 @@
         "Cobertura de fuentes distintas",
         "Actores relevantes: China, Estados Unidos",
         "Ámbito: Comercio y finanzas"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-057133385f7e0786933f",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Chinese Princeton student ordered to be released from ICE detention facility",
+      "region": "China",
+      "temas": [
+        "Migración y DD. HH."
+      ],
+      "noticias": [
+        {
+          "id": "057133385f7e0786933f",
+          "titulo_original": "Chinese Princeton student ordered to be released from ICE detention facility",
+          "titulo_es": "",
+          "url": "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-04T19:25:01+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "A district judge ruled that Eva Yi Xie, who was detained in the DC airport two weeks ago, to be freed A Chinese neuroscience researcher at Princeton University has been released from an immigrant detention facility in Virginia following her arrest two weeks ago as she tried to catch a flight after a conference in Washington DC, her attorney said. US district judge Anthony Trenga ordered Eva Yi Xie to be freed, which happened around midnight Thurs",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Derecho internacional y constructivismo",
+        "pregunta": "¿Qué normas, identidades y obligaciones internacionales invocan los actores?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: China, Estados Unidos",
+        "Ámbito: Migración y DD. HH."
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -1215,53 +1261,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-c189c2924292cf09c12c",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "c189c2924292cf09c12c",
-          "titulo_original": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-03T19:21:22+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The Kremlin said the transcript ‌of the purported call was genuine ‌and ⁠showed that Paris and London ⁠wanted to keep Ukraine fighting for years and were planning for a nuclear clash with Russia",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "Rusia",
-        "Ucrania",
-        "Francia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia, Ucrania",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-21ab9473495d5a6823a9",
       "fecha": "2026-12-03",
       "titulo_fuente": "Trump signs energy and infrastructure permitting Bill into law",
@@ -1344,14 +1343,14 @@
         {
           "id": "fb8963881fadaee39640",
           "titulo_original": "US judge allows Kennedy Centre to close for Trump’s renovations",
-          "titulo_es": "",
+          "titulo_es": "El juez estadounidense permite a Kennedy Centre cerrar para las renovaciones de Trump",
           "url": "https://www.scmp.com/news/world/united-states-canada/article/3376934/us-judge-allows-kennedy-centre-close-trumps-renovations",
           "fuente": "South China Morning Post",
           "pais": "Hong Kong",
           "fecha": "2026-12-04T18:16:23+00:00",
           "estado": "publicación periodística; corroboración pendiente",
           "resumen_original": "A ⁠federal judge in Washington on ⁠Friday allowed the board of the ⁠John F. Kennedy Centre for the Performing Arts to close the venue’s main building for renovations, a victory for US President Donald Trump as he seeks to leave a lasting architectural mark on the nation’s capital. The proposed Kennedy Centre renovation is one of Trump’s ‌many efforts to reshape Washington, including a huge White House ballroom, a proposed 250-foot (76-metre) “tri",
-          "resumen_es": ""
+          "resumen_es": "Un juez ⁠federal en Washington en ⁠Friday permitió a la junta directiva del ⁠John F. Kennedy Centre for the Performing Arts cerrar el edificio principal para las renovaciones del lugar, una victoria para el presidente estadounidense Donald Trump mientras busca dejar un ar duradero"
         },
         {
           "id": "5d2bee2a0645f05cd1b7",
@@ -1766,14 +1765,14 @@
         {
           "id": "e3bcfcb8c06384e77e8f",
           "titulo_original": "Lula e presidente do Paraguai dão prioridade a acordo de Itaipu",
-          "titulo_es": "",
+          "titulo_es": "Lula y presidente de Paraguay dan prioridad a acuerdo de Itaipu",
           "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
           "fuente": "Agência Brasil (EBC)",
           "pais": "Brasil",
           "fecha": "2026-12-04T18:16:00+00:00",
           "estado": "publicación periodística; corroboración pendiente",
           "resumen_original": "O presidente Luiz Inácio Lula da Silva se reuniu, na manhã desta sexta-feira (4), com o presidente do Paraguai, Pedro Alliana. N o encontro, os dois trataram como prioridade a conclusão do Anexo C do Tratado de Itaipu. Essa parte do tratado aborda as bases financeiras da usina e as regras para precificação e prestação dos serviços de eletricidade. A ideia dos dois presidentes com a conclusão do Anexo C é dar mais previsibilidade em relação à disp",
-          "resumen_es": ""
+          "resumen_es": "El presidente Luiz Inácio Lula da Silva se reunió, en la mañana de este viernes (4), con el presidente de Paraguay, Pedro Alliana. En el encuentro, los dos trataron como prioridad la conclusión del anexo C del Tratado de Itaipu. Esta parte del tratado"
         }
       ],
       "fuentes": [
@@ -4295,232 +4294,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-3e132c1ef0fc036039ff",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "China seeks to regulate relationships between humans and robots",
-      "region": "China",
-      "temas": [
-        "Diplomacia"
-      ],
-      "noticias": [
-        {
-          "id": "3e132c1ef0fc036039ff",
-          "titulo_original": "China seeks to regulate relationships between humans and robots",
-          "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-03T18:53:03+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "BBC News"
-      ],
-      "actores_mencionados": [
-        "China"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: China",
-        "Ámbito: Diplomacia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-c47c0cdd05aa1e4bfecd",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Nvidia CEO admits chip smuggling overseas during US Senate hearing",
-      "region": "Estados Unidos",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "c47c0cdd05aa1e4bfecd",
-          "titulo_original": "Nvidia CEO admits chip smuggling overseas during US Senate hearing",
-          "titulo_es": "",
-          "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing",
-          "fuente": "Euronews",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-03T18:26:41+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Jensen Huang pledged to strengthen Nvidia's security measures as lawmakers questioned him over alleged espionage, export violations and ties to the Trump administration.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Euronews"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-61251f771f57a954f1e4",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
-      "region": "Estados Unidos",
-      "temas": [
-        "Diplomacia"
-      ],
-      "noticias": [
-        {
-          "id": "61251f771f57a954f1e4",
-          "titulo_original": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-03T17:48:16+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Senators of both parties forcefully pressed Jensen Huang on his close relationship with President Donald Trump and his acknowledged affair with Alice Huang",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Diplomacia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-47c47b9976219c0a972e",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Attacks on civilian seafarers and shipping are unacceptable, and those responsible should be held to account: UK statement at the UN Security Council",
-      "region": "Europa",
-      "temas": [
-        "Seguridad y conflictos",
-        "Organismos multilaterales"
-      ],
-      "noticias": [
-        {
-          "id": "47c47b9976219c0a972e",
-          "titulo_original": "Attacks on civilian seafarers and shipping are unacceptable, and those responsible should be held to account: UK statement at the UN Security Council",
-          "titulo_es": "",
-          "url": "https://www.gov.uk/government/speeches/attacks-on-civilian-seafarers-and-shipping-are-unacceptable-and-those-responsible-should-be-held-to-account-uk-statement-at-the-un-security-council",
-          "fuente": "GOV.UK FCDO",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-03T17:17:49+00:00",
-          "estado": "declaración de la fuente; corroboración independiente pendiente",
-          "resumen_original": "Statement by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, at the UN Security Council meeting on Maritime security.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "GOV.UK FCDO"
-      ],
-      "actores_mencionados": [
-        "ONU"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: ONU",
-        "Ámbito: Organismos multilaterales, Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-cdcced0183bf79d4f674",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Russia long prepared for any actions by Europe, United Russia faction in Duma says",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "cdcced0183bf79d4f674",
-          "titulo_original": "Russia long prepared for any actions by Europe, United Russia faction in Duma says",
-          "titulo_es": "Rusia hace mucho tiempo preparada para cualquier acción de Europa, la facción de Rusia Unida en Duma dice",
-          "url": "https://tass.com/politics/2229211",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-03T16:47:31+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "According to the statement, Russia would \"utilize its full potential in the event of any attempt to attack Russian borders\"",
-          "resumen_es": "Según la declaración, Rusia \"utilizaría todo su potencial en caso de cualquier intento de atacar las fronteras rusas\""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-82e9d0d8ecb557538caa",
       "fecha": "2026-12-04",
       "titulo_fuente": "John Bolton sentenced to six months in prison for mishandling classified information",
@@ -4920,6 +4693,90 @@
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
         "Actores relevantes: Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-32a7765e4f4d6bb7879e",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "US Supreme Court refuses to halt execution of Ford Hood shooter Nidal Hasan",
+      "region": "Internacional",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "32a7765e4f4d6bb7879e",
+          "titulo_original": "US Supreme Court refuses to halt execution of Ford Hood shooter Nidal Hasan",
+          "titulo_es": "Tribunal Supremo de Estados Unidos se niega a detener la ejecución de Ford Hood shooter Nidal Hasan",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-04T19:37:46+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The US Supreme Court refused on Friday to halt the firing squad execution of former Army major Nidal Hasan for killing 13 people at Fort Hood in Texas in 2009. The military is scheduled to carry out its first execution since 1961 on Saturday at Fort Hood after a last-minute court fight. The court handed down the decision in a brief order without detailing its reasoning, as is common in emergency applications. There were no noted dissents. Hasan’s",
+          "resumen_es": "El Tribunal Supremo de EE.UU. se negó el viernes a detener la ejecución del ex comandante del Ejército Nidal Hasan por matar a 13 personas en Fort Hood en Texas en 2009. El ejército está programado para llevar a cabo su primera ejecución desde 1961 en Saturda"
+        }
+      ],
+      "fuentes": [
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-7443f6f1c1329a6bc157",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "El Tribunal Supremo autoriza la ejecución por fusilamiento de Nidal Hasan, autor de la matanza de Fort Hood",
+      "region": "Internacional",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "7443f6f1c1329a6bc157",
+          "titulo_original": "El Tribunal Supremo autoriza la ejecución por fusilamiento de Nidal Hasan, autor de la matanza de Fort Hood",
+          "titulo_es": "",
+          "url": "https://elpais.com/us/2026-12-04/el-tribunal-supremo-autoriza-la-ejecucion-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood.html",
+          "fuente": "El País",
+          "pais": "España",
+          "fecha": "2026-12-04T19:26:19+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "La decisión de los magistrados da luz verde a la primera ejecución militar desde 1961. Está fijada para este sábado en Texas",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "El País"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -5552,26 +5409,14 @@
           "estado": "publicación periodística; corroboración pendiente",
           "resumen_original": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
           "resumen_es": "Los dos gobiernos condenan las afirmaciones de Moscú de un llamado filtrado entre sus líderes y la convocatoria de sus embajadores."
-        },
-        {
-          "id": "eed8407b787e79da6bae",
-          "titulo_original": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-          "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-03T18:48:17+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
-          "resumen_es": ""
         }
       ],
       "fuentes": [
         "BBC News"
       ],
       "actores_mencionados": [
-        "Francia",
-        "Rusia"
+        "Rusia",
+        "Francia"
       ],
       "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
@@ -5727,14 +5572,14 @@
         {
           "id": "24a45ac610a8be20cdf1",
           "titulo_original": "MPs say Burnham’s BBC licence fee plan could turn into winter fuel-style crisis",
-          "titulo_es": "",
+          "titulo_es": "Los parlamentarios dicen que el plan de licencias de la BBC de Burnham podría convertirse en crisis de estilo de combustible invernal",
           "url": "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps",
           "fuente": "The Guardian",
           "pais": "Reino Unido",
           "fecha": "2026-12-04T18:16:11+00:00",
           "estado": "publicación periodística; corroboración pendiente",
           "resumen_original": "Proposal to extend fee to streamers faces growing backlash, with MPs reporting ‘a lot of incoming’ from constituents MPs are facing a groundswell of opposition to a plan to make subscribers of Netflix and other streaming services pay the BBC’s licence fee, amid a growing backlash against the proposal. Some of Andy Burnham’s own MPs are among those warning that the proposal has cut through to their constituents. Some have even warned it risks a re",
-          "resumen_es": ""
+          "resumen_es": "Propuesta para extender la tasa a los transbordadores se enfrenta a una creciente reacción posterior, con los parlamentarios que informan de “mucho ingreso” de los constituyentes Los parlamentarios están enfrentando una oleada de oposición a un plan para hacer suscriptores de Netflix y otros servicios de streaming pagan el BB"
         }
       ],
       "fuentes": [
@@ -5813,14 +5658,14 @@
         {
           "id": "dd11f5b2b47e58e1630f",
           "titulo_original": "Russian bobsledders cleared for double, four-seat int’l race competitions — Degtyarev",
-          "titulo_es": "",
+          "titulo_es": "Bobsledders rusos despejados para competiciones dobles de cuatro asientos int’l - Degtyarev",
           "url": "https://tass.com/sports/2229911",
           "fuente": "TASS",
           "pais": "Rusia",
           "fecha": "2026-12-04T18:13:26+00:00",
           "estado": "publicación periodística; corroboración pendiente",
           "resumen_original": "The Russian sports minister said the CAS tribunal lifted the ban on the participation of athletes with neutral status in team competitions",
-          "resumen_es": ""
+          "resumen_es": "El ministro ruso de deportes dijo que el tribunal de CAS levantó la prohibición de la participación de atletas con estatus neutral en las competiciones de equipo"
         }
       ],
       "fuentes": [
@@ -5857,14 +5702,14 @@
         {
           "id": "ab32c7124ee061a4cf6d",
           "titulo_original": "Girl dies after incident on small boat trying to cross Channel",
-          "titulo_es": "",
+          "titulo_es": "La chica muere después de un incidente en el pequeño barco tratando de cruzar el Canal",
           "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
           "fuente": "The Guardian",
           "pais": "Reino Unido",
           "fecha": "2026-12-04T18:08:58+00:00",
           "estado": "publicación periodística; corroboración pendiente",
           "resumen_original": "Police investigation has begun, officials say, into death of child who is believed to be of primary school age A girl has died after an incident on a small boat crossing the Channel. Kent police were notified at 9.15am on Friday that a child was receiving medical treatment onboard the vessel. The girl, believed to be of primary school age, was airlifted to hospital shortly afterwards but was later pronounced dead. Continue reading...",
-          "resumen_es": ""
+          "resumen_es": "La investigación policial ha comenzado, dicen los funcionarios, a la muerte de niños que se cree que son de la edad escolar primaria Una niña ha muerto después de un incidente en un pequeño bote que cruza el Canal. La policía de Kent fue notificada a las 9.15 am el viernes que un chil"
         }
       ],
       "fuentes": [
@@ -5943,14 +5788,14 @@
         {
           "id": "74120ac26ea38013cbd0",
           "titulo_original": "Syria says will not tolerate any violation of Israel truce: state media",
-          "titulo_es": "",
+          "titulo_es": "Siria dice que no tolerará ninguna violación de la tregua de Israel: los medios estatales",
           "url": "https://www.thehindu.com/news/international/syria-says-will-not-tolerate-any-violation-of-israel-truce-state-media/article71778595.ece",
           "fuente": "The Hindu",
           "pais": "India",
           "fecha": "2026-12-04T18:03:09+00:00",
           "estado": "publicación periodística; corroboración pendiente",
           "resumen_original": "A source at the Syrian foreign ministry affirmed \"Damascus's commitment to maintaining security and stability along the disengagement line and to preventing any breaches that might threaten the current truce\", state news agency reported",
-          "resumen_es": ""
+          "resumen_es": "Una fuente del ministerio extranjero sirio afirmó \"el compromiso de Damascus de mantener la seguridad y la estabilidad a lo largo de la línea de separación y prevenir cualquier violación que pudiera amenazar la actual tregua\", informó la agencia estatal de noticias"
         }
       ],
       "fuentes": [
@@ -6972,6 +6817,139 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-c661f99dfddcb0765a63",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Bangladesh’s Aliss Al Islam suspended from bowling in international cricket - The Indian Express",
+      "region": "Asia-Pacífico",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "c661f99dfddcb0765a63",
+          "titulo_original": "Bangladesh’s Aliss Al Islam suspended from bowling in international cricket - The Indian Express",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdXRKMUVOalFPeG9pLTN1Q0hqZUhkUjRZY2VZVEJwX2xLZmU3SEJNSTJaR2lqazV0Y0txdmhKTko2NTVDNnlnSThBNTRKb050QmZ5cThmYkFPZUJJcHM1VE9icXdiQzdEb3VRUDhwWUx6aFFDc2stYUYxV1JZS0QzYUNtVVFmTnU4QWVTOFRaMjUzVnVYQVdtendVYmxiNjRiSk1xRThfREhFeGRSOVQ4S05zc1lIN0t6UmhqTWJ6ZkPSAccBQVVfeXFMT0wySU41Z0FuWWcxdVRiOGRReTNVbTd5Y1k0X19oaElDRXVRenhxZWFCcTNQSG94Y2lpSlZqSmhKc1h4djlINExaVDFJd1pKSkdhYWgzNlhTYmlZYVpUX2hKdmRqVVZMUHJrTUJrTmR2UDNYWVplOHdVMTQxaUVzbmtYUjAwU09BNXh0S2EwRmE4UU1qQXdrVHBEY1pZUk1tT3ZCVGhGSzdLZGNuVGdLRXg5em9fb0FMUHB5LUdlb3RINGU5Wkhybw?oc=5",
+          "fuente": "The Indian Express",
+          "pais": "India",
+          "fecha": "2026-12-04T16:31:20+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Bangladesh’s Aliss Al Islam suspended from bowling in international cricket The Indian Express",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Indian Express"
+      ],
+      "actores_mencionados": [
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: India"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-63573cbc0a6ecb251c66",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "EN DIRECT, guerre en Ukraine : Paris et Londres dénoncent une « manœuvre » de Moscou et appellent la Russie à s’engager sérieusement dans les négociations de paix",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "63573cbc0a6ecb251c66",
+          "titulo_original": "EN DIRECT, guerre en Ukraine : Paris et Londres dénoncent une « manœuvre » de Moscou et appellent la Russie à s’engager sérieusement dans les négociations de paix",
+          "titulo_es": "",
+          "url": "https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-paris-et-londres-appellent-moscou-a-mettre-fin-a-ses-man-uvres-dilatoires-flagrantes-et-a-s-engager-dans-des-discussions_6816226_3210.html",
+          "fuente": "Le Monde",
+          "pais": "Francia",
+          "fecha": "2026-12-04T16:30:49+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Downing Street et l’Elysée estiment que les accusations russes concernant un prétendu échange entre Emmanuel Macron et Andy Burnham, ainsi que la convocation des ambassadeurs français et britannique à Moscou, « marquent un nouveau point bas pour le Kremlin ».",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Le Monde"
+      ],
+      "actores_mencionados": [
+        "Ucrania",
+        "Francia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Ucrania"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-5dcc75fab8e173f30f7a",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "‘Nobody cared about him’: Trump hedges on signing new Epstein files bill",
+      "region": "Estados Unidos",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "5dcc75fab8e173f30f7a",
+          "titulo_original": "‘Nobody cared about him’: Trump hedges on signing new Epstein files bill",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-04T16:13:27+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
