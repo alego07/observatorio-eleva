@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-04T21:32:40.004264+00:00",
+  "created_utc": "2026-12-04T22:14:44.411821+00:00",
   "events": [
     {
       "id": "a-3022601a9a45040ae6ed",
@@ -213,14 +213,119 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-28898fc546f0ad9f3169",
+      "id": "a-2644c6bd0d3ef696cd0c",
       "fecha": "2026-12-04",
-      "titulo_fuente": "U.S. Supreme Court refuses to halt firing squad execution of Fort Hood shooter",
-      "region": "Estados Unidos",
+      "titulo_fuente": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+      "region": "China",
+      "temas": [
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "2644c6bd0d3ef696cd0c",
+          "titulo_original": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+          "titulo_es": "Trump lidera a Estados Unidos en la carrera de IA con China como TSMC promete otros US$100 mil millones",
+          "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-04T21:52:05+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Taiwan Semiconductor Manufacturing Company (TSMC), the world’s biggest artificial intelligence chipmaker, announced an additional US$100 billion investment in the US on Friday as Washington seeks to onshore chipmaking, the technology underpinning its AI race with China. “Whoever wins the superintelligence wins, and we have a good lead,” US President Donald Trump said while attending a groundbreaking ceremony in Phoenix, Arizona, marking the lates",
+          "resumen_es": "Taiwan Semiconductor Manufacturing Company (TSMC), el mayor fabricante de chips de inteligencia artificial del mundo, anunció una inversión adicional de US$100 mil millones en los EE.UU. el viernes mientras Washington busca en la fabricación de chips en tierra, la subp"
+        }
+      ],
+      "fuentes": [
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "China",
+        "Taiwán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: China, Estados Unidos, Taiwán",
+        "Ámbito: Comercio y finanzas"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-7f3b1f1c5e9ef389944a",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "US, NATO, EU, Ukraine, E5 say ready to negotiate with Russia",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "7f3b1f1c5e9ef389944a",
+          "titulo_original": "US, NATO, EU, Ukraine, E5 say ready to negotiate with Russia",
+          "titulo_es": "Estados Unidos, OTAN, UE, Ucrania, E5 dicen listos para negociar con Rusia",
+          "url": "https://tass.com/world/2229989",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-04T21:39:46+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Talks should commence as soon as possible at the level of envoys, the joint statement says",
+          "resumen_es": "Las conversaciones deben comenzar lo antes posible a nivel de enviados, según la declaración conjunta"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania",
+        "Posible decisión institucional o negociación"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-5a3d7369c248600a2f49",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "US Supreme Court refuses to halt execution of military base shooter",
+      "region": "Internacional",
       "temas": [
         "Seguridad y conflictos"
       ],
       "noticias": [
+        {
+          "id": "5a3d7369c248600a2f49",
+          "titulo_original": "US Supreme Court refuses to halt execution of military base shooter",
+          "titulo_es": "Tribunal Supremo de Estados Unidos se niega a detener la ejecución de disparos militares de base",
+          "url": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter",
+          "fuente": "Euronews",
+          "pais": "Unión Europea",
+          "fecha": "2026-12-04T21:30:28+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Nidal Hasan is scheduled to be executed on Saturday at Fort Hood in Texas, the same military base where he carried out the 2009 mass shooting.",
+          "resumen_es": "Nidal Hasan será ejecutado el sábado en Fort Hood en Texas, la misma base militar donde realizó el tiroteo masivo de 2009."
+        },
         {
           "id": "28898fc546f0ad9f3169",
           "titulo_original": "U.S. Supreme Court refuses to halt firing squad execution of Fort Hood shooter",
@@ -234,18 +339,6 @@
           "resumen_es": "Los abogados de Nidal Hasan dijeron que sería la primera persona ejecutada por autoridades federales o militares en la era moderna de la pena de muerte sin la oportunidad de impugnar su sentencia en el tribunal federal de distrito"
         },
         {
-          "id": "bcaa53b43fd302cd53f3",
-          "titulo_original": "Supreme Court rejects stay of execution for Fort Hood shooter - Politico",
-          "titulo_es": "Tribunal Supremo rechaza la suspensión de la ejecución para el tirador de Fort Hood - Politico",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejhHYm5vVlZwVnlfRk9jYVBrNGZJMlRsMS1hdkxkM1dlam5ENG9aUGVfSU5PMGh3SDVVWUI3WVZmMXVHdi16OUFYVmRRdGJmV0V3dTl2ZGhjNVFXZVVsVlVMMGRPMnJDVlhtZHJTUFVzb05CUUdqNzRtaWh6ZWRWYjB2SVFXTjhxOTBvZ28wRUc3TFJmU2xreHdybjlJNndWUW5vdA?oc=5",
-          "fuente": "POLITICO US",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-04T19:48:00+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Supreme Court rejects stay of execution for Fort Hood shooter Politico",
-          "resumen_es": "Tribunal Supremo rechaza la suspensión de ejecución para el tirador de Fort Hood Politico"
-        },
-        {
           "id": "32a7765e4f4d6bb7879e",
           "titulo_original": "US Supreme Court refuses to halt execution of Ford Hood shooter Nidal Hasan",
           "titulo_es": "Tribunal Supremo de Estados Unidos se niega a detener la ejecución de Ford Hood shooter Nidal Hasan",
@@ -256,30 +349,17 @@
           "estado": "publicación periodística; corroboración pendiente",
           "resumen_original": "The US Supreme Court refused on Friday to halt the firing squad execution of former Army major Nidal Hasan for killing 13 people at Fort Hood in Texas in 2009. The military is scheduled to carry out its first execution since 1961 on Saturday at Fort Hood after a last-minute court fight. The court handed down the decision in a brief order without detailing its reasoning, as is common in emergency applications. There were no noted dissents. Hasan’s",
           "resumen_es": "El Tribunal Supremo de EE.UU. se negó el viernes a detener la ejecución del ex comandante del Ejército Nidal Hasan por matar a 13 personas en Fort Hood en Texas en 2009. El ejército está programado para llevar a cabo su primera ejecución desde 1961 en Saturda"
-        },
-        {
-          "id": "21c798ab2d0921397592",
-          "titulo_original": "Supreme Court declines to pause firing squad execution of Fort Hood shooter Nidal Hasan - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xQmhxTTE4LUJvMHJSSDdjX080WTJubXBhRGN6NWhlS0lNR1hVdGIyeXpyejJuc2hlcjVzUEN6aXhRYS16Y3hUXzZ1M3pEREtzQXNqaGdnOE9pMUllRWhFdnVPYVoxRFN3QjM4Z0hFdndvUTlSalVJbA?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-04T19:20:30+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Supreme Court declines to pause firing squad execution of Fort Hood shooter Nidal Hasan CNN",
-          "resumen_es": ""
         }
       ],
       "fuentes": [
-        "CNN",
-        "POLITICO US",
+        "Euronews",
         "South China Morning Post",
         "The Hindu"
       ],
       "actores_mencionados": [
         "Estados Unidos"
       ],
-      "fuentes_independientes": 4,
+      "fuentes_independientes": 3,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
       "marco_teorico": {
         "nombre": "Realismo y dilema de seguridad",
@@ -288,7 +368,7 @@
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 7,
+      "prioridad_orientativa": 6,
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
         "Actores relevantes: Estados Unidos",
@@ -1293,6 +1373,114 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-3856c1f74bb3d2f5ddea",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+      "region": "Estados Unidos",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "3856c1f74bb3d2f5ddea",
+          "titulo_original": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+          "titulo_es": "El ex consejero de Trump John Bolton sentenciado a seis meses de prisión",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-04T21:35:44+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+          "resumen_es": "El ex Asesor de Seguridad Nacional John Bolton fue condenado a seis meses de prisión después de declararse culpable."
+        },
+        {
+          "id": "bcd29d93ed50f60a6bb9",
+          "titulo_original": "Trump adviser-turned-critic John Bolton gets 6 months in prison",
+          "titulo_es": "Trump asesor de crítica John Bolton tiene 6 meses de prisión",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376937/trump-adviser-turned-critic-john-bolton-gets-6-months-prison",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-04T19:05:44+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "John Bolton, a former national security adviser to Donald Trump who later became a persistent critic of the US president, was sentenced to six months in federal prison on Friday for illegally retaining classified information to prepare a memoir. US District Judge Theodore Chuang told Bolton, 78, that he endangered US national security by sending diary entries containing highly sensitive information about his tenure during Trump’s ‌first administr",
+          "resumen_es": "John Bolton, ex asesor de seguridad nacional de Donald Trump que luego se convirtió en un persistente crítico del presidente estadounidense, fue condenado a seis meses en prisión federal el viernes por retener ilegalmente información clasificada para prepararme a mí"
+        },
+        {
+          "id": "82e9d0d8ecb557538caa",
+          "titulo_original": "John Bolton sentenced to six months in prison for mishandling classified information",
+          "titulo_es": "John Bolton sentenciado a seis meses de prisión por mal manejo de información clasificada",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-04T18:51:00+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Bolton became a political enemy of Trump after serving under him and had pleaded guilty in June John Bolton, the former US national security adviser who became a political enemy of Donald Trump after serving under him, has been sentenced to six months in prison for mishandling classified information. Bolton pleaded guilty in June to a charge of mishandling classified information. Continue reading...",
+          "resumen_es": "Bolton se convirtió en un enemigo político de Trump después de servir bajo él y se había declarado culpable en junio John Bolton, el ex asesor de seguridad nacional estadounidense que se convirtió en un enemigo político de Donald Trump después de servir bajo él, ha sido sentenciado a"
+        },
+        {
+          "id": "d0297a445e6b82843fab",
+          "titulo_original": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
+          "titulo_es": "El ex asesor de seguridad nacional de Trump Bolton condenó a seis meses de prisión",
+          "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-04T18:31:20+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Top Trump critic, who served in president's first term, pleaded guilty to mishandling classified info in June.",
+          "resumen_es": "El crítico de Trump, que sirvió en el primer mandato del presidente, se declaró culpable de mal manejo de información clasificada en junio."
+        },
+        {
+          "id": "7d49180e050b713e6fa2",
+          "titulo_original": "Will Amb. John Bolton go to prison? - CNN",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42VWVCT2lSeUVTSG56REpVTUtuYVZrZGRtOWhuSnlkZ1RHU2tnRVVrOW5OeUhSUlFhOVdnNnJGZFgxT2QtUnpGYlZnWk9hN2c5X1l0Umd5TEdjbFdGa19xR2pBTjdoM2l2elVjdkE0ZnItTDJINmVjNmdodGNPdw?oc=5",
+          "fuente": "CNN",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-04T13:51:03+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Will Amb. John Bolton go to prison? CNN",
+          "resumen_es": ""
+        },
+        {
+          "id": "f1e162a7428cbae64088",
+          "titulo_original": "John Bolton, former Trump national security adviser, sentenced to six months in prison - CNN",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YMUt6ZFhMS1FHN2V6b2lmYTdxSlplalhwSTBudTJGR3lSVXhORUY5TnBHaDBNYk1nRENEdkczaTJyd3lGOWRSd0EtVVNxX2pfem5TcUNMa2RjMmlMRWd6V3RfYjNaamwzbFdmRzkycw?oc=5",
+          "fuente": "CNN",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-04T10:00:15+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "John Bolton, former Trump national security adviser, sentenced to six months in prison CNN",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera",
+        "CNN",
+        "South China Morning Post",
+        "The Guardian"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 4,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 5,
+      "motivos_seleccion": [
+        "Cobertura de fuentes distintas",
+        "Actores relevantes: Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-32267ee9572436f3337a",
       "fecha": "2026-12-04",
       "titulo_fuente": "US envoys discuss recent consultations with Russia with EU, Ukraine officials",
@@ -1378,6 +1566,51 @@
       "motivos_seleccion": [
         "Actores relevantes: Rusia",
         "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-2cbc71db344ba14195f1",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Trump joins TSMC groundbreaking for Arizona chip campus",
+      "region": "Estados Unidos",
+      "temas": [
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "2cbc71db344ba14195f1",
+          "titulo_original": "Trump joins TSMC groundbreaking for Arizona chip campus",
+          "titulo_es": "Trump se une al TSMC innovador para el campus del chip de Arizona",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-04T21:02:42+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "TSMC announces $100bn investment boost, expanding Arizona operations to counter AI-driven semiconductor demand surges.",
+          "resumen_es": "TSMC anuncia un aumento de inversión de $100bn, ampliando las operaciones de Arizona para contrarrestar los aumentos de demanda semiconductores impulsados por AI."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Comercio y finanzas"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -3636,6 +3869,51 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-7686146579360c46be8f",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "December 3, 2026 The Honorable Donald J. Trump The Honorable Howard W. Lutnick President of the United States Secretary The Whit - Politico",
+      "region": "Estados Unidos",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "7686146579360c46be8f",
+          "titulo_original": "December 3, 2026 The Honorable Donald J. Trump The Honorable Howard W. Lutnick President of the United States Secretary The Whit - Politico",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RanAwTXJxUVo1UjVoNmRTZEhYOWFFaU43NUtEb3hOVTFzNGY5UEdwX3VYMTFZaFJjeEwtYmtFNUh6U1BCLW1SamxYUWhVQ0Y2b21aUG9wZGZJQVNNbHJCUzJNQWNGdlp3aGRvTFJEeDZhVW11Znc?oc=5",
+          "fuente": "POLITICO US",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-04T09:46:17+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "December 3, 2026 The Honorable Donald J. Trump The Honorable Howard W. Lutnick President of the United States Secretary The Whit Politico",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "POLITICO US"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-35b2d45bb22f90a5dc30",
       "fecha": "2026-12-04",
       "titulo_fuente": "Key Democrats warn Trump, top administration officials against witness tampering - CNN",
@@ -4224,34 +4502,45 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-575af39fae312bcc5edd",
+      "id": "a-11e87ac1b360f3d479eb",
       "fecha": "2026-12-04",
-      "titulo_fuente": "Grassroots supporters are starting to refill Trump’s war chest after the midterms - Politico",
-      "region": "Estados Unidos",
+      "titulo_fuente": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "region": "Internacional",
       "temas": [
         "Seguridad y conflictos"
       ],
       "noticias": [
         {
-          "id": "575af39fae312bcc5edd",
-          "titulo_original": "Grassroots supporters are starting to refill Trump’s war chest after the midterms - Politico",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0pnM2NNZUplWTcwMkpFeExldDl2bGRpcjJGS0ZtZ0xkSFRZeW16MEtsSWRhVmQ0Mk5lU3RiMVdzcjJNeDVCY19JSTFhMjVVc0p5eW1SM3Nvbld1VEhtZE16VHZlTG83WWJGLXlfUElWVk1zZEVjOUxadU5RTUZlZzVuNF92Z2N1QWc?oc=5",
+          "id": "11e87ac1b360f3d479eb",
+          "titulo_original": "US Supreme Court will not stop Fort Hood attacker's execution",
+          "titulo_es": "El Tribunal Supremo de EE.UU. no parará la ejecución de Fort Hood attacker",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-04T21:00:52+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
+          "resumen_es": "La ejecución de Nidal Hasan, que mató a 13 soldados desarmados en una base de Texas en 2009, se había retrasado varias veces."
+        },
+        {
+          "id": "bcaa53b43fd302cd53f3",
+          "titulo_original": "Supreme Court rejects stay of execution for Fort Hood shooter - Politico",
+          "titulo_es": "Tribunal Supremo rechaza la suspensión de la ejecución para el tirador de Fort Hood - Politico",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejhHYm5vVlZwVnlfRk9jYVBrNGZJMlRsMS1hdkxkM1dlam5ENG9aUGVfSU5PMGh3SDVVWUI3WVZmMXVHdi16OUFYVmRRdGJmV0V3dTl2ZGhjNVFXZVVsVlVMMGRPMnJDVlhtZHJTUFVzb05CUUdqNzRtaWh6ZWRWYjB2SVFXTjhxOTBvZ28wRUc3TFJmU2xreHdybjlJNndWUW5vdA?oc=5",
           "fuente": "POLITICO US",
           "pais": "Estados Unidos",
-          "fecha": "2026-12-04T03:58:00+00:00",
+          "fecha": "2026-12-04T19:48:00+00:00",
           "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Grassroots supporters are starting to refill Trump’s war chest after the midterms Politico",
-          "resumen_es": ""
+          "resumen_original": "Supreme Court rejects stay of execution for Fort Hood shooter Politico",
+          "resumen_es": "Tribunal Supremo rechaza la suspensión de ejecución para el tirador de Fort Hood Politico"
         }
       ],
       "fuentes": [
+        "BBC News",
         "POLITICO US"
       ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
+      "actores_mencionados": [],
+      "fuentes_independientes": 2,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
       "marco_teorico": {
         "nombre": "Realismo y dilema de seguridad",
@@ -4260,216 +4549,10 @@
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
+      "prioridad_orientativa": 3,
       "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
+        "Cobertura de fuentes distintas",
         "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-ec58564f0954ab71aa43",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Clock ticking, U.S. senators see path to deal to avoid government shutdown",
-      "region": "Oriente Medio",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "ec58564f0954ab71aa43",
-          "titulo_original": "Clock ticking, U.S. senators see path to deal to avoid government shutdown",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/clock-ticking-us-senators-see-path-to-deal-to-avoid-government-shutdown/article71775695.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-04T03:02:07+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Funding for U.S. federal agencies expires on December 11, including Federal Aviation Administration operations; Democrats seek vote to end offensive ​Iran operations",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, Irán"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-f3d356ab450086048c4a",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "‘What was your first clue, Sherlock?’ Jensen Huang grilled over affair with alleged Chinese spy - The Indian Express",
-      "region": "China",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "f3d356ab450086048c4a",
-          "titulo_original": "‘What was your first clue, Sherlock?’ Jensen Huang grilled over affair with alleged Chinese spy - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZkpuc0owTlFWNkVYeXBTQUFIbmdFSjFwWHJjTXh4QjA0ZzM3ZkdJNHB3dFRfRE4zeUw2MV9GUE5UbEhyR3QwWmliN045LUpJRUhORGo1YzNiYlZXR2FkY2UzREQ0UWdRaGRwRU00Yk1GUDNjRWdfZTBVaE4xRmxKNjg5Tmw2ZHhpOW1pTXBKVHpkcVdpblpTU1FyU1lCTm9zV2MxcS1FNWlPcHlKQ1VDNlpmNTJ6MVlkazIxQmpiNnNMSTNvMmxXd2V2dExCRUkwd1Nv0gHaAUFVX3lxTFBlMjNuaXc0S3hqa0NsVkF3NFNZaTJrQ3J5LV84eTM5NGY0NmRiUzVYOWFocmZVb1JoTm1NWWhJcmNybnIwWVhidWxrY2dOM2Y3YU1MMDJwN1JMNnBNSUVOZ3RBR1R4UGJ4Z19FYnBkREFRT3E3UGZqQjBZQUxhTWY4bWJ2dTBxNUJXM3hQRlhIdFg1dW9wV0E1dEpBeDE4Yk1DYWowU21QNDctSzZrcGlBZ2hzRks3VHVIZmp0dGo0Q3pQV2hrcF9hY0p5Y2JzWDlkalFmanFkazBn?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-04T01:56:52+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "‘What was your first clue, Sherlock?’ Jensen Huang grilled over affair with alleged Chinese spy The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "China",
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: China, India"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-82e9d0d8ecb557538caa",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "John Bolton sentenced to six months in prison for mishandling classified information",
-      "region": "Estados Unidos",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "82e9d0d8ecb557538caa",
-          "titulo_original": "John Bolton sentenced to six months in prison for mishandling classified information",
-          "titulo_es": "John Bolton sentenciado a seis meses de prisión por mal manejo de información clasificada",
-          "url": "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-04T18:51:00+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Bolton became a political enemy of Trump after serving under him and had pleaded guilty in June John Bolton, the former US national security adviser who became a political enemy of Donald Trump after serving under him, has been sentenced to six months in prison for mishandling classified information. Bolton pleaded guilty in June to a charge of mishandling classified information. Continue reading...",
-          "resumen_es": "Bolton se convirtió en un enemigo político de Trump después de servir bajo él y se había declarado culpable en junio John Bolton, el ex asesor de seguridad nacional estadounidense que se convirtió en un enemigo político de Donald Trump después de servir bajo él, ha sido sentenciado a"
-        },
-        {
-          "id": "6613201eb306be6a0b24",
-          "titulo_original": "John Bolton gets 6 months in prison for classified information breaches - Politico",
-          "titulo_es": "John Bolton recibe 6 meses de prisión por infracciones de información clasificadas - Politico",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb1V3THFKMTEzc1J6cENxZm5VSzlkX2QyZ1pRRHFTeElxZkhKb1hlaWlNQ0ktRzlDT2lRRFMtQU1hREVFSHNrQ0FaUGUxMWhPX2t4SjVzb1EzQXFPdEFwYm14Wk9UVWZtcDhnQTg1MTRFb2dMQWlqVVpZUVJBbHZoQUpxVTlWbnhXS09DMA?oc=5",
-          "fuente": "POLITICO US",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-04T18:44:00+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "John Bolton gets 6 months in prison for classified information breaches Politico",
-          "resumen_es": "John Bolton tiene 6 meses de prisión por infracciones de información clasificadas Politico"
-        }
-      ],
-      "fuentes": [
-        "POLITICO US",
-        "The Guardian"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 2,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 3,
-      "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
-        "Actores relevantes: Estados Unidos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-d0297a445e6b82843fab",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
-      "region": "Estados Unidos",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "d0297a445e6b82843fab",
-          "titulo_original": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
-          "titulo_es": "El ex asesor de seguridad nacional de Trump Bolton condenó a seis meses de prisión",
-          "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-12-04T18:31:20+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Top Trump critic, who served in president's first term, pleaded guilty to mishandling classified info in June.",
-          "resumen_es": "El crítico de Trump, que sirvió en el primer mandato del presidente, se declaró culpable de mal manejo de información clasificada en junio."
-        },
-        {
-          "id": "f1e162a7428cbae64088",
-          "titulo_original": "John Bolton, former Trump national security adviser, sentenced to six months in prison - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YMUt6ZFhMS1FHN2V6b2lmYTdxSlplalhwSTBudTJGR3lSVXhORUY5TnBHaDBNYk1nRENEdkczaTJyd3lGOWRSd0EtVVNxX2pfem5TcUNMa2RjMmlMRWd6V3RfYjNaamwzbFdmRzkycw?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-04T10:00:15+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "John Bolton, former Trump national security adviser, sentenced to six months in prison CNN",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera",
-        "CNN"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 2,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 3,
-      "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
-        "Actores relevantes: Estados Unidos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -4705,6 +4788,225 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-701ba940287ad1d58c18",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "701ba940287ad1d58c18",
+          "titulo_original": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
+          "titulo_es": "Declaración de la UE, E5, OTAN y Ucrania sobre la actual Consulta de Paz y Seguridad Ucrania",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
+          "fuente": "Noticias del Consejo de la UE",
+          "pais": "Unión Europea",
+          "fecha": "2026-12-04T22:05:00+00:00",
+          "estado": "declaración de la fuente; corroboración independiente pendiente",
+          "resumen_original": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation.",
+          "resumen_es": "Declaración de la UE, E5, OTAN y Ucrania sobre la actual Consulta de Paz y Seguridad de Ucrania."
+        }
+      ],
+      "fuentes": [
+        "Noticias del Consejo de la UE"
+      ],
+      "actores_mencionados": [
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Ucrania"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-7782e83701b975f92305",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Trump posthumously pardons jazz legend Billie Holiday",
+      "region": "Estados Unidos",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "7782e83701b975f92305",
+          "titulo_original": "Trump posthumously pardons jazz legend Billie Holiday",
+          "titulo_es": "Trump perdona con humildad la leyenda del jazz Billie Holiday",
+          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-04T21:55:57+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+          "resumen_es": "El perdón de Trump llega casi 80 años después de que el cantante de jazz fuera condenado por poseer narcóticos."
+        }
+      ],
+      "fuentes": [
+        "BBC News"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-acef06bab0f54d8ef4dc",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+      "region": "Europa",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "acef06bab0f54d8ef4dc",
+          "titulo_original": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+          "titulo_es": "Cómo Gukesh Dommaraju está inspirando a los próximos ‘superhéroes de la India’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-04T21:50:58+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+          "resumen_es": "Cómo Gukesh Dommaraju está inspirando a los próximos ‘superhéroes de la India’"
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: India"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-696fa16f3b6b58e31a2d",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Trump says he ‘rather not focus on’ Epstein files as he reviews bill seeking their release",
+      "region": "Estados Unidos",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "696fa16f3b6b58e31a2d",
+          "titulo_original": "Trump says he ‘rather not focus on’ Epstein files as he reviews bill seeking their release",
+          "titulo_es": "Trump dice que “no se centra en” Epstein archivos como él revisa la factura buscando su liberación",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-bill-epstein-files",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-04T21:31:20+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "President gave no indication on whether he would sign the measure, which passed in Congress and would allow challenges to DoJ withholding the records Donald Trump on Friday said he would look at the measure passed by ⁠Congress to force the release ⁠of more files ​related to the late convicted sex offender Jeffrey Epstein but gave no indication whether he would sign it into law. “We’ll take a look at it. It has not been sent ⁠to me yet,” the presi",
+          "resumen_es": "El presidente no dio ninguna indicación de si firmaría la medida, que pasó en el Congreso y permitiría desafíos a DoJ reteniendo los registros Donald Trump el viernes dijo que miraría la medida aprobada por ⁠Congress para obligar a la"
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-d212410e4d0f5fb98f89",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Colombia arrests three linked to bombing attacks on media outlets",
+      "region": "América Latina",
+      "temas": [
+        "Seguridad y conflictos",
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "d212410e4d0f5fb98f89",
+          "titulo_original": "Colombia arrests three linked to bombing attacks on media outlets",
+          "titulo_es": "Colombia detiene a tres atentados contra los medios de comunicación",
+          "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-04T21:12:19+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Authorities say they foiled six planned attacks as violence resurges a decade after a historic peace deal.",
+          "resumen_es": "Las autoridades dicen que frustraron seis ataques planeados mientras la violencia resurge una década después de un acuerdo histórico de paz."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Energía y clima, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-7472de3c4dda27616864",
       "fecha": "2026-12-04",
       "titulo_fuente": "Why Nvidia and Jensen Huang should brace for further barrage of investigations",
@@ -4872,48 +5174,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: Estados Unidos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-11e87ac1b360f3d479eb",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "region": "Internacional",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "11e87ac1b360f3d479eb",
-          "titulo_original": "US Supreme Court will not stop Fort Hood attacker's execution",
-          "titulo_es": "El Tribunal Supremo de EE.UU. no parará la ejecución de Fort Hood attacker",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-04T21:00:52+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
-          "resumen_es": "La ejecución de Nidal Hasan, que mató a 13 soldados desarmados en una base de Texas en 2009, se había retrasado varias veces."
-        }
-      ],
-      "fuentes": [
-        "BBC News"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -5750,50 +6010,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Ámbito: Migración y DD. HH."
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-bcd29d93ed50f60a6bb9",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Trump adviser-turned-critic John Bolton gets 6 months in prison",
-      "region": "Estados Unidos",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "bcd29d93ed50f60a6bb9",
-          "titulo_original": "Trump adviser-turned-critic John Bolton gets 6 months in prison",
-          "titulo_es": "Trump asesor de crítica John Bolton tiene 6 meses de prisión",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376937/trump-adviser-turned-critic-john-bolton-gets-6-months-prison",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-04T19:05:44+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "John Bolton, a former national security adviser to Donald Trump who later became a persistent critic of the US president, was sentenced to six months in federal prison on Friday for illegally retaining classified information to prepare a memoir. US District Judge Theodore Chuang told Bolton, 78, that he endangered US national security by sending diary entries containing highly sensitive information about his tenure during Trump’s ‌first administr",
-          "resumen_es": "John Bolton, ex asesor de seguridad nacional de Donald Trump que luego se convirtió en un persistente crítico del presidente estadounidense, fue condenado a seis meses en prisión federal el viernes por retener ilegalmente información clasificada para prepararme a mí"
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -6788,182 +7004,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: India"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-786706de030cedecee16",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Federal judge allows Trump to close Kennedy Center main building for 2-year renovation - Politico",
-      "region": "Estados Unidos",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "786706de030cedecee16",
-          "titulo_original": "Federal judge allows Trump to close Kennedy Center main building for 2-year renovation - Politico",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHl4ODhnSS1rTk9zeWtWZEhPcG43ZEtzNkJ4TUZGYUplMTFTQjBzREtUYm5xblBfd0RES0pFUE1yS2MzaHNtVE1BamlSSF84WVN0ZTYyVEdqQ2Y5aTNjR1NlVkhBOVBfV3YySXVHUmZLa0FJTmQzQjVtWW1maGZIa3JvVFI?oc=5",
-          "fuente": "POLITICO US",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-04T17:43:00+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Federal judge allows Trump to close Kennedy Center main building for 2-year renovation Politico",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "POLITICO US"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-6c23d9395de3cfa7f220",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Ava DuVernay, réalisatrice de « 14th » : « L’administration Trump essaie d’installer une hiérarchie entre groupes à l’intérieur des Etats-Unis »",
-      "region": "Estados Unidos",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "6c23d9395de3cfa7f220",
-          "titulo_original": "Ava DuVernay, réalisatrice de « 14th » : « L’administration Trump essaie d’installer une hiérarchie entre groupes à l’intérieur des Etats-Unis »",
-          "titulo_es": "",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/04/ava-duvernay-realisatrice-de-14th-l-administration-trump-essaie-d-installer-une-hierarchie-entre-groupes-a-l-interieur-des-etats-unis_6818286_3246.html",
-          "fuente": "Le Monde",
-          "pais": "Francia",
-          "fecha": "2026-12-04T17:40:02+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Au lendemain des midterms, la réalisatrice américaine raconte la naissance de son documentaire, chronique des attaques du camp MAGA contre l’égalité instituée par le 14ᵉ amendement.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Le Monde"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-6544117b2cce8b80829d",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "‘Exceptionally unwise’: Dutch PM slams US bill on chip export controls",
-      "region": "Europa",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "6544117b2cce8b80829d",
-          "titulo_original": "‘Exceptionally unwise’: Dutch PM slams US bill on chip export controls",
-          "titulo_es": "",
-          "url": "https://www.politico.eu/article/exceptionally-unwise-dutch-pm-jetten-slams-us-bill-chip-export-controls-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "fuente": "POLITICO Europe",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-04T17:36:03+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The MATCH Act could create major problems for the European semiconductor supply chain, including the Netherlands' tech giant ASML.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "POLITICO Europe"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-bfa6fdc03faaa1201035",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Swedish climate academic Andreas Malm expelled from France after arrest",
-      "region": "Perú",
-      "temas": [
-        "Seguridad y conflictos",
-        "Energía y clima"
-      ],
-      "noticias": [
-        {
-          "id": "bfa6fdc03faaa1201035",
-          "titulo_original": "Swedish climate academic Andreas Malm expelled from France after arrest",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-04T17:33:32+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Pro-Palestine activist and award-winning author was recently barred from entering the UK Andreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK , has been expelled from France after being detained overnight by authorities in Paris. The French interior minister, Laurent Nuñez, said Malm, who was due to speak at an academic conference on Friday, had been banned from entering the country be",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [
-        "Palestina",
-        "Francia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Energía y clima, Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null

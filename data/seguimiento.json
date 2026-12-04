@@ -1,17 +1,33 @@
 {
-  "actualizado_utc": "2026-12-04T21:32:40.065653+00:00",
+  "actualizado_utc": "2026-12-04T22:14:44.462829+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 3909,
-      "nuevas_24h": 68,
+      "cantidad_archivada": 3911,
+      "nuevas_24h": 70,
       "anteriores_24h": 93,
       "dias_con_registros": 50,
-      "fecha_ultima": "2026-12-04T21:20:00+00:00",
+      "fecha_ultima": "2026-12-04T22:05:00+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "701ba940287ad1d58c18",
+          "fecha": "2026-12-04T22:05:00+00:00",
+          "titulo": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
+          "fuente": "Noticias del Consejo de la UE",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
+          "traducida": false
+        },
+        {
+          "id": "7f3b1f1c5e9ef389944a",
+          "fecha": "2026-12-04T21:39:46+00:00",
+          "titulo": "US, NATO, EU, Ukraine, E5 say ready to negotiate with Russia",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2229989",
+          "traducida": false
+        },
         {
           "id": "2b9e4fe088060f091480",
           "fecha": "2026-12-04T21:20:00+00:00",
@@ -235,35 +251,27 @@
           "fuente": "TASS",
           "url": "https://tass.com/politics/2229901",
           "traducida": false
-        },
-        {
-          "id": "f7fc692d437fce7b14d9",
-          "fecha": "2026-12-04T17:15:06+00:00",
-          "titulo": "Foreign Minister Lavrov to lead Russian delegation at G20 summit in US — Kremlin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2229893",
-          "traducida": false
-        },
-        {
-          "id": "4eb646bb1584a2397910",
-          "fecha": "2026-12-04T17:12:43+00:00",
-          "titulo": "Russia concerned over situation around Kaliningrad — senior diplomat",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2229891",
-          "traducida": false
         }
       ]
     },
     {
       "id": "india-asia",
       "titulo": "India y Asia-Pacífico",
-      "cantidad_archivada": 2907,
-      "nuevas_24h": 63,
+      "cantidad_archivada": 2908,
+      "nuevas_24h": 64,
       "anteriores_24h": 54,
       "dias_con_registros": 50,
-      "fecha_ultima": "2026-12-04T19:40:52+00:00",
+      "fecha_ultima": "2026-12-04T21:50:58+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "acef06bab0f54d8ef4dc",
+          "fecha": "2026-12-04T21:50:58+00:00",
+          "titulo": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
+          "traducida": false
+        },
         {
           "id": "08ce3d509a37a5372b43",
           "fecha": "2026-12-04T19:40:52+00:00",
@@ -495,27 +503,27 @@
           "fuente": "The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaktmam5aSlgxbkdxTUc0WnRTYnl6N0RuN2JVUjB6TjJ1S0EtLTBsV2tiLThwcEtEN2hfNmtBeUxneHp1ODRMaVdJYnZyci1Pd1V2X1gtNGZLYTJrWFlXU2dmY2xXNjFxNWZ4ak1WeXNzUlJTZXQ1YUo3SHJqTk9ZOGlsZmEyQVV0ZXp5blA0cURPZWpXQUhNYmVtNkxhekxtWlluU3ZodVF2WXhTT2xaOXFZb9IBugFBVV95cUxNaU9fdUtKTGNya0FOblBodGM4NnBoOVFkbWRzZlBaV1F1b3BYLWNMd0txQWRmWlgwZVZlaE9naVpQOURwLXAxdjVPak00LWozeUJLOEpnQ3lFSjNJVHJ5OG9FeUNyR2c3c0tNUDVBcV91MVEtWlFfenBtOXlScXd1QTZiU1lyMTFORXJfRWlEZFVGSFlkcUlzam9FMExVTFB4NWowajJhS0x5cmp5Mll0a3ZHLWp3RmNqVkE?oc=5",
           "traducida": false
-        },
-        {
-          "id": "f272b907307176ecd3f0",
-          "fecha": "2026-12-04T08:49:31+00:00",
-          "titulo": "Four security personnel killed in separatist-led ambush in Bangladesh hills",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/four-security-personnel-killed-in-separatist-led-ambush-in-bangladesh-hills/article71776329.ece",
-          "traducida": false
         }
       ]
     },
     {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 2431,
-      "nuevas_24h": 33,
-      "anteriores_24h": 50,
+      "cantidad_archivada": 2432,
+      "nuevas_24h": 34,
+      "anteriores_24h": 49,
       "dias_con_registros": 50,
-      "fecha_ultima": "2026-12-04T20:52:41+00:00",
+      "fecha_ultima": "2026-12-04T21:30:18+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "08d7a13fa1a07f171f7f",
+          "fecha": "2026-12-04T21:30:18+00:00",
+          "titulo": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+          "traducida": false
+        },
         {
           "id": "548126b83868368e5405",
           "fecha": "2026-12-04T20:52:41+00:00",
@@ -746,14 +754,6 @@
           "titulo": "UN chief urges Israel to lift aid barriers as winter storms batter Gaza's tent camps",
           "fuente": "Euronews",
           "url": "https://www.euronews.com/2026/12/04/un-chief-urges-israel-to-lift-aid-barriers-as-winter-storms-batter-gazas-tent-camps",
-          "traducida": false
-        },
-        {
-          "id": "54f3e56fee207df89a92",
-          "fecha": "2026-12-04T05:18:30+00:00",
-          "titulo": "Cathay extends Middle East flight suspension to March 27 as war grinds on",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376819/cathay-pacific-airways-launches-direct-flights-between-hong-kong-and-harbin",
           "traducida": false
         }
       ]
@@ -1013,13 +1013,21 @@
     {
       "id": "eeuu-china",
       "titulo": "Competencia estratégica Estados Unidos–China",
-      "cantidad_archivada": 468,
-      "nuevas_24h": 8,
+      "cantidad_archivada": 469,
+      "nuevas_24h": 9,
       "anteriores_24h": 5,
       "dias_con_registros": 45,
-      "fecha_ultima": "2026-12-04T20:44:14+00:00",
+      "fecha_ultima": "2026-12-04T21:52:05+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "2644c6bd0d3ef696cd0c",
+          "fecha": "2026-12-04T21:52:05+00:00",
+          "titulo": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+          "traducida": false
+        },
         {
           "id": "c54e7b140927396e9121",
           "fecha": "2026-12-04T20:44:14+00:00",
@@ -1250,14 +1258,6 @@
           "titulo": "Trump administration warns US companies that China has gotten riskier",
           "fuente": "POLITICO Europe",
           "url": "https://www.politico.com/news/2026/11/30/trump-administration-china-warning-01185505?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "traducida": false
-        },
-        {
-          "id": "02476eb34c9b26e3515b",
-          "fecha": "2026-11-30T22:59:00+00:00",
-          "titulo": "Trump administration warns US companies that China has gotten riskier - Politico",
-          "fuente": "POLITICO US",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2t5ZlFLc2dacGFzZHBkM0VlVG9fOEhUcmp4TmdYTGx1b2lDNlZGamN5bWQ5V09PTDljZnFFMUFhaE9UczJsZmZjVEFWNGVNdWJHWmdlaGJRc2xZd25nLU1uNkFEcDl3WklseFVMZ2V0aUcwQmJTbXNJdUZBR3RhX2lsT3NnRjcxcHlveA?oc=5",
           "traducida": false
         }
       ]
@@ -1769,13 +1769,21 @@
     {
       "id": "china-taiwan",
       "titulo": "China y Taiwán",
-      "cantidad_archivada": 76,
-      "nuevas_24h": 0,
+      "cantidad_archivada": 77,
+      "nuevas_24h": 1,
       "anteriores_24h": 0,
-      "dias_con_registros": 33,
-      "fecha_ultima": "2026-12-01T21:30:08+00:00",
+      "dias_con_registros": 34,
+      "fecha_ultima": "2026-12-04T21:52:05+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "2644c6bd0d3ef696cd0c",
+          "fecha": "2026-12-04T21:52:05+00:00",
+          "titulo": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+          "traducida": false
+        },
         {
           "id": "c54f5fe30512737c4c3c",
           "fecha": "2026-12-01T21:30:08+00:00",
@@ -2006,14 +2014,6 @@
           "titulo": "China's Xi Jinping renews calls for 'reunification' with Taiwan",
           "fuente": "Deutsche Welle",
           "url": "https://www.dw.com/en/china-s-xi-jinping-renews-calls-for-reunification-with-taiwan/a-79929738?maca=en-rss-en-world-4025-rdf",
-          "traducida": false
-        },
-        {
-          "id": "f54fc351912465f818cb",
-          "fecha": "2026-11-12T12:00:08+00:00",
-          "titulo": "Taiwan to close Papua New Guinea office and halt spot-market LNG purchases",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/politics/article/3374232/taiwan-close-papua-new-guinea-office-and-halt-spot-market-lng-purchases",
           "traducida": false
         }
       ]
