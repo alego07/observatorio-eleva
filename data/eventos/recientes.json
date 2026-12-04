@@ -1,15 +1,28 @@
 {
-  "created_utc": "2026-12-04T19:56:54.498086+00:00",
+  "created_utc": "2026-12-04T21:08:33.420753+00:00",
   "events": [
     {
-      "id": "a-ea03f75ee068ef4a44a7",
+      "id": "a-3022601a9a45040ae6ed",
       "fecha": "2026-12-04",
-      "titulo_fuente": "Trump does not expect Putin to attend G20 summit in Florida",
+      "titulo_fuente": "Trump doesn't expect Putin at Florida G20 Summit; Russia to send top official",
       "region": "Rusia-Ucrania",
       "temas": [
-        "Diplomacia"
+        "Diplomacia",
+        "Seguridad y conflictos"
       ],
       "noticias": [
+        {
+          "id": "3022601a9a45040ae6ed",
+          "titulo_original": "Trump doesn't expect Putin at Florida G20 Summit; Russia to send top official",
+          "titulo_es": "Trump no espera que Putin en la Cumbre del G20 de Florida; Rusia envíe al alto funcionario",
+          "url": "https://www.thehindu.com/news/international/trump-doesnt-expect-putin-at-florida-g20-summit-russia-to-send-top-official/article71778694.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2026-12-04T20:18:41+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Vladimir Putin last attended a G20 Summit in 2019, and Russia has been largely shunned by the West since the war in Ukraine began nearly five years ago",
+          "resumen_es": "Vladimir Putin asistió por última vez a una Cumbre del G20 en 2019, y Rusia ha sido en gran medida rechazada por Occidente desde que la guerra en Ucrania comenzó hace casi cinco años."
+        },
         {
           "id": "ea03f75ee068ef4a44a7",
           "titulo_original": "Trump does not expect Putin to attend G20 summit in Florida",
@@ -24,11 +37,64 @@
         }
       ],
       "fuentes": [
-        "TASS"
+        "TASS",
+        "The Hindu"
       ],
       "actores_mencionados": [
         "Estados Unidos",
-        "Rusia"
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 2,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 9,
+      "motivos_seleccion": [
+        "Cobertura de fuentes distintas",
+        "Actores relevantes: Estados Unidos, Rusia, Ucrania",
+        "Ámbito: Diplomacia, Seguridad y conflictos",
+        "Posible decisión institucional o negociación"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-c54e7b140927396e9121",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Putin set to skip Trump-hosted G20 summit in Florida",
+      "region": "China",
+      "temas": [
+        "Diplomacia",
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "c54e7b140927396e9121",
+          "titulo_original": "Putin set to skip Trump-hosted G20 summit in Florida",
+          "titulo_es": "Putin se puso a saltar la cumbre del G20 organizada por Trump en Florida",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376940/putin-set-skip-trump-hosted-g20-summit-florida",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-04T20:44:14+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "US President Donald Trump said on Friday that Russian leader Vladimir Putin was not expected to attend the G20 summit in Florida this month, with Moscow announcing its foreign minister would lead the Russian delegation instead. Putin’s likely no-show a month after he met Trump in China will come as a further blow to already dim hopes of a breakthrough on ending the Russia-Ukraine conflict. Trump had earlier extended an invitation to Putin to atte",
+          "resumen_es": "El presidente estadounidense Donald Trump dijo el viernes que no se esperaba que el líder ruso Vladimir Putin asistiera a la cumbre del G20 en Florida este mes, y Moscú anunciando que su ministro de Relaciones Exteriores dirigiría a la delegación rusa. Putin es como"
+        }
+      ],
+      "fuentes": [
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "China",
+        "Rusia",
+        "Ucrania"
       ],
       "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
@@ -41,8 +107,8 @@
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
       "prioridad_orientativa": 8,
       "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, Rusia",
-        "Ámbito: Diplomacia",
+        "Actores relevantes: China, Estados Unidos, Rusia, Ucrania",
+        "Ámbito: Diplomacia, Seguridad y conflictos",
         "Posible decisión institucional o negociación"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
@@ -147,74 +213,134 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-5d70615ac0685c70fedb",
+      "id": "a-28898fc546f0ad9f3169",
       "fecha": "2026-12-04",
-      "titulo_fuente": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
-      "region": "Internacional",
+      "titulo_fuente": "U.S. Supreme Court refuses to halt firing squad execution of Fort Hood shooter",
+      "region": "Estados Unidos",
       "temas": [
-        "Comercio y finanzas"
+        "Seguridad y conflictos"
       ],
       "noticias": [
         {
-          "id": "5d70615ac0685c70fedb",
-          "titulo_original": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece",
+          "id": "28898fc546f0ad9f3169",
+          "titulo_original": "U.S. Supreme Court refuses to halt firing squad execution of Fort Hood shooter",
+          "titulo_es": "Tribunal Supremo de EE.UU. se niega a detener la ejecución del pelotón de fusilamiento del tirador de Fort Hood",
+          "url": "https://www.thehindu.com/news/international/us-supreme-court-refuses-to-halt-firing-squad-execution-of-fort-hood-shooter/article71778811.ece",
           "fuente": "The Hindu",
           "pais": "India",
-          "fecha": "2026-12-04T07:35:59+00:00",
+          "fecha": "2026-12-04T20:07:57+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "It was in many ways a remarkable grilling of a man whose advanced chips are at the centre of artificial intelligence technology that could transform the economy",
-          "resumen_es": ""
+          "resumen_original": "Nidal Hasan's lawyers said he would be the first person executed by federal or military authorities in the modern death penalty era without a chance to challenge his sentence in federal district court",
+          "resumen_es": "Los abogados de Nidal Hasan dijeron que sería la primera persona ejecutada por autoridades federales o militares en la era moderna de la pena de muerte sin la oportunidad de impugnar su sentencia en el tribunal federal de distrito"
         },
         {
-          "id": "fccba60f291b772e7b41",
-          "titulo_original": "What we learned from Jensen Huang's tense Senate hearing",
-          "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-03T22:57:43+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
-          "resumen_es": ""
+          "id": "bcaa53b43fd302cd53f3",
+          "titulo_original": "Supreme Court rejects stay of execution for Fort Hood shooter - Politico",
+          "titulo_es": "Tribunal Supremo rechaza la suspensión de la ejecución para el tirador de Fort Hood - Politico",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejhHYm5vVlZwVnlfRk9jYVBrNGZJMlRsMS1hdkxkM1dlam5ENG9aUGVfSU5PMGh3SDVVWUI3WVZmMXVHdi16OUFYVmRRdGJmV0V3dTl2ZGhjNVFXZVVsVlVMMGRPMnJDVlhtZHJTUFVzb05CUUdqNzRtaWh6ZWRWYjB2SVFXTjhxOTBvZ28wRUc3TFJmU2xreHdybjlJNndWUW5vdA?oc=5",
+          "fuente": "POLITICO US",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-04T19:48:00+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Supreme Court rejects stay of execution for Fort Hood shooter Politico",
+          "resumen_es": "Tribunal Supremo rechaza la suspensión de ejecución para el tirador de Fort Hood Politico"
         },
         {
-          "id": "0ed39b4766ffecaf9371",
-          "titulo_original": "Jensen Huang admits sexual affair with Nvidia employee at Senate hearing",
-          "titulo_es": "",
-          "url": "https://www.euronews.com/2026/12/03/jensen-huang-admits-sexual-affair-with-nvidia-employee-at-senate-hearing",
-          "fuente": "Euronews",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-03T21:44:59+00:00",
+          "id": "32a7765e4f4d6bb7879e",
+          "titulo_original": "US Supreme Court refuses to halt execution of Ford Hood shooter Nidal Hasan",
+          "titulo_es": "Tribunal Supremo de Estados Unidos se niega a detener la ejecución de Ford Hood shooter Nidal Hasan",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-04T19:37:46+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Nvidia chief executive Jensen Huang acknowledges a sexual relationship with a senior employee during a tense US Senate hearing in Washington.",
+          "resumen_original": "The US Supreme Court refused on Friday to halt the firing squad execution of former Army major Nidal Hasan for killing 13 people at Fort Hood in Texas in 2009. The military is scheduled to carry out its first execution since 1961 on Saturday at Fort Hood after a last-minute court fight. The court handed down the decision in a brief order without detailing its reasoning, as is common in emergency applications. There were no noted dissents. Hasan’s",
+          "resumen_es": "El Tribunal Supremo de EE.UU. se negó el viernes a detener la ejecución del ex comandante del Ejército Nidal Hasan por matar a 13 personas en Fort Hood en Texas en 2009. El ejército está programado para llevar a cabo su primera ejecución desde 1961 en Saturda"
+        },
+        {
+          "id": "21c798ab2d0921397592",
+          "titulo_original": "Supreme Court declines to pause firing squad execution of Fort Hood shooter Nidal Hasan - CNN",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xQmhxTTE4LUJvMHJSSDdjX080WTJubXBhRGN6NWhlS0lNR1hVdGIyeXpyejJuc2hlcjVzUEN6aXhRYS16Y3hUXzZ1M3pEREtzQXNqaGdnOE9pMUllRWhFdnVPYVoxRFN3QjM4Z0hFdndvUTlSalVJbA?oc=5",
+          "fuente": "CNN",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-04T19:20:30+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Supreme Court declines to pause firing squad execution of Fort Hood shooter Nidal Hasan CNN",
           "resumen_es": ""
         }
       ],
       "fuentes": [
-        "BBC News",
-        "Euronews",
+        "CNN",
+        "POLITICO US",
+        "South China Morning Post",
         "The Hindu"
       ],
       "actores_mencionados": [
-        "China",
         "Estados Unidos"
       ],
-      "fuentes_independientes": 3,
+      "fuentes_independientes": 4,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
       "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
       },
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 8,
+      "prioridad_orientativa": 7,
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
-        "Actores relevantes: China, Estados Unidos",
-        "Ámbito: Comercio y finanzas"
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-27a2f232bb833e0150e5",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+      "region": "Oriente Medio",
+      "temas": [
+        "Diplomacia",
+        "Seguridad y conflictos",
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "27a2f232bb833e0150e5",
+          "titulo_original": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+          "titulo_es": "Irán busca la cooperación colectiva a medida que acoge los meses de la cumbre de la OCE en la guerra",
+          "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-04T20:05:19+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
+          "resumen_es": "Funcionarios superiores de 10 naciones se reúnen en Teherán en medio de conflictos, sanciones, inflación y un bloqueo naval por parte de Estados Unidos."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Irán",
+        "Ámbito: Comercio y finanzas, Diplomacia",
+        "Posible decisión institucional o negociación"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -1121,80 +1247,34 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-f5a6bc1febf6ed7a34c6",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Gaza: Thousands of families battle floodwaters as humanitarian crisis deepens",
-      "region": "Oriente Medio",
+      "id": "a-548126b83868368e5405",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Explosion occurs on tanker while transshipping oil in Strait of Hormuz — IRGC",
+      "region": "Internacional",
       "temas": [
-        "Organismos multilaterales"
+        "Seguridad y conflictos",
+        "Comercio y finanzas",
+        "Energía y clima"
       ],
       "noticias": [
         {
-          "id": "f5a6bc1febf6ed7a34c6",
-          "titulo_original": "Gaza: Thousands of families battle floodwaters as humanitarian crisis deepens",
-          "titulo_es": "",
-          "url": "https://www.euronews.com/video/2026/12/04/gaza-thousands-of-families-battle-floodwaters-as-humanitarian-crisis-deepens",
-          "fuente": "Euronews",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-03T23:13:57+00:00",
+          "id": "548126b83868368e5405",
+          "titulo_original": "Explosion occurs on tanker while transshipping oil in Strait of Hormuz — IRGC",
+          "titulo_es": "La explosión ocurre en el buque cisterna mientras transborda aceite en el estrecho de Hormuz — IRGC",
+          "url": "https://tass.com/world/2229979",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-04T20:52:41+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Heavy rain, strong winds and flooding and flooding have damaged or inundated more than 2,800 shelters in Gaza. The United Nations is urging Israel to allow the immediate entry of emergency supplies and equipment.",
-          "resumen_es": ""
+          "resumen_original": "The IRGC warned that Tehran will not allow any oil to be exported from the region until the US naval blockade is lifted",
+          "resumen_es": "El IRGC advirtió que Teherán no permitirá exportar petróleo de la región hasta que se levante el bloqueo naval estadounidense"
         }
       ],
       "fuentes": [
-        "Euronews"
+        "TASS"
       ],
       "actores_mencionados": [
-        "Israel",
-        "Palestina",
-        "ONU"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Institucionalismo liberal",
-        "pregunta": "¿Qué reglas, mecanismos de cooperación y límites institucionales afectan la decisión?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Israel, ONU",
-        "Ámbito: Organismos multilaterales"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-cb27f57e480741ccc3ea",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Ukraine war spillover worries Washington - Politico",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "cb27f57e480741ccc3ea",
-          "titulo_original": "Ukraine war spillover worries Washington - Politico",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ0VYMGtDbWU2QWd5dllKNUlkaTdlVFEwckxaYjd4Q0RKdUtOTnE0UlJYMHBjS2VMdmJRTDhzOU5Ma24wZEZ6a2JtZ1BPMUJjS3JhNmtJNG5tbjJpRFplUXAxakNoSmR1ZFlxamc2ZlVYUDNoU1dReFItZzhNQ0prdHdrdDdYWmpWWXc4QWFvc005NHBsWGJseHMzUUNUSzltckJiTDBLU293TDAxVi1mY0tSTUZVSGFVMEVnUnFR?oc=5",
-          "fuente": "POLITICO US",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-03T21:29:02+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Ukraine war spillover worries Washington Politico",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "POLITICO US"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "Ucrania"
+        "Irán"
       ],
       "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
@@ -1205,10 +1285,57 @@
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
+      "prioridad_orientativa": 4,
       "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, Ucrania",
-        "Ámbito: Seguridad y conflictos"
+        "Actores relevantes: Irán",
+        "Ámbito: Comercio y finanzas, Energía y clima"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-0e9bd494a8de3a494bba",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Macron-Burnham conversation, Europe’s preparations for war: senior Russian diplomat",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Diplomacia",
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "0e9bd494a8de3a494bba",
+          "titulo_original": "Macron-Burnham conversation, Europe’s preparations for war: senior Russian diplomat",
+          "titulo_es": "Conversación de Macron-Burnham, preparaciones europeas para la guerra: diplomático ruso",
+          "url": "https://tass.com/politics/2229969",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-04T20:21:57+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Deputy Foreign Minister Alexander Grushko said that Russia judges \"the direction Europe is heading not by its words, but by its concrete actions, especially in the area of military buildup\"",
+          "resumen_es": "El viceministro de Relaciones Exteriores Alexander Grushko dijo que Rusia juzga \"la dirección que Europa no se dirige por sus palabras, sino por sus acciones concretas, especialmente en el área de la construcción militar\""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Francia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia",
+        "Ámbito: Diplomacia, Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -4096,154 +4223,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-2995fb4a7af5eef5850a",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "Should lower interest rates: Trump after Fed Chair Warsh spoke to him about strong U.S. economy",
-      "region": "Estados Unidos",
-      "temas": [
-        "Seguridad y conflictos",
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "2995fb4a7af5eef5850a",
-          "titulo_original": "Should lower interest rates: Trump after Fed Chair Warsh spoke to him about strong U.S. economy",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/should-lower-interest-rates-trump-after-fed-chairwarsh-spoke-to-him-about-strong-us-economy/article71774801.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-03T23:12:19+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The number of Americans filing new claims for unemployment benefits fell last week to the lowest level in 57-1/2 years, the Labor ‌Department said, underscoring the labour market’s ​continued resilience.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Comercio y finanzas, Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-c4dc459007627cd39a79",
-      "fecha": "2026-12-03",
-      "titulo_fuente": "'Never been anything like it': Trump says Fed's Warsh called to gush about economy - Politico",
-      "region": "Estados Unidos",
-      "temas": [
-        "Seguridad y conflictos",
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "c4dc459007627cd39a79",
-          "titulo_original": "'Never been anything like it': Trump says Fed's Warsh called to gush about economy - Politico",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeE5HUlJ5X3Z6bnZEQ0lpWUd3b0g5VGgxN1BTSVg4OUxMbmFFLVNtbjZST1RFY3dlRDczNjRjd1lIeEJ4M2FqWncxYXpZVENvcllHU0xhN3drU253RWNuTFlWa1VvRElEX3FRZE4yY1BlNHJjcHJOam1NdmYwUWNlQkhHSTRHQUE?oc=5",
-          "fuente": "POLITICO US",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-03T22:04:00+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "'Never been anything like it': Trump says Fed's Warsh called to gush about economy Politico",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "POLITICO US"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Comercio y finanzas, Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-32a7765e4f4d6bb7879e",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "US Supreme Court refuses to halt execution of Ford Hood shooter Nidal Hasan",
-      "region": "Internacional",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "32a7765e4f4d6bb7879e",
-          "titulo_original": "US Supreme Court refuses to halt execution of Ford Hood shooter Nidal Hasan",
-          "titulo_es": "Tribunal Supremo de Estados Unidos se niega a detener la ejecución de Ford Hood shooter Nidal Hasan",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-04T19:37:46+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The US Supreme Court refused on Friday to halt the firing squad execution of former Army major Nidal Hasan for killing 13 people at Fort Hood in Texas in 2009. The military is scheduled to carry out its first execution since 1961 on Saturday at Fort Hood after a last-minute court fight. The court handed down the decision in a brief order without detailing its reasoning, as is common in emergency applications. There were no noted dissents. Hasan’s",
-          "resumen_es": "El Tribunal Supremo de EE.UU. se negó el viernes a detener la ejecución del ex comandante del Ejército Nidal Hasan por matar a 13 personas en Fort Hood en Texas en 2009. El ejército está programado para llevar a cabo su primera ejecución desde 1961 en Saturda"
-        },
-        {
-          "id": "21c798ab2d0921397592",
-          "titulo_original": "Supreme Court declines to pause firing squad execution of Fort Hood shooter Nidal Hasan - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xQmhxTTE4LUJvMHJSSDdjX080WTJubXBhRGN6NWhlS0lNR1hVdGIyeXpyejJuc2hlcjVzUEN6aXhRYS16Y3hUXzZ1M3pEREtzQXNqaGdnOE9pMUllRWhFdnVPYVoxRFN3QjM4Z0hFdndvUTlSalVJbA?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-04T19:20:30+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Supreme Court declines to pause firing squad execution of Fort Hood shooter Nidal Hasan CNN",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "CNN",
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 2,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 3,
-      "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-82e9d0d8ecb557538caa",
       "fecha": "2026-12-04",
       "titulo_fuente": "John Bolton sentenced to six months in prison for mishandling classified information",
@@ -4590,6 +4569,567 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-71b86324082d303c6700",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Trump’s Reagan test - Politico",
+      "region": "Estados Unidos",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "71b86324082d303c6700",
+          "titulo_original": "Trump’s Reagan test - Politico",
+          "titulo_es": "Prueba Reagan de Trump - Política",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUwtbnlfanRRSkpPM1JtckYtMTZTNFZxeVhoSlZ1R3phN2tqd3JJRkE4dFYwN2lxSFFpd0IzckNmTnJvTnpNbExPb2YzQWlSN0NzUU42SFRRUUpHRWhXYnhuQ0ZRUnR6aWkwVldpT01NcFBNeEpiaGVJbkVCd3M0amVGWXpUa1JiNWRPTjNDS1ZDQWVkcThST1pmeGczZnM2?oc=5",
+          "fuente": "POLITICO US",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-04T21:00:58+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Trump’s Reagan test Politico",
+          "resumen_es": "Prueba de Reagan de Trump"
+        }
+      ],
+      "fuentes": [
+        "POLITICO US"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-11e87ac1b360f3d479eb",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "region": "Internacional",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "11e87ac1b360f3d479eb",
+          "titulo_original": "US Supreme Court will not stop Fort Hood attacker's execution",
+          "titulo_es": "El Tribunal Supremo de EE.UU. no parará la ejecución de Fort Hood attacker",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-04T21:00:52+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
+          "resumen_es": "La ejecución de Nidal Hasan, que mató a 13 soldados desarmados en una base de Texas en 2009, se había retrasado varias veces."
+        }
+      ],
+      "fuentes": [
+        "BBC News"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-944a3f347bc5b2926794",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Former Trump aide Bolton sentenced to six months in prison in classified documents case",
+      "region": "Estados Unidos",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "944a3f347bc5b2926794",
+          "titulo_original": "Former Trump aide Bolton sentenced to six months in prison in classified documents case",
+          "titulo_es": "El ex ayudante de Trump Bolton sentenciado a seis meses de prisión en caso de documentos clasificados",
+          "url": "https://tass.com/world/2229977",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-04T20:45:50+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The Attorney's Office sought to have John Bolton sentenced to five years in prison. He later entered into a plea deal with prosecutors",
+          "resumen_es": "La Fiscalía trató de que John Bolton fuera condenado a cinco años de prisión. He later entered into a plea deal with prosecutors"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-4123fa57bcb7510a800a",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "La ruta canaria mantiene la presión con la llegada de siete cayucos con 633 migrantes a bordo a las islas",
+      "region": "Internacional",
+      "temas": [
+        "Migración y DD. HH."
+      ],
+      "noticias": [
+        {
+          "id": "4123fa57bcb7510a800a",
+          "titulo_original": "La ruta canaria mantiene la presión con la llegada de siete cayucos con 633 migrantes a bordo a las islas",
+          "titulo_es": "",
+          "url": "https://elpais.com/espana/2026-12-04/la-ruta-canaria-mantiene-la-presion-con-la-llegada-de-siete-cayucos-con-633-migrantes-a-bordo-a-las-islas.html",
+          "fuente": "El País",
+          "pais": "España",
+          "fecha": "2026-12-04T20:44:55+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "En lo que va de año han arribado más de 30.000 personas al archipiélago canario por vía marítima",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "El País"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Derecho internacional y constructivismo",
+        "pregunta": "¿Qué normas, identidades y obligaciones internacionales invocan los actores?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Migración y DD. HH."
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-16e7a2feba744a6a6191",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "L’Etat de New York attaque l’ICE pour empêcher l’ouverture d’un centre de rétention près de Buffalo",
+      "region": "Internacional",
+      "temas": [
+        "Migración y DD. HH."
+      ],
+      "noticias": [
+        {
+          "id": "16e7a2feba744a6a6191",
+          "titulo_original": "L’Etat de New York attaque l’ICE pour empêcher l’ouverture d’un centre de rétention près de Buffalo",
+          "titulo_es": "",
+          "url": "https://www.lemonde.fr/international/article/2026/12/04/l-etat-de-new-york-attaque-l-ice-pour-empecher-l-ouverture-d-un-centre-de-retention-pres-de-buffalo_6818303_3210.html",
+          "fuente": "Le Monde",
+          "pais": "Francia",
+          "fecha": "2026-12-04T20:41:57+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "A l’approche de l’hiver, la procureure générale s’inquiète notamment du manque de garanties sanitaires et logistiques pour les migrants.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Le Monde"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Derecho internacional y constructivismo",
+        "pregunta": "¿Qué normas, identidades y obligaciones internacionales invocan los actores?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Migración y DD. HH."
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-a29e1cabf517be12dc7c",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+      "region": "Internacional",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "a29e1cabf517be12dc7c",
+          "titulo_original": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+          "titulo_es": "Los mosquitos enjambre Khartoum como autoridades intensifican las campañas de control",
+          "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-04T20:33:25+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum.",
+          "resumen_es": "Infraestructura amenazada por la guerra y saneamiento insuficiente alimentan la propagación de enfermedades transmitidas por mosquitos en Jartum."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-b0d0efe8acbbaba5a8d7",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+      "region": "Oriente Medio",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "b0d0efe8acbbaba5a8d7",
+          "titulo_original": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+          "titulo_es": "¿Puede Gadi Eisenkot reemplazar a Netanyahu como líder de Israel?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-04T20:21:51+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Intense negotiations to form a coalition government continue.",
+          "resumen_es": "Continúan intensas negociaciones para formar un gobierno de coalición."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Israel"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Israel"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-acaa1c8fd8daf132e8bf",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+      "region": "Internacional",
+      "temas": [
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "acaa1c8fd8daf132e8bf",
+          "titulo_original": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+          "titulo_es": "BCE saliente Presidente Lagarde eligió para dirigir el Foro Económico Mundial",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-04T20:19:52+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Christine Lagarde is set to accept the offer to chair the WEF and will likely assume her new role in March 2027.",
+          "resumen_es": "Christine Lagarde está dispuesta a aceptar la oferta para presidir el WEF y probablemente asumirá su nuevo papel en marzo de 2027."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Comercio y finanzas"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-b4202089b55b48e8123d",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "FIBA extends Russia's suspension from int'l basketball until February 2027",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "b4202089b55b48e8123d",
+          "titulo_original": "FIBA extends Russia's suspension from int'l basketball until February 2027",
+          "titulo_es": "FIBA extiende la suspensión de Rusia desde el baloncesto int'l hasta febrero 2027",
+          "url": "https://tass.com/sports/2229963",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-04T20:05:32+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "According to a separate report, the organization approved the participation of Russia and Belarus in the Asia-Pacific region of eFIBA, FIBA's official esports competition",
+          "resumen_es": "Según un informe separado, la organización aprobó la participación de Rusia y Bielorrusia en la región Asia-Pacífico de la eFIBA, la competencia oficial de esports de la FIBA"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-2d5db39382855437ede3",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+      "region": "Estados Unidos",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "2d5db39382855437ede3",
+          "titulo_original": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+          "titulo_es": "Análisis: El respaldo total de Trump para el jefe de Nvidia viene con un riesgo político increíble",
+          "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-04T20:03:12+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+          "resumen_es": "El apoyo del presidente de Jensen Huang, escribe Anthony Zurcher, está fuera de paso con muchos en su partido - e incluso podría dar forma a su legado."
+        }
+      ],
+      "fuentes": [
+        "BBC News"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-79481d2eb9f74b458b94",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
+      "region": "Internacional",
+      "temas": [
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "79481d2eb9f74b458b94",
+          "titulo_original": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
+          "titulo_es": "Christine Lagarde eligió para liderar WEF en Davos, ya que la mancha del BCE termina",
+          "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-world-4025-rdf",
+          "fuente": "Deutsche Welle",
+          "pais": "Alemania",
+          "fecha": "2026-12-04T20:03:00+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The World Economic Forum has announced Christine Lagarde as its choice to head the group, if her current employer, the ECB, agrees. The lawyer-turned-politician has often ranked among the world's most powerful women.",
+          "resumen_es": "El Foro Económico Mundial ha anunciado a Christine Lagarde como su elección para dirigir el grupo, si su actual empleador, el BCE, está de acuerdo. El abogado político ha clasificado a menudo entre las mujeres más poderosas del mundo."
+        }
+      ],
+      "fuentes": [
+        "Deutsche Welle"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Comercio y finanzas"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-c650938e97091ab3cd36",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "John Bolton, ex-conseiller de Donald Trump, condamné à six mois de prison pour rétention de documents relevant de la défense nationale",
+      "region": "Estados Unidos",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "c650938e97091ab3cd36",
+          "titulo_original": "John Bolton, ex-conseiller de Donald Trump, condamné à six mois de prison pour rétention de documents relevant de la défense nationale",
+          "titulo_es": "",
+          "url": "https://www.lemonde.fr/international/article/2026/12/04/john-bolton-ex-conseiller-de-donald-trump-condamne-a-six-mois-de-prison-pour-retention-de-documents-relevant-de-la-defense-nationale_6818301_3210.html",
+          "fuente": "Le Monde",
+          "pais": "Francia",
+          "fecha": "2026-12-04T19:58:22+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "La condamnation de John Bolton marque un tournant dans la lutte judiciaire menée par Donald Trump contre ses anciens collaborateurs devenus critiques de sa présidence.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Le Monde"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-45f32c64ae8f0e43fac6",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "London, Paris say Macron-Burnham talk never happened",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "45f32c64ae8f0e43fac6",
+          "titulo_original": "London, Paris say Macron-Burnham talk never happened",
+          "titulo_es": "Londres, París dice que la charla de Macron-Burnham nunca ocurrió",
+          "url": "https://tass.com/world/2229961",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-04T19:57:40+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The UK and France also called for an immediate ceasefire in Ukraine, the rejection of further escalation of tensions in Europe and peace talks with Ukraine",
+          "resumen_es": "El Reino Unido y Francia también pidieron un alto el fuego inmediato en Ucrania, el rechazo de la intensificación de las tensiones en Europa y las conversaciones de paz con Ucrania"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Ucrania",
+        "Francia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Ucrania"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-b5a26b76bc487d94f754",
       "fecha": "2026-12-04",
       "titulo_fuente": "EN DIRECT, guerre en Ukraine : Paris et Londres appellent la Russie à s’engager sérieusement dans les négociations de paix, tandis que Moscou les menace de représailles",
@@ -4772,6 +5312,50 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-193375e92e5fc3f5ef9a",
+      "fecha": "2026-12-04",
+      "titulo_fuente": "Gukesh throws an opening haymaker, Sindarov survives—and nearly steals Game 9 - The Indian Express",
+      "region": "Europa",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "193375e92e5fc3f5ef9a",
+          "titulo_original": "Gukesh throws an opening haymaker, Sindarov survives—and nearly steals Game 9 - The Indian Express",
+          "titulo_es": "Gukesh lanza un creador de heno, Sindarov sobrevive, y casi roba Juego 9 - El Expreso Indio",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMFpqdWNfczllZmtlOUVUQVU4UkNwRXFBZnpRbTlacjdvQVIxZFdJOGxwZVB2eU5LSV84X1Q5M0pVeVNQaktITzc3WEtSMXBWOTlUNTNudjhYaFA1VS1oY1hLQTJKREx6d0l5MDB4aHRnbkpuOUM3dTVqcWJYUUhCZG9BREtDdnQxckhzRXgxTWd5UVNPdHhLTDNYZ3Z6LWdDRFAtNjFnZ2xFTkZMbVBmeFN1WFdRSFg1RXp5SVQ3ONIBxgFBVV95cUxPa0ttNW9NN1dFdnhsUGU3eE90WnI4WjhQM3BDTDAwVU80Z0Z3SmNHbU5hZWIxeGtrYWQ2UUgySlpvMVZ2UEYtODNlSktTMEl4aWVOX18zcUx6Y3hjVGtpTkh0RmhXZVg3UzlubHRCQWZ4bGlGVXpfbXZSTS1tMHlkSkZkWXpsdjhiVm5PTzY1T2E5dzV0Ni1TZ28zLWpvS0pXUFptMWU2d3hvaHhZN01KTFRYbnJFa2c1cGVwLTNORGdYYU1ELUE?oc=5",
+          "fuente": "The Indian Express",
+          "pais": "India",
+          "fecha": "2026-12-04T19:20:18+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Gukesh throws an opening haymaker, Sindarov survives—and nearly steals Game 9 The Indian Express",
+          "resumen_es": "Gukesh lanza un creador de heno, Sindarov sobrevive, y casi roba Juego 9 El Expreso Indio"
+        }
+      ],
+      "fuentes": [
+        "The Indian Express"
+      ],
+      "actores_mencionados": [
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: India"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -6374,576 +6958,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Ámbito: Energía y clima"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-525f07c38021978232b0",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Russian charge d’affaires discusses Macron-Burnham call leak at French MFA",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "525f07c38021978232b0",
-          "titulo_original": "Russian charge d’affaires discusses Macron-Burnham call leak at French MFA",
-          "titulo_es": "",
-          "url": "https://tass.com/politics/2229885",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-04T16:53:07+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Alexander Zezyulin was invited to the French Foreign Ministry on December 4",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia",
-        "Francia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-3f49e05ad0c0c73600b2",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "10 months after being named T20 WC best player, Sanju Samson dropped from squad - The Indian Express",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "3f49e05ad0c0c73600b2",
-          "titulo_original": "10 months after being named T20 WC best player, Sanju Samson dropped from squad - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPUkRSbmVfYnFZcm5zcXh6QVVNZnNPRHBUTy0ya1p6T3Awdjdtc1lneU02WW9YMnlta3pOaU9fUTRYUXc0aXJZRmN1V18zb25jYUp5Z251blBGdndmZ29vVzRyOW9lN2hmejFSYUhNeUNsZFBZTjFFOFJzNk5mczBVcmdSbTJ4bFgwNTcxTDhjM3JLX2FUUkJYVlp1aDNGUThaV1MxRlJNOVJ2T0pjNng2eFZHOWJaWmdrNUlId0NZaGhHWXczVTFSNFdQTm5WT1lzWWViaXdhWjFDOWtHbzFnX3FQa2NCWDVTY1ZKMkV3cTAybEdnVTA2OHNHTkJrM1d1bHZLUXJIZ3F0aG5fLXlfNlJaWGVuZUVzaktr0gGiAkFVX3lxTFByUW5EZFZvVWdyY3Z5cER3R1o5LXZDRXRsWkhzbkdaZTJKWVFtUlZFVXFRbHFqOWpBVVJDZnJvNGJKc29Md1QwbGhFQU1kRHQxX0VtX0Y4c3R3d2V1MEVJaWhxOXprZ3FVOWx2T2g0c1Mtam9JX0hZOGlCMGhPdkR2OWY4aWdMa1hadlpwNF9WQW1IdzdENUxvV3lzLXltVzdVSHF4aUxsZDA3Y0V3aGpJSGpxaVRiajhDcGdQckd2UkRHb2dvLS1rTWNXSzVRV3NURkxYckl4NnZJR053ZWZfejZkcV9IQ2lqc0IzS1ppNUwyaEp0OWJWdXE1QWxZS1RoTTI5UjR2RmJveHgtaVM5LUdLbkNWcS0zR2pld1ZGM1lR?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-04T16:52:16+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "10 months after being named T20 WC best player, Sanju Samson dropped from squad The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: India"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-43c076c85d2d55fd9629",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Eisenkot promises new Israel government next week without Netanyahu",
-      "region": "Oriente Medio",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "43c076c85d2d55fd9629",
-          "titulo_original": "Eisenkot promises new Israel government next week without Netanyahu",
-          "titulo_es": "",
-          "url": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
-          "fuente": "Euronews",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-04T16:47:59+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Gadi Eisenkot announced he'd unveil Israel's new government next week after rejecting Netanyahu's call for unity.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Euronews"
-      ],
-      "actores_mencionados": [
-        "Israel"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Israel"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-af4cfb3ed384f4993665",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Russia, some CIS states confirm commitment to principle of equal security in Europe",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "af4cfb3ed384f4993665",
-          "titulo_original": "Russia, some CIS states confirm commitment to principle of equal security in Europe",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2229883",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-04T16:46:11+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The parties emphasize that security is indivisible and the security of each OSCE participating state is inextricably linked to the security of all others",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-99bdffb0efb2b403a43a",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "NATO AWACS aircraft conducts further reconnaissance along Polish-Ukrainian border",
-      "region": "Europa",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "99bdffb0efb2b403a43a",
-          "titulo_original": "NATO AWACS aircraft conducts further reconnaissance along Polish-Ukrainian border",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2229881",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-04T16:44:30+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "According to the source, the aircraft - which is under the jurisdiction of Luxembourg - arrived from Turkey and is currently flying in a circular pattern at an altitude of approximately 9.7 kilometers",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Ucrania",
-        "Turquía"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Ucrania"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-df1f0f0a0313ed42b365",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "NSA releases unprecedented alert about cyber security",
-      "region": "Internacional",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "df1f0f0a0313ed42b365",
-          "titulo_original": "NSA releases unprecedented alert about cyber security",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-12-04T16:44:09+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The US NSA has issued a rare warning to national security-linked companies to upgrade their encryption systems NOW.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-2cc146f8a56c11641edd",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Italian journalist Lorusso takes oath to become Russian citizen",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "2cc146f8a56c11641edd",
-          "titulo_original": "Italian journalist Lorusso takes oath to become Russian citizen",
-          "titulo_es": "",
-          "url": "https://tass.com/society/2229873",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-04T16:43:26+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Vincenzo Lorusso will receive a Russian passport within five working days",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-bc61e0507f847756aa00",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Pakistan ready to host US-Iran talks again — PM",
-      "region": "Oriente Medio",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "bc61e0507f847756aa00",
-          "titulo_original": "Pakistan ready to host US-Iran talks again — PM",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2229871",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-04T16:42:22+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Shehbaz Sharif expressed hope that the talks \"will lead to a positive and final result\"",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-5f07efad1fc6d9ae051a",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Europe does not understand consequences of nuclear war — Duma speaker",
-      "region": "Europa",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "5f07efad1fc6d9ae051a",
-          "titulo_original": "Europe does not understand consequences of nuclear war — Duma speaker",
-          "titulo_es": "",
-          "url": "https://tass.com/politics/2229869",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-04T16:36:35+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Vyacheslav Volodin said that no nation will have future after these actions are taken",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-c661f99dfddcb0765a63",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Bangladesh’s Aliss Al Islam suspended from bowling in international cricket - The Indian Express",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "c661f99dfddcb0765a63",
-          "titulo_original": "Bangladesh’s Aliss Al Islam suspended from bowling in international cricket - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdXRKMUVOalFPeG9pLTN1Q0hqZUhkUjRZY2VZVEJwX2xLZmU3SEJNSTJaR2lqazV0Y0txdmhKTko2NTVDNnlnSThBNTRKb050QmZ5cThmYkFPZUJJcHM1VE9icXdiQzdEb3VRUDhwWUx6aFFDc2stYUYxV1JZS0QzYUNtVVFmTnU4QWVTOFRaMjUzVnVYQVdtendVYmxiNjRiSk1xRThfREhFeGRSOVQ4S05zc1lIN0t6UmhqTWJ6ZkPSAccBQVVfeXFMT0wySU41Z0FuWWcxdVRiOGRReTNVbTd5Y1k0X19oaElDRXVRenhxZWFCcTNQSG94Y2lpSlZqSmhKc1h4djlINExaVDFJd1pKSkdhYWgzNlhTYmlZYVpUX2hKdmRqVVZMUHJrTUJrTmR2UDNYWVplOHdVMTQxaUVzbmtYUjAwU09BNXh0S2EwRmE4UU1qQXdrVHBEY1pZUk1tT3ZCVGhGSzdLZGNuVGdLRXg5em9fb0FMUHB5LUdlb3RINGU5Wkhybw?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-04T16:31:20+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Bangladesh’s Aliss Al Islam suspended from bowling in international cricket The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: India"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-5dcc75fab8e173f30f7a",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "‘Nobody cared about him’: Trump hedges on signing new Epstein files bill",
-      "region": "Estados Unidos",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "5dcc75fab8e173f30f7a",
-          "titulo_original": "‘Nobody cared about him’: Trump hedges on signing new Epstein files bill",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-12-04T16:13:27+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-78a7c4a812537e704c49",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Russia’s Kornev takes third gold at 2026 World Aquatics Swimming Championships",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "78a7c4a812537e704c49",
-          "titulo_original": "Russia’s Kornev takes third gold at 2026 World Aquatics Swimming Championships",
-          "titulo_es": "",
-          "url": "https://tass.com/sports/2229861",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-04T15:56:47+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The Russian swimmer clocked the distance in 49.96 seconds to win the gold",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-548028604e4a2dbe1ca7",
-      "fecha": "2026-12-04",
-      "titulo_fuente": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
-      "region": "Oriente Medio",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "548028604e4a2dbe1ca7",
-          "titulo_original": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-12-04T15:55:12+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Yashar leader Gadi Eisenkot hints he's close to forming a gov't without Netanyahu, says he'll have 'good news' in days.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera"
-      ],
-      "actores_mencionados": [
-        "Israel"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Israel"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
