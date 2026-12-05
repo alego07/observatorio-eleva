@@ -1,17 +1,25 @@
 {
-  "actualizado_utc": "2026-12-05T18:59:06.540676+00:00",
+  "actualizado_utc": "2026-12-05T19:16:12.849511+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 3962,
+      "cantidad_archivada": 3963,
       "nuevas_24h": 63,
-      "anteriores_24h": 60,
+      "anteriores_24h": 61,
       "dias_con_registros": 51,
-      "fecha_ultima": "2026-12-05T17:46:26+00:00",
+      "fecha_ultima": "2026-12-05T19:06:56+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "afe975205973fdc20ac2",
+          "fecha": "2026-12-05T19:06:56+00:00",
+          "titulo": "IAEA Director General thanked Russia, Ukraine for local ceasefire",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2230189",
+          "traducida": false
+        },
         {
           "id": "ebe923c90ba5328b28b6",
           "fecha": "2026-12-05T17:46:26+00:00",
@@ -242,14 +250,6 @@
           "titulo": "Lavrov says Russia never to allow Ukraine to join NATO",
           "fuente": "TASS",
           "url": "https://tass.com/politics/2230099",
-          "traducida": false
-        },
-        {
-          "id": "4affc22fa47677fb1db7",
-          "fecha": "2026-12-05T12:26:12+00:00",
-          "titulo": "Talks with Europeans may be pointless given their stance, Kremlin spokesman says",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230097",
           "traducida": false
         }
       ]
