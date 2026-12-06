@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-05T22:01:29.474942+00:00",
+  "updated_utc": "2026-12-06T18:52:03.427094+00:00",
   "results": [
     {
       "source_id": "f16",
@@ -11,7 +11,7 @@
       "source_id": "f25",
       "source_name": "BBC News",
       "status": "ok",
-      "count_recent": 24
+      "count_recent": 33
     },
     {
       "source_id": "f26",
@@ -83,7 +83,7 @@
       "source_id": "f66",
       "source_name": "Noticias del Consejo de la UE",
       "status": "ok",
-      "count_recent": 14
+      "count_recent": 10
     },
     {
       "source_id": "f67",
@@ -95,25 +95,25 @@
       "source_id": "f74",
       "source_name": "Agência Brasil (EBC)",
       "status": "ok",
-      "count_recent": 2
+      "count_recent": 1
     },
     {
       "source_id": "f75",
       "source_name": "POLITICO US",
-      "status": "error",
-      "message": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count_recent": 35
     },
     {
       "source_id": "f76",
       "source_name": "Euronews",
       "status": "ok",
-      "count_recent": 50
+      "count_recent": 47
     },
     {
       "source_id": "f77",
       "source_name": "The Diplomat",
       "status": "ok",
-      "count_recent": 27
+      "count_recent": 15
     },
     {
       "source_id": "f78",
@@ -125,13 +125,13 @@
       "source_id": "f79",
       "source_name": "The Economist",
       "status": "ok",
-      "count_recent": 1
+      "count_recent": 0
     },
     {
       "source_id": "f80",
       "source_name": "War on the Rocks",
       "status": "ok",
-      "count_recent": 4
+      "count_recent": 2
     }
   ]
 }
