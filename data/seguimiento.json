@@ -1,7 +1,259 @@
 {
-  "actualizado_utc": "2026-12-06T20:52:00.673027+00:00",
+  "actualizado_utc": "2026-12-06T21:22:39.820080+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
+    {
+      "id": "rusia-ucrania",
+      "titulo": "Guerra y diplomacia Rusia–Ucrania",
+      "cantidad_archivada": 4026,
+      "nuevas_24h": 61,
+      "anteriores_24h": 56,
+      "dias_con_registros": 52,
+      "fecha_ultima": "2026-12-06T21:02:00+00:00",
+      "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
+      "publicaciones": [
+        {
+          "id": "f26b3dd0983bc00b9957",
+          "fecha": "2026-12-06T21:02:00+00:00",
+          "titulo": "Estonian PM on whether the Trump administration is united in dealing with Putin - CNN",
+          "fuente": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUlFVVXloNGVoaEY0clB1bG01Y3BwMHVpUXhYVm1xbkNueUVMRUItekVmbXdNdmtiam1EZjZRMzFwTk9WSXBNaDN5a3d2TmZfd0xXOGNxTFJ3Qms4RnhMTXk3akJhRXhsLWFPVzJ2NUVMaGZENnJ2U0RVRHlQNEx6OUxmVVRGOWxzemVOcDlobjZWTEFUclc5eU13QU5XQ2puT2pqMGlncVV3Zw?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "bc4220ac6b2896ae3b78",
+          "fecha": "2026-12-06T20:27:01+00:00",
+          "titulo": "US-registered government plane takes off from Moscow",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2230469",
+          "traducida": false
+        },
+        {
+          "id": "4c4241c3dbf5506c3103",
+          "fecha": "2026-12-06T19:32:00+00:00",
+          "titulo": "Dems angle for Ukraine aid in shutdown talks - Politico",
+          "fuente": "POLITICO US",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdTlrLTJDNDAwSlJuLUhFOTZJTXI4cV9xWGNBRnFrQWVaYnoycUZzUjAtc3ZOSThMclNhdlZfTkEyZVFTcl8zenhSSVl1TGxleFdzdWZoZjJHNmNmZ2FvSGROWV94WGJXM3JZS0NOekdHaGhYYU9rQWJvMTZtV3A3QTY4b3Z4S2FmMnZr?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "3902e77d75d21bdf6029",
+          "fecha": "2026-12-06T19:10:35+00:00",
+          "titulo": "EN DIRECT, guerre en Ukraine : le front est « stabilisé », il n’y a donc pas de raisons de faire des « concessions » à la Russie, selon le chef de l’armée ukrainienne",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-le-front-est-stabilise-il-n-y-a-donc-pas-de-raisons-de-faire-des-concessions-a-la-russie-selon-le-chef-de-l-armee-ukrainienne_6818765_3210.html",
+          "traducida": false
+        },
+        {
+          "id": "31ce8045a7cb05a4f840",
+          "fecha": "2026-12-06T19:07:32+00:00",
+          "titulo": "US-registered government plane lands in Moscow — Reuters",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2230457",
+          "traducida": false
+        },
+        {
+          "id": "4df91950d51968428f22",
+          "fecha": "2026-12-06T17:56:20+00:00",
+          "titulo": "Nearly 60 Ukrainian drones taken down over Russian regions during day",
+          "fuente": "TASS",
+          "url": "https://tass.com/defense/2230449",
+          "traducida": false
+        },
+        {
+          "id": "7ea9a3dd5321aabaa15c",
+          "fecha": "2026-12-06T17:55:04+00:00",
+          "titulo": "West’s despicable schemes, Russia’s ability to defend itself: Medvedev’s statements",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2230401",
+          "traducida": false
+        },
+        {
+          "id": "db8bfbfa1e473c1a028a",
+          "fecha": "2026-12-06T17:43:08+00:00",
+          "titulo": "Difficult challenges facing Russia and moving forward: Putin’s statements",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2230417",
+          "traducida": false
+        },
+        {
+          "id": "b8bd7f2d6b6db9a0743d",
+          "fecha": "2026-12-06T17:34:36+00:00",
+          "titulo": "EU’s colonial snobbery, Russian military, awaiting Armenia’s decision: Peskov’s statements",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2230419",
+          "traducida": false
+        },
+        {
+          "id": "cee8f96f3de007cb2bdd",
+          "fecha": "2026-12-06T17:18:51+00:00",
+          "titulo": "The Chip Challenge, Estonia’s Russia Problem, Spain Swings Right - CNN",
+          "fuente": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPalhRWXJ0b3ZCOEVXZ0ZTOFVZV2lSUUxDdmRKNENxUzlxY3d2M0Y2b3ZScEpBaU5sUVVoMjVUVXhFTGxORVNlcHpScUU0N1VMbi1rUTVjUXg2UzNtTjBlZ1FKTkdtei13aW1yV3p1VEdFTlpROWxCaGNCMVFiNUxPanVXTlZKY0diWmdWc283YVZWODJyTjV6SGxoN1haR3NV?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "4c3f73c72812cb59bde2",
+          "fecha": "2026-12-06T17:14:49+00:00",
+          "titulo": "AfD says no seat for Ukraine at G20 negotiating table",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2230431",
+          "traducida": false
+        },
+        {
+          "id": "d6a50e662dcd81075d05",
+          "fecha": "2026-12-06T17:12:33+00:00",
+          "titulo": "Active restoration of refineries, difficult situation in fuel market: statements by Novak",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2230427",
+          "traducida": false
+        },
+        {
+          "id": "83c1539c80cc6e5e1027",
+          "fecha": "2026-12-06T17:09:26+00:00",
+          "titulo": "Putin thanks Medvedev for Unite Russia party’s good results",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2230443",
+          "traducida": false
+        },
+        {
+          "id": "473cbb06d8fedcd6a72b",
+          "fecha": "2026-12-06T17:08:15+00:00",
+          "titulo": "Council of Libyan Tribes calls for expelling Ukrainian nationals — TV",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2230441",
+          "traducida": false
+        },
+        {
+          "id": "4858b35516518e0cac6a",
+          "fecha": "2026-12-06T17:04:06+00:00",
+          "titulo": "Power to Ukraine nuclear plant restored after truce: Russia",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/power-to-ukraine-nuclear-plant-restored-after-truce-russia/article71784687.ece",
+          "traducida": false
+        },
+        {
+          "id": "51096c60c265ac610669",
+          "fecha": "2026-12-06T17:03:45+00:00",
+          "titulo": "EU looking at lifting anti-Russian sanctions with potential snapback — media",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2230435",
+          "traducida": false
+        },
+        {
+          "id": "4788d5e55245593045b8",
+          "fecha": "2026-12-06T16:38:27+00:00",
+          "titulo": "Ukraine’s Zelensky in UK for surprise visit aimed at ‘strengthening’ cooperation",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3377037/ukraines-zelensky-uk-surprise-visit-aimed-strengthening-cooperation",
+          "traducida": false
+        },
+        {
+          "id": "5b9393c59d9ac90f3976",
+          "fecha": "2026-12-06T16:19:35+00:00",
+          "titulo": "On GPS: Estonian Prime Minister on closing their borders with Russia - CNN",
+          "fuente": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOakpWSlpOMkJZcmJjMExGMmR3MEZKUTVvYmh4ajE2WEQxd0NjSjJXLXkyZnE2ZkhSWkFEbGozUURCVVhkUjNTTllpUUNWRjJRSExHampTOWVUSHNaM19lcjFkVWRDWkd2b0tUcmJkWFptRVdUQWpmTW9NQU1VaEtnTDJ0ZkkwdThV?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "0178c2f67a230944e935",
+          "fecha": "2026-12-06T15:53:28+00:00",
+          "titulo": "European leaders have no future, don’t care about world’s future — Russian region governor",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2230433",
+          "traducida": false
+        },
+        {
+          "id": "bd91f4297410484a3dbf",
+          "fecha": "2026-12-06T15:47:59+00:00",
+          "titulo": "Consensus has emerged in Russian society on all fundamental values — Putin",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2230359",
+          "traducida": false
+        },
+        {
+          "id": "610a3b7e5a91b0b60f29",
+          "fecha": "2026-12-06T15:45:58+00:00",
+          "titulo": "Much has changed over 25 years, Russia has endured, grown stronger — Putin",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2230361",
+          "traducida": false
+        },
+        {
+          "id": "a03a0048581c911655a3",
+          "fecha": "2026-12-06T15:44:37+00:00",
+          "titulo": "Russia faces difficult challenges, addressing highly complicated tasks — Putin",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2230363",
+          "traducida": false
+        },
+        {
+          "id": "a33f48b9c57235055381",
+          "fecha": "2026-12-06T15:41:47+00:00",
+          "titulo": "Cohesion key to stability of Russia’s political system — Putin",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2230365",
+          "traducida": false
+        },
+        {
+          "id": "8e9c499416f5d3f4c4e8",
+          "fecha": "2026-12-06T15:40:46+00:00",
+          "titulo": "True aggressors trying to crush Russia, that will never happen — Putin",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2230367",
+          "traducida": false
+        },
+        {
+          "id": "40238924c752ff2bd7b9",
+          "fecha": "2026-12-06T15:39:18+00:00",
+          "titulo": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "cddd8e335ccc5e71cd74",
+          "fecha": "2026-12-06T15:34:52+00:00",
+          "titulo": "Russia will move only forward — Putin",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2230369",
+          "traducida": false
+        },
+        {
+          "id": "aa7e4cd3a5013c83dfd0",
+          "fecha": "2026-12-06T15:30:52+00:00",
+          "titulo": "Medvedev re-elected as chairman of United Russia party",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2230371",
+          "traducida": false
+        },
+        {
+          "id": "31aebff1028fec731991",
+          "fecha": "2026-12-06T15:29:58+00:00",
+          "titulo": "Situation in Russian fuel market complicated — Novak",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2230373",
+          "traducida": false
+        },
+        {
+          "id": "efcfde94fc1ab9c6728b",
+          "fecha": "2026-12-06T15:26:06+00:00",
+          "titulo": "Russia respects European culture, is its integral part — Kremlin",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2230381",
+          "traducida": false
+        },
+        {
+          "id": "83182e11567d64694d09",
+          "fecha": "2026-12-06T15:25:38+00:00",
+          "titulo": "Russia has one of strongest armies in world — Kremlin",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2230383",
+          "traducida": false
+        }
+      ]
+    },
     {
       "id": "india-asia",
       "titulo": "India y Asia-Pacífico",
@@ -255,267 +507,47 @@
       ]
     },
     {
-      "id": "rusia-ucrania",
-      "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 4025,
-      "nuevas_24h": 60,
-      "anteriores_24h": 59,
-      "dias_con_registros": 52,
-      "fecha_ultima": "2026-12-06T20:27:01+00:00",
-      "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
-      "publicaciones": [
-        {
-          "id": "bc4220ac6b2896ae3b78",
-          "fecha": "2026-12-06T20:27:01+00:00",
-          "titulo": "US-registered government plane takes off from Moscow",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2230469",
-          "traducida": false
-        },
-        {
-          "id": "4c4241c3dbf5506c3103",
-          "fecha": "2026-12-06T19:32:00+00:00",
-          "titulo": "Dems angle for Ukraine aid in shutdown talks - Politico",
-          "fuente": "POLITICO US",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdTlrLTJDNDAwSlJuLUhFOTZJTXI4cV9xWGNBRnFrQWVaYnoycUZzUjAtc3ZOSThMclNhdlZfTkEyZVFTcl8zenhSSVl1TGxleFdzdWZoZjJHNmNmZ2FvSGROWV94WGJXM3JZS0NOekdHaGhYYU9rQWJvMTZtV3A3QTY4b3Z4S2FmMnZr?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "3902e77d75d21bdf6029",
-          "fecha": "2026-12-06T19:10:35+00:00",
-          "titulo": "EN DIRECT, guerre en Ukraine : le front est « stabilisé », il n’y a donc pas de raisons de faire des « concessions » à la Russie, selon le chef de l’armée ukrainienne",
-          "fuente": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-le-front-est-stabilise-il-n-y-a-donc-pas-de-raisons-de-faire-des-concessions-a-la-russie-selon-le-chef-de-l-armee-ukrainienne_6818765_3210.html",
-          "traducida": false
-        },
-        {
-          "id": "31ce8045a7cb05a4f840",
-          "fecha": "2026-12-06T19:07:32+00:00",
-          "titulo": "US-registered government plane lands in Moscow — Reuters",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2230457",
-          "traducida": false
-        },
-        {
-          "id": "4df91950d51968428f22",
-          "fecha": "2026-12-06T17:56:20+00:00",
-          "titulo": "Nearly 60 Ukrainian drones taken down over Russian regions during day",
-          "fuente": "TASS",
-          "url": "https://tass.com/defense/2230449",
-          "traducida": false
-        },
-        {
-          "id": "7ea9a3dd5321aabaa15c",
-          "fecha": "2026-12-06T17:55:04+00:00",
-          "titulo": "West’s despicable schemes, Russia’s ability to defend itself: Medvedev’s statements",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230401",
-          "traducida": false
-        },
-        {
-          "id": "db8bfbfa1e473c1a028a",
-          "fecha": "2026-12-06T17:43:08+00:00",
-          "titulo": "Difficult challenges facing Russia and moving forward: Putin’s statements",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230417",
-          "traducida": false
-        },
-        {
-          "id": "b8bd7f2d6b6db9a0743d",
-          "fecha": "2026-12-06T17:34:36+00:00",
-          "titulo": "EU’s colonial snobbery, Russian military, awaiting Armenia’s decision: Peskov’s statements",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230419",
-          "traducida": false
-        },
-        {
-          "id": "cee8f96f3de007cb2bdd",
-          "fecha": "2026-12-06T17:18:51+00:00",
-          "titulo": "The Chip Challenge, Estonia’s Russia Problem, Spain Swings Right - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPalhRWXJ0b3ZCOEVXZ0ZTOFVZV2lSUUxDdmRKNENxUzlxY3d2M0Y2b3ZScEpBaU5sUVVoMjVUVXhFTGxORVNlcHpScUU0N1VMbi1rUTVjUXg2UzNtTjBlZ1FKTkdtei13aW1yV3p1VEdFTlpROWxCaGNCMVFiNUxPanVXTlZKY0diWmdWc283YVZWODJyTjV6SGxoN1haR3NV?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "4c3f73c72812cb59bde2",
-          "fecha": "2026-12-06T17:14:49+00:00",
-          "titulo": "AfD says no seat for Ukraine at G20 negotiating table",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2230431",
-          "traducida": false
-        },
-        {
-          "id": "d6a50e662dcd81075d05",
-          "fecha": "2026-12-06T17:12:33+00:00",
-          "titulo": "Active restoration of refineries, difficult situation in fuel market: statements by Novak",
-          "fuente": "TASS",
-          "url": "https://tass.com/economy/2230427",
-          "traducida": false
-        },
-        {
-          "id": "83c1539c80cc6e5e1027",
-          "fecha": "2026-12-06T17:09:26+00:00",
-          "titulo": "Putin thanks Medvedev for Unite Russia party’s good results",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230443",
-          "traducida": false
-        },
-        {
-          "id": "473cbb06d8fedcd6a72b",
-          "fecha": "2026-12-06T17:08:15+00:00",
-          "titulo": "Council of Libyan Tribes calls for expelling Ukrainian nationals — TV",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2230441",
-          "traducida": false
-        },
-        {
-          "id": "4858b35516518e0cac6a",
-          "fecha": "2026-12-06T17:04:06+00:00",
-          "titulo": "Power to Ukraine nuclear plant restored after truce: Russia",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/power-to-ukraine-nuclear-plant-restored-after-truce-russia/article71784687.ece",
-          "traducida": false
-        },
-        {
-          "id": "51096c60c265ac610669",
-          "fecha": "2026-12-06T17:03:45+00:00",
-          "titulo": "EU looking at lifting anti-Russian sanctions with potential snapback — media",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2230435",
-          "traducida": false
-        },
-        {
-          "id": "4788d5e55245593045b8",
-          "fecha": "2026-12-06T16:38:27+00:00",
-          "titulo": "Ukraine’s Zelensky in UK for surprise visit aimed at ‘strengthening’ cooperation",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3377037/ukraines-zelensky-uk-surprise-visit-aimed-strengthening-cooperation",
-          "traducida": false
-        },
-        {
-          "id": "5b9393c59d9ac90f3976",
-          "fecha": "2026-12-06T16:19:35+00:00",
-          "titulo": "On GPS: Estonian Prime Minister on closing their borders with Russia - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOakpWSlpOMkJZcmJjMExGMmR3MEZKUTVvYmh4ajE2WEQxd0NjSjJXLXkyZnE2ZkhSWkFEbGozUURCVVhkUjNTTllpUUNWRjJRSExHampTOWVUSHNaM19lcjFkVWRDWkd2b0tUcmJkWFptRVdUQWpmTW9NQU1VaEtnTDJ0ZkkwdThV?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "0178c2f67a230944e935",
-          "fecha": "2026-12-06T15:53:28+00:00",
-          "titulo": "European leaders have no future, don’t care about world’s future — Russian region governor",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230433",
-          "traducida": false
-        },
-        {
-          "id": "bd91f4297410484a3dbf",
-          "fecha": "2026-12-06T15:47:59+00:00",
-          "titulo": "Consensus has emerged in Russian society on all fundamental values — Putin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230359",
-          "traducida": false
-        },
-        {
-          "id": "610a3b7e5a91b0b60f29",
-          "fecha": "2026-12-06T15:45:58+00:00",
-          "titulo": "Much has changed over 25 years, Russia has endured, grown stronger — Putin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230361",
-          "traducida": false
-        },
-        {
-          "id": "a03a0048581c911655a3",
-          "fecha": "2026-12-06T15:44:37+00:00",
-          "titulo": "Russia faces difficult challenges, addressing highly complicated tasks — Putin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230363",
-          "traducida": false
-        },
-        {
-          "id": "a33f48b9c57235055381",
-          "fecha": "2026-12-06T15:41:47+00:00",
-          "titulo": "Cohesion key to stability of Russia’s political system — Putin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230365",
-          "traducida": false
-        },
-        {
-          "id": "8e9c499416f5d3f4c4e8",
-          "fecha": "2026-12-06T15:40:46+00:00",
-          "titulo": "True aggressors trying to crush Russia, that will never happen — Putin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230367",
-          "traducida": false
-        },
-        {
-          "id": "40238924c752ff2bd7b9",
-          "fecha": "2026-12-06T15:39:18+00:00",
-          "titulo": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "cddd8e335ccc5e71cd74",
-          "fecha": "2026-12-06T15:34:52+00:00",
-          "titulo": "Russia will move only forward — Putin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230369",
-          "traducida": false
-        },
-        {
-          "id": "aa7e4cd3a5013c83dfd0",
-          "fecha": "2026-12-06T15:30:52+00:00",
-          "titulo": "Medvedev re-elected as chairman of United Russia party",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230371",
-          "traducida": false
-        },
-        {
-          "id": "31aebff1028fec731991",
-          "fecha": "2026-12-06T15:29:58+00:00",
-          "titulo": "Situation in Russian fuel market complicated — Novak",
-          "fuente": "TASS",
-          "url": "https://tass.com/economy/2230373",
-          "traducida": false
-        },
-        {
-          "id": "efcfde94fc1ab9c6728b",
-          "fecha": "2026-12-06T15:26:06+00:00",
-          "titulo": "Russia respects European culture, is its integral part — Kremlin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230381",
-          "traducida": false
-        },
-        {
-          "id": "83182e11567d64694d09",
-          "fecha": "2026-12-06T15:25:38+00:00",
-          "titulo": "Russia has one of strongest armies in world — Kremlin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230383",
-          "traducida": false
-        },
-        {
-          "id": "13cb89530642195c1146",
-          "fecha": "2026-12-06T15:23:49+00:00",
-          "titulo": "Russia prepared to wait for Armenia to choose between EU, EAEU — Kremlin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230385",
-          "traducida": false
-        }
-      ]
-    },
-    {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 2519,
-      "nuevas_24h": 56,
+      "cantidad_archivada": 2524,
+      "nuevas_24h": 60,
       "anteriores_24h": 33,
       "dias_con_registros": 52,
-      "fecha_ultima": "2026-12-06T20:38:27+00:00",
+      "fecha_ultima": "2026-12-06T21:05:56+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "3ac5ec1095663940169e",
+          "fecha": "2026-12-06T21:05:56+00:00",
+          "titulo": "Eisenkot announces new government in Israel",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "5a0b08d5938f3a36b573",
+          "fecha": "2026-12-06T21:02:20+00:00",
+          "titulo": "EU sees 'a new era' in Europe-Gulf relations and Turkey calls for regional security self-reliance",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/eu-sees-a-new-era-in-europe-gulf-relations-and-turkey-calls-for-regional-security-self-rel",
+          "traducida": false
+        },
+        {
+          "id": "63e11e8e19123bc7a523",
+          "fecha": "2026-12-06T21:00:00+00:00",
+          "titulo": "Israeli opposition leader Gadi Eisenkot says he has formed a government - Politico",
+          "fuente": "POLITICO US",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0VISTV5UFR1dnFrU2t4LTVnZGw0bXFwNUhNZzRMQVZVeTV6engtbWpzeXNUYjJPQ0J6Tm9JSE04Qnl3UTV1dHhMMUREc1hKVkhOczlfQTJJMlBobnBFYUtwN25Wcm9CV3JDTEw4Tkd5TG1VR08zWFZGZkk3V0J3OEp2VkVGM2llelk0UENlbHIwV2FMRHdGYXl4aWsteGV1dkNLNXhrRXZGN3JFMzBtRGl6ZlJmRlo5LTU2ckp3?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "a1a702ad3bede5ac012b",
+          "fecha": "2026-12-06T20:48:01+00:00",
+          "titulo": "Iran ready for negotiations with US — top diplomat",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2230473",
+          "traducida": false
+        },
         {
           "id": "dd7698eb15b3566471d2",
           "fecha": "2026-12-06T20:38:27+00:00",
@@ -530,6 +562,14 @@
           "titulo": "Israel’s Gadi Eisenkot, the ex-military chief set to unseat Netanyahu",
           "fuente": "South China Morning Post",
           "url": "https://www.scmp.com/news/world/middle-east/article/3377044/israels-gadi-eisenkot-ex-military-chief-set-unseat-netanyahu",
+          "traducida": false
+        },
+        {
+          "id": "7a283cb6d81dcfe1eef6",
+          "fecha": "2026-12-06T20:24:16+00:00",
+          "titulo": "Houthi drone strikes iconic Riyadh tower",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
           "traducida": false
         },
         {
@@ -714,46 +754,6 @@
           "titulo": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
           "fuente": "Al Jazeera",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "545b83fda6f631ca5906",
-          "fecha": "2026-12-06T16:22:46+00:00",
-          "titulo": "Sri Lankan freed from Saudi death sentence returns home",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/sri-lankan-freed-from-saudi-death-sentence-returns-home/article71784627.ece",
-          "traducida": false
-        },
-        {
-          "id": "75b3d0f6b70d174f62dd",
-          "fecha": "2026-12-06T16:06:46+00:00",
-          "titulo": "Jerusalem Daily: Eisenkot poised to announce government",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "463b3c67646235b09c45",
-          "fecha": "2026-12-06T15:49:09+00:00",
-          "titulo": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "e109362d61bac8ce5199",
-          "fecha": "2026-12-06T15:40:50+00:00",
-          "titulo": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
-          "traducida": false
-        },
-        {
-          "id": "7299bcaa4dcb50d4f76d",
-          "fecha": "2026-12-06T14:48:04+00:00",
-          "titulo": "Iran says women can have motorbike licences, must wear hijabs",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/iran-says-women-can-have-motorbike-licences-must-wear-hijabs/article71784199.ece",
           "traducida": false
         }
       ]
@@ -1265,13 +1265,21 @@
     {
       "id": "suramerica",
       "titulo": "Sudamérica: integración y política exterior",
-      "cantidad_archivada": 460,
-      "nuevas_24h": 3,
+      "cantidad_archivada": 461,
+      "nuevas_24h": 4,
       "anteriores_24h": 2,
       "dias_con_registros": 50,
-      "fecha_ultima": "2026-12-06T18:14:26+00:00",
+      "fecha_ultima": "2026-12-06T21:07:38+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "db8003052bbef3709648",
+          "fecha": "2026-12-06T21:07:38+00:00",
+          "titulo": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
+          "traducida": false
+        },
         {
           "id": "860b5f2f121a8d5b1851",
           "fecha": "2026-12-06T18:14:26+00:00",
@@ -1502,14 +1510,6 @@
           "titulo": "Argentina loses bid to halt UK-backed oil exploration near contested Falkland Islands - CNN",
           "fuente": "CNN",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeUxHRWdGMnJBM0JfVUpzOUpLbXRySGR6TUN0LVpMLWRBOUpLZlhQZ09yNEVtNDJ5bWpoeG9fUTh6dVk5cjJNTjYtUm14eGpPNkRxeGtBZTZNTGo0WE5FZ0xzQ3JuSXVsb19fWkMwck5KQ3ZWeXVTSHhER2FDRzJ6S0gwSDctTzQ3X0UyWGQ1TXpib3c?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "1cdb20932f38d0e8149a",
-          "fecha": "2026-11-28T13:24:24+00:00",
-          "titulo": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
           "traducida": false
         }
       ]

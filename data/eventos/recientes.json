@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-06T20:52:00.618960+00:00",
+  "created_utc": "2026-12-06T21:22:39.774825+00:00",
   "events": [
     {
       "id": "a-4c3f73c72812cb59bde2",
@@ -348,6 +348,52 @@
         "Cobertura de fuentes distintas",
         "Actores relevantes: Estados Unidos",
         "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-a1a702ad3bede5ac012b",
+      "fecha": "2026-12-06",
+      "titulo_fuente": "Iran ready for negotiations with US — top diplomat",
+      "region": "Oriente Medio",
+      "temas": [
+        "Diplomacia"
+      ],
+      "noticias": [
+        {
+          "id": "a1a702ad3bede5ac012b",
+          "titulo_original": "Iran ready for negotiations with US — top diplomat",
+          "titulo_es": "Irán listo para las negociaciones con EE.UU. - el mejor diplomático",
+          "url": "https://tass.com/world/2230473",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-06T20:48:01+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Abbas Araghchi noted that the \"ball is now in the American side’s court\"",
+          "resumen_es": "Abbas Araghchi señaló que \"el balón está ahora en la corte del lado americano\""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Irán",
+        "Ámbito: Diplomacia",
+        "Posible decisión institucional o negociación"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -1706,51 +1752,89 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-2b5bc643411139766db8",
+      "id": "a-3ac5ec1095663940169e",
       "fecha": "2026-12-06",
-      "titulo_fuente": "Foreigners killed in Pakistan mine attack: What it says about Baloch insurgency - The Indian Express",
-      "region": "Asia-Pacífico",
+      "titulo_fuente": "Eisenkot announces new government in Israel",
+      "region": "Oriente Medio",
       "temas": [
-        "Seguridad y conflictos"
+        "Actualidad"
       ],
       "noticias": [
         {
-          "id": "2b5bc643411139766db8",
-          "titulo_original": "Foreigners killed in Pakistan mine attack: What it says about Baloch insurgency - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUVJLdG9GR2c2VFk5MmVqZ29aMzlJVVBfZUxXMzhnNWNtbGNKMnJGN1B4Z2k0UXp6amJsbmEtNExKbzdyZmxsVG9yT1Q0dFFSRlcyb0NhOXk3bExDcnNFNEQ5cmpFQ1h5OEJsVGJDV2pWU0p3ejlTc0xXNTJXNG5lQk9hYjdzaWw1ZWg1eFNkVEYzOWNNdEF5MC1BaWFKaUMtdXY1dlBTX093aFNVVzVz0gG2AUFVX3lxTFBCeExIM3hYWmZMN2xBUkxEMUJJQVl2RHpLSjFuWGlDLWxBR2lucXNBVnlraVdNaHRzRmxCeFV2RmxjWTBDWElmX1A5ZzJYMTV6SHRSTThkeWVUZ3E4aUx6REdzeDQ2OFJFeEQwNlh0VjNITE9sdlVuVG9ZTDlaVDAwN3dzZGVNRy1DNFdHNkFCaW5MazRWV3V2Q0hzdEU0ZTJ1OUZmbURKaTV2OHh2LXVLckt4Q2Rn?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-06T12:25:53+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Foreigners killed in Pakistan mine attack: What it says about Baloch insurgency The Indian Express",
-          "resumen_es": ""
-        },
-        {
-          "id": "ba6eab86cac6887ccd1e",
-          "titulo_original": "Nine killed in Baloch separatist attack on Pakistan mine",
-          "titulo_es": "Nueve muertos en Baloch ataque separatista contra la mina de Pakistán",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+          "id": "3ac5ec1095663940169e",
+          "titulo_original": "Eisenkot announces new government in Israel",
+          "titulo_es": "Eisenkot anuncia nuevo gobierno en Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
           "fuente": "Al Jazeera",
           "pais": "Catar",
-          "fecha": "2026-12-05T19:17:39+00:00",
+          "fecha": "2026-12-06T21:05:56+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan.",
-          "resumen_es": "Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan."
+          "resumen_original": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government",
+          "resumen_es": "El líder de la oposición israelí y el jefe del partido Yashar, Gadi Eisenkot, han anunciado la formación de un nuevo gobierno de emergencia"
+        },
+        {
+          "id": "dd7698eb15b3566471d2",
+          "titulo_original": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+          "titulo_es": "Eisenkot de Israel anuncia la formación de nuevo gobierno para expulsar a Netanyahu – últimas actualizaciones",
+          "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-06T20:38:27+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister Speaking shortly after announcing that he had told president Isaac Herzog of his success in forming a government, Gadi Eisenkot addressed the IDF’s conscription laws, stating that forming a broad unity government capable of passing a non-compromised conscription law was not an option. “I can look you in the eye and say with ce",
+          "resumen_es": "El avance dramático sigue semanas de negociaciones y allana el camino para el fin del mandato de Netanyahu como primer ministro Hablando poco después de anunciar que había dicho al presidente Isaac Herzog de su éxito en la formación de un gobierno, Gadi"
+        },
+        {
+          "id": "a5e773790ceae2ed800b",
+          "titulo_original": "Israel’s Eisenkot claims to form new government for parliament nod",
+          "titulo_es": "Israel’s Eisenkot afirma formar un nuevo gobierno para el parlamento",
+          "url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2026-12-06T20:23:04+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "\"Mr President, I have the honour of informing you that I have decided to present the 38th government of the State of Israel to the Knesset for its approval,\" Mr. Eisenkot said in a statement hours before his official negotiating mandate was set to expire.",
+          "resumen_es": "\"Señor Presidente, tengo el honor de informarle de que he decidido presentar al Knesset el 38o Gobierno del Estado de Israel para su aprobación\", dijo el Sr. Eisenkot en unas horas de declaración antes de que su mandato oficial de negociación fuera"
+        },
+        {
+          "id": "1a2e31a6f87a9dfc3343",
+          "titulo_original": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
+          "titulo_es": "Eisenkot de Israel anuncia nuevo gobierno, establecido para deshacerse de Netanyahu",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377043/israels-eisenkot-announces-new-government-set-unseat-netanyahu",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-06T20:01:43+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Gadi ⁠Eisenkot, the ex-military chief seeking to oust ‌Prime Minister Benjamin Netanyahu, informed Israel’s president on Sunday that he ⁠has formed a government, with ‌a confidence vote expected ‌within days. The parliamentary ⁠vote ⁠of confidence ‌in his new government will ‌determine whether ‌Eisenkot ‌and his coalition ⁠of centrist, right and ⁠left-wing parties will unseat Netanyahu ‌and ‌his far-right partners. That could set the stage for a ",
+          "resumen_es": "Gadi ⁠Eisenkot, el ex jefe militar que buscaba derrocar al Primer Ministro Benjamin Netanyahu, informó al presidente de Israel el domingo que había formado un gobierno, con un voto de confianza esperado dentro de días. El parlamentario ⁠vote ⁠of con"
+        },
+        {
+          "id": "a2da2b667e294e6826fd",
+          "titulo_original": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+          "titulo_es": "Eisenkot de Israel anuncia que puede formar gobierno y expulsar a Netanyahu",
+          "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-06T19:22:11+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Confidence vote expected within days to determine whether opposition leader can unseat current PM After three decades and two comebacks, is this the end of Netanyahu’s political career? Israel politics live – latest updates Gadi Eisenkot announced late on Sunday that he has formed an “emergency government” to oust Benjamin Netanyahu, which he will put to a vote in the Knesset this week. If it passes, the former head of Israel’s military will beco",
+          "resumen_es": "Voto de confianza esperado dentro de días para determinar si el líder de la oposición puede desatar al actual PM Después de tres décadas y dos regresos, ¿es este el fin de la carrera política de Netanyahu? Política de Israel en vivo – últimas actualizaciones Gadi Eisenkot"
         }
       ],
       "fuentes": [
         "Al Jazeera",
-        "The Indian Express"
+        "South China Morning Post",
+        "The Guardian",
+        "The Hindu"
       ],
       "actores_mencionados": [
-        "India"
+        "Israel"
       ],
-      "fuentes_independientes": 2,
+      "fuentes_independientes": 4,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
       "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
       },
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
@@ -1758,8 +1842,7 @@
       "prioridad_orientativa": 5,
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
-        "Actores relevantes: India",
-        "Ámbito: Seguridad y conflictos"
+        "Actores relevantes: Israel"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -1831,6 +1914,51 @@
         "Cobertura de fuentes distintas",
         "Actores relevantes: Estados Unidos",
         "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-f26b3dd0983bc00b9957",
+      "fecha": "2026-12-06",
+      "titulo_fuente": "Estonian PM on whether the Trump administration is united in dealing with Putin - CNN",
+      "region": "Estados Unidos",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "f26b3dd0983bc00b9957",
+          "titulo_original": "Estonian PM on whether the Trump administration is united in dealing with Putin - CNN",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUlFVVXloNGVoaEY0clB1bG01Y3BwMHVpUXhYVm1xbkNueUVMRUItekVmbXdNdmtiam1EZjZRMzFwTk9WSXBNaDN5a3d2TmZfd0xXOGNxTFJ3Qms4RnhMTXk3akJhRXhsLWFPVzJ2NUVMaGZENnJ2U0RVRHlQNEx6OUxmVVRGOWxzemVOcDlobjZWTEFUclc5eU13QU5XQ2puT2pqMGlncVV3Zw?oc=5",
+          "fuente": "CNN",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-06T21:02:00+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Estonian PM on whether the Trump administration is united in dealing with Putin CNN",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "CNN"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos, Rusia"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -1967,6 +2095,51 @@
       "motivos_seleccion": [
         "Actores relevantes: Israel",
         "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-71a95c3ea43e7277e4b7",
+      "fecha": "2026-12-06",
+      "titulo_fuente": "Israel coalition live: Eisenkot reaches agreement to form new government",
+      "region": "Oriente Medio",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "71a95c3ea43e7277e4b7",
+          "titulo_original": "Israel coalition live: Eisenkot reaches agreement to form new government",
+          "titulo_es": "Israel coalición vive: Eisenkot llega a un acuerdo para formar nuevo gobierno",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-06T19:37:35+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament's approval to unseat Benjamin Netanyahu.",
+          "resumen_es": "Gadi Eisenkot, líder del partido centrista Yashar, buscará ahora la aprobación del parlamento para desvincular a Benjamin Netanyahu."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Israel"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Israel",
+        "Posible decisión institucional o negociación"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -3005,6 +3178,51 @@
       "prioridad_orientativa": 4,
       "motivos_seleccion": [
         "Actores relevantes: China",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-2b5bc643411139766db8",
+      "fecha": "2026-12-06",
+      "titulo_fuente": "Foreigners killed in Pakistan mine attack: What it says about Baloch insurgency - The Indian Express",
+      "region": "Asia-Pacífico",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "2b5bc643411139766db8",
+          "titulo_original": "Foreigners killed in Pakistan mine attack: What it says about Baloch insurgency - The Indian Express",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUVJLdG9GR2c2VFk5MmVqZ29aMzlJVVBfZUxXMzhnNWNtbGNKMnJGN1B4Z2k0UXp6amJsbmEtNExKbzdyZmxsVG9yT1Q0dFFSRlcyb0NhOXk3bExDcnNFNEQ5cmpFQ1h5OEJsVGJDV2pWU0p3ejlTc0xXNTJXNG5lQk9hYjdzaWw1ZWg1eFNkVEYzOWNNdEF5MC1BaWFKaUMtdXY1dlBTX093aFNVVzVz0gG2AUFVX3lxTFBCeExIM3hYWmZMN2xBUkxEMUJJQVl2RHpLSjFuWGlDLWxBR2lucXNBVnlraVdNaHRzRmxCeFV2RmxjWTBDWElmX1A5ZzJYMTV6SHRSTThkeWVUZ3E4aUx6REdzeDQ2OFJFeEQwNlh0VjNITE9sdlVuVG9ZTDlaVDAwN3dzZGVNRy1DNFdHNkFCaW5MazRWV3V2Q0hzdEU0ZTJ1OUZmbURKaTV2OHh2LXVLckt4Q2Rn?oc=5",
+          "fuente": "The Indian Express",
+          "pais": "India",
+          "fecha": "2026-12-06T12:25:53+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Foreigners killed in Pakistan mine attack: What it says about Baloch insurgency The Indian Express",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Indian Express"
+      ],
+      "actores_mencionados": [
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: India",
         "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
@@ -4142,146 +4360,45 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-afe975205973fdc20ac2",
-      "fecha": "2026-12-05",
-      "titulo_fuente": "IAEA Director General thanked Russia, Ukraine for local ceasefire",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "afe975205973fdc20ac2",
-          "titulo_original": "IAEA Director General thanked Russia, Ukraine for local ceasefire",
-          "titulo_es": "El Director General del OIEA dio las gracias a Rusia, Ucrania por el alto el fuego local",
-          "url": "https://tass.com/economy/2230189",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-05T19:06:56+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The IAEA is working with both sides on arrangements for the delivery of diesel fuel to support the plant’s nuclear safety and security functions, Rafael Grossi stressed",
-          "resumen_es": "El OIEA está trabajando con ambas partes en arreglos para la entrega de combustible diesel para apoyar las funciones de seguridad y seguridad nucleares de la planta, destacó Rafael Grossi"
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia",
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia, Ucrania"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-35398621eba990f9480b",
-      "fecha": "2026-12-05",
-      "titulo_fuente": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
-      "region": "Internacional",
-      "temas": [
-        "Diplomacia",
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "35398621eba990f9480b",
-          "titulo_original": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
-          "titulo_es": "El tratado indígena podría añadir $2.3bn a la economía victoriana si no se elimina, informe dice",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-05T19:00:35+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our breaking news email , free app or daily news podcast Victoria’s treaty with its First Nations people would deliver more than double its operating costs in economic returns over the next decade, an analysis has shown, challenging the new Coalition government’s push to scrap the landmark agreement . The repor",
-          "resumen_es": "El análisis considera que el acuerdo beneficiaría al Estado reduciendo las tasas de encarcelamiento, mejorando la salud y aumentando el empleo de los aborígenes Obtenga nuestro correo electrónico de noticias de última hora, aplicación gratuita o noticias diarias podcast el tratado de Victoria con su popa de Primeras Naciones"
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Ámbito: Comercio y finanzas, Diplomacia",
-        "Posible decisión institucional o negociación"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-dd7698eb15b3566471d2",
+      "id": "a-db8003052bbef3709648",
       "fecha": "2026-12-06",
-      "titulo_fuente": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
-      "region": "Oriente Medio",
+      "titulo_fuente": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+      "region": "América Latina",
       "temas": [
         "Actualidad"
       ],
       "noticias": [
         {
-          "id": "dd7698eb15b3566471d2",
-          "titulo_original": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
-          "titulo_es": "Eisenkot de Israel anuncia la formación de nuevo gobierno para expulsar a Netanyahu – últimas actualizaciones",
-          "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-06T20:38:27+00:00",
+          "id": "db8003052bbef3709648",
+          "titulo_original": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+          "titulo_es": "El Tribunal Supremo de Brasil respalda la ley que podría impugnar la pena de prisión de Bolsonaro",
+          "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-06T21:07:38+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister Speaking shortly after announcing that he had told president Isaac Herzog of his success in forming a government, Gadi Eisenkot addressed the IDF’s conscription laws, stating that forming a broad unity government capable of passing a non-compromised conscription law was not an option. “I can look you in the eye and say with ce",
-          "resumen_es": "El avance dramático sigue semanas de negociaciones y allana el camino para el fin del mandato de Netanyahu como primer ministro Hablando poco después de anunciar que había dicho al presidente Isaac Herzog de su éxito en la formación de un gobierno, Gadi"
+          "resumen_original": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil's democracy, despite Lula's opposition.",
+          "resumen_es": "La Ley de Dosimetría podría reducir las sentencias adicionales por crímenes contra la democracia de Brasil, a pesar de la oposición de Lula."
         },
         {
-          "id": "1a2e31a6f87a9dfc3343",
-          "titulo_original": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
-          "titulo_es": "Eisenkot de Israel anuncia nuevo gobierno, establecido para deshacerse de Netanyahu",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377043/israels-eisenkot-announces-new-government-set-unseat-netanyahu",
+          "id": "860b5f2f121a8d5b1851",
+          "titulo_original": "Brazil court backs law that could cut ex-president Jair Bolsonaro’s 27-year sentence",
+          "titulo_es": "La corte de Brasil respalda la ley que podría cortar la sentencia del ex presidente Jair Bolsonaro de 27 años",
+          "url": "https://www.scmp.com/news/world/americas/article/3377041/brazil-court-backs-law-could-cut-ex-president-jair-bolsonaros-27-year-sentence",
           "fuente": "South China Morning Post",
           "pais": "Hong Kong",
-          "fecha": "2026-12-06T20:01:43+00:00",
+          "fecha": "2026-12-06T18:14:26+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Gadi ⁠Eisenkot, the ex-military chief seeking to oust ‌Prime Minister Benjamin Netanyahu, informed Israel’s president on Sunday that he ⁠has formed a government, with ‌a confidence vote expected ‌within days. The parliamentary ⁠vote ⁠of confidence ‌in his new government will ‌determine whether ‌Eisenkot ‌and his coalition ⁠of centrist, right and ⁠left-wing parties will unseat Netanyahu ‌and ‌his far-right partners. That could set the stage for a ",
-          "resumen_es": "Gadi ⁠Eisenkot, el ex jefe militar que buscaba derrocar al Primer Ministro Benjamin Netanyahu, informó al presidente de Israel el domingo que había formado un gobierno, con un voto de confianza esperado dentro de días. El parlamentario ⁠vote ⁠of con"
-        },
-        {
-          "id": "a2da2b667e294e6826fd",
-          "titulo_original": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
-          "titulo_es": "Eisenkot de Israel anuncia que puede formar gobierno y expulsar a Netanyahu",
-          "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-06T19:22:11+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Confidence vote expected within days to determine whether opposition leader can unseat current PM After three decades and two comebacks, is this the end of Netanyahu’s political career? Israel politics live – latest updates Gadi Eisenkot announced late on Sunday that he has formed an “emergency government” to oust Benjamin Netanyahu, which he will put to a vote in the Knesset this week. If it passes, the former head of Israel’s military will beco",
-          "resumen_es": "Voto de confianza esperado dentro de días para determinar si el líder de la oposición puede desatar al actual PM Después de tres décadas y dos regresos, ¿es este el fin de la carrera política de Netanyahu? Política de Israel en vivo – últimas actualizaciones Gadi Eisenkot"
+          "resumen_original": "Brazil’s Supreme Court on Sunday moved closer to upholding a law that would reduce prison sentences for former president Jair Bolsonaro and others convicted over the 2022 coup attempt. A majority of justices voted to uphold the constitutionality of the law, passed in 2025, which reduces sentences and expedites the transition to lighter prison regimes for those who sought to prevent left-wing President Luiz Inacio Lula da Silva’s inauguration afte",
+          "resumen_es": "El Tribunal Supremo de Brasil se acercó el domingo a defender una ley que reduciría las penas de prisión para el ex presidente Jair Bolsonaro y otros condenados durante el intento de golpe de 2022. La mayoría de los jueces votaron para defender la constitución"
         }
       ],
       "fuentes": [
-        "South China Morning Post",
-        "The Guardian"
+        "Al Jazeera",
+        "South China Morning Post"
       ],
       "actores_mencionados": [
-        "Israel"
+        "Brasil"
       ],
       "fuentes_independientes": 2,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
@@ -4295,48 +4412,48 @@
       "prioridad_orientativa": 3,
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
-        "Actores relevantes: Israel"
+        "Actores relevantes: Brasil"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
     },
     {
-      "id": "a-a5e773790ceae2ed800b",
+      "id": "a-63e11e8e19123bc7a523",
       "fecha": "2026-12-06",
-      "titulo_fuente": "Israel’s Eisenkot claims to form new government for parliament nod",
+      "titulo_fuente": "Israeli opposition leader Gadi Eisenkot says he has formed a government - Politico",
       "region": "Oriente Medio",
       "temas": [
         "Actualidad"
       ],
       "noticias": [
         {
-          "id": "a5e773790ceae2ed800b",
-          "titulo_original": "Israel’s Eisenkot claims to form new government for parliament nod",
-          "titulo_es": "Israel’s Eisenkot afirma formar un nuevo gobierno para el parlamento",
-          "url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-06T20:23:04+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "\"Mr President, I have the honour of informing you that I have decided to present the 38th government of the State of Israel to the Knesset for its approval,\" Mr. Eisenkot said in a statement hours before his official negotiating mandate was set to expire.",
-          "resumen_es": "\"Señor Presidente, tengo el honor de informarle de que he decidido presentar al Knesset el 38o Gobierno del Estado de Israel para su aprobación\", dijo el Sr. Eisenkot en unas horas de declaración antes de que su mandato oficial de negociación fuera"
+          "id": "63e11e8e19123bc7a523",
+          "titulo_original": "Israeli opposition leader Gadi Eisenkot says he has formed a government - Politico",
+          "titulo_es": "El líder de la oposición israelí Gadi Eisenkot dice que ha formado un gobierno - Politico",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0VISTV5UFR1dnFrU2t4LTVnZGw0bXFwNUhNZzRMQVZVeTV6engtbWpzeXNUYjJPQ0J6Tm9JSE04Qnl3UTV1dHhMMUREc1hKVkhOczlfQTJJMlBobnBFYUtwN25Wcm9CV3JDTEw4Tkd5TG1VR08zWFZGZkk3V0J3OEp2VkVGM2llelk0UENlbHIwV2FMRHdGYXl4aWsteGV1dkNLNXhrRXZGN3JFMzBtRGl6ZlJmRlo5LTU2ckp3?oc=5",
+          "fuente": "POLITICO US",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-06T21:00:00+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Israeli opposition leader Gadi Eisenkot says he has formed a government Politico",
+          "resumen_es": "El líder de la oposición israelí Gadi Eisenkot dice que ha formado un gobierno político"
         },
         {
-          "id": "71a95c3ea43e7277e4b7",
-          "titulo_original": "Israel coalition live: Eisenkot reaches agreement to form new government",
-          "titulo_es": "Israel coalición vive: Eisenkot llega a un acuerdo para formar nuevo gobierno",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-12-06T19:37:35+00:00",
+          "id": "9b296cb6c45bb659c38b",
+          "titulo_original": "Israeli opposition leader Gadi Eisenkot says he has formed a minority government",
+          "titulo_es": "El líder de la oposición israelí Gadi Eisenkot dice que ha formado un gobierno minoritario",
+          "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
+          "fuente": "Euronews",
+          "pais": "Unión Europea",
+          "fecha": "2026-12-06T19:55:45+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament's approval to unseat Benjamin Netanyahu.",
-          "resumen_es": "Gadi Eisenkot, líder del partido centrista Yashar, buscará ahora la aprobación del parlamento para desvincular a Benjamin Netanyahu."
+          "resumen_original": "Eisenkot told Israel's president on Sunday evening that he has enough votes to form a government, which he is set to present to parliament for approval.",
+          "resumen_es": "Eisenkot dijo al presidente de Israel el domingo por la noche que tiene suficientes votos para formar un gobierno, que está dispuesto a presentar al Parlamento para su aprobación."
         }
       ],
       "fuentes": [
-        "Al Jazeera",
-        "The Hindu"
+        "Euronews",
+        "POLITICO US"
       ],
       "actores_mencionados": [
         "Israel"
@@ -4471,6 +4588,95 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-8401e04b69c07c3848b3",
+      "fecha": "2026-12-06",
+      "titulo_fuente": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
+      "region": "Oriente Medio",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "8401e04b69c07c3848b3",
+          "titulo_original": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
+          "titulo_es": "El Primer Ministro de Qatar elogia la voluntad de Trump de comprometerse con los adversarios",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-06T21:14:16+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Qatar’s Prime Minister praised US President Donald Trump’s willingness to engage with adversaries.",
+          "resumen_es": "El Primer Ministro de Qatar elogió la disposición del presidente estadounidense Donald Trump a colaborar con los adversarios."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-5a0b08d5938f3a36b573",
+      "fecha": "2026-12-06",
+      "titulo_fuente": "EU sees 'a new era' in Europe-Gulf relations and Turkey calls for regional security self-reliance",
+      "region": "Europa",
+      "temas": [
+        "Diplomacia",
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "5a0b08d5938f3a36b573",
+          "titulo_original": "EU sees 'a new era' in Europe-Gulf relations and Turkey calls for regional security self-reliance",
+          "titulo_es": "La UE ve \"una nueva era\" en las relaciones Europa-Gulf y Turquía pide autosuficiencia de seguridad regional",
+          "url": "https://www.euronews.com/2026/12/06/eu-sees-a-new-era-in-europe-gulf-relations-and-turkey-calls-for-regional-security-self-rel",
+          "fuente": "Euronews",
+          "pais": "Unión Europea",
+          "fecha": "2026-12-06T21:02:20+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "At the Doha Forum, calls for greater regional self-reliance came alongside appeals to end the conflicts and warnings that 2027 may bring few diplomatic breakthroughs.",
+          "resumen_es": "En el Foro de Doha, los llamamientos a una mayor autosuficiencia regional se sumaron a los llamamientos para poner fin a los conflictos y las advertencias de que 2027 podrían traer pocos avances diplomáticos."
+        }
+      ],
+      "fuentes": [
+        "Euronews"
+      ],
+      "actores_mencionados": [
+        "Turquía"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Diplomacia, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-ce546c53f117c2114f2b",
       "fecha": "2026-12-06",
       "titulo_fuente": "Trump’s religious freedom nominee called Islam ‘evil’ - CNN",
@@ -4571,6 +4777,50 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-7a283cb6d81dcfe1eef6",
+      "fecha": "2026-12-06",
+      "titulo_fuente": "Houthi drone strikes iconic Riyadh tower",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "7a283cb6d81dcfe1eef6",
+          "titulo_original": "Houthi drone strikes iconic Riyadh tower",
+          "titulo_es": "Houthi drone huye icónico Torre Riyadh",
+          "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-06T20:24:16+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
+          "resumen_es": "El último ataque de Houthi contra la capital saudí viene después de que la coalición golpeó a Sanaa."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Arabia Saudita"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-58b7828920e46b58b779",
       "fecha": "2026-12-06",
       "titulo_fuente": "White House future press secretary says will 'clean up' biased media",
@@ -4652,50 +4902,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-9b296cb6c45bb659c38b",
-      "fecha": "2026-12-06",
-      "titulo_fuente": "Israeli opposition leader Gadi Eisenkot says he has formed a minority government",
-      "region": "Oriente Medio",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "9b296cb6c45bb659c38b",
-          "titulo_original": "Israeli opposition leader Gadi Eisenkot says he has formed a minority government",
-          "titulo_es": "El líder de la oposición israelí Gadi Eisenkot dice que ha formado un gobierno minoritario",
-          "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
-          "fuente": "Euronews",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-06T19:55:45+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Eisenkot told Israel's president on Sunday evening that he has enough votes to form a government, which he is set to present to parliament for approval.",
-          "resumen_es": "Eisenkot dijo al presidente de Israel el domingo por la noche que tiene suficientes votos para formar un gobierno, que está dispuesto a presentar al Parlamento para su aprobación."
-        }
-      ],
-      "fuentes": [
-        "Euronews"
-      ],
-      "actores_mencionados": [
-        "Israel"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Israel"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -5376,50 +5582,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: Unión Europea"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-860b5f2f121a8d5b1851",
-      "fecha": "2026-12-06",
-      "titulo_fuente": "Brazil court backs law that could cut ex-president Jair Bolsonaro’s 27-year sentence",
-      "region": "América Latina",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "860b5f2f121a8d5b1851",
-          "titulo_original": "Brazil court backs law that could cut ex-president Jair Bolsonaro’s 27-year sentence",
-          "titulo_es": "La corte de Brasil respalda la ley que podría cortar la sentencia del ex presidente Jair Bolsonaro de 27 años",
-          "url": "https://www.scmp.com/news/world/americas/article/3377041/brazil-court-backs-law-could-cut-ex-president-jair-bolsonaros-27-year-sentence",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-06T18:14:26+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Brazil’s Supreme Court on Sunday moved closer to upholding a law that would reduce prison sentences for former president Jair Bolsonaro and others convicted over the 2022 coup attempt. A majority of justices voted to uphold the constitutionality of the law, passed in 2025, which reduces sentences and expedites the transition to lighter prison regimes for those who sought to prevent left-wing President Luiz Inacio Lula da Silva’s inauguration afte",
-          "resumen_es": "El Tribunal Supremo de Brasil se acercó el domingo a defender una ley que reduciría las penas de prisión para el ex presidente Jair Bolsonaro y otros condenados durante el intento de golpe de 2022. La mayoría de los jueces votaron para defender la constitución"
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [
-        "Brasil"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Brasil"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -6852,138 +7014,6 @@
       "actores_mencionados": [
         "Rusia",
         "Francia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-7f4c03b4673d3755b6a5",
-      "fecha": "2026-12-06",
-      "titulo_fuente": "A new kind of Russian spy? - Politico",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "7f4c03b4673d3755b6a5",
-          "titulo_original": "A new kind of Russian spy? - Politico",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1ZfZGNMY05QT2JYQ1NSQWVSU0VLYmoySW00cGZwYTBLMVE5dTR2LW1Ya21sSUxmakNfRVY2aFJDclZIRDZGWUx3SjdYdDVKSTgxMzhhMklDSWVXa0V5ZkRNSmpUXzR1TkpneExRdXFSc0xBcGIxREdqM2xFaFRveFFnUUZ4djMwUWk0MHNDRjZYMENRNGpyTGpzS3hRNHRsMmc?oc=5",
-          "fuente": "POLITICO US",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-06T15:04:04+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "A new kind of Russian spy? Politico",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "POLITICO US"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-244125e7d79d28989e1a",
-      "fecha": "2026-12-06",
-      "titulo_fuente": "Putin’s meeting with CSTO Parliamentary Assembly Council not linked to Pashinyan’s visit",
-      "region": "Internacional",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "244125e7d79d28989e1a",
-          "titulo_original": "Putin’s meeting with CSTO Parliamentary Assembly Council not linked to Pashinyan’s visit",
-          "titulo_es": "",
-          "url": "https://tass.com/politics/2230407",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-06T14:56:00+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The visit took place on the same day, Kremlin Spokesman Dmitry Peskov said",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-8c3d58f3c69b600b1efe",
-      "fecha": "2026-12-06",
-      "titulo_fuente": "Kaliningrad is under Russian president’s protection — governor",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "8c3d58f3c69b600b1efe",
-          "titulo_original": "Kaliningrad is under Russian president’s protection — governor",
-          "titulo_es": "",
-          "url": "https://tass.com/politics/2230409",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-06T14:54:35+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Statements by European politicians threatening to blockade Kaliningrad are merely a provocation aimed at causing worries among the region’s residents, Alexey Besprozvannykh said",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
       ],
       "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
