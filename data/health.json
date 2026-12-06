@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-06T19:31:16.716124+00:00",
+  "updated_utc": "2026-12-06T20:49:50.740764+00:00",
   "results": [
     {
       "source_id": "f16",
       "source_name": "CNN",
-      "status": "error",
-      "message": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count_recent": 50
     },
     {
       "source_id": "f25",
@@ -70,8 +70,8 @@
     {
       "source_id": "f47",
       "source_name": "The Indian Express",
-      "status": "error",
-      "message": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count_recent": 50
     },
     {
       "source_id": "f64",
@@ -95,19 +95,19 @@
       "source_id": "f74",
       "source_name": "Agência Brasil (EBC)",
       "status": "ok",
-      "count_recent": 1
+      "count_recent": 3
     },
     {
       "source_id": "f75",
       "source_name": "POLITICO US",
       "status": "ok",
-      "count_recent": 34
+      "count_recent": 35
     },
     {
       "source_id": "f76",
       "source_name": "Euronews",
       "status": "ok",
-      "count_recent": 47
+      "count_recent": 48
     },
     {
       "source_id": "f77",
