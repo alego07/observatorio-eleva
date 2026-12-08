@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-08T00:32:25.411702+00:00",
+  "created_utc": "2026-12-08T00:51:18.575379+00:00",
   "events": [
     {
       "id": "a-a57d805a334a52fa7326",
@@ -2077,6 +2077,52 @@
       "motivos_seleccion": [
         "Actores relevantes: Rusia, Ucrania",
         "Ámbito: Diplomacia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-6ebe28572103944e28a0",
+      "fecha": "2026-12-08",
+      "titulo_fuente": "Nvidia lawyer grilled by Congress: 5 takeaways on China chip sales, Jensen Huang’s relationship",
+      "region": "China",
+      "temas": [
+        "Diplomacia",
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "6ebe28572103944e28a0",
+          "titulo_original": "Nvidia lawyer grilled by Congress: 5 takeaways on China chip sales, Jensen Huang’s relationship",
+          "titulo_es": "abogado de Nvidia a la parrilla del Congreso: 5 personas en ventas de chips de China, la relación de Jensen Huang",
+          "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377206/nvidia-lawyer-grilled-congress-5-takeaways-china-chip-sales-jensen-huangs-relationship",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-08T00:47:12+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Almost a week after Nvidia’s top lawyer was questioned behind closed doors by US lawmakers, Congress on Monday released a transcript that showed him fielding questions about the chipmaker’s sales to China and the relationship company chief executive Jensen Huang had with Alice Huang, a former executive at Singapore-based company Megaspeed. Alice Huang has been accused by some US officials of having links to Chinese intelligence, an allegation Bei",
+          "resumen_es": "Casi una semana después de que el principal abogado de Nvidia fue interrogado a puertas cerradas por los legisladores estadounidenses, el Congreso publicó el lunes una transcripción que le mostró preguntas sobre las ventas del fabricante de chips a China y el jefe de la compañía de relaciones"
+        }
+      ],
+      "fuentes": [
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: China",
+        "Ámbito: Diplomacia, Energía y clima"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -5775,96 +5821,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-2d1901c35bbf73471321",
-      "fecha": "2026-12-07",
-      "titulo_fuente": "Ukrainian forces worn down by years of conflict as training standards fall — ex-commander",
-      "region": "Europa",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "2d1901c35bbf73471321",
-          "titulo_original": "Ukrainian forces worn down by years of conflict as training standards fall — ex-commander",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2230579",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-07T08:29:20+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Alexander Syrsky noted that the standard of instruction for mobilized troops had deteriorated even though the length of their courses had increased \"by a factor of two and a half\"",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Ucrania",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-f7869012ad456aae2cf7",
-      "fecha": "2026-12-07",
-      "titulo_fuente": "Conflict around Iran may get more violent before any de-escalation — Arab League chief",
-      "region": "Oriente Medio",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "f7869012ad456aae2cf7",
-          "titulo_original": "Conflict around Iran may get more violent before any de-escalation — Arab League chief",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2230577",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-07T08:15:08+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Nabil Fahmy said the Arab states that had been targeted before by Iran might be targeted again as Tehran views them as \"the soft belly of American interest\"",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-ee767209f66ca48c4fef",
       "fecha": "2026-12-07",
       "titulo_fuente": "Two teens charged with murder over killing of chef in New York subway",
@@ -5976,6 +5932,50 @@
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
         "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-a547a800e2c4e701022c",
+      "fecha": "2026-12-08",
+      "titulo_fuente": "Australian suspected of spying for China arrested in Sydney",
+      "region": "China",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "a547a800e2c4e701022c",
+          "titulo_original": "Australian suspected of spying for China arrested in Sydney",
+          "titulo_es": "",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-08T00:33:51+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Man, 40, expected to face foreign interference offences after being arrested in joint operation on Tuesday An Australian suspected of spying for China’s Ministry of State Security has been arrested in Sydney’s CBD, with police expecting to charge the man with foreign interference offences. The man, a 40-year-old Australian citizen, was arrested in a joint operation on Tuesday morning. Continue reading...",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: China"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
