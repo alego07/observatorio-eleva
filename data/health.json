@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-08T03:01:47.779933+00:00",
+  "updated_utc": "2026-12-08T03:50:22.594068+00:00",
   "results": [
     {
       "source_id": "f16",
@@ -70,8 +70,8 @@
     {
       "source_id": "f47",
       "source_name": "The Indian Express",
-      "status": "error",
-      "message": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count_recent": 50
     },
     {
       "source_id": "f64",
