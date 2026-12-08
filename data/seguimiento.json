@@ -1,17 +1,25 @@
 {
-  "actualizado_utc": "2026-12-08T00:03:56.068214+00:00",
+  "actualizado_utc": "2026-12-08T00:32:25.482300+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 4112,
-      "nuevas_24h": 85,
+      "cantidad_archivada": 4113,
+      "nuevas_24h": 86,
       "anteriores_24h": 59,
-      "dias_con_registros": 53,
-      "fecha_ultima": "2026-12-07T22:59:50+00:00",
+      "dias_con_registros": 54,
+      "fecha_ultima": "2026-12-08T00:00:01+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "bb8984278d6aa9efb787",
+          "fecha": "2026-12-08T00:00:01+00:00",
+          "titulo": "Ukrainian military cargo aircraft arrives in Middle East via Istanbul",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2230971",
+          "traducida": false
+        },
         {
           "id": "502bab7d21dad2ff2c92",
           "fecha": "2026-12-07T22:59:50+00:00",
@@ -243,23 +251,15 @@
           "fuente": "TASS",
           "url": "https://tass.com/world/2230873",
           "traducida": false
-        },
-        {
-          "id": "ee843c9b0e682af0939f",
-          "fecha": "2026-12-07T15:35:35+00:00",
-          "titulo": "Russian Security Council secretary arrives in China for strategic security consultations",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2230871",
-          "traducida": false
         }
       ]
     },
     {
       "id": "india-asia",
       "titulo": "India y Asia-Pacífico",
-      "cantidad_archivada": 3120,
-      "nuevas_24h": 72,
-      "anteriores_24h": 70,
+      "cantidad_archivada": 3121,
+      "nuevas_24h": 70,
+      "anteriores_24h": 72,
       "dias_con_registros": 53,
       "fecha_ultima": "2026-12-07T21:01:41+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -342,6 +342,14 @@
           "titulo": "The Ring actor David Dorfman grills Nvidia’s Jensen Huang over affair with ‘Chinese spy’ - The Indian Express",
           "fuente": "The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM0UtaEJKUE5jVkRfNTVQa01EWnNMdVEyOTdaR3l1akVoN2JiNV9kcThPdXROcjZfMHJLN2JtblBKMFhVMGlRSWlJSGlmV0NkcGtVaU45QzZVU1FyczJ3N0xXLWpxY2NUY05pWk04bXhjVXJqdnJabnRpT0h1dG9DZWd6cVhuSVBXYWVQM0FvTTZtZU5qR1d3aGJ4N0NpN2M5WFBJOE1qb2N6YzJmaFJKNHJzYWlBZ1hLT2VfSl9Vejc0V1Y3RUNxQ1p1TkdKS2RUTXgxNUJ1ay1jemVNbFVjbXJyMUxrVElZ0gHvAUFVX3lxTFBwX0RLWW1UM0xZcXFmRDBBcDdFZmRmR3BlU1RqUlc5TEwxaXdyX3FJNVZQWmNPeDRoQjdjelVscWVsbkNNTmxjTXJmZjlJdUhGMGVhRlB1Wm0tQzQ4RUp3UTBCdkRoZ1E0dUY1WFFSY0NDbjE3YWwyZFhZUW9qMXBLS2tRbjQzUHhhQmtQNGkxcV9IQkVvX1E5ZW5VOXgzdXpNaDNtTDZ0LWRZVmgzWEJ3VWJwa1dzZ2RtNkNxa1lnRUM2ZldMRlJKR3g2YW1Hd0NMQ3pBaDQzR2l3ajNfalIxVmZZcWMwVGFid19UU2dn?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "6dd438e2fdfef7abd21e",
+          "fecha": "2026-12-07T15:38:01+00:00",
+          "titulo": "BCCI to felicitate Jay Shah; IPL stakeholders to meet in Goa on December 15 - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUlSbzA0RVRTSU9idzV0Y2FuaEQwbHhUZmdtLUQ2UThpSzFKd2J2OWJTTmg4bDR2Q0NBVDFFbGI1aFMwWnVXeU1YYU9UemlPeVAxMjFRV3Jpa2k1R1AycktIaEVuYjVUU3ZuWkpVTFJQRzBLdVpFR1pDaW1IYUU2RzRWTlNxODNFM0xqNkhncHJYaXdxVEpzUjlUTEVVRjY4QW1BNGlLWWVad3E4em9zR2tiUmtYNlBZSC00VTBB0gHEAUFVX3lxTE5LRWFIVlFLUVhSR3VzZnUxM2tOeXJ2X2dPNkFyQUJxOEpRREVaRjc2WkU2VHJXY29obVNGUUFUSmljR2lYckNYN1g4RURNUUd6a3VtMEJVeTdaZHMwR2REamdDZm52a1htOU1aeTdQRC15U1J2TGZPYm10V0RQNFhmRjRlT2cxbkFoX0FNcmZtTHV5Z18yUEY2R0dvVDh5NWlsRS1jbVVQZ3VTbUxRZzBWa1k0ZWFWc0txREV0QjhBMVA3bWQ?oc=5",
           "traducida": false
         },
         {
@@ -495,27 +503,27 @@
           "fuente": "The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYnpMcDZDbDRHbm43SzNyQ2VqTkRhTnFleWVSQjAyYVRzc3J4c01DNW5NeEJJbFBlVEQ3V2dYQ19zZGtpSnZ6aVVHZ3FZWFl3YW9LeF8zSUd5d0FHcmF4M1FNYVdzUDB2cmRWNWMtd3RoaG5PRzhfZ0t1SXV3TEhYSjUzRVRYVjFfOXhnZWhTOUQ3QmFjUFotakxnaE8weTdSMzhxVVI3NHlrWUpUMjNib3RJc25KM0FXdC1Ld3R30gHEAUFVX3lxTE1YQmZpaUVfVjl6bXhjdnVnVmVuVTRIS3VLOXVmZ09wZy12Zjk2djAzcE5PZVpTRkUwVzlMbkdkUnhoSWlieFZONldnTk84WnduT3IzcTd1ZjZzb2czSTRwTVVLWFg0VVJoZEYxWmNRWUtaQl9MTU4zZWN5b3NsUnZCc1I3enViTE53cHNXNmpmakk1bGllZ1ozTDNDYWVRdU1kaUZaWWYtMVBobFZLV2VEOWw4all3b0VFc1UwWl9fdHE2dWw?oc=5",
           "traducida": false
-        },
-        {
-          "id": "dc8da55a38ad951513bd",
-          "fecha": "2026-12-07T10:19:01+00:00",
-          "titulo": "IT Ministry’s Bhashini portal offers 30 internship slots with Rs 20,000 monthly stipend - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRXBQaXNIR0RGYmdzNkNCOFF2b0FqVUFvUGNXMUw0ZElYV3hPS0UwZTRtLXJzX3FlSzhBOE5VVzN4eDhLbGhmY1lJbzZPQkNBell4Q2JoVjZMY2g2M0lIdXlGUkJ2TThTYUc2X2NzTUI1MHRFOHZVeW1DdlY0V1lOYzdZbS0tTHh2dHlYWDhjbDNKTldYX3hUUUtHV1pubzk2T0hGWTBjakxESkZVRFhBUzdxQU1TemxISXpwQ3VsTzgtU29LY1ItM2gyeE1kcGNUbTF2R2ZYdGowMjlyNXBOTDZINjJPMmpQV2FqYlUzUdIB9gFBVV95cUxNLUI5VDVIZ2UxMzZXT2YyTUxVYW03ajV4WEdTbXhITS0zZVN5UGJjU0VFR0FxQmpaSVZYM1l0VGxzRjNVN1pSSVlETG9SRS04R3RGbS00elJTSVBXTHlfcW9KQ3RKcGxxNlUtbXRZNmxfSU1mbEhhdGIwdUw0NEVVMGdTTUNQbFFoaG9rUHhiazdwbUdkNVY1SDhVWjRkSTNlNU5TZkxaa0VQNlRQNmdrSFh1cTltMWsxTUh5WGRSV2lVelZfZDFhWGFEa0MtVGtGWGlqVGVUaWN4NlNiYVJFRVh4ODhoOXhqVF9yVXhoaTNmTmMzOFE?oc=5",
-          "traducida": false
         }
       ]
     },
     {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 2594,
-      "nuevas_24h": 64,
+      "cantidad_archivada": 2595,
+      "nuevas_24h": 65,
       "anteriores_24h": 64,
-      "dias_con_registros": 53,
-      "fecha_ultima": "2026-12-07T23:36:26+00:00",
+      "dias_con_registros": 54,
+      "fecha_ultima": "2026-12-08T00:00:00+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "da16b24be435da890ee7",
+          "fecha": "2026-12-08T00:00:00+00:00",
+          "titulo": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
+          "traducida": false
+        },
         {
           "id": "e5d0c559131df144ac29",
           "fecha": "2026-12-07T23:36:26+00:00",
@@ -746,14 +754,6 @@
           "titulo": "Netanyahu refuses to step down after Eisenkot announces new government in Israel - The Indian Express",
           "fuente": "The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZzQzU0c5ZE5MU1NSZHdmUGtaOEJnYWVqYWl0dGdCTzVaV3c1S3RtTG1fcXZuZkR3cFBmVGMtQld1WHRtbW5hM2J4Zi04Qzh5dFl5RFRHSGJycXdUaWcyZG1Bd05TTlItc2pwUW9oRE82NWpsWFJVbXN4RDhrMmE0SlliaXI4NFlpQ1R6a0lYSEtIUlVxeWtGTEc0bTZsaVRMNzAteXQxaFA5cGl1R1Mxd3BROUN6alotZTBjQlVrY1dFSFhEM3JsS1Rka9IB0gFBVV95cUxOb01tR295NWI0UVRycjZNdHRMZjl1OENDS3prY1piSEliemtBSDROck03YjNUcTJRS3RBUUVmdDJEeTFOZEEtSVhYdXdaYlRsSUhqbzZmZkdjRnRJMVJ3RUExRFN3bm42aGZuekxOeVdncGZUYVRMSEpNVlJkd2NDZzVKLWtCTlhKNGx2alFvWGh6Y1NWbmpIQmF2b0VjUWhUZERpQVkxWFdaNF9LZFZreHdwMUR4V1ZSUUFXQ1ZhR1h2eXBOUlBlekFrajc0aFNNOFE?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "a86dff05c8527c4baf7b",
-          "fecha": "2026-12-07T12:25:26+00:00",
-          "titulo": "Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
           "traducida": false
         }
       ]
