@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-10T01:05:51.333075+00:00",
+  "updated_utc": "2026-12-10T01:29:58.962678+00:00",
   "results": [
     {
       "source_id": "f16",
       "source_name": "CNN",
-      "status": "error",
-      "message": "HTTP Error 503: Service Unavailable"
+      "status": "ok",
+      "count_recent": 50
     },
     {
       "source_id": "f25",
@@ -70,8 +70,8 @@
     {
       "source_id": "f47",
       "source_name": "The Indian Express",
-      "status": "error",
-      "message": "HTTP Error 503: Service Unavailable"
+      "status": "ok",
+      "count_recent": 50
     },
     {
       "source_id": "f64",
@@ -101,7 +101,7 @@
       "source_id": "f75",
       "source_name": "POLITICO US",
       "status": "error",
-      "message": "HTTP Error 503: Service Unavailable"
+      "message": "HTTP Error 429: Too Many Requests"
     },
     {
       "source_id": "f76",
