@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-12T03:42:34.138619+00:00",
+  "updated_utc": "2026-12-12T04:11:02.771820+00:00",
   "results": [
     {
       "source_id": "f16",
@@ -100,8 +100,8 @@
     {
       "source_id": "f75",
       "source_name": "POLITICO US",
-      "status": "ok",
-      "count_recent": 50
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
     },
     {
       "source_id": "f76",
