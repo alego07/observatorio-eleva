@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-12T04:33:03.942558+00:00",
+  "updated_utc": "2026-12-12T06:02:01.069374+00:00",
   "results": [
     {
       "source_id": "f16",
       "source_name": "CNN",
-      "status": "ok",
-      "count_recent": 50
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
     },
     {
       "source_id": "f25",
@@ -70,8 +70,8 @@
     {
       "source_id": "f47",
       "source_name": "The Indian Express",
-      "status": "ok",
-      "count_recent": 50
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
     },
     {
       "source_id": "f64",
