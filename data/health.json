@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-14T03:56:34.292499+00:00",
+  "updated_utc": "2026-12-14T04:27:09.079181+00:00",
   "results": [
     {
       "source_id": "f16",
       "source_name": "CNN",
-      "status": "error",
-      "message": "HTTP Error 503: Service Unavailable"
+      "status": "ok",
+      "count_recent": 49
     },
     {
       "source_id": "f25",
@@ -70,8 +70,8 @@
     {
       "source_id": "f47",
       "source_name": "The Indian Express",
-      "status": "error",
-      "message": "HTTP Error 503: Service Unavailable"
+      "status": "ok",
+      "count_recent": 50
     },
     {
       "source_id": "f64",
@@ -100,8 +100,8 @@
     {
       "source_id": "f75",
       "source_name": "POLITICO US",
-      "status": "error",
-      "message": "HTTP Error 503: Service Unavailable"
+      "status": "ok",
+      "count_recent": 26
     },
     {
       "source_id": "f76",
@@ -113,7 +113,7 @@
       "source_id": "f77",
       "source_name": "The Diplomat",
       "status": "ok",
-      "count_recent": 16
+      "count_recent": 15
     },
     {
       "source_id": "f78",
