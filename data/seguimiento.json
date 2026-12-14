@@ -1,17 +1,25 @@
 {
-  "actualizado_utc": "2026-12-14T02:42:24.488235+00:00",
+  "actualizado_utc": "2026-12-14T03:59:01.294447+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
       "id": "india-asia",
       "titulo": "India y Asia-Pacífico",
-      "cantidad_archivada": 3692,
-      "nuevas_24h": 84,
-      "anteriores_24h": 92,
+      "cantidad_archivada": 3693,
+      "nuevas_24h": 74,
+      "anteriores_24h": 96,
       "dias_con_registros": 60,
-      "fecha_ultima": "2026-12-14T02:15:28+00:00",
+      "fecha_ultima": "2026-12-14T03:43:38+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "4baedb3f1485647fd13b",
+          "fecha": "2026-12-14T03:43:38+00:00",
+          "titulo": "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3377935/indian-air-force-joins-rescue-after-west-bengal-coal-mine-blast-traps-40-workers",
+          "traducida": false
+        },
         {
           "id": "a848bdd7b5b81fcf991d",
           "fecha": "2026-12-14T02:15:28+00:00",
@@ -243,27 +251,35 @@
           "fuente": "The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZngtRTlIVjVGb2VaYjdYeGpxamhVcklWd01FYlE2N0N3TThqWDZ6WHVsNE5TVFRuc0h5dWdLUjBVcDNnc09ZbmZHN0UzZWlvZFRic3lCLU95UG8yY2J0bldCbVpYMTZXd2lqcWpOcUt6WDlqR2pHQ2gtbm5pdG9nR1dSMUFjcFVHLWJ6RTUycnM5bkF3Sm9nU0ZlWDkweUdyUUswMkx2aDTSAa8BQVVfeXFMUFRpLWhqZkdMVWxSU2xPWUYySjJvbTdUZWlLdGUzV1ZFbXgyOGwtREdsMzAtWm8wRVlwVzF6ZWRLZkRvZVR0aWVYSE04eW8xLUZiNHpQTVZDZWVjS01XeGdybE11Q0pxMTdibFVJVndHMmxqWUwxTVlqXzZyUFItTGE2b0dsQlFvSTJ0V3dNTkZhbDVYUzVmQU9oNkhIbnhtRlV6UkJRU0E5Q19oeVJFUQ?oc=5",
           "traducida": false
-        },
-        {
-          "id": "bed9f06a206c8d069ec2",
-          "fecha": "2026-12-13T13:08:11+00:00",
-          "titulo": "India, Canada announce task force on transnational crime, annual summit meeting",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/india-canada-announce-task-force-on-transnational-crime-annual-summit-meeting/article71810866.ece",
-          "traducida": false
         }
       ]
     },
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 4557,
-      "nuevas_24h": 66,
-      "anteriores_24h": 49,
+      "cantidad_archivada": 4559,
+      "nuevas_24h": 65,
+      "anteriores_24h": 52,
       "dias_con_registros": 60,
-      "fecha_ultima": "2026-12-14T01:53:08+00:00",
+      "fecha_ultima": "2026-12-14T03:19:28+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "291c3e42ad2010259f5e",
+          "fecha": "2026-12-14T03:19:28+00:00",
+          "titulo": "Trump expects G20 summit participants to behave respectfully during Putin’s speech",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2234375",
+          "traducida": false
+        },
+        {
+          "id": "f44193742e70387e26e7",
+          "fecha": "2026-12-14T02:56:40+00:00",
+          "titulo": "Xi Jinping, Merz discuss Ukraine crisis during meeting in Miami",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2234373",
+          "traducida": false
+        },
         {
           "id": "af119f6f408250694752",
           "fecha": "2026-12-14T01:53:08+00:00",
@@ -487,35 +503,27 @@
           "fuente": "Le Monde",
           "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-le-g20-a-ne-pas-oublier-que-la-russie-est-l-agresseur_6821338_3210.html",
           "traducida": false
-        },
-        {
-          "id": "11f6b6176afe835f1022",
-          "fecha": "2026-12-13T12:13:51+00:00",
-          "titulo": "Russia identifies, assesses, responds to security threats — Putin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2234265",
-          "traducida": false
-        },
-        {
-          "id": "689e50f74a7034c58eac",
-          "fecha": "2026-12-13T11:53:26+00:00",
-          "titulo": "Russia doesn’t care if Western leaders got message about its might — Putin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2234263",
-          "traducida": false
         }
       ]
     },
     {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 2891,
-      "nuevas_24h": 53,
-      "anteriores_24h": 34,
+      "cantidad_archivada": 2892,
+      "nuevas_24h": 52,
+      "anteriores_24h": 36,
       "dias_con_registros": 60,
-      "fecha_ultima": "2026-12-14T02:33:39+00:00",
+      "fecha_ultima": "2026-12-14T02:47:21+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "8ed0af889755ca08de72",
+          "fecha": "2026-12-14T02:47:21+00:00",
+          "titulo": "US to tell Houthis that strikes on Saudi Arabia are unacceptable — Trump",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2234369",
+          "traducida": false
+        },
         {
           "id": "1d926a3a54892bd4a8e2",
           "fecha": "2026-12-14T02:33:39+00:00",
@@ -747,14 +755,6 @@
           "fuente": "TASS",
           "url": "https://tass.com/world/2234301",
           "traducida": false
-        },
-        {
-          "id": "8fbad1158008024867e2",
-          "fecha": "2026-12-13T16:06:01+00:00",
-          "titulo": "Israel’s new PM rejects US-approved plan for new strikes against Iran — TV",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2234297",
-          "traducida": false
         }
       ]
     },
@@ -763,7 +763,7 @@
       "titulo": "Unión Europea y relaciones exteriores",
       "cantidad_archivada": 1278,
       "nuevas_24h": 13,
-      "anteriores_24h": 17,
+      "anteriores_24h": 16,
       "dias_con_registros": 59,
       "fecha_ultima": "2026-12-14T02:10:26+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -1013,13 +1013,21 @@
     {
       "id": "eeuu-china",
       "titulo": "Competencia estratégica Estados Unidos–China",
-      "cantidad_archivada": 546,
-      "nuevas_24h": 12,
+      "cantidad_archivada": 547,
+      "nuevas_24h": 13,
       "anteriores_24h": 6,
       "dias_con_registros": 55,
-      "fecha_ultima": "2026-12-14T00:00:56+00:00",
+      "fecha_ultima": "2026-12-14T03:00:10+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "3691b8f096cc6825d67c",
+          "fecha": "2026-12-14T03:00:10+00:00",
+          "titulo": "US and developed countries owe China up to US$25 trillion in ‘climate debt’, finds study",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/science/article/3377717/us-and-developed-countries-owe-china-us25-trillion-climate-debt-finds-study",
+          "traducida": false
+        },
         {
           "id": "9fc783b499d6acd737f7",
           "fecha": "2026-12-14T00:00:56+00:00",
@@ -1250,14 +1258,6 @@
           "titulo": "China reveals hardened military jet shelters that can withstand US bunker bombs",
           "fuente": "South China Morning Post",
           "url": "https://www.scmp.com/news/china/military/article/3377684/china-reveals-hardened-military-jet-shelters-can-withstand-us-bunker-bombs",
-          "traducida": false
-        },
-        {
-          "id": "ac1910be6da69e2bb47f",
-          "fecha": "2026-12-11T02:56:00+00:00",
-          "titulo": "US-China ties face new uncertainty as Trump and Xi prepare to meet in Miami",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami",
           "traducida": false
         }
       ]
