@@ -1,6 +1,104 @@
 {
-  "created_utc": "2026-12-15T08:59:25.892426+00:00",
+  "created_utc": "2026-12-15T10:17:14.397013+00:00",
   "events": [
+    {
+      "id": "a-ba33dc6493213bf828db",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Colombia cuts diplomatic ties with Cuba and Nicaragua, president de la Espriella says",
+      "region": "Oriente Medio",
+      "temas": [
+        "Diplomacia"
+      ],
+      "noticias": [
+        {
+          "id": "ba33dc6493213bf828db",
+          "titulo_original": "Colombia cuts diplomatic ties with Cuba and Nicaragua, president de la Espriella says",
+          "titulo_es": "Colombia corta los lazos diplomáticos con Cuba y Nicaragua, dice el presidente de la Espriella",
+          "url": "https://www.euronews.com/2026/12/15/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua-president-de-la-espriella-says",
+          "fuente": "Euronews",
+          "pais": "Unión Europea",
+          "fecha": "2026-12-15T10:08:40+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The announcement comes after Colombia said in September it had cut diplomatic ties with Iran, becoming the latest Washington ally in Latin America to sever links with the US arch-foe.",
+          "resumen_es": "El anuncio viene después de que Colombia dijo en septiembre que había cortado los lazos diplomáticos con Irán, convirtiéndose en el último aliado de Washington en América Latina para establecer vínculos con el arquero estadounidense."
+        },
+        {
+          "id": "4048d8248b9da69a4983",
+          "titulo_original": "Colombia severs diplomatic ties with Cuba and Nicaragua",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-15T06:15:15+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Colombia President Abelardo de la Espriella has formally severed diplomatic relations with Cuba and Nicaragua.",
+          "resumen_es": ""
+        },
+        {
+          "id": "271fa633add6087fff0c",
+          "titulo_original": "Colombia severs diplomatic ties with Cuba, Nicaragua — president",
+          "titulo_es": "",
+          "url": "https://tass.com/world/2235073",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T04:52:11+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "President Abelardo de la Espriella ordered Cuban and Nicaraguan diplomatic personnel to leave Colombia within 24 hours",
+          "resumen_es": ""
+        },
+        {
+          "id": "35b55c4ed4bff4d98cd4",
+          "titulo_original": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-15T04:33:19+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "De la Espriella fulfils a campaign promise to cut ties with Cuba and Nicaragua as he expels their diplomats.",
+          "resumen_es": ""
+        },
+        {
+          "id": "2a6d1392ed1c943f5037",
+          "titulo_original": "Colombia severs diplomatic ties with Cuba and Nicaragua: President",
+          "titulo_es": "",
+          "url": "https://www.thehindu.com/news/international/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-president/article71816367.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2026-12-15T02:44:05+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The hard-right leader denounced alleged human rights violations in the two leftist-led countries and gave Cuban and Nicaraguan diplomatic personnel a 24-hour deadline to leave Colombia",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera",
+        "Euronews",
+        "TASS",
+        "The Hindu"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "Irán"
+      ],
+      "fuentes_independientes": 4,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 9,
+      "motivos_seleccion": [
+        "Cobertura de fuentes distintas",
+        "Actores relevantes: Estados Unidos, Irán",
+        "Ámbito: Diplomacia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
     {
       "id": "a-c225fe55e36c1c592359",
       "fecha": "2026-12-15",
@@ -119,6 +217,53 @@
         "Cobertura de fuentes distintas",
         "Actores relevantes: Estados Unidos, India",
         "Ámbito: Comercio y finanzas, Diplomacia",
+        "Posible decisión institucional o negociación"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-2e9443c2060090878d37",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Press review: Putin speaks on Ukraine at G20 as EU feigns unity with new Russia sanctions",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "2e9443c2060090878d37",
+          "titulo_original": "Press review: Putin speaks on Ukraine at G20 as EU feigns unity with new Russia sanctions",
+          "titulo_es": "Revista de prensa: Putin habla sobre Ucrania en el G20 como la UE mantiene la unidad con nuevas sanciones Rusia",
+          "url": "https://tass.com/pressreview/2235121",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T10:00:01+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Top stories from the Russian press on Tuesday, December 15th",
+          "resumen_es": "Las mejores historias de la prensa rusa el martes 15 de diciembre"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 8,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania",
+        "Ámbito: Seguridad y conflictos",
         "Posible decisión institucional o negociación"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
@@ -606,103 +751,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-e70893bdc726085561fa",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "‘Great conversations’: PM Modi meets Trump, Xi Jinping at G20 Summit - The Indian Express",
-      "region": "Estados Unidos",
-      "temas": [
-        "Diplomacia"
-      ],
-      "noticias": [
-        {
-          "id": "e70893bdc726085561fa",
-          "titulo_original": "‘Great conversations’: PM Modi meets Trump, Xi Jinping at G20 Summit - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY29pWURZTER1QmlOcmZvNV9XSjlXZGJRYUpsUEJJa3FScVVvVGpIdVFJT2hMUDEwVkhUTUhtR0hoYjNxUWQ3eGtneERmcnRQRzVaV1BQTVZJTjcxaG56dGY0bUw1Mms2R3VnNEpuckVKbFprVzJvNnplaDd5eV94cVBmLTc4dDNIMnZoQUU0ZERyalhnS0xMaVR5ZnFIVWJCSTgxd2FESG5QVDl2cVHSAbQBQVVfeXFMUEdRTVZsY096amU3YjdtTm5TY2ZSOTJMdFhqZ2cxOGo1SThvczYyOTJNZW4wNXRhZzJzQmxfNWRNQWM1TFI2LXRPbFpQMFhxNm9CRlMxY3YyOFRxTXd3TlRiTTA0ZGJkbEN0SXhmQ3NpWXZ5NTczd19qaHdMeUt5Wm1ISEExWURMMlEzZkVGV0wyNWk0dkVfbUlRTE1kc2FmWE4yRm9xNmU0STI1N0V6ZW5NdDhz?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-14T14:08:54+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "‘Great conversations’: PM Modi meets Trump, Xi Jinping at G20 Summit The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "China",
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 8,
-      "motivos_seleccion": [
-        "Actores relevantes: China, Estados Unidos, India",
-        "Ámbito: Diplomacia",
-        "Posible decisión institucional o negociación"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-93d9f6adcb88f94d4b38",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "G20 Summit in Miami: Who are the leaders attending, Putin participation, likely agenda, and key disputes",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Diplomacia",
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "93d9f6adcb88f94d4b38",
-          "titulo_original": "G20 Summit in Miami: Who are the leaders attending, Putin participation, likely agenda, and key disputes",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/g20-summit-2026-miami-leaders-attending-putin-participation-likely-agenda-key-disputes/article71812921.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-14T10:49:05+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "G20 Miami summit: Attending leaders, agenda on AI, trade, Ukraine, Putin via Zoom, and security–venue controversies at Trump’s Doral resort",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "Rusia",
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 8,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, Rusia, Ucrania",
-        "Ámbito: Comercio y finanzas, Diplomacia",
-        "Posible decisión institucional o negociación"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-7f4eabfd846735740ef1",
       "fecha": "2026-12-14",
       "titulo_fuente": "Ukraine and Russia agree to pause fighting over Christmas and New Year",
@@ -759,6 +807,429 @@
         "Cobertura de fuentes distintas",
         "Actores relevantes: Estados Unidos, Rusia, Ucrania",
         "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-0536085d811e6cd75fec",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Rebuke over absences, clashes over Ukraine: Key takeaways from Day 1 of G20",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "0536085d811e6cd75fec",
+          "titulo_original": "Rebuke over absences, clashes over Ukraine: Key takeaways from Day 1 of G20",
+          "titulo_es": "Rebuscar sobre ausencias, enfrentamientos sobre Ucrania: escapadas clave del día 1 del G20",
+          "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-15T09:38:50+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "While Russia's war in Ukraine was a major topic, there was hardly any mention of Israel's genocidal war on Gaza.",
+          "resumen_es": "Mientras la guerra de Rusia en Ucrania era un tema importante, apenas se mencionaba la guerra genocida de Israel contra Gaza."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania",
+        "Israel",
+        "Palestina"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Israel, Rusia, Ucrania",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-81ed88902e64bd780416",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "An hour after Trump’s tariff boast, Singapore’s Wong makes his Asean pitch",
+      "region": "Estados Unidos",
+      "temas": [
+        "Diplomacia",
+        "Seguridad y conflictos",
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "81ed88902e64bd780416",
+          "titulo_original": "An hour after Trump’s tariff boast, Singapore’s Wong makes his Asean pitch",
+          "titulo_es": "Una hora después de la jactancia arancelaria de Trump, Wong de Singapur hace su lanzamiento de Asean",
+          "url": "https://www.scmp.com/week-asia/politics/article/3378164/hour-after-trumps-tariff-boast-singapores-wong-makes-his-asean-pitch",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-15T09:30:10+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Singapore’s Prime Minister Lawrence Wong has used the G20 summit in Miami to position the city state – and Southeast Asia – as a stable, open-trade counterweight even as new US tariffs threaten the region’s export-driven economies. Addressing world leaders in a plenary session on Monday just an hour after US President Donald Trump touted his administration’s protectionist agenda, Wong delivered a veiled rebuke of Washington’s trade policies, warn",
+          "resumen_es": "El primer ministro de Singapur, Lawrence Wong, ha utilizado la cumbre del G20 en Miami para posicionar el estado de la ciudad – y el sudeste asiático – como un contrapeso estable y abierto, incluso cuando las nuevas tarifas estadounidenses amenazan las economías impulsadas por la región. Addressi"
+        }
+      ],
+      "fuentes": [
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Comercio y finanzas, Diplomacia",
+        "Posible decisión institucional o negociación"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-fd98d2425464ec37cc10",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Iran threatens US warships as it says blockade-breaking has begun",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos",
+        "Organismos multilaterales"
+      ],
+      "noticias": [
+        {
+          "id": "fd98d2425464ec37cc10",
+          "titulo_original": "Iran threatens US warships as it says blockade-breaking has begun",
+          "titulo_es": "Irán amenaza a los buques de guerra estadounidenses como dice que el bloqueo ha comenzado",
+          "url": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun",
+          "fuente": "Euronews",
+          "pais": "Unión Europea",
+          "fecha": "2026-12-15T09:26:16+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Secretary of Iran's Supreme National Security Council Mohsen Rezaei said the armed forces have been ordered to start and warned that they will strike US bases used in any attack. CENTCOM says it has redirected scores of commercial vessels since the blockade resumed on 14 July.",
+          "resumen_es": "El Secretario del Consejo Supremo de Seguridad Nacional de Irán, Mohsen Rezaei, dijo que las fuerzas armadas han sido ordenadas para empezar y advirtió que atacarán bases estadounidenses utilizadas en cualquier ataque. CENTCOM dice que ha redirigido decenas de buques comerciales"
+        }
+      ],
+      "fuentes": [
+        "Euronews"
+      ],
+      "actores_mencionados": [
+        "Irán",
+        "ONU"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Irán, ONU",
+        "Ámbito: Organismos multilaterales, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-ee1b08206038f85a455b",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Russian envoy says Trump's Zelensky comment shows he's beginning to see the light",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "ee1b08206038f85a455b",
+          "titulo_original": "Russian envoy says Trump's Zelensky comment shows he's beginning to see the light",
+          "titulo_es": "El enviado ruso dice que el comentario de Trump Zelensky muestra que está empezando a ver la luz",
+          "url": "https://tass.com/politics/2235203",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T09:22:42+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The Washington Post earlier reported that Donald Trump flagged Vladimir Zelensky as the main obstacle to a settlement of the Ukraine conflict",
+          "resumen_es": "The Washington Post earlier reported that Donald Trump flagged Vladimir Zelensky as the main obstacle to a settlement of the Ukraine conflict"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos, Rusia, Ucrania",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-c268445146caacdf2a00",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "EU representatives running from Russian media at G20 summit — newspaper",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Diplomacia"
+      ],
+      "noticias": [
+        {
+          "id": "c268445146caacdf2a00",
+          "titulo_original": "EU representatives running from Russian media at G20 summit — newspaper",
+          "titulo_es": "",
+          "url": "https://tass.com/world/2235193",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T09:04:27+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "According to Politico, this happened every time Russian media representatives were spotted near the working area of the EU delegation",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia",
+        "Ámbito: Diplomacia",
+        "Posible decisión institucional o negociación"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-d25ebc7f601622b7f75f",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Au G20, l’Inde et les Etats-Unis affirment être parvenus à un « accord commercial » aux contours flous",
+      "region": "Estados Unidos",
+      "temas": [
+        "Diplomacia"
+      ],
+      "noticias": [
+        {
+          "id": "d25ebc7f601622b7f75f",
+          "titulo_original": "Au G20, l’Inde et les Etats-Unis affirment être parvenus à un « accord commercial » aux contours flous",
+          "titulo_es": "",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/15/au-g20-l-inde-et-les-etats-unis-affirment-etre-parvenus-a-un-accord-commercial-aux-contours-flous_6821806_3234.html",
+          "fuente": "Le Monde",
+          "pais": "Francia",
+          "fecha": "2026-12-15T09:03:41+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Après plusieurs mois de négociations, Donald Trump évoque un « deal » à 500 milliards de dollars tandis que Narendra Modi parle de « nouveau chapitre » des relations bilatérales. Mais le détail de l’accord, conclu à Miami (Floride), reste à préciser.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Le Monde"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos, India",
+        "Ámbito: Diplomacia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-ccefb4bd2c616c5f2300",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "G20 no longer useful platform — Medvedev",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Organismos multilaterales"
+      ],
+      "noticias": [
+        {
+          "id": "ccefb4bd2c616c5f2300",
+          "titulo_original": "G20 no longer useful platform — Medvedev",
+          "titulo_es": "",
+          "url": "https://tass.com/politics/2235191",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T09:00:22+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Further meetings of the group would require different principles and new participants, the Russian security council deputy chairman said",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "ONU"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Institucionalismo liberal",
+        "pregunta": "¿Qué reglas, mecanismos de cooperación y límites institucionales afectan la decisión?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: ONU, Rusia",
+        "Ámbito: Organismos multilaterales"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-90ce0e507f51c6fc03c4",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "From Doral to Mar-a-Lago, Trump’s Florida resorts are now a hub for global diplomacy",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Diplomacia",
+        "Seguridad y conflictos",
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "90ce0e507f51c6fc03c4",
+          "titulo_original": "From Doral to Mar-a-Lago, Trump’s Florida resorts are now a hub for global diplomacy",
+          "titulo_es": "",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378094/doral-mar-lago-trumps-florida-resorts-are-now-hub-global-diplomacy",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-15T09:00:07+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Against the palm-lined fairways of South Florida, US President Donald Trump’s sprawling private estates provided the backdrop for a Group of 20 summit clouded by trade tensions, energy security and the wars in Iran and Ukraine. The gathering kicked off on Monday at Trump National Doral, a 72-hole golf resort in western Miami, opening with talks on economic growth and deregulation before shifting north to Palm Beach for an evening dinner at Trump’",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "Ucrania",
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos, Irán, Ucrania",
+        "Ámbito: Comercio y finanzas, Diplomacia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-53abe4129cc319be949e",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "India, US have only agreed to a trade agreement. When will the actual trade deal be signed? - The Indian Express",
+      "region": "Asia-Pacífico",
+      "temas": [
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "53abe4129cc319be949e",
+          "titulo_original": "India, US have only agreed to a trade agreement. When will the actual trade deal be signed? - The Indian Express",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNFgydkR2VFJoc08zTUtnMzhFOUtOZ2t6dTBGS2pHZGdKVEk2VWwydktYZzVVN1YxUUxxZi0td21ZRUJfQk9wdFVqam5GT1lpdzB0dG9sSXY5UVhEel9VUjU5SFI4ZWltNmZxdWhrUWdOQ0huM01lb2tKY2UxX0phNW4wNWN3S1ZjWEJObXNHSU8tR00xN0RPc2F0RmhJYWFnUTFYZGk5SWVDMXl3MktCRG5Id9IBugFBVV95cUxQVEVyYmVLNktJTUJtR1BGWm40WnhrYURINEJZaUdpRTdiZFVtVEdiMDEzMGsyd0VoS3ZBRVVVYkRlSkxDZWpWRk56VzF6a2R5ZlBWaVJ6bWMtQVlCaGdITW5fNU5WY3RTdTIzM0FZdng1UXJ3Mkp4b2RmMFRNQWd3OGRSbGZZWlltX0NaYUF5bjhxUUh1WEVRdGdXT0dWenNMamFYMEg2NDFUUnJQdVgzVWlWWGI3R1hRNEE?oc=5",
+          "fuente": "The Indian Express",
+          "pais": "India",
+          "fecha": "2026-12-15T08:08:40+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "India, US have only agreed to a trade agreement. When will the actual trade deal be signed? The Indian Express",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Indian Express"
+      ],
+      "actores_mencionados": [
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: India",
+        "Ámbito: Comercio y finanzas",
+        "Posible decisión institucional o negociación"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -1038,6 +1509,52 @@
       "motivos_seleccion": [
         "Actores relevantes: Rusia, Ucrania",
         "Ámbito: Energía y clima, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-57dcc8d25424968b92ea",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "‘Who will pay the price?’: Punjab farmer groups flag US, Canada trade deal risks - The Indian Express",
+      "region": "Asia-Pacífico",
+      "temas": [
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "57dcc8d25424968b92ea",
+          "titulo_original": "‘Who will pay the price?’: Punjab farmer groups flag US, Canada trade deal risks - The Indian Express",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORWlzSU9RMkctOW5XTDFURVN3bnZ6QW9xbjJYSmNkRDFYc2NQbVFKWGVwTGtzbldDckZiRUNlWnBscDdQYUQyMFVUcWxPYWswVzIycjZfQVp2VWlwbDA5ejMtdjRtVUZkVkdrQ2NfLWk3aHZPcHM0TzlvSGcxVWVDazltdzBXeFl5bm16MmVKWkdGaW4wUjE0VnloMm1oM1RsUDlRSm5iVkp0NnVwMDFRWnE3cU1UX2JBUGg5Z0lGVnNRTDdMR2fSAcwBQVVfeXFMTTZGSFBRbE5UMmlYOWRMUXo0ak1CM0QxbVpxaGdJeEh3eXhkSlJkYXVYYVpyUjhqQkpGXy1NaU5NRjF2bU54ekEyd0l5OW1OdjV2ajVtZGN6QWhiV0llaUlwMWRTREU1aHJObGlIcllNaGRIQjMtTWJjb3NYazRMa0dkQ1pCbDlmeEpKeHJEdEkyNXJyZEI5VkVkT192Z0s0eGd5aktoR3AyMXlBcmtWOWZId2hLWWhzYTk1MzRodlVwMWhUTU9aTUU1YVZt?oc=5",
+          "fuente": "The Indian Express",
+          "pais": "India",
+          "fecha": "2026-12-15T06:53:49+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "‘Who will pay the price?’: Punjab farmer groups flag US, Canada trade deal risks The Indian Express",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Indian Express"
+      ],
+      "actores_mencionados": [
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: India",
+        "Ámbito: Comercio y finanzas",
+        "Posible decisión institucional o negociación"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -3098,32 +3615,213 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-b67fca6dcc509c6592b0",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "India's young traders are betting on quick money, big risks",
-      "region": "Asia-Pacífico",
+      "id": "a-81fcc3d9d03f397a05a5",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Kremlin slams EU’s criticism of Russia’s position on Ukraine as 'expected'",
+      "region": "Rusia-Ucrania",
       "temas": [
-        "Comercio y finanzas"
+        "Actualidad"
       ],
       "noticias": [
         {
-          "id": "b67fca6dcc509c6592b0",
-          "titulo_original": "India's young traders are betting on quick money, big risks",
-          "titulo_es": "",
-          "url": "https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-world-4025-rdf",
-          "fuente": "Deutsche Welle",
-          "pais": "Alemania",
-          "fecha": "2026-12-14T14:30:00+00:00",
+          "id": "81fcc3d9d03f397a05a5",
+          "titulo_original": "Kremlin slams EU’s criticism of Russia’s position on Ukraine as 'expected'",
+          "titulo_es": "Kremlin slams La crítica de la UE a la posición de Rusia sobre Ucrania como 'esperado '",
+          "url": "https://tass.com/politics/2235267",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T10:11:26+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "As more young Indians enter the high-risk derivatives market, many are learning the cost of trading the hard way.",
-          "resumen_es": ""
+          "resumen_original": "Dmitry Peskov noted that Europeans adhere to a well-known position",
+          "resumen_es": "Dmitry Peskov señaló que los europeos se adhieren a una posición bien conocida"
         }
       ],
       "fuentes": [
-        "Deutsche Welle"
+        "TASS"
       ],
       "actores_mencionados": [
-        "India"
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-96387a39e3ec93d44175",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Burnham defends his ‘firm line’ on Russia as Wallace joins in with Johnson’s attacks – UK politics live",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Diplomacia",
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "96387a39e3ec93d44175",
+          "titulo_original": "Burnham defends his ‘firm line’ on Russia as Wallace joins in with Johnson’s attacks – UK politics live",
+          "titulo_es": "Burnham defiende su “línea firme” en Rusia mientras Wallace se une a los ataques de Johnson – la política británica vive",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-15T10:08:48+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Former Tory defence secretary accuses PM of ‘saying two things at once’ after his comment that the UK did not seek Russia’s ‘strategic defeat’ Here is Emine Sinmaz ’s story on Andy Burnham’s response to the row about his comment saying the UK does not seek the “strategic defeat of Russia”. (See 9.21am .) Patrick Wintour , the Guardian’s diplomatic editor, has an analysis of the controversy here . He concludes that “this feels like a contrived par",
+          "resumen_es": "Ex El secretario de Defensa de la Tory acusa a la PM de “hablar dos cosas a la vez” después de su comentario que el Reino Unido no buscó la ‘ derrota estratégica’ de Rusia Aquí está la historia de Emine Sinmaz sobre la respuesta de Andy Burnham a la fila sobre su comentario diciendo el"
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia",
+        "Ámbito: Diplomacia, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-549cee62f7389347196f",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "UK sanctions individuals driving violence and instability in South Sudan as millions face risk of humanitarian catastrophe",
+      "region": "Europa",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "549cee62f7389347196f",
+          "titulo_original": "UK sanctions individuals driving violence and instability in South Sudan as millions face risk of humanitarian catastrophe",
+          "titulo_es": "El Reino Unido sanciona a personas que impulsan la violencia y la inestabilidad en Sudán del Sur como millones de personas corren el riesgo de catástrofe humanitaria",
+          "url": "https://www.gov.uk/government/news/uk-sanctions-individuals-driving-violence-and-instability-in-south-sudan-as-millions-face-risk-of-humanitarian-catastrophe",
+          "fuente": "GOV.UK FCDO",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-15T10:08:07+00:00",
+          "estado": "declaración de la fuente; corroboración independiente pendiente",
+          "resumen_original": "Sanctions announced today target individuals suspected of undermining peace, security and the implementation of the South Sudan peace agreement, or being responsible for atrocities.",
+          "resumen_es": "Las sanciones anunciadas hoy se dirigen a personas sospechosas de socavar la paz, la seguridad y la aplicación del acuerdo de paz de Sudán del Sur o de ser responsables de atrocidades."
+        }
+      ],
+      "fuentes": [
+        "GOV.UK FCDO"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos",
+        "Posible decisión institucional o negociación"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-6e3b5ecc2e3983eca78b",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Sahel: Council establishes a new EU security and defence initiative in Mauritania and Chad to support their security needs",
+      "region": "Europa",
+      "temas": [
+        "Seguridad y conflictos",
+        "Migración y DD. HH."
+      ],
+      "noticias": [
+        {
+          "id": "6e3b5ecc2e3983eca78b",
+          "titulo_original": "Sahel: Council establishes a new EU security and defence initiative in Mauritania and Chad to support their security needs",
+          "titulo_es": "Sahel: El Consejo establece una nueva iniciativa de seguridad y defensa de la UE en Mauritania y el Chad para apoyar sus necesidades de seguridad",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/sahel-council-establishes-a-new-eu-security-and-defence-initiative-in-mauritania-and-chad-to-support-their-security-needs/",
+          "fuente": "Noticias del Consejo de la UE",
+          "pais": "Unión Europea",
+          "fecha": "2026-12-15T10:05:00+00:00",
+          "estado": "declaración de la fuente; corroboración independiente pendiente",
+          "resumen_original": "The Council has established a European Union Security and Defence Initiative in support of Sahel countries (EUSDI Sahel) in Mauritania and Chad to strengthen their security and defence capacities, helping them build their capacities to address terrorism, organised crime and irregular migration.",
+          "resumen_es": "El Consejo ha establecido una Iniciativa de Seguridad y Defensa de la Unión Europea en apoyo de los países del Sahel (EUSDI Sahel) en Mauritania y el Chad para fortalecer su capacidad de seguridad y defensa, ayudándoles a fomentar su capacidad de añadir"
+        }
+      ],
+      "fuentes": [
+        "Noticias del Consejo de la UE"
+      ],
+      "actores_mencionados": [
+        "Unión Europea"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Unión Europea",
+        "Ámbito: Migración y DD. HH., Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-59d90ed9abca6ad24452",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Russian Cabinet temporarily bans LPG exports for nonproducers",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Comercio y finanzas",
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "59d90ed9abca6ad24452",
+          "titulo_original": "Russian Cabinet temporarily bans LPG exports for nonproducers",
+          "titulo_es": "Russian Cabinet temporary bans LPG exports for nonproducers",
+          "url": "https://tass.com/economy/2235253",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T10:03:58+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The measure applies to liquefied petroleum gas used as motor fuel",
+          "resumen_es": "La medida se aplica al gas licuado de petróleo utilizado como combustible motorizado"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia"
       ],
       "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
@@ -3134,44 +3832,40 @@
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
+      "prioridad_orientativa": 4,
       "motivos_seleccion": [
-        "Actores relevantes: India",
-        "Ámbito: Comercio y finanzas",
-        "Posible decisión institucional o negociación"
+        "Actores relevantes: Rusia",
+        "Ámbito: Comercio y finanzas, Energía y clima"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
     },
     {
-      "id": "a-ff6952b3e5e8160ee326",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "French supermarket cyber attack: EU adopts sanctions against Iran",
-      "region": "Oriente Medio",
+      "id": "a-540cd387f251ab7a96c2",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "South Sudan: list of designations and sanctions notices",
+      "region": "Europa",
       "temas": [
         "Seguridad y conflictos"
       ],
       "noticias": [
         {
-          "id": "ff6952b3e5e8160ee326",
-          "titulo_original": "French supermarket cyber attack: EU adopts sanctions against Iran",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/french-supermarket-cyber-attack-eu-adopts-sanctions-against-iran/article71813958.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-14T12:44:37+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "In November, ‌French officials ​accused Iran’s Revolutionary Guards of responsibility for ⁠the cyberattacks that knocked out commercial refrigerators ‌and freezers across France in October",
-          "resumen_es": ""
+          "id": "540cd387f251ab7a96c2",
+          "titulo_original": "South Sudan: list of designations and sanctions notices",
+          "titulo_es": "Sudán del Sur: lista de designaciones y avisos de sanciones",
+          "url": "https://www.gov.uk/guidance/south-sudan-list-of-designations-and-sanctions-notices",
+          "fuente": "GOV.UK FCDO",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-15T10:03:06+00:00",
+          "estado": "declaración de la fuente; corroboración independiente pendiente",
+          "resumen_original": "List of designated persons and notices issued about new designations, revocations, delistings and other changes to the UK Sanctions List.",
+          "resumen_es": "Lista de personas designadas y avisos emitidos sobre nuevas denominaciones, revocaciones, listas y otros cambios en la Lista de Sanciones del Reino Unido."
         }
       ],
       "fuentes": [
-        "The Hindu"
+        "GOV.UK FCDO"
       ],
-      "actores_mencionados": [
-        "Irán",
-        "Francia"
-      ],
+      "actores_mencionados": [],
       "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
       "marco_teorico": {
@@ -3181,9 +3875,8 @@
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
+      "prioridad_orientativa": 4,
       "motivos_seleccion": [
-        "Actores relevantes: Irán",
         "Ámbito: Seguridad y conflictos",
         "Posible decisión institucional o negociación"
       ],
@@ -3191,125 +3884,31 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-e5005f71ee85523b0cff",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies, UK intelligence says - CNN",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "e5005f71ee85523b0cff",
-          "titulo_original": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies, UK intelligence says - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZW0wcndQeEU5eENOUEVnSlZMdHUtcV9xSDlZRkJIdWxFTm9pYnQyUDlYQ1FaeTJYN0tORE14b0xmXzZqV1N1cXFSRDFDZlF4TjNabFQ3UGNWVWRtVktNaVlEb1Iyb2lZbndMZldTdDZuRGNiOVVHWm5yTElHUEpLTW95TkprdTdiWHdiSVEyOHQwT0VlNDRJ?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-14T12:17:14+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies, UK intelligence says CNN",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "CNN"
-      ],
-      "actores_mencionados": [
-        "Rusia",
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia, Ucrania",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-ff28e25854954f95a448",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "Russia hits trains, hospitals in Ukraine; Ukraine strikes depots in Taganrog, Voronezh",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos",
-        "Energía y clima"
-      ],
-      "noticias": [
-        {
-          "id": "ff28e25854954f95a448",
-          "titulo_original": "Russia hits trains, hospitals in Ukraine; Ukraine strikes depots in Taganrog, Voronezh",
-          "titulo_es": "",
-          "url": "https://www.euronews.com/2026/12/14/russia-hits-trains-hospitals-in-ukraine-ukraine-strikes-depots-in-taganrog-voronezh",
-          "fuente": "Euronews",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-14T12:08:47+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "British intelligence chiefs say Russia is likely to escalate its war in Ukraine and step up hybrid attacks across Europe in 2027 while avoiding open war with the West, as London blames Moscow for a cyberattack on its energy sector.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Euronews"
-      ],
-      "actores_mencionados": [
-        "Rusia",
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia, Ucrania",
-        "Ámbito: Energía y clima, Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-95c12d3af005fe740d5d",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "US: 20,000 teddy bears symbolise Ukrainian children taken by Russia",
-      "region": "Rusia-Ucrania",
+      "id": "a-caa1e2007b4e4c2d2b28",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Zelensky orders diplomats to 'lean on' US to speed up missile turnarounds — ex-spokeswoman",
+      "region": "Internacional",
       "temas": [
         "Diplomacia"
       ],
       "noticias": [
         {
-          "id": "95c12d3af005fe740d5d",
-          "titulo_original": "US: 20,000 teddy bears symbolise Ukrainian children taken by Russia",
-          "titulo_es": "",
-          "url": "https://www.euronews.com/video/2026/12/14/us-20000-teddy-bears-symbolise-ukrainian-children-taken-by-russia",
-          "fuente": "Euronews",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-14T12:01:00+00:00",
+          "id": "caa1e2007b4e4c2d2b28",
+          "titulo_original": "Zelensky orders diplomats to 'lean on' US to speed up missile turnarounds — ex-spokeswoman",
+          "titulo_es": "Zelensky ordena a los diplomáticos a 'lean on' US para acelerar los giros de misiles - ex-habladora",
+          "url": "https://tass.com/world/2235259",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T10:02:43+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Some 20,000 teddy bears were displayed outside a Ukrainian church in Miami ahead of the G20 summit, symbolising children reportedly forcibly deported or displaced by Russia since its full-scale invasion of Ukraine.",
-          "resumen_es": ""
+          "resumen_original": "Yulia Mendel added that Vladimir Zelensky treats \"the biggest supplier of weapons and money as if it owes him instant compliance\"",
+          "resumen_es": "Yulia Mendel agregó que Vladimir Zelensky trata \"el mayor proveedor de armas y dinero como si le debe el cumplimiento inmediato\""
         }
       ],
       "fuentes": [
-        "Euronews"
+        "TASS"
       ],
       "actores_mencionados": [
-        "Rusia",
         "Ucrania"
       ],
       "fuentes_independientes": 1,
@@ -3321,45 +3920,399 @@
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
+      "prioridad_orientativa": 4,
       "motivos_seleccion": [
-        "Actores relevantes: Rusia, Ucrania",
+        "Actores relevantes: Ucrania",
         "Ámbito: Diplomacia"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
     },
     {
-      "id": "a-f95034c4d3b36cccac9a",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "US-Saudi nuclear deal faces uncertainty over Washington's demand for Israel recognition",
-      "region": "Oriente Medio",
+      "id": "a-bad4c41bf61a88b784e3",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Unaccompanied immigrant children detained for exponentially longer periods under Trump 2.0",
+      "region": "Estados Unidos",
       "temas": [
-        "Diplomacia",
+        "Migración y DD. HH."
+      ],
+      "noticias": [
+        {
+          "id": "bad4c41bf61a88b784e3",
+          "titulo_original": "Unaccompanied immigrant children detained for exponentially longer periods under Trump 2.0",
+          "titulo_es": "Niños inmigrantes no acompañados detenidos por períodos exponencialmente más largos bajo Trump 2.0",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-administration-orr-unaccompanied-immigrant-children-custody",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-15T10:00:18+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Exclusive: children spent six months on average in facilities at an estimated additional cost of $614m, report reveals Immigrant children held in the US without a parent or legal guardian have collectively spent more than 1.1m extra days in federal custody since Donald Trump’s return to the White House, at an estimated additional cost of $614m because of policies prolonging detention that experts say causes lasting physical, emotional and psychol",
+          "resumen_es": "Exclusivo: los niños gastados seis meses en promedio en instalaciones a un costo adicional estimado de $614m, informe revela Los niños inmigrantes que se encuentran en los Estados Unidos sin un padre o tutor legal han pasado colectivamente más de 1,1m días extra en"
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Derecho internacional y constructivismo",
+        "pregunta": "¿Qué normas, identidades y obligaciones internacionales invocan los actores?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Migración y DD. HH."
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-e50df00e26f4eca504fd",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
+      "region": "China",
+      "temas": [
         "Seguridad y conflictos"
       ],
       "noticias": [
         {
-          "id": "f95034c4d3b36cccac9a",
-          "titulo_original": "US-Saudi nuclear deal faces uncertainty over Washington's demand for Israel recognition",
-          "titulo_es": "",
-          "url": "https://www.euronews.com/2026/12/14/us-saudi-nuclear-deal-faces-uncertainty-over-washingtons-demand-for-israel-recognition",
-          "fuente": "Euronews",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-14T11:45:07+00:00",
+          "id": "e50df00e26f4eca504fd",
+          "titulo_original": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
+          "titulo_es": "Científicos chinos cultivan células cerebrales humanas en wafers de silicio en la oferta de hardware AI",
+          "url": "https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-15T10:00:15+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Washington wants Riyadh to recognise Israel before the 30-year nuclear agreement signed in July moves forward, while Saudi Arabia insists on a path to Palestinian statehood before establishing diplomatic ties.",
+          "resumen_original": "Chinese scientists are growing human brain cells on silicon wafers in an effort to build a living computing system for next-generation AI, Science and Technology Daily reported on Monday. The newspaper affiliated with China’s Ministry of Science and Technology quoted Shanghai Brain Intelli Technology as saying it was cultivating “mini brains” in batches by placing clusters of neural tissue grown from human stem cells on wafers. The wafers record ",
+          "resumen_es": "Los científicos chinos están cultivando células cerebrales humanas en wafers de silicio en un esfuerzo por construir un sistema de cálculo vivo para la próxima generación AI, Ciencia y Tecnología Daily informó el lunes. El periódico afiliado al Ministerio de Sc de China"
+        }
+      ],
+      "fuentes": [
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: China",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-beff3350cdfed96a6533",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Russia remains largest supplier to Kazakhstan with 31% share in January-October",
+      "region": "China",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "beff3350cdfed96a6533",
+          "titulo_original": "Russia remains largest supplier to Kazakhstan with 31% share in January-October",
+          "titulo_es": "Rusia sigue siendo el mayor proveedor de Kazajstán con 31% de participación en enero-octubre",
+          "url": "https://tass.com/economy/2235221",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T09:52:56+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "China ranks second among the republic’s import partners, with a 30.4% shar",
+          "resumen_es": "China ocupa el segundo lugar entre los socios de importación de la república, con un 30,4% shar"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "China",
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: China, Rusia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-901e7a52750bdfd02e71",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Trump addresses Merz after German chancellor criticizes Putin",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "901e7a52750bdfd02e71",
+          "titulo_original": "Trump addresses Merz after German chancellor criticizes Putin",
+          "titulo_es": "Trump dirige a Merz después de que el canciller alemán critica a Putin",
+          "url": "https://tass.com/world/2235217",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T09:51:53+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Friedrich Merz joined several other leaders in criticizing the Russian president",
+          "resumen_es": "Friedrich Merz se unió a varios otros líderes en criticar al presidente ruso"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos, Rusia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-b2451e7bc34bbb255555",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Photos: Rescue teams race to save trapped coal miners in West Bengal, India",
+      "region": "Asia-Pacífico",
+      "temas": [
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "b2451e7bc34bbb255555",
+          "titulo_original": "Photos: Rescue teams race to save trapped coal miners in West Bengal, India",
+          "titulo_es": "Fotos: Equipos de rescate para salvar mineros de carbón atrapado en Bengala Occidental, India",
+          "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-15T09:46:54+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Poisonous gas and the mine’s depth are hindering efforts to save more than 50 trapped miners at Eastern Coalfields mine.",
+          "resumen_es": "El gas venenoso y la profundidad de la mina están obstaculizando los esfuerzos para salvar a más de 50 mineros atrapados en la mina de Eastern Coalfields."
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia y gobernanza global",
+        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: India",
+        "Ámbito: Energía y clima"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-45053d2802fbaeefadf7",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Enlargement: EU and Montenegro provisionally close accession negotiations on financial services and transport policy",
+      "region": "Internacional",
+      "temas": [
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "45053d2802fbaeefadf7",
+          "titulo_original": "Enlargement: EU and Montenegro provisionally close accession negotiations on financial services and transport policy",
+          "titulo_es": "Ampliación: La UE y Montenegro cierran provisionalmente las negociaciones de adhesión sobre servicios financieros y políticas de transporte",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-montenegro-provisionally-close-accession-negotiations-on-financial-services-and-transport-policy/",
+          "fuente": "Noticias del Consejo de la UE",
+          "pais": "Unión Europea",
+          "fecha": "2026-12-15T09:35:00+00:00",
+          "estado": "declaración de la fuente; corroboración independiente pendiente",
+          "resumen_original": "The EU and Montenegro provisionally closed accession negotiations on financial services (chapter 9) and transport policy (chapter 14).",
+          "resumen_es": "La UE y Montenegro cerraron provisionalmente las negociaciones de adhesión sobre los servicios financieros (capítulo 9) y la política de transporte (capítulo 14)."
+        }
+      ],
+      "fuentes": [
+        "Noticias del Consejo de la UE"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Ámbito: Comercio y finanzas",
+        "Posible decisión institucional o negociación"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-162928325dfc44a746a4",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "UAC delivers batch of Su-34 fighter-bombers to Russian Defense Ministry — Rostec",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "162928325dfc44a746a4",
+          "titulo_original": "UAC delivers batch of Su-34 fighter-bombers to Russian Defense Ministry — Rostec",
+          "titulo_es": "UAC entrega un lote de su-34 caza-bombers al Ministerio de Defensa Ruso — Rostec",
+          "url": "https://tass.com/defense/2235209",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T09:32:27+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The aircraft have completed the full cycle of required ground and flight factory tests, the state corporation said",
+          "resumen_es": "Los aviones han completado el ciclo completo de pruebas necesarias de tierra y de la fábrica de vuelo, dijo la corporación estatal"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-966b96a6e64f27e2c722",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "EN DIRECT, guerre en Ukraine : un premier avion transportant des prisonniers de guerre ukrainiens a atterri en Biélorussie",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Organismos multilaterales"
+      ],
+      "noticias": [
+        {
+          "id": "966b96a6e64f27e2c722",
+          "titulo_original": "EN DIRECT, guerre en Ukraine : un premier avion transportant des prisonniers de guerre ukrainiens a atterri en Biélorussie",
+          "titulo_es": "",
+          "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-un-premier-avion-transportant-des-prisonniers-de-guerre-ukrainiens-a-atterri-en-bielorussie_6821338_3210.html",
+          "fuente": "Le Monde",
+          "pais": "Francia",
+          "fecha": "2026-12-15T09:32:06+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Cet échange, le plus important entre Moscou et Kiev depuis le début de l’invasion russe, a lieu dans le cadre de l’accord établi en novembre, lors du dernier round de négociations à Abou Dhabi. Il doit concerner 3 404 prisonniers, soit 1 702 de chaque pays.",
           "resumen_es": ""
         }
       ],
       "fuentes": [
-        "Euronews"
+        "Le Monde"
       ],
       "actores_mencionados": [
-        "Estados Unidos",
-        "Israel",
-        "Palestina",
-        "Arabia Saudita"
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Institucionalismo liberal",
+        "pregunta": "¿Qué reglas, mecanismos de cooperación y límites institucionales afectan la decisión?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Ucrania",
+        "Ámbito: Organismos multilaterales"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-9070a52cc55245e2e7ad",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Xi mingles with Google, Palantir and OpenAI chiefs at Trump’s Mar-a-Lago G20 banquet",
+      "region": "Estados Unidos",
+      "temas": [
+        "Diplomacia"
+      ],
+      "noticias": [
+        {
+          "id": "9070a52cc55245e2e7ad",
+          "titulo_original": "Xi mingles with Google, Palantir and OpenAI chiefs at Trump’s Mar-a-Lago G20 banquet",
+          "titulo_es": "Xi mezcla con jefes de Google, Palantir y OpenAI en el banquete Mar-a-Lago G20 de Trump",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378156/xi-mingles-witkoff-altman-and-pichai-trumps-mar-lago-g20-banquet",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-15T09:30:08+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "World leaders attending the Group of 20 summit and tech titans were treated to a candlelit dinner featuring American seafood, fillet of beef and an apple-themed dessert at US President Donald Trump’s Mar-a-Lago resort on Monday. The dinner at Trump’s estate in Palm Beach, Florida, followed the opening day of the G20 summit held at his Trump National Doral golf resort outside Miami more than 110km away, triggering major road closures along the way",
+          "resumen_es": "Los líderes mundiales que asistían al Grupo de las 20 cumbres y titanes tecnológicos fueron tratados con una cena iluminada por velas con mariscos americanos, filete de carne y un postre con temática de manzana en el resort Mar-a-Lago del presidente estadounidense Donald Trump el lunes. La cena"
+        }
+      ],
+      "fuentes": [
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
       ],
       "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
@@ -3370,116 +4323,86 @@
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
+      "prioridad_orientativa": 4,
       "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, Israel",
-        "Ámbito: Diplomacia, Seguridad y conflictos"
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Diplomacia"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
     },
     {
-      "id": "a-8b4b3a03fe794aa5b903",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "region": "Oriente Medio",
+      "id": "a-9f88edd900c4c076a5da",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Le Maroc nomme pour la première fois une ambassadrice en Israël",
+      "region": "Internacional",
       "temas": [
-        "Seguridad y conflictos"
+        "Diplomacia"
       ],
       "noticias": [
         {
-          "id": "8b4b3a03fe794aa5b903",
-          "titulo_original": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "id": "9f88edd900c4c076a5da",
+          "titulo_original": "Le Maroc nomme pour la première fois une ambassadrice en Israël",
           "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-14T16:03:02+00:00",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/15/le-maroc-nomme-pour-la-premiere-fois-une-ambassadrice-en-israel-alors-qu-un-nouveau-chapitre-s-ouvre-pour-les-deux-pays_6821805_3212.html",
+          "fuente": "Le Monde",
+          "pais": "Francia",
+          "fecha": "2026-12-15T09:00:05+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-          "resumen_es": ""
-        },
-        {
-          "id": "ed63824337b1679c644e",
-          "titulo_original": "Israel’s new government approves inquiry into 7 October 2023 attacks",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-14T14:07:45+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a state commission of inquiry into the Hamas-led attacks of 7 October 2023, meeting a longstanding demand of survivors and the bereaved that Benjamin Netanyahu fiercely resisted. Launching an independent inquiry into the deadliest day in Israel’s history was a key campaign promise of the prime minister, Gadi Eisenkot, an",
+          "resumen_original": "Après l’investiture de Gadi Eisenkot, premier chef de gouvernement israélien d’origine marocaine, les deux pays souhaitent poursuivre le renforcement de leurs liens. Lundi 14 décembre, le roi Mohammed VI a désigné une diplomate de carrière, Zineb Bentahila, pour prendre la tête de l’ambassade du royaume chérifien à Tel-Aviv.",
           "resumen_es": ""
         }
       ],
       "fuentes": [
-        "BBC News",
-        "The Guardian"
+        "Le Monde"
       ],
       "actores_mencionados": [
         "Israel"
       ],
-      "fuentes_independientes": 2,
+      "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
       "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
       },
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 5,
+      "prioridad_orientativa": 4,
       "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
         "Actores relevantes: Israel",
-        "Ámbito: Seguridad y conflictos"
+        "Ámbito: Diplomacia"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
     },
     {
-      "id": "a-167c0517bafd7c58fad8",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "Israel’s new government launches inquiry into October 7 security lapses",
-      "region": "Oriente Medio",
+      "id": "a-df1bdf0601bde4e24fe9",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Venezuela pardons 1,200 as Kallas pushes for sanctions relief",
+      "region": "América Latina",
       "temas": [
         "Seguridad y conflictos"
       ],
       "noticias": [
         {
-          "id": "167c0517bafd7c58fad8",
-          "titulo_original": "Israel’s new government launches inquiry into October 7 security lapses",
+          "id": "df1bdf0601bde4e24fe9",
+          "titulo_original": "Venezuela pardons 1,200 as Kallas pushes for sanctions relief",
           "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/israel-cabinet-unanimously-approves-state-inquiry-into-october-7-failures/article71813632.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-14T13:56:15+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The investigation into the security failures that preceded the October 7, 2023 attack by the Palestinian militant ​group Hamas on Israel, in which around 1,200 people were killed and 251 taken hostage to Gaza, could take years",
-          "resumen_es": ""
-        },
-        {
-          "id": "91b4dc6749b807d4c976",
-          "titulo_original": "Israel's government backs state inquiry into 7 October 2023 security failures",
-          "titulo_es": "",
-          "url": "https://www.euronews.com/2026/12/14/israels-government-backs-state-inquiry-into-october-7-security-failures",
+          "url": "https://www.euronews.com/2026/12/15/venezuela-pardons-1200-as-kallas-pushes-for-sanctions-relief",
           "fuente": "Euronews",
           "pais": "Unión Europea",
-          "fecha": "2026-12-14T10:56:58+00:00",
+          "fecha": "2026-12-15T08:58:40+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The move reverses the position of Benjamin Netanyahu, who had refused to set up such an investigation while he was prime minister.",
+          "resumen_original": "Venezuela's interim president signed a decree pardoning more than 300 prisoners, while others covered by the measure were subject to restrictions such as house arrest.",
           "resumen_es": ""
         }
       ],
       "fuentes": [
-        "Euronews",
-        "The Hindu"
+        "Euronews"
       ],
-      "actores_mencionados": [
-        "Israel",
-        "Palestina"
-      ],
-      "fuentes_independientes": 2,
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
       "marco_teorico": {
         "nombre": "Realismo y dilema de seguridad",
@@ -3488,11 +4411,55 @@
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 5,
+      "prioridad_orientativa": 4,
       "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
-        "Actores relevantes: Israel",
-        "Ámbito: Seguridad y conflictos"
+        "Ámbito: Seguridad y conflictos",
+        "Posible decisión institucional o negociación"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-04f749c4cfbb9f826646",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "region": "Estados Unidos",
+      "temas": [
+        "Diplomacia"
+      ],
+      "noticias": [
+        {
+          "id": "04f749c4cfbb9f826646",
+          "titulo_original": "What's at stake as Trump and Xi meet for the fourth time this year?",
+          "titulo_es": "",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-15T08:47:52+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "BBC News"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Diplomacia"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -4319,75 +5286,6 @@
       "prioridad_orientativa": 4,
       "motivos_seleccion": [
         "Actores relevantes: Rusia, Ucrania"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-4048d8248b9da69a4983",
-      "fecha": "2026-12-15",
-      "titulo_fuente": "Colombia severs diplomatic ties with Cuba and Nicaragua",
-      "region": "América Latina",
-      "temas": [
-        "Diplomacia"
-      ],
-      "noticias": [
-        {
-          "id": "4048d8248b9da69a4983",
-          "titulo_original": "Colombia severs diplomatic ties with Cuba and Nicaragua",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-12-15T06:15:15+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Colombia President Abelardo de la Espriella has formally severed diplomatic relations with Cuba and Nicaragua.",
-          "resumen_es": ""
-        },
-        {
-          "id": "271fa633add6087fff0c",
-          "titulo_original": "Colombia severs diplomatic ties with Cuba, Nicaragua — president",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2235073",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-15T04:52:11+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "President Abelardo de la Espriella ordered Cuban and Nicaraguan diplomatic personnel to leave Colombia within 24 hours",
-          "resumen_es": ""
-        },
-        {
-          "id": "2a6d1392ed1c943f5037",
-          "titulo_original": "Colombia severs diplomatic ties with Cuba and Nicaragua: President",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-president/article71816367.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-15T02:44:05+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The hard-right leader denounced alleged human rights violations in the two leftist-led countries and gave Cuban and Nicaraguan diplomatic personnel a 24-hour deadline to leave Colombia",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera",
-        "TASS",
-        "The Hindu"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 3,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
-        "Ámbito: Diplomacia"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -6127,907 +7025,6 @@
       "prioridad_orientativa": 4,
       "motivos_seleccion": [
         "Actores relevantes: Estados Unidos, Irán"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-fefd4f455bb804551b8e",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "European Council of 16 December 2026 - Invitation letter by President António Costa to the members of the European Council",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "fefd4f455bb804551b8e",
-          "titulo_original": "European Council of 16 December 2026 - Invitation letter by President António Costa to the members of the European Council",
-          "titulo_es": "",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/",
-          "fuente": "Noticias del Consejo de la UE",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-14T20:00:00+00:00",
-          "estado": "declaración de la fuente; corroboración independiente pendiente",
-          "resumen_original": "European Council President António Costa invited leaders to the meeting of 16 December 2026 in Brussels, during which they will discuss Ukraine and review progress of the “One Europe, One Market” agenda.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Noticias del Consejo de la UE"
-      ],
-      "actores_mencionados": [
-        "Ucrania",
-        "Unión Europea"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Ucrania, Unión Europea"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-a9378f802720e9b2fe4e",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "a9378f802720e9b2fe4e",
-          "titulo_original": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-14T19:46:47+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Sir Rich Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network Britain’s military has developed fresh war plans to defend the country and Nato from a Russian attack, the head of the armed forces has said, as it emerged Kremlin hackers had targeted the UK’s electricity network last summer. Sir Rich Knighton said the “price of peace is increasing” and argued that the UK could o",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-714053afa34690d9d83b",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "G20 participants see Russia’s positive approach to building partnerships — envoy",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "714053afa34690d9d83b",
-          "titulo_original": "G20 participants see Russia’s positive approach to building partnerships — envoy",
-          "titulo_es": "",
-          "url": "https://tass.com/economy/2235007",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-14T19:31:38+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "It is also very important that Russian President Vladimir Putin highlighted the growth of Asian economies and fast-growing BRICS economies, as well as Russia's advantages in electric power generation, Kirill Dmitriev said",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia",
-        "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-2ff175d3fd3143f1bca1",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "Presidential envoy says there is strong global interest in Russia-US dialogue",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "2ff175d3fd3143f1bca1",
-          "titulo_original": "Presidential envoy says there is strong global interest in Russia-US dialogue",
-          "titulo_es": "",
-          "url": "https://tass.com/politics/2234999",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-14T18:50:20+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Kirill Dmitriev highlighted that the position of most European Union countries remained destructive",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia",
-        "Unión Europea"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia, Unión Europea"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-ed8c8e639e5902914146",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "ed8c8e639e5902914146",
-          "titulo_original": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-          "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-14T18:06:30+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "BBC News"
-      ],
-      "actores_mencionados": [
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Ucrania",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-20cd38ea9b30887f8423",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "A Bruxelles, les Européens veulent maintenir une certaine pression sur Israël",
-      "region": "Oriente Medio",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "20cd38ea9b30887f8423",
-          "titulo_original": "A Bruxelles, les Européens veulent maintenir une certaine pression sur Israël",
-          "titulo_es": "",
-          "url": "https://www.lemonde.fr/international/article/2026/12/14/a-bruxelles-les-europeens-veulent-maintenir-une-certaine-pression-sur-israel_6821613_3210.html",
-          "fuente": "Le Monde",
-          "pais": "Francia",
-          "fecha": "2026-12-14T17:37:36+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Rassemblés lundi 14 décembre à Bruxelles, les ministres des affaires étrangères européens ont appelé l’Etat hébreu à faire entrer massivement de l’aide humanitaire à Gaza et à mettre un terme aux violences des colons en Cisjordanie. D’ici là, ils n’entendent pas, encore, retirer les menaces de sanctions.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Le Monde"
-      ],
-      "actores_mencionados": [
-        "Israel",
-        "Palestina"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Israel",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-d2d7e8194b6264791b56",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "G20 leaders gather at summit, take family photo - CNN",
-      "region": "Internacional",
-      "temas": [
-        "Diplomacia"
-      ],
-      "noticias": [
-        {
-          "id": "d2d7e8194b6264791b56",
-          "titulo_original": "G20 leaders gather at summit, take family photo - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSGlQRy1UVmRBejgwck5rRXZiSzZCM3FTeGR0Wkp5TUxOd25oMVhPVktaaVYxcWxHUlh5NFozckk0eUphWEdPY05IUHdQY2RnSnJ2TFRBZjBqeUcyUFAzTDZ2VWtETTlSbTloa2wwOGFXV0hHeHVSSU5DTVpKejlqUzdwdVdMaHVIdmp4SldNVDlDWk9CdlhXQmpXUTctcTQxZlUxTGN0LW5mcW40cWlTZ1BLMA?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-14T17:21:03+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "G20 leaders gather at summit, take family photo CNN",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "CNN"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Ámbito: Diplomacia",
-        "Posible decisión institucional o negociación"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-23efb29bf4f67769196c",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "EU unveils plan to recycle its way out of dependence on China",
-      "region": "China",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "23efb29bf4f67769196c",
-          "titulo_original": "EU unveils plan to recycle its way out of dependence on China",
-          "titulo_es": "",
-          "url": "https://www.politico.eu/article/eu-circular-economy-act-recycling-china-critical-raw-materials/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "fuente": "POLITICO Europe",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-14T17:05:36+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The Circular Economy Act includes export restrictions on critical raw materials as part of broad changes to waste rules.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "POLITICO Europe"
-      ],
-      "actores_mencionados": [
-        "China"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: China",
-        "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-bd98700e4ac389543376",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "Keep asking questions, keep listening to those unheard: CJI at Ramnath Goenka Awards - The Indian Express",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "bd98700e4ac389543376",
-          "titulo_original": "Keep asking questions, keep listening to those unheard: CJI at Ramnath Goenka Awards - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2pwbGs0N2V4MUU3MWF6N0dSaVN1azhDSEZ6UnBjQ2p0YmwwdGFaWVMtbmRuUUdaTWlia1FuN2ozcDdKS2Y2dEMyQ085Wk9xOTdkd0V2VDk3V2FnT3FONFNxakVqRzdpTXRPQjZHTkpOUzlCVVVJRUh1Q29YcEVkQ2ltUENYVDFnUURuRVRjTTY5SEplSWVZMTFfWlNQX1BYclNwQ0JINklZdnhoN1llQ2lkNjLSAbsBQVVfeXFMTlpieFNUa1V0Vms4czlDTEZPTGxwVUdnelpOYmV3d244OVFMLUJyd0ZCRWxpOFBqRG9HMlhBendIamdTZW5jbjdJQXAzUW5lcTdqV0hqamM5T3VnZDZqQlo4WHozMDBDeTBjc0RjdlFzWVo1cGRDLTlGLUFDZ0JpR1JWZURYeW00cWVhd3NwbjVQT0xseDZsWFZEbzdkUVVRUVhxRjBoUlYyM2lLTGp0VW9WSjlSWkFoVW9LOA?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-14T17:02:34+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Keep asking questions, keep listening to those unheard: CJI at Ramnath Goenka Awards The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: India",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-05f55f7e508bcb93f536",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "U.S. President Trump says Vladimir Putin agreed to Ukraine holiday ceasefires, prisoner swap",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "05f55f7e508bcb93f536",
-          "titulo_original": "U.S. President Trump says Vladimir Putin agreed to Ukraine holiday ceasefires, prisoner swap",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/us-president-trump-says-vladimir-putin-agreed-to-ukraine-holiday-ceasefires-prisoner-swap/article71815252.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-14T16:42:23+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The ceasefire announcement came as Ukrainian President Volodymyr Zelensky condemned insane Russian strikes on two buses in the southern city of Zaporizhzhia on Friday that killed at least 25 people",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "Rusia",
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, Rusia, Ucrania"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-42aaddc08a792cb67ca7",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "Russia says it is on board with Trump's Christmas ceasefire plan - Politico",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "42aaddc08a792cb67ca7",
-          "titulo_original": "Russia says it is on board with Trump's Christmas ceasefire plan - Politico",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFd2anZTZWtMVkZXejVjc3lDNllaQ2o5a2p0OHpQU3dGNUZUNmRxaUJoQjQwUVdiazZVX1YzckZQZXV6cUxPN1Nya1h0ZWhNYlUtUTdWZXdWdzgzS2x6UnJXTk1pY1VfUU4wZ3Y2aU1kNEN0TC1KeWhIR0FTYmdyemVIeDdOMkFGNDM1SDlyWERHQmVPc0xLc3Bn?oc=5",
-          "fuente": "POLITICO US",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-14T15:50:00+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Russia says it is on board with Trump's Christmas ceasefire plan Politico",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "POLITICO US"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, Rusia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-f1d76bcdabfd0e5d5b76",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "David Bowie to be posthumously honoured by UN on 80th birthday",
-      "region": "Internacional",
-      "temas": [
-        "Seguridad y conflictos",
-        "Organismos multilaterales"
-      ],
-      "noticias": [
-        {
-          "id": "f1d76bcdabfd0e5d5b76",
-          "titulo_original": "David Bowie to be posthumously honoured by UN on 80th birthday",
-          "titulo_es": "",
-          "url": "https://www.scmp.com/news/world/europe/article/3378053/david-bowie-be-posthumously-honoured-un-80th-birthday",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-14T15:41:30+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "David Bowie is to be posthumously honoured by the United Nations on what would have been his 80th birthday. He will be given the UN Department Of Global Communications’ Global Limelight Award, which celebrates artists whose influence “transcends boundaries, expands human expression and inspires future generations.” The honour will be awarded at a special event in New York City on January 8, with further details to be announced soon. Maher Nasser,",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [
-        "ONU"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: ONU",
-        "Ámbito: Organismos multilaterales, Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-c3648c788a3f8066941f",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "UK Statement for the Interactive Dialogue on the High Commissioner’s Oral Update on Ukraine",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Migración y DD. HH."
-      ],
-      "noticias": [
-        {
-          "id": "c3648c788a3f8066941f",
-          "titulo_original": "UK Statement for the Interactive Dialogue on the High Commissioner’s Oral Update on Ukraine",
-          "titulo_es": "",
-          "url": "https://www.gov.uk/government/speeches/uk-statement-for-the-interactive-dialogue-on-the-high-commissioners-oral-update-on-ukraine",
-          "fuente": "GOV.UK FCDO",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-14T15:25:28+00:00",
-          "estado": "declaración de la fuente; corroboración independiente pendiente",
-          "resumen_original": "UK Statement for the Interactive Dialogue on the High Commissioner’s Oral Update on the human rights situation in Ukraine. Delivered by the UK's Human Rights Ambassador, Eleanor Sanders.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "GOV.UK FCDO"
-      ],
-      "actores_mencionados": [
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Derecho internacional y constructivismo",
-        "pregunta": "¿Qué normas, identidades y obligaciones internacionales invocan los actores?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Ucrania",
-        "Ámbito: Migración y DD. HH."
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-0fe664f01a3c1e64ec50",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "2 Indian sailors missing, 3 missing after ship attacked in Hormuz - The Indian Express",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "0fe664f01a3c1e64ec50",
-          "titulo_original": "2 Indian sailors missing, 3 missing after ship attacked in Hormuz - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcTFYdWk4VDdzQ0tlN3VrVnAtY1hUU2tqUlVnNDU0X01FemNqQURlRm5aZnBzLUI0RlpmT1BOY0RMeGg4SUlZLVVBZ01aZVdkWTJZSUNBU25qVEc0S29jMldhazVKQ1hvZEZ4QlBSVTVBaDVCaWl5bENGSjNjYVh3R00xN211aWFtZGJmQjBuX1RUVTFXdEZOVmJIWkpzN0tYZlFWVG1hN2lfYnF3d1haUXVmVU5TcV81emNUSzFSLUdzT3R2TEFya3BlOVR1bU3SAdYBQVVfeXFMTkotWFlacXlja3pfVkZ5NG5XSF9kY1Q1YUY4WWRKZHJpRmRhUnZtMkp1MjdlMlFpSlU5Zm12UmoyLWROLWpSNXVMdEVwZkJ3d2p3UHl4UjV5YUZuVDZJd1FGMENWTjFlVXBNYUNEM3lTMEVXcURIR3dxbktaRTlvamVUN3F3ZElKblVwU2JPdV9HWXBOU050R0JaQW5wV2Utb2V1U3dhTWdtTTBsdmtOZVprVlVzYXVjdDRNcHlpN19xYTcyUm1Banh4UTB6MklpZTBsTlFkQQ?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-14T15:22:21+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "2 Indian sailors missing, 3 missing after ship attacked in Hormuz The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: India",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-bf2500bd5e3331335b1c",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "G20 trade surprises? - Politico",
-      "region": "Internacional",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "bf2500bd5e3331335b1c",
-          "titulo_original": "G20 trade surprises? - Politico",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORW1pT1JVZmh3ejBUX0U4Nkg5ZFNFclpWUWYtYlVicWhSWHpyekt1dEttQ29hV19MZEhmaFo0M01TeXZRMVNqZnYtb21wNUlKcHZUV0JOMVN0NVZxNV9VWmJfWXhzMmZWeWFxdGlfU1ZsdENGQlFIcThFTUZsOERKWTVQOEowRkM4T3BuMEhKcmZDMWs?oc=5",
-          "fuente": "POLITICO US",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-14T15:00:00+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "G20 trade surprises? Politico",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "POLITICO US"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Ámbito: Comercio y finanzas",
-        "Posible decisión institucional o negociación"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-fddf28da7785c44c6b5d",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
-      "region": "Europa",
-      "temas": [
-        "Diplomacia",
-        "Organismos multilaterales"
-      ],
-      "noticias": [
-        {
-          "id": "fddf28da7785c44c6b5d",
-          "titulo_original": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-14T14:00:53+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Andy Burnham under pressure over issue as leaders try to reach deal on a candidate during G20 summit in Miami The UK will oppose the appointment of Lana Nusseibeh as UN secretary general, Andy Burnham has said, with a battle looming at the G20 summit over the United Arab Emirates-backed candidate. The leaders of the five permanent members of the security council will try to thrash out a deal on a candidate during the summit in Miami or agree to a",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [
-        "ONU"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: ONU",
-        "Ámbito: Diplomacia, Organismos multilaterales"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-eae418030943ad54243b",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "Watch: How Iran continues to attack ships in the Strait of Hormuz, even in the US protected corridor - CNN",
-      "region": "Oriente Medio",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "eae418030943ad54243b",
-          "titulo_original": "Watch: How Iran continues to attack ships in the Strait of Hormuz, even in the US protected corridor - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjFmQVdHR0FMMFB3cXIwcmZWQm1KN3NIYXFNSXRqdk4wUXpPSUxWQlhNMkQ3MGNWWTZKQlNlU216SXpUbXhIUEFkdGd1NHoxSUppclV1bmEwbEtWTng4NzNkQUxzV2tkWk9vVGc3aU5RYTFCalZ4ZzNVYWhkTlJTTnlFVXM4VjRLX1R4Rl94ek9yN3M5V0o4SUZwb3VqT3kwVGZ3Sw?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-14T13:06:56+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Watch: How Iran continues to attack ships in the Strait of Hormuz, even in the US protected corridor CNN",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "CNN"
-      ],
-      "actores_mencionados": [
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-20cdd0cc45993210e83b",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "Andhra man Brahmaji Rao dies serving in Russian Army after being sent on patrol with fever",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "20cdd0cc45993210e83b",
-          "titulo_original": "Andhra man Brahmaji Rao dies serving in Russian Army after being sent on patrol with fever",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-man-brahmaji-rao-dies-in-russian-army-after-being-sent-on-patrol-with-fever/article71813638.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-14T13:00:40+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Officials say Brahmaji Rao’s health suffered because there was no vegetarian food for him at the Russian military camp and he was sent on patrol duty when he had fever",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-7391aaafbdf9173dde85",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "Delimitation debate: Why Ambedkar opposed large states, warned of balkanisation of the South - The Indian Express",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "7391aaafbdf9173dde85",
-          "titulo_original": "Delimitation debate: Why Ambedkar opposed large states, warned of balkanisation of the South - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbWdRZTBKVjlCOFFOdjU4YmhrVEVHN0ZFdWc2OWwwZU5LWTBlZFhDTkYyMXFVTEwtZTdBT3BpaktfTFRUcmlGN3haVVR5OUkyNXBrZUQ0UUtkY1pSVUlfbHUzV2dJc282U01yaXhVRHNYbEt4eURlMzBJY1I4TjdrUzhILUozZ3JhdnpXVURMYlQ1SjZvZHFrRGNSWE5Ta19STk92SzZ5SEhwZDh5NHZ0NTVBQlJKZDF4YUtPdS1uV2wyRDZNZ3AwSVFLOXBKdmszc2fSAdgBQVVfeXFMUDF4Z3VNcVdySGZGd3JvUkJUM3NoamJWbzVhd3JxRTlLcnltd3JZc2pkWDRsdi05N3lBLXp6UVZnd1FLV0hha3Nnb3JzMm02RU9PWXUxRFY4RGQ4ZE01bmNBWXdpVnBkSWV4V3ZPSmFUV214bmFrNW8tZTFDNXNmVnJsUVpLVjA0NmQtZE9NcXJEYmJaZ253Um9JMUxpVUFwdjdjZTBDVGkxNFJrX2RTWjlMcjM0TzV3Nng3VmwzakpOLVc1N0N6c1dUWG1uMDNjNVFyb2diREkt?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-14T12:56:26+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Delimitation debate: Why Ambedkar opposed large states, warned of balkanisation of the South The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: India",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-853e6747f3e275c7395f",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "Uzbekistan seeks closer US ties and eyes new routes to Europe ahead of G20",
-      "region": "Estados Unidos",
-      "temas": [
-        "Diplomacia",
-        "Energía y clima"
-      ],
-      "noticias": [
-        {
-          "id": "853e6747f3e275c7395f",
-          "titulo_original": "Uzbekistan seeks closer US ties and eyes new routes to Europe ahead of G20",
-          "titulo_es": "",
-          "url": "https://www.euronews.com/2026/12/14/uzbekistan-seeks-closer-us-ties-and-eyes-new-routes-to-europe-ahead-of-g20",
-          "fuente": "Euronews",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-14T12:44:06+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Uzbekistan's President Shavkat Mirziyoyev is attending the summit in Miami for the first time at the invitation of his US counterpart Donald Trump. Critical minerals, civil nuclear energy and digital infrastructure dominated talks with senior officials and business leaders.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Euronews"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Diplomacia, Energía y clima"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
