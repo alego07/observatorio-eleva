@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-15T07:58:38.088484+00:00",
+  "created_utc": "2026-12-15T08:40:51.700951+00:00",
   "events": [
     {
       "id": "a-c225fe55e36c1c592359",
@@ -710,6 +710,52 @@
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
         "Actores relevantes: Estados Unidos, Rusia, Ucrania",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-edcd486e914819ed7587",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "US seeks Ukraine peace deal on its own terms — American journalist",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "edcd486e914819ed7587",
+          "titulo_original": "US seeks Ukraine peace deal on its own terms — American journalist",
+          "titulo_es": "Estados Unidos busca Ucrania acuerdo de paz en sus propios términos — periodista estadounidense",
+          "url": "https://tass.com/world/2235151",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T08:00:15+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Jamarl Lamont Thomas expects the outcome of the Ukraine conflict to be determined by Russia’s victory on the battlefield",
+          "resumen_es": "Jamarl Lamont Thomas espera que el resultado del conflicto de Ucrania sea determinado por la victoria de Rusia en el campo de batalla"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania",
         "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
@@ -3238,52 +3284,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-2cf4d937249c3b1e7d88",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
-      "region": "Estados Unidos",
-      "temas": [
-        "Diplomacia"
-      ],
-      "noticias": [
-        {
-          "id": "2cf4d937249c3b1e7d88",
-          "titulo_original": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
-          "titulo_es": "",
-          "url": "https://www.euronews.com/video/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit",
-          "fuente": "Euronews",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-14T09:21:24+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Giant caricatures of Donald Trump and other world leaders appeared on a Miami beach as Oxfam staged a satirical protest highlighting rising inequality and the global cost-of-living crisis ahead of the G20 summit.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Euronews"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Diplomacia",
-        "Posible decisión institucional o negociación"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-ed8c8e639e5902914146",
       "fecha": "2026-12-14",
       "titulo_fuente": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
@@ -3462,6 +3462,244 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-2c39e39887759c366f7a",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "North Korea moves to strengthen its nuclear capabilities",
+      "region": "Estados Unidos",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "2c39e39887759c366f7a",
+          "titulo_original": "North Korea moves to strengthen its nuclear capabilities",
+          "titulo_es": "Corea del Norte se mueve a fortalecer sus capacidades nucleares",
+          "url": "https://tass.com/world/2235165",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T08:25:04+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Kim Jong Sik, first vice department director of the party’s Central Committee, said that amid military buildup by Washington, Seoul and Tokyo, North Korea will need to revise certain tasks for strengthening the country’s nuclear forces",
+          "resumen_es": "Kim Jong Sik, primer vicedirector del Comité Central del partido, dijo que en medio de la acumulación militar por Washington, Seúl y Tokio, Corea del Norte tendrá que revisar ciertas tareas para fortalecer las fuerzas nucleares del país"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "Japón"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-9b14a2baef632b920092",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Two Ukrainian agents gathering intel on Russian troops detained in Crimea: what is known",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "9b14a2baef632b920092",
+          "titulo_original": "Two Ukrainian agents gathering intel on Russian troops detained in Crimea: what is known",
+          "titulo_es": "Dos agentes ucranianos reuniendo información sobre las tropas rusas detenidas en Crimea: lo que se conoce",
+          "url": "https://tass.com/society/2235159",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T08:22:30+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Russian investigators have launched criminal cases against the Crimean residents",
+          "resumen_es": "Russian investigators have launched criminal cases against the Crimean residents"
+        },
+        {
+          "id": "abdcae2e801b2c3a7172",
+          "titulo_original": "Russia’s FSB detains two Ukrainian agents gathering intel on Russian servicemen in Crimea",
+          "titulo_es": "El FSB de Rusia detiene a dos agentes ucranianos reuniendo información sobre los militares rusos en Crimea",
+          "url": "https://tass.com/society/2235129",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T07:22:45+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Russian investigators have launched criminal cases against the detainees",
+          "resumen_es": "Russian investigators have launched criminal cases against the detainees"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-7da214d7ff6141daf934",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "US: Trump hosts G20 leaders for formal banquet in Palm Beach",
+      "region": "Estados Unidos",
+      "temas": [
+        "Diplomacia"
+      ],
+      "noticias": [
+        {
+          "id": "7da214d7ff6141daf934",
+          "titulo_original": "US: Trump hosts G20 leaders for formal banquet in Palm Beach",
+          "titulo_es": "Estados Unidos: Trump acoge a líderes del G20 para el banquete formal en Palm Beach",
+          "url": "https://www.euronews.com/video/2026/12/15/us-trump-hosts-g20-leaders-for-formal-banquet-in-palm-beach",
+          "fuente": "Euronews",
+          "pais": "Unión Europea",
+          "fecha": "2026-12-15T08:12:20+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "World leaders attending the G20 summit gathered at Donald Trump's Mar-a-Lago estate in Palm Beach, on Monday 14 December for a formal banquet and the traditional family photograph.",
+          "resumen_es": "Los líderes mundiales que asistieron a la cumbre del G20 se reunieron en la finca Mar-a-Lago de Donald Trump en Palm Beach, el lunes 14 de diciembre para un banquete formal y la fotografía familiar tradicional."
+        }
+      ],
+      "fuentes": [
+        "Euronews"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Diplomacia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-4403e1aeaae261c5bb43",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Three Russian workers at nuclear plant die in Bangladesh: police",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "4403e1aeaae261c5bb43",
+          "titulo_original": "Three Russian workers at nuclear plant die in Bangladesh: police",
+          "titulo_es": "",
+          "url": "https://www.thehindu.com/news/international/russian-workers-at-nuclear-plant-die-in-bangladesh-says-police/article71817101.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2026-12-15T08:10:34+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Mohammad Asadur Rahman, officer-in-charge of the local Ishwardi police station, said the three deaths were reported over the last 10 days from Rooppur village",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Hindu"
+      ],
+      "actores_mencionados": [
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-d42288aaecdf73da84b8",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
+      "region": "China",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "d42288aaecdf73da84b8",
+          "titulo_original": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
+          "titulo_es": "Hygon lanza nuevo chip AI y diseño de supernodos mientras los frenos estadounidenses empujan a China para reemplazar Nvidia",
+          "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-15T08:09:24+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Chinese chip designer Hygon Information Technology has unveiled a new artificial intelligence processor, adding momentum to China’s push to narrow the gap with top-tier foreign chipmakers and replace US-restricted Nvidia hardware. The new chip, dubbed the DCU-4G, is paired with a next-generation computing cluster architecture and engineered to handle both the training and running of large language models, as well as complex tasks involving multip",
+          "resumen_es": "China chip diseñador Hygon Information Technology ha revelado un nuevo procesador de inteligencia artificial, añadiendo impulso al empuje de China para reducir la brecha con los fabricantes de chips extranjeros de alto nivel y reemplazar el hardware Nvidia restringido por Estados Unidos. La nueva c"
+        }
+      ],
+      "fuentes": [
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: China",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-0daa0449b757fcee12ad",
       "fecha": "2026-12-15",
       "titulo_fuente": "Russia expects growth of pipeline infrastructure significance — Novak",
@@ -3547,51 +3785,6 @@
       "motivos_seleccion": [
         "Actores relevantes: China",
         "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-abdcae2e801b2c3a7172",
-      "fecha": "2026-12-15",
-      "titulo_fuente": "Russia’s FSB detains two Ukrainian agents gathering intel on Russian servicemen in Crimea",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "abdcae2e801b2c3a7172",
-          "titulo_original": "Russia’s FSB detains two Ukrainian agents gathering intel on Russian servicemen in Crimea",
-          "titulo_es": "El FSB de Rusia detiene a dos agentes ucranianos reuniendo información sobre los militares rusos en Crimea",
-          "url": "https://tass.com/society/2235129",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-15T07:22:45+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Russian investigators have launched criminal cases against the detainees",
-          "resumen_es": "Russian investigators have launched criminal cases against the detainees"
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia",
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia, Ucrania"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -4561,6 +4754,51 @@
       "motivos_seleccion": [
         "Actores relevantes: Estados Unidos",
         "Ámbito: Migración y DD. HH."
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-b4f74050ed67cc13f32e",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Modi gets Trump’s backing for another term as Prime Minister: WATCH - The Indian Express",
+      "region": "Estados Unidos",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "b4f74050ed67cc13f32e",
+          "titulo_original": "Modi gets Trump’s backing for another term as Prime Minister: WATCH - The Indian Express",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTzFaRjBlWUdiaEV6RVBQRWpIWWVOLXA5YWVadG1nVHVpc3ZJaGRWb0pVN0g3b1BYeWN6NGJ5QVI3ZUZCM3ZWa0hhWTF0V29BOFRyVjJmV1loWU92dTBqdzBZbVBiYWdRazRJV2I5RTNYNkJweEJWX3RyTVNHd1hDbGZwWXpZUVlaQlZ0T1p2WUQ2eGNEU1pHWDAwZWxtMEdtdmpqbmV4eVpwaW01ZC04SF90V0EzRzU00gG_AUFVX3lxTE1fWnZvSHdEU08xNFB2UnRFNzRpSzZoNnVBV3hEemhlNjJHM093QmdZdzByXzNPSzFEZlV0OVczd3JlRW1MZlRiTkJyRTlycjBmd3cwSFJaaHJWazZ3bEtxeFNnS3lZZm9XT3gyRXdVOHVYU3lyZFpuVllQOGpJQUJpYWVfZ3Zhb013TW92WjJDUGZwbGNxa2xMSmdCYklBd2VleF9TM3JJNkJaZ3BXMDhhYXhSNEhUak9YOFI5dHI4?oc=5",
+          "fuente": "The Indian Express",
+          "pais": "India",
+          "fecha": "2026-12-15T02:24:37+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Modi gets Trump’s backing for another term as Prime Minister: WATCH The Indian Express",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Indian Express"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos, India"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -6801,269 +7039,6 @@
       "motivos_seleccion": [
         "Actores relevantes: Irán",
         "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-05bed2944d0d6c12b37c",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "Gujarat Deputy CM Harsh Sanghavi apologises to Akal Takht over gurdwara demolition - The Indian Express",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "05bed2944d0d6c12b37c",
-          "titulo_original": "Gujarat Deputy CM Harsh Sanghavi apologises to Akal Takht over gurdwara demolition - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdFBSMlpOSm9TSWFDb2tld21sLWVzNVJvX0l6T2tUVkhUSS1QR2tJTVFQRDRDTXJ2Q1VFMHEwY1FDWVRJNE1PM19BOTdETHlwNU1KOFdQR0JYRTZwbGFjRWYwYW1nYU41SUpLak8tQmFDMzljcEJFYUJZUXNDdllhYzY0VThKTjhLS2JrVVVuVDBhT21hRmk1RnBidTVON2ZsVmVsSXkwVmx2M0VMcTQzRFVJVFN6dXJybUJhQm1kU09FYlYtWUtBMTI5WdIB0gFBVV95cUxNZ2lWS3Zvelh4ZVZqRTVxY3NGdVJNNzE0UWcyMFFSdmROX29uYWxaLThtX1FGVm9TM19hSUVFRVlVcHpFeVhzLV9LZ01VRHR5ZzdlU1g0VXB6aUZfeEJ0Z1dsZ1VWZzZsSm9fTUMwMEt3M2wyLWtOQWV2ZktuX3ZXU2V5d3J6MmFJb0RJZGc3eTFjR0pabGppcExkeFgzUDloam1IeU40WDM2OUYzNm1vZlVXbXRva2lHVFZHVFdWc1BPMHdiUUpLeE44M3RZY1F1Ync?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-14T10:51:10+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Gujarat Deputy CM Harsh Sanghavi apologises to Akal Takht over gurdwara demolition The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: India",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-20bd192fc67f4b29800e",
-      "fecha": "2026-12-14",
-      "titulo_fuente": "Council establishes new sanctions regime to combat human trafficking, migrant smuggling, drug trafficking and other actions originating outside the EU that pose a security threat to the EU",
-      "region": "Internacional",
-      "temas": [
-        "Seguridad y conflictos",
-        "Migración y DD. HH."
-      ],
-      "noticias": [
-        {
-          "id": "20bd192fc67f4b29800e",
-          "titulo_original": "Council establishes new sanctions regime to combat human trafficking, migrant smuggling, drug trafficking and other actions originating outside the EU that pose a security threat to the EU",
-          "titulo_es": "",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/",
-          "fuente": "Noticias del Consejo de la UE",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-14T10:24:00+00:00",
-          "estado": "declaración de la fuente; corroboración independiente pendiente",
-          "resumen_original": "The Council established a new sanctions framework targeting individuals and entities involved in criminal actions originating outside the EU which pose a serious threat to the values and security of the EU and its member states.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Noticias del Consejo de la UE"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Ámbito: Migración y DD. HH., Seguridad y conflictos",
-        "Posible decisión institucional o negociación"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-6d3f27b8c2c7c2ece150",
-      "fecha": "2026-12-15",
-      "titulo_fuente": "A few I don’t respect ‘in the slightest’: Trump on G20 leaders - CNN",
-      "region": "Estados Unidos",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "6d3f27b8c2c7c2ece150",
-          "titulo_original": "A few I don’t respect ‘in the slightest’: Trump on G20 leaders - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQREZTT29xMGZNYVNFSHAzakxNdktvdWVpcWlBVjNaNEd0Y3c5ay14NklWWEVScElrcmNlcDBaOWxaX0haMlV2WGlJT1loWE9XMTkxUUlrT1BiY05LY1BUVnRxZUo1dXhjbFk2TEhLd1JBY2xScVV6SVEzZEx4SjNHSVd1bWpUNXNTOHNWTndUdEZUeEZEUWRicWk4am9TdjFsZmtoRERDa1FRdExfVlc5akZsckhDdw?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-15T05:34:00+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "A few I don’t respect ‘in the slightest’: Trump on G20 leaders CNN",
-          "resumen_es": ""
-        },
-        {
-          "id": "e1aae2eb3bbab9454c00",
-          "titulo_original": "Trump says has no respect for some leaders attending G20 summit",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2235075",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-15T05:00:54+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "US President Donald Trump didn't specify which leaders he was referring to",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "CNN",
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 2,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 3,
-      "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
-        "Actores relevantes: Estados Unidos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-a6baf1c12b7fe03e3b0e",
-      "fecha": "2026-12-15",
-      "titulo_fuente": "Colombia plans to extradite four suspects to US over plot against president",
-      "region": "Estados Unidos",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "a6baf1c12b7fe03e3b0e",
-          "titulo_original": "Colombia plans to extradite four suspects to US over plot against president",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-12-15T05:14:38+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Authorities say the suspects belong to a rebel group Washington designated as a 'terrorist organisation' in 2021.",
-          "resumen_es": ""
-        },
-        {
-          "id": "e47d101b0faa05ab48da",
-          "titulo_original": "Colombia seeks to extradite suspects to U.S. over alleged plot to kill president",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/colombia-seeks-to-extradite-suspects-to-us-over-alleged-plot-to-kill-president/article71815548.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-14T20:00:58+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Authorities say the suspects are members of the FARC-EMC, a rebel group that profits from the drug trade and was designated a terrorist organisation by the US State Department in 2021",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera",
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 2,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 3,
-      "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
-        "Actores relevantes: Estados Unidos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-ef033353336bfd34e572",
-      "fecha": "2026-12-15",
-      "titulo_fuente": "Judge throws out classified leak case against former FBI boss James Comey",
-      "region": "Estados Unidos",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "ef033353336bfd34e572",
-          "titulo_original": "Judge throws out classified leak case against former FBI boss James Comey",
-          "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-15T02:06:56+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled.",
-          "resumen_es": ""
-        },
-        {
-          "id": "777531bb748b653ab30f",
-          "titulo_original": "Judge dismisses criminal leak case against James Comey - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2MxQlZLUjh1YnhGRXowQUZPendpWGh6QTNxdTFFRXh6SnlKelFvQjRlbFFqOXpzX0ZCTnZRR296QXhQMzd3c0kxQWdwazAwczUxVXJVaUpTeGRUbWxROHdlQ0xzcDFRNlplN1hncXNjMmN3TENlWmk5NXljbjRtTFJpMGk0dUZwT3JjeWNMbS1wMUNZaEJJTjlEc29pWFY3V0JzZ0tWTGQ3QQ?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-15T01:58:00+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Judge dismisses criminal leak case against James Comey CNN",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "BBC News",
-        "CNN"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 2,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 3,
-      "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
-        "Actores relevantes: Estados Unidos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
