@@ -1,17 +1,33 @@
 {
-  "actualizado_utc": "2026-12-16T06:05:57.830936+00:00",
+  "actualizado_utc": "2026-12-16T06:40:03.033264+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 4767,
-      "nuevas_24h": 142,
-      "anteriores_24h": 62,
+      "cantidad_archivada": 4770,
+      "nuevas_24h": 141,
+      "anteriores_24h": 66,
       "dias_con_registros": 62,
-      "fecha_ultima": "2026-12-16T05:22:11+00:00",
+      "fecha_ultima": "2026-12-16T06:24:30+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "04fa822e7294e04c5161",
+          "fecha": "2026-12-16T06:24:30+00:00",
+          "titulo": "Putin not expected to deliver his address to Federal Assembly this year — Kremlin",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2235913",
+          "traducida": false
+        },
+        {
+          "id": "38e377dfa994cde463ae",
+          "fecha": "2026-12-16T06:22:53+00:00",
+          "titulo": "Ukrainian forces fire about 8,200 munitions at Russin civilian sites last week — diplomat",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2235911",
+          "traducida": false
+        },
         {
           "id": "c8983911bd45173a92a3",
           "fecha": "2026-12-16T05:22:11+00:00",
@@ -235,35 +251,27 @@
           "fuente": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
           "traducida": false
-        },
-        {
-          "id": "ce30f2e181e246d0768b",
-          "fecha": "2026-12-15T23:20:01+00:00",
-          "titulo": "Trump defends relationship with Putin, says he seeks peace rather than to criticize Moscow",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2235857",
-          "traducida": false
-        },
-        {
-          "id": "f78dd1c270241ef79918",
-          "fecha": "2026-12-15T23:07:01+00:00",
-          "titulo": "Ukraine’s NATO membership unacceptable to Russia since alliance’s first day — Trump",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2235855",
-          "traducida": false
         }
       ]
     },
     {
       "id": "india-asia",
       "titulo": "India y Asia-Pacífico",
-      "cantidad_archivada": 3888,
-      "nuevas_24h": 95,
-      "anteriores_24h": 80,
+      "cantidad_archivada": 3896,
+      "nuevas_24h": 100,
+      "anteriores_24h": 83,
       "dias_con_registros": 62,
-      "fecha_ultima": "2026-12-16T06:00:07+00:00",
+      "fecha_ultima": "2026-12-16T06:36:17+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "9267752557b2a484bf71",
+          "fecha": "2026-12-16T06:36:17+00:00",
+          "titulo": "East India mine blast death toll rises to 18, as hopes fade for finding those missing",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing",
+          "traducida": false
+        },
         {
           "id": "4f86ffde635923521134",
           "fecha": "2026-12-16T06:00:07+00:00",
@@ -278,6 +286,14 @@
           "titulo": "En tournée diplomatique, le premier ministre indien, Narendra Modi, tente de redorer son image",
           "fuente": "Le Monde",
           "url": "https://www.lemonde.fr/international/article/2026/12/16/en-tournee-diplomatique-le-premier-ministre-indien-narendra-modi-tente-de-redorer-son-image_6822149_3210.html",
+          "traducida": false
+        },
+        {
+          "id": "a5e8df3145840f678f50",
+          "fecha": "2026-12-16T05:52:18+00:00",
+          "titulo": "Death toll from India’s mine blast rises to at least 18",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
           "traducida": false
         },
         {
@@ -302,6 +318,14 @@
           "titulo": "What Europe wins from its big India deal",
           "fuente": "POLITICO Europe",
           "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/what-europe-wins-from-its-big-india-deal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "traducida": false
+        },
+        {
+          "id": "be34332e2e4b4bdb6640",
+          "fecha": "2026-12-16T04:42:00+00:00",
+          "titulo": "IIT Madras professor becomes third Indian to join US National Academy of Inventors as fellow - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYlY4dUVDNjBGcFExdWJsb0JMcXZ6d1Z0ZDI1ZGZqbWM0akNaTDJSSkE3TzU4VnRKWmozODRFMlBOUUFvenEyOWhPMkRtbU00MGhJbTk2bUdmTU50cFFfelFWd3ZLRVotYmRZd3J1eG0xZlREZTJPVHlObXdDYm1WSWxBa1NJRXpmRDhSTktzRXhiaHZmakxpbkZDUGE4MVhHenNQSk9NeUVPd2JxRUQtM3NKMWRlemlVeDFYZDRPM0ltVC1Ydm1ZcmxRYkRuTHRXLUV5R0tNb3A1WE3SAeIBQVVfeXFMUHlmUEh4dFlPZHZtak55aXdoTS03TDRnNVRSeFJibkZXbTl4NC1qLXk0Qy1OaFltbmZPNlkwYmQtMGswUGNXMEFmNmNyUG0wSGVPQVV0dW4yQzJvalpONUE3XzU5NUo1bkhQZVFoam4takFvc1M5RDluYXFRVlNVN2p3UEJyV1pNTG5UdnZwNUdBMjZfQWRGQ05NTVhrcXlLbXZ3UFp4RUotd3h6bnVlY3AxNXFEZ2FldUlFbjQwS0ZuU1ZNSHRXN0x0ZWlBX3JVMXFqQ2NuTnBzbTRWcHEyQnNqUQ?oc=5",
           "traducida": false
         },
         {
@@ -337,11 +361,27 @@
           "traducida": false
         },
         {
+          "id": "7cfe769dcea0bb137e7a",
+          "fecha": "2026-12-16T03:03:07+00:00",
+          "titulo": "Code ‘Virat Kohli 657’: CBI arrests 3 ED officers for seeking bribe - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSlFOS1FocFItVXF4cTU2U1JJRFZXSEMxWVc2VUFGLWR3M2c1WUpZWXAzSW95TWxHSUE0OGJ4bGpMdHpmeW1fNWZfUmZUQkhqN1ZEQ0ktOUltaENqV1JDcWRjazhBWXdQTjRsRDRBcWNzR3JiUHJNMS03TmlyMEpJWEo1a1c4b09yU0ZMMmNIV3JVTndBTFQxTUVwU3ZjZ0Q3X0E4dEZiZHBCQkXSAbIBQVVfeXFMTmlwbklKVVdsajd6YlM0SWtscHNjNjBJU2xmbHpkaXNKTkNIdUhjWlFEc0lQQ2pHOGpPVUFjbTNPYXBsNUlqQ1JtYzdBRmdYMTJUZXlNTHhzZjhfaW1nZlZFLXRlLThhMlpTcjJhU3BjUWpwazZDZC1JYmFxMjZYVjFEUDlmUWhfal91ek5aU0lrc2hBaHltUV9hbmJESFJWMFI2NGYxOVpTX2thSldQa0hNUQ?oc=5",
+          "traducida": false
+        },
+        {
           "id": "dfdbca1254c067dac55b",
           "fecha": "2026-12-16T02:48:41+00:00",
           "titulo": "Nvidia CEO Jensen Huang has admitted to more affairs with foreign nationals: Report - The Indian Express",
           "fuente": "The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd05Jb2JZNGJ5QmRDalc1OXRBWEF3TUJMRU85T0Juck5RVFZpLVFERmZYRUF2TE1SeGF1UjhsWGtweVgtYVhkb1R1SGxrbWNFTFZ5Ny1reUYxME05ZmFmYkZXQmg0VU9oUHlVVk9iSE40Y2dxZFk2YmVVSk5IT0M2Q24tQmtmUDFPME44OEJOZ051VHpTcUFuUnlLYWh2VXAwbFZ6UngtUDFDajZvdXYtbjJwZDN2N0lSbS02ajVLSG50X0JYZEI1NWJVZHJGTEN6ZWtReC11UFoxc0dP0gHjAUFVX3lxTE1ZcV96RlVtWXJ2TVZHdnNhS19LMnFZT21RQmRrUDlOVDdfNWk4WWtGd3dxektVb3JEVWtuNzF1c3VFd0JqOWRoNkdjN01ZallKWTQ4X1QyQ2RvS2JwUWhKTG85S1YzeVpYVm4yYzlHdHZZUGF0SmtneTAtMDkzTHBnYkN0NDNiOHd5Ym9FbklBMjdDNWRIb1J3ekkzX0ZNMnliTFV1ZWpQamc3cENUd2JhQkxRUmlCbldOVldzdGdrUUVHYklJS3Y1cTBmN0oxR3FwMmZFd0Y2SUY4aVYtRE43VXhZ?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "7bd2bd15aef79e73e782",
+          "fecha": "2026-12-16T01:00:35+00:00",
+          "titulo": "India-US trade deal: Farm shield, $500-billion goal, 17% tariff or less - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQal9QX0g4NmlidWl3cXd0NnlPTU9GZ1kyMkxjN0szemtnbWNYUldyZlFCQzJvbldhM1FySE9jbzk0YkRBQ0Q4VWFLZ0Z0YzJqeldvUnZXWXBBTWZsY2EycUxPbkh1Y1c2YU5vUERqOEVFX2M0XzRVLWRmVjFOT1dYTVFMX1V6Y1BtVEFUVFg1bHNraUNFNzB3Rk1mcVRzSVR1c2pNSFd2VzEwQ2tDaFFfSXRSV1VVNTdlbDNxcFVPYjI0dDVFeEo0MURoTGxoSDdrSnfSAdgBQVVfeXFMTTg3UlJBMkhiTGx6Wk95UlJ1M0JqNmJDV1JZejlOM0NlNHFzQWt2b1ZoYnl3X25tbFo1T29XYTE1bmgtQ1lfVVllZzZiQWFtbFZ2NUNFX2J4STlLSm5kYmpodS01bzBjVTdpNzE3bUFJU3k0TlgzSS11V3p2TTdHWmgzOHY1ZEh2eHlfZnNZbTJGa3hHVHFWUHVzVHlPclhMVFFTZ0wteUc2TnNBNHdIWWExcjVxT1NWRVYxNk5hVnlDWDhYbjZmVlQyNElXYlpzYWpJMklFVzFm?oc=5",
           "traducida": false
         },
         {
@@ -358,6 +398,14 @@
           "titulo": "50 years before West Bengal, how India’s worst mining disaster caused 375 deaths in Chasnala - The Indian Express",
           "fuente": "The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdm5JWFc2azR2eGhhdzIyMHVYLTZfYTBmMjJaVTloR0xrQ24zOGRXYkVaUlVRNE1iTlo5S0YyNW56Q0c0S1ozVTZXQTlsOXJValdia3NTRGtpdHlDNEI0NVNnUjVYSUJjZWN6SHBrLVF0N09PTEZmNmVRYi04RUJiZlpubW1nUnN1MnRxeF9nRy1ieUJwdlE4RUtnd3ZSU0EzVTNlT0JwVlp5ZmpNMG93eldYLXU4alnSAb4BQVVfeXFMT3dTSE1LWUFjWnA3Rks5QnU5VFZZTjU4TElxUW1QNXVoUHRhX1ZlYmo5VnNBdmtaSkVUZXpJMWhtUlpZemNyRFh2T1NSQzNzVmoxYXo5bzBoZjNLQ2M0eHFfUlZ6QmxBUWw4alp3aFNxY01BTlU5Z1Z4TWE3bDVMd3lmWlBheHJYWHhmNlRwbDJYUTUyX285WjQ3WFBXcy05MXk4WXEycGNuVF9OSWE0cHRqYkoyMTJNM1JpQ2N0QQ?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "33120474aa23397f5c7e",
+          "fecha": "2026-12-16T00:00:40+00:00",
+          "titulo": "Delimitation tangle: Why 50% increase in House seats may run into maths hurdles - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSlpiMFRIWVoxRjk4NFB1RmwxdVcycktGTGc1TTFLdFRKN0FveWN4R3FiQnI3ZXhKdVRUenM4U0JrUDJQd2RBTkRFRkJDTUxjUy1FaXFXdnZjRGY2aXg2WFduUXA2eVRxWE1rblNUQXY0S0l2eTU1cTVWbnlqNUZ4RElnV0NRM3RHcUViWEtXRHpHRGliUjQ1cWtFY3NfY0NONjIweXh6d0pEcEl0bXlySkk5NzFBd1ItQklkZ3FrejZjdWRlUEo4M194X2NWMG1KTjU4aDJpc3N6NDd0MXFJ0gHmAUFVX3lxTE56NUJDLVY0UGxPU1FqSU9Pc2gxR0hlTWExWWhRaUgzUGJ5YjlzWEVZTXp6ZzFUdndjYXhBVzFPT1I0bUhERnJtUWphb0l5UUFvOGd5MjNmaFZ4eHV2dUtqbnBONGNIM2NaLVZjbFUxZUdrUEh4WU5ibWl3U19KcWNxRzV1ZlhNTjhzZkw5dlJKdXozd0tnRnM5V3RLUnkwMHRaNE9rT1JkYWRuVXBoS0hsemVnUS1uS251RGF3b2Y0T0NhYkkzbl93RTZuRndFU0hnazlTbmZkUnFweUN4RnJjMW5sRWxR?oc=5",
           "traducida": false
         },
         {
@@ -454,54 +502,6 @@
           "titulo": "Warren Buffett’s will: Who gets what from his $157 billion fortune? - The Indian Express",
           "fuente": "The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ3g1Ry1PaE1LZ1hrN21wR2VvNE91OUc5REpIN3Vwc0RRWWRNcWc2NDYxV2RNT0ZxWnNuUDhGYWd6TlZtMmNoQ3d0NEZHZ2JMT2JLbXhkUU5TZGczeVVDU25ZeDIwS1NJakhrNGd6Q2xoakMwUndDNjNXTk5NMURfcVJiWWo4S0owRnItRGJHcHBudmlUcDVsT2dHOG5IV3VQSzZhVDNDUFpQUXl3SHA4bkpHbHdqZmhmbEx4SnUtOTNFSjVKNVHSAcwBQVVfeXFMUDFCVkpxQUFTVUhmdEFJdURCVW1IWnU0STVSM0lTUTV5U0hEcHAwWnRUcmI1QkhYTUlvUlJMRVZsQV9jRy1YS2dudkl0T0k2Z2k4SFZ6VWoyMExfZHZjMElLUkpKWGNJMlg1eU1wdVRMLUxHOXNULUVFQ25EeGlaN0tFNDEtYU1wRG5fVXl2dURXSFNzWXMxeUlqZjlacU5DQllSbG02WUtJaVNEQV9vZEttVEFrTFFTQTJPaDZFRThWNGp0anpVbC1aLTNZ?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "eeaa1a6c1e73162945be",
-          "fecha": "2026-12-15T15:59:24+00:00",
-          "titulo": "A Rs 90 lakh bribe plot, a ‘Virat Kohli’ link, and 3 ED officials arrested - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQThqNzc3ZTNjZ0VGY2ttRzZGR1V0ZlZoaVFBVG1xM0NnSmJUWGlvWWxuai04bjl6Z04zQzRMMFQyNEdZRV9WZ015OVNIUUxVVDNuQllidDlVZFN5X1VKOEpPWnlMN0JsZjN6VlNpT21LUW53engyQl83WmR4ZWVqeU5tY1p0NGcxRjJNYmYxb1lTbENTRmJvR0ZqeGRlZUlZeUkxdld2Nlc0NUVhVFN0bGxtVmhYMHdfak0yM1hCRldiSTJzTjFB0gHOAUFVX3lxTE5YMUZFVUlLTmlHMGRIeHJpS2d1R0ktMlRnX0xiUDNkSWxBdk1Vb1ZKR0NPTzVVQmlQdXZ2X2MzX1g1YkQ4bWxCU2RaNUsydF9hYmpweEs2N21uX01fTFo2bUw5aGZSeU1MVjhoaUptT0FBal9ackRkNnl3aVotU0JEaHQ3T3VtekI0Y0VnNkpibE5HRWtOUW5SemZ1SFVTbHotaG8wdy1wbDNLRVB6VFVGS2RSSjNfdzZDMTBHc0hSUWF0QjZtSXYtMHZTU3Bn?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "f978a7e3b06f3c2c337f",
-          "fecha": "2026-12-15T15:31:31+00:00",
-          "titulo": "Two men open fire outside Ekta Kapoor’s office, ‘Bishnoi gang’ threat follows - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc0R0MjNSc24tNkxzd0NNS1lDMndPVWEzLWNHWkZTTEFKUTlIaWZYQ3ZPNXEzWG9idC1HOUppbnhXYVdnWjk1VVNHU05yX1lPM0xraGhOLWNXZXZDZWl6UHJmNGIxVUxsWktYeDZpUE9NWWxTYjc3eDQ3emtfOVJZYmh1RElZeldabE1Qei1DUmVwbGttU2VsTDVtdjhXTVlrVVp3VzlPZ3U3VWVwd0QxNHJzZDVzQ1Q5dEF5ZGFMRDFDRGYxRDBGX3FDV2FTQ3JF0gHXAUFVX3lxTFBZMXpjUE5pRHdkU3hwZk40NnQxUFBhSFNUQ2RDZkc0T2VWSVZBTU5JdWdadl96blJ3Z2QtU29hS1VKSzR5YkV4eFV6Yk1raXNiV1k1QmVaZEVXdnUzNHk2VWFFLUZEcGkzS2MwRXZPcTRXd0NVMC0zSnhOTnJjUGRmMWRhcXpjZWl0dlI5S2MtcVkwTWZ4cUZyVzc0c19lRl9jR2RUTm1Zbnh1c3hZRkZqN3NSNjZGMHZ4UUZkMDNEemdLaVFMMHRhaXhsX0M3SHgyM0RjMXJz?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "a26c7b7a48bc7e9f6e9c",
-          "fecha": "2026-12-15T14:43:00+00:00",
-          "titulo": "Adivasi vlogger ate a bird on camera. Maneka Gandhi’s NGO took notice - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb0Y3ZHVDa1EtOV9tNVJ6SWVKeGROTFdiVFNQODlzWThJS2t3aFNUZE9aZ2NxUTJRUFdfdXNlcG1OeUhEUUo5NzVITjB3cmY0bXBLNk5pOXFfc0NmRjVNeVdyVzZPbWNBNC1hdmRZWlpzV2NJVlhKa2t3dHE3YjZrSnFoWXhLamxNU1U3dFkwT0NpVnFMOHRVRjJjOWxBU3FqdkIwVk1XR24xclNQa1hYaURqYTljd9IBvAFBVV95cUxNWGtuM0YzVnJ2Nk0yaWI5M2tBRXBXb1hCSUZlSFJtVEpGbFdYZ1FoczhJNzg4VEtNaGlpeGN2UEh3MUJlVTRTUWFYTGJFbFQwTUhnQml2MUdjeE00MndGdS1rSlVUbUl2Yk9VOWRtUmUzYkx5SndzcE54WC16WHFubm5OdnA5RHlveVVoZUNOU3FZSG5TMmVrV1ZzOXE4ZGJlVkJrUUFWY3pyQnRkdnFOcHlFd0lfTHV1bmVOVg?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "6986923f5328a69e8e65",
-          "fecha": "2026-12-15T14:29:54+00:00",
-          "titulo": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
-          "traducida": false
-        },
-        {
-          "id": "d269e4dd7dac762476c1",
-          "fecha": "2026-12-15T14:26:52+00:00",
-          "titulo": "Teen domestic help killed after rape attempt in Delhi, accused go to Haridwar to ‘repent’ - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQTRXVXM2XzZaXzllRjcxT0tBTFkzMGVST3R4QTdDVEdCdkM3UzZSWW5UeUN5U2U0V0NmQUZDWkRMLTJjU2tvRlFQekZxYnBYaHo3WGp3YWlRSVZvb3RzbDZlQkpPSUg1ZHp6VHNvNmRWNHRLbTU3OGJsaFpUSzNnU01GOXNPaXBTSk9iSWJqVlZmMXVrYS1vdEtFbWFJTUJLMkdNWjRzUHY4Q2lpTV83Ti01OThBbVdOSFNIdV9TcnRlVEIyRnA5SFhmYWdqb0NHY2h5MzducS11dHVPalRPZm1PaVZPOTUyVXZLTNIB8wFBVV95cUxNMzJjLXkxdjl2LXZRNzVsdHV6S3duUUxoUmV0cVNiZl8xWHFRQ0Y2elBqTlpYLU9Sd3dIdGc3STFwNFRmV1Eyb3U1RzIyY3ZoLWlrNHhXX3d3Rndob0dYUU5sZFpmTXBPazFXbjI5eGlnelRudVFfSnVTQVF6alU3endhTTN0QXRzNy1QUDMwZUUwbEVRaXZzWDZRMjBIVUJuaEE3UVpuRVl2T0lpZjVvZjhmWEk5YU1rejhQWkExdWRGbDhqRk5LOHZ1VkVRRkNNdl8zV2FtcVMwZkg5NktzX3FobnQ3bm5oc0tYbUo5eUtveFk?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "7b632b53b16aabfe0886",
-          "fecha": "2026-12-15T14:16:44+00:00",
-          "titulo": "Two planes collide on taxiway at New York’s JFK Airport, injuries reported - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTnYwY2RjcHdyQUVQQ2lLLWloZnRXa2pHenJMWjR2aDY0VmFyN1p4bGdrcGNsbi1vdWpWbkpERUxUX2VoZEZELWhhaVV5OERDSHFjOE93UGkzaUVfMUkwRHdEN05pQ3FEVzAyYWNJYlhFb0RIRGJIOVFOeTZDYkJNM2UwbU5tMkZlSDRRWnZjbldsd2JqaHJUMms3cXUzRUJ1TzFfcTIzYmZrYnhxd2h1UzdweFhoWVc4OWYtLVp3alFMMGpOV3pQMFcyVHbSAdMBQVVfeXFMTVd6bHBaSFdVb0ZyZDc5VWRBeVJUVGdfZ2RmX2tOTkh6bzdPSmVxYlNPNU0wb1pZZS0yUDdXUFZkcFh6RXJUdVZsV0ZtTERpWlFMeGlRX0tZQW5ybE9CZFc2Y0M2VmlPOHNadlpOMVIwT0ZxeG5qTVBVRUNoUUZ1VHZsSHU2cm80X0J3M3Z3RVBfQWdTMllUNUNFei1RQzlOb095MWVER2NqSmZxQU1jQnRwNXU5cGRTRjNybDZhcnBjSVdFR1VSYW9rWjQtc3BsZkt2UQ?oc=5",
           "traducida": false
         }
       ]
@@ -761,13 +761,21 @@
     {
       "id": "eeuu-china",
       "titulo": "Competencia estratégica Estados Unidos–China",
-      "cantidad_archivada": 589,
-      "nuevas_24h": 31,
-      "anteriores_24h": 10,
+      "cantidad_archivada": 590,
+      "nuevas_24h": 30,
+      "anteriores_24h": 11,
       "dias_con_registros": 57,
-      "fecha_ultima": "2026-12-16T05:48:36+00:00",
+      "fecha_ultima": "2026-12-16T06:07:56+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "1d299817699f7696905f",
+          "fecha": "2026-12-16T06:07:56+00:00",
+          "titulo": "EU lawmakers condemn ‘double standards’, ‘coercion’ in US MATCH Act",
+          "fuente": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "traducida": false
+        },
         {
           "id": "1e1e02fff6eb67dc087b",
           "fecha": "2026-12-16T05:48:36+00:00",
@@ -999,23 +1007,15 @@
           "fuente": "South China Morning Post",
           "url": "https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing",
           "traducida": false
-        },
-        {
-          "id": "ced570ed4c7b475970a1",
-          "fecha": "2026-12-15T06:38:39+00:00",
-          "titulo": "In a desert halfway across the world, Trump’s dream of escaping China’s stranglehold on critical minerals just took a hit - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGxGVXRYcGNtNThHTlpTODRvMk5MQVpNVWZvR1dEa0VBaHdwSG9BdlpQSjZjQVlqdUR2aktOdmpzTkFiRnlUQU8ybDhwM3ZYYUlEeUtkVXpUd3p6Y2Y5ZjdjbGZ1U1hscTFFa2Vkd2ZSeUZBOUV0MENWcTdXZlk3RVhodkJuNkxY?oc=5",
-          "traducida": false
         }
       ]
     },
     {
       "id": "union-europea",
       "titulo": "Unión Europea y relaciones exteriores",
-      "cantidad_archivada": 1324,
+      "cantidad_archivada": 1325,
       "nuevas_24h": 29,
-      "anteriores_24h": 11,
+      "anteriores_24h": 12,
       "dias_con_registros": 61,
       "fecha_ultima": "2026-12-16T06:00:07+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -1205,6 +1205,14 @@
           "traducida": false
         },
         {
+          "id": "6771a8324a074aba9953",
+          "fecha": "2026-12-15T14:11:39+00:00",
+          "titulo": "Washington to Brussels, India draws an ambitious arc - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVNqQm84WDV1Y0lmWmUyVDVDRzA1V2F0akM2dmROcWFDYXZQTWVYZW1jTGFpZVpCNmc5b1dQd21icFVLQVphc1ltYWR4Q2dPWm5ONzhDZTNVT2J2c1VMQmYwbDJuNGZHVUZJbl8xWXEtMW92SHNEVEx3cEtDcWFVa0sxdHE0OXI4cWVqQTVQby1McTYxTGdIUDNBVE5Gb3hMXzNiWkQxVXQ2SGwtZEFnM3pNdmo3emFISGZpeENTWdIBxgFBVV95cUxObFZkRjdpS0pnLXM1b2YwemhTcmM4dzJhc0t2SHBueWtfWi1QN0dVdDNlclpBREo2UzVhTHotU0M4OHVqb2RtZWFOTEFxSnJCUndrVjhYNEJxX3BmQzBoS2pmeUdSc29MMnV5bGszT19YM3lZSEpRbW81eHRaYXNELUpZUDk4RkE2SjU0aGRIT1RVbVI4R1BGeDMyRGpJRV83NThBcS12RFFsTzNlVXRrSmNLSFVidGlWMHJRcTNvT3pNel9maWc?oc=5",
+          "traducida": false
+        },
+        {
           "id": "99e482875f9398964e50",
           "fecha": "2026-12-15T12:12:19+00:00",
           "titulo": "France should look to Denmark to overhaul its migration policy, Lisnard says",
@@ -1250,14 +1258,6 @@
           "titulo": "« Les avoirs russes doivent être placés sous la garde de l’Union européenne et mis au service de l’Ukraine »",
           "fuente": "Le Monde",
           "url": "https://www.lemonde.fr/idees/article/2026/12/15/les-avoirs-russes-doivent-etre-places-sous-la-garde-de-l-union-europeenne-et-mis-au-service-de-l-ukraine_6821792_3232.html",
-          "traducida": false
-        },
-        {
-          "id": "e5dcd8ef78edf1a2744d",
-          "fecha": "2026-12-15T06:00:14+00:00",
-          "titulo": "Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
           "traducida": false
         }
       ]
