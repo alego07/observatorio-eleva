@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-16T05:03:04.592155+00:00",
+  "created_utc": "2026-12-16T05:18:08.231580+00:00",
   "events": [
     {
       "id": "a-751a9a2c623a52f97e00",
@@ -630,33 +630,80 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-8d4a5e1a35e7cae1d1c2",
-      "fecha": "2026-12-15",
-      "titulo_fuente": "India to buy $500bn of US goods under trade deal: How did they get here?",
+      "id": "a-cf0778a6720c630e80c6",
+      "fecha": "2026-12-16",
+      "titulo_fuente": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+      "region": "China",
+      "temas": [
+        "Diplomacia"
+      ],
+      "noticias": [
+        {
+          "id": "cf0778a6720c630e80c6",
+          "titulo_original": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+          "titulo_es": "Trump dice que la actitud de Estados Unidos con los guardias de AI depende de China mientras se encuentra Xi cerca del G20",
+          "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-16T05:06:20+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami. “If they’re going to do guardrails, we’re going to do guardrails,” the US president told reporters at a press conference shortly before the dinn",
+          "resumen_es": "El presidente de EE.UU. ha chocado contra la regulación global de la IA, pero ha mostrado apertura a un enfoque ligero liderado por Washington y Beijing El futuro de la seguridad de la IA dependerá de las acciones de Beijing, dijo Donald Trump, mientras se sentó a cenar con C"
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: China, Estados Unidos",
+        "Ámbito: Diplomacia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-4a7aed198d9bbccade4a",
+      "fecha": "2026-12-16",
+      "titulo_fuente": "What Europe wins from its big India deal",
       "region": "Estados Unidos",
       "temas": [
         "Comercio y finanzas"
       ],
       "noticias": [
         {
-          "id": "8d4a5e1a35e7cae1d1c2",
-          "titulo_original": "India to buy $500bn of US goods under trade deal: How did they get here?",
-          "titulo_es": "India comprará 500 millones de dólares de los EE.UU. en el acuerdo comercial: ¿Cómo llegaron aquí?",
-          "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-12-15T11:15:33+00:00",
+          "id": "4a7aed198d9bbccade4a",
+          "titulo_original": "What Europe wins from its big India deal",
+          "titulo_es": "",
+          "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/what-europe-wins-from-its-big-india-deal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "fuente": "POLITICO Europe",
+          "pais": "Unión Europea",
+          "fecha": "2026-12-16T05:05:00+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "After months of tricky negotiations, New Delhi and Washington have reached an interim trade deal.",
-          "resumen_es": "Después de meses de negociaciones difíciles, Nueva Delhi y Washington han llegado a un acuerdo comercial provisional."
+          "resumen_original": "Whether in Miami or Brussels, Indian Prime Minister Narendra Modi means business. After reaching a deal of sorts with Donald Trump at the G20 in the U.S., the Indian leader is in town to sign a landmark free trade agreement with the EU, also known as “the mother of all deals.” Zoya Sheftalovich and Ian […]",
+          "resumen_es": ""
         }
       ],
       "fuentes": [
-        "Al Jazeera"
+        "POLITICO Europe"
       ],
       "actores_mencionados": [
         "Estados Unidos",
-        "India"
+        "India",
+        "Unión Europea"
       ],
       "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
@@ -667,84 +714,34 @@
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 8,
+      "prioridad_orientativa": 6,
       "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, India",
-        "Ámbito: Comercio y finanzas",
-        "Posible decisión institucional o negociación"
+        "Actores relevantes: Estados Unidos, India, Unión Europea",
+        "Ámbito: Comercio y finanzas"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
     },
     {
-      "id": "a-9ace19eb07ca2c457d0b",
-      "fecha": "2026-12-15",
-      "titulo_fuente": "Major step towards realising full potential of India-U.S. partnership: U.S. envoy on trade deal announcement",
-      "region": "Estados Unidos",
-      "temas": [
-        "Seguridad y conflictos",
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "9ace19eb07ca2c457d0b",
-          "titulo_original": "Major step towards realising full potential of India-U.S. partnership: U.S. envoy on trade deal announcement",
-          "titulo_es": "Important step towards realising full potential of India-U.S. partnership: Enviado de EE.UU. sobre el anuncio del acuerdo comercial",
-          "url": "https://www.thehindu.com/news/national/major-step-towards-realising-full-potential-of-india-us-partnership-us-envoy-on-trade-deal-announcement/article71817703.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-15T10:58:43+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "In the coming months, the U.S. and India expect to undertake their respective domestic processes to prepare the agreement for signature and entry into force, the U.S. Embassy in India said in a readout on Tuesday",
-          "resumen_es": "En los próximos meses, EE.UU. e India esperan llevar a cabo sus respectivos procesos nacionales para preparar el acuerdo para la firma y entrada en vigor, la Embajada de EE.UU. en India dijo en una lectura el martes"
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 8,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, India",
-        "Ámbito: Comercio y finanzas, Seguridad y conflictos",
-        "Posible decisión institucional o negociación"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-97fb58f3c9230c44ca12",
-      "fecha": "2026-12-15",
-      "titulo_fuente": "India, Russia moving toward $100 bln trade turnover by 2030 — envoy to Russia",
+      "id": "a-ee11cbc8dd23951c32f9",
+      "fecha": "2026-12-16",
+      "titulo_fuente": "Ukraine kills nearly 50 people, including teenager, from December 7 to 13 — Russian envoy",
       "region": "Rusia-Ucrania",
       "temas": [
-        "Seguridad y conflictos",
-        "Comercio y finanzas"
+        "Seguridad y conflictos"
       ],
       "noticias": [
         {
-          "id": "97fb58f3c9230c44ca12",
-          "titulo_original": "India, Russia moving toward $100 bln trade turnover by 2030 — envoy to Russia",
-          "titulo_es": "India, Rusia avanzando hacia la rotación comercial de $100 millones para 2030 — enviado a Rusia",
-          "url": "https://tass.com/economy/2235269",
+          "id": "ee11cbc8dd23951c32f9",
+          "titulo_original": "Ukraine kills nearly 50 people, including teenager, from December 7 to 13 — Russian envoy",
+          "titulo_es": "Ucrania mata a casi 50 personas, incluyendo adolescentes, del 7 al 13 de diciembre — enviado ruso",
+          "url": "https://tass.com/politics/2235887",
           "fuente": "TASS",
           "pais": "Rusia",
-          "fecha": "2026-12-15T10:21:32+00:00",
+          "fecha": "2026-12-16T05:04:02+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "According to India’s ambassador to Russia Vinay Kumar, Russia-India bilateral trade turnover increased by almost 25.9% to $61.2 bln in the first nine months of 2026",
-          "resumen_es": "Según el embajador de la India en Rusia Vinay Kumar, la facturación comercial bilateral Rusia-India aumentó en casi 25,9% a 61,2 libras en los primeros nueve meses de 2026"
+          "resumen_original": "Rodion Miroshnik drew attention to the fact that \"the deaths of 17 civilians resulted from a massive missile and drone attack on the city of Taganrog in the Rostov Region on December 9, while another 128 people were injured in the raid\"",
+          "resumen_es": "Rodion Miroshnik señaló a la atención el hecho de que \"las muertes de 17 civiles fueron consecuencia de un ataque masivo de misiles y drones contra la ciudad de Taganrog en la región de Rostov el 9 de diciembre, mientras que otras 128 personas resultaron heridas en la redada\""
         }
       ],
       "fuentes": [
@@ -752,7 +749,7 @@
       ],
       "actores_mencionados": [
         "Rusia",
-        "India"
+        "Ucrania"
       ],
       "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
@@ -763,11 +760,10 @@
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 8,
+      "prioridad_orientativa": 6,
       "motivos_seleccion": [
-        "Actores relevantes: India, Rusia",
-        "Ámbito: Comercio y finanzas, Seguridad y conflictos",
-        "Posible decisión institucional o negociación"
+        "Actores relevantes: Rusia, Ucrania",
+        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -3243,330 +3239,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-9720681a66b9a8fd7624",
-      "fecha": "2026-12-15",
-      "titulo_fuente": "Ucrania y Rusia llevan a cabo el mayor intercambio de prisioneros de la guerra: 3.400 soldados",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "9720681a66b9a8fd7624",
-          "titulo_original": "Ucrania y Rusia llevan a cabo el mayor intercambio de prisioneros de la guerra: 3.400 soldados",
-          "titulo_es": "",
-          "url": "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html",
-          "fuente": "El País",
-          "pais": "España",
-          "fecha": "2026-12-15T11:04:20+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Los militares de ambos bandos serán liberados a lo largo de dos días en Bielorrusia, país que ha acogido unos 80 canjes desde que comenzó el conflicto en 2022",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "El País"
-      ],
-      "actores_mencionados": [
-        "Rusia",
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia, Ucrania",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-3bbab8e99491590d6037",
-      "fecha": "2026-12-15",
-      "titulo_fuente": "Europeans rejecting all attempts to understand Russia’s position on Ukraine — Kremlin",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "3bbab8e99491590d6037",
-          "titulo_original": "Europeans rejecting all attempts to understand Russia’s position on Ukraine — Kremlin",
-          "titulo_es": "Los europeos rechazan todos los intentos de entender la posición de Rusia sobre Ucrania — Kremlin",
-          "url": "https://tass.com/politics/2235313",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-15T11:01:57+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "According to Dmitry Peskov, given Europe’s current position, Moscow is trying to understand whether the Europeans could contribute to the settlement of the conflict",
-          "resumen_es": "Según Dmitry Peskov, dada la posición actual de Europa, Moscú está tratando de entender si los europeos podrían contribuir a la solución del conflicto"
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia",
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia, Ucrania",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-e9658abd1b713ef171c9",
-      "fecha": "2026-12-15",
-      "titulo_fuente": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
-      "region": "China",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "e9658abd1b713ef171c9",
-          "titulo_original": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
-          "titulo_es": "Nvidia detiene los envíos de 4 modelos de chips AI a China en medio del escrutinio de exportación de Estados Unidos: fuentes",
-          "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-15T11:00:09+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a major retreat in its China business as Washington intensifies scrutiny of the company’s export control compliance. The suspension covered the L20, RTX Pro 5000, RTX Pro 5500 and RTX Pro 6000D processors, the sources said. It is unclear how long the halt might last or whether all buyers in",
-          "resumen_es": "Nvidia ha detenido envíos de al menos cuatro modelos de chips de inteligencia artificial a clientes chinos, según dos personas que conocen el asunto, marcando un retiro importante en su negocio de China mientras Washington intensifica el escrutinio de la c"
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "China"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: China, Estados Unidos",
-        "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-83cb82541720b278d451",
-      "fecha": "2026-12-15",
-      "titulo_fuente": "Can the US stop Nvidia's AI chips reaching China?",
-      "region": "China",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "83cb82541720b278d451",
-          "titulo_original": "Can the US stop Nvidia's AI chips reaching China?",
-          "titulo_es": "",
-          "url": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf",
-          "fuente": "Deutsche Welle",
-          "pais": "Alemania",
-          "fecha": "2026-12-15T10:43:00+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to restrict remote access.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Deutsche Welle"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "China"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: China, Estados Unidos",
-        "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-fcc314ffd2ad45eb7895",
-      "fecha": "2026-12-15",
-      "titulo_fuente": "Is Brazil’s proposed digital services tax making China’s e-commerce giants nervous?",
-      "region": "China",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "fcc314ffd2ad45eb7895",
-          "titulo_original": "Is Brazil’s proposed digital services tax making China’s e-commerce giants nervous?",
-          "titulo_es": "¿El impuesto de servicios digitales propuesto por Brasil está poniendo nerviosos a los gigantes del comercio electrónico de China?",
-          "url": "https://www.scmp.com/economy/global-economy/article/3378076/brazils-proposed-digital-services-tax-making-chinas-e-commerce-giants-nervous",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-15T10:30:07+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "In an effort to adapt to the digital economy, Brazil has fast-tracked debate on a bill that could impact major Chinese players in the region’s rapidly growing e-commerce market. The bill – passed by Brazil’s Congress last week and sent to President Luiz Inacio Lula da Silva for final review – would levy a 5 per cent tax on digital service revenues by large technology and e-commerce companies operating in Brazil, including those headquartered else",
-          "resumen_es": "En un esfuerzo por adaptarse a la economía digital, Brasil tiene un debate acelerado sobre un proyecto de ley que podría afectar a los principales jugadores chinos en el mercado de comercio electrónico que crece rápidamente. El proyecto de ley - aprobado por el Congreso de Brasil la semana pasada y enviado a P"
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [
-        "China",
-        "Brasil"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Brasil, China",
-        "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-066d8a4752c431f1197c",
-      "fecha": "2026-12-15",
-      "titulo_fuente": "EN DIRECT, G20 de Miami : Donald Trump doit s’adresser à la presse mardi, avant un dîner avec Xi Jinping ; l’IA au menu de la journée",
-      "region": "Estados Unidos",
-      "temas": [
-        "Organismos multilaterales"
-      ],
-      "noticias": [
-        {
-          "id": "066d8a4752c431f1197c",
-          "titulo_original": "EN DIRECT, G20 de Miami : Donald Trump doit s’adresser à la presse mardi, avant un dîner avec Xi Jinping ; l’IA au menu de la journée",
-          "titulo_es": "",
-          "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-donald-trump-doit-s-adresser-a-la-presse-mardi-avant-un-diner-avec-xi-jinping-l-ia-au-menu-de-la-journee_6821562_3210.html",
-          "fuente": "Le Monde",
-          "pais": "Francia",
-          "fecha": "2026-12-15T10:27:56+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Donald Trump reçoit pendant deux jours, dans un de ses golfs de Floride, 35 dirigeants issus des pays membres du G20 et de 15 pays invités. Retrouvez les dernières informations et réactions.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Le Monde"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "China"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Institucionalismo liberal",
-        "pregunta": "¿Qué reglas, mecanismos de cooperación y límites institucionales afectan la decisión?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: China, Estados Unidos",
-        "Ámbito: Organismos multilaterales"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-dcac20722a777039a417",
-      "fecha": "2026-12-15",
-      "titulo_fuente": "India-Canada relations: Can new agreements put past tensions to rest? | The Hindu Editorial",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Diplomacia",
-        "Seguridad y conflictos",
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "dcac20722a777039a417",
-          "titulo_original": "India-Canada relations: Can new agreements put past tensions to rest? | The Hindu Editorial",
-          "titulo_es": "Relaciones India-Canadá: ¿Pueden los nuevos acuerdos poner tensiones pasadas para descansar? Editorial hindú",
-          "url": "https://www.thehindu.com/videos/india-canada-relations-can-new-agreements-put-past-tensions-to-rest-the-hindu-editorial/article71817685.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-15T10:27:43+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "India and Canada are moving towards a major diplomatic reset under Prime Ministers Narendra Modi and Mark Carney, with agreements covering trade, defence, energy, security and mobility. The proposed Comprehensive Economic Partnership Agreement (CEPA), expected to be signed in 2027, could eliminate tariffs on nearly all goods and potentially double bilateral trade from around $30 billion.",
-          "resumen_es": "La India y el Canadá están avanzando hacia un importante restablecimiento diplomático bajo los primeros ministros Narendra Modi y Mark Carney, con acuerdos relativos al comercio, la defensa, la energía, la seguridad y la movilidad. Acuerdo de Asociación Económica Integral propuesto"
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: India",
-        "Ámbito: Comercio y finanzas, Diplomacia",
-        "Posible decisión institucional o negociación"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-5eefad03877333d4d67a",
       "fecha": "2026-12-15",
       "titulo_fuente": "Trump envoys to travel to Belarus on December 16 for Russia-Ukraine prisoner swap",
@@ -3673,6 +3345,51 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-d03e4a753dcc02feb2ab",
+      "fecha": "2026-12-16",
+      "titulo_fuente": "La izquierda italiana cae de nuevo en la tentación del haraquiri a pocos meses de las elecciones",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "d03e4a753dcc02feb2ab",
+          "titulo_original": "La izquierda italiana cae de nuevo en la tentación del haraquiri a pocos meses de las elecciones",
+          "titulo_es": "",
+          "url": "https://elpais.com/internacional/2026-12-16/la-izquierda-italiana-cae-de-nuevo-en-la-tentacion-del-haraquiri-a-pocos-meses-de-las-elecciones.html",
+          "fuente": "El País",
+          "pais": "España",
+          "fecha": "2026-12-16T04:40:00+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "La posición sobre la guerra de Ucrania bloquea el acuerdo para una gran coalición entre Schlein y Conte, pese a encabezar los sondeos, en medio de un pulso por elegir quién será el candidato",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "El País"
+      ],
+      "actores_mencionados": [
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Ucrania",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-7c1aed1a3cbc6ac018e8",
       "fecha": "2026-12-16",
       "titulo_fuente": "Au G20 de Miami, Donald Trump fait étalage de sa proximité avec Vladimir Poutine, au grand dam des Européens",
@@ -3758,6 +3475,51 @@
       "prioridad_orientativa": 4,
       "motivos_seleccion": [
         "Actores relevantes: China, Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-f8673d14a280e8fdb451",
+      "fecha": "2026-12-16",
+      "titulo_fuente": "La Amazonia ha perdido a su mayor diplomático",
+      "region": "América Latina",
+      "temas": [
+        "Diplomacia"
+      ],
+      "noticias": [
+        {
+          "id": "f8673d14a280e8fdb451",
+          "titulo_original": "La Amazonia ha perdido a su mayor diplomático",
+          "titulo_es": "",
+          "url": "https://elpais.com/opinion/2026-12-16/la-amazonia-ha-perdido-a-su-mayor-diplomatico.html",
+          "fuente": "El País",
+          "pais": "España",
+          "fecha": "2026-12-16T04:30:01+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Raoni, el mayor líder indígena de Brasil, fue decisivo para salvar partes de la selva y garantizar derechos en tiempos de exterminio",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "El País"
+      ],
+      "actores_mencionados": [
+        "Brasil"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Brasil",
+        "Ámbito: Diplomacia"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -6921,6 +6683,257 @@
       "motivos_seleccion": [
         "Actores relevantes: Estados Unidos",
         "Ámbito: Comercio y finanzas, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-914b15b91d457a9e39d7",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Iran facing no difficulties in selling oil despite US blockade — minister",
+      "region": "Oriente Medio",
+      "temas": [
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "914b15b91d457a9e39d7",
+          "titulo_original": "Iran facing no difficulties in selling oil despite US blockade — minister",
+          "titulo_es": "Irán no tiene dificultades para vender petróleo a pesar del bloqueo de Estados Unidos — ministro",
+          "url": "https://tass.com/economy/2235341",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T11:47:07+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Hamid Bovard also noted that the authorities intend to bring gas production to the highest possible level and ensure uninterrupted supplies to the population",
+          "resumen_es": "Hamid Bovard también señaló que las autoridades tienen la intención de llevar la producción de gas al más alto nivel posible y asegurar suministros ininterrumpidos a la población"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia y gobernanza global",
+        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Irán",
+        "Ámbito: Energía y clima"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-17da5478861f5c1e6d12",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "From Operation Blue Star to CEPA: The changing course of India-Canada ties",
+      "region": "Asia-Pacífico",
+      "temas": [
+        "Diplomacia"
+      ],
+      "noticias": [
+        {
+          "id": "17da5478861f5c1e6d12",
+          "titulo_original": "From Operation Blue Star to CEPA: The changing course of India-Canada ties",
+          "titulo_es": "De la Operación Estrella Azul a la CEPA: El curso cambiante de la India-Canadá",
+          "url": "https://www.thehindu.com/news/national/india-canada-relationship-timeline-history/article71817762.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2026-12-15T11:27:17+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "From the fallout of Operation Blue Star in 1984 to a renewed strategic partnership, here are the key milestones in India-Canada relations.",
+          "resumen_es": "Desde la caída de la Operación Estrella Azul en 1984 a una alianza estratégica renovada, aquí están los hitos clave en las relaciones India-Canadá."
+        }
+      ],
+      "fuentes": [
+        "The Hindu"
+      ],
+      "actores_mencionados": [
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: India",
+        "Ámbito: Diplomacia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-953012c23a2d509fb6ee",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Former Zelensky spokeswoman accuses him of ingratitude",
+      "region": "Internacional",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "953012c23a2d509fb6ee",
+          "titulo_original": "Former Zelensky spokeswoman accuses him of ingratitude",
+          "titulo_es": "El ex portavoz de Zelensky lo acusa de ingratitud",
+          "url": "https://tass.com/world/2235323",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-15T11:26:39+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "On December 14, Zelensky complained about delays in receiving not only Patriot missiles for air defense systems but also NASAMS systems",
+          "resumen_es": "El 14 de diciembre, Zelensky se quejó de demoras en recibir no sólo misiles Patriot para sistemas de defensa aérea sino también sistemas NASAMS"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Ucrania",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-3d6aa109959c3143a75d",
+      "fecha": "2026-12-16",
+      "titulo_fuente": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+      "region": "China",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "3d6aa109959c3143a75d",
+          "titulo_original": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+          "titulo_es": "Nvidia CEO Jensen Huang admite más asuntos con extranjeros en la audiencia estadounidense",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-16T02:21:48+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Nvidia CEO Jensen ⁠Huang admitted to having ⁠multiple affairs with ⁠foreign nationals during a classified congressional hearing last week, sources familiar with his testimony said. The New York Times reported on Tuesday, citing people familiar with his classified ‌testimony to the House Intelligence Committee, that Huang acknowledged having sex with a woman in Taiwan and at least one other foreign woman. People briefed on the presentation did not",
+          "resumen_es": "Nvidia CEO Jensen ⁠Huang admitió tener ⁠multiple affairs with ⁠foreign nationals during a classified congressional hearing last week, sources familiar with his testimony said. El New York Times informó el martes, citando a la gente familiar"
+        },
+        {
+          "id": "47468d2685db1e1b73e2",
+          "titulo_original": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: report",
+          "titulo_es": "Nvidia CEO Jensen Huang reconoció más asuntos con los extranjeros: informe",
+          "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-acknowledged-more-affairs-with-foreigners-report/article71820750.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2026-12-16T02:10:51+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "People briefed ‌on ⁠his classified testimony to the House Intelligence Committee did not offer a ⁠time frame for when those affairs occurred but said Mr. Huang left the impression that they were not ​long-term, the report said, ‌adding that he offered few details",
+          "resumen_es": "La gente informó sobre ⁠sus testimonios clasificados al Comité de Inteligencia de la Casa no ofreció un marco ⁠time para cuando esos asuntos ocurrieron pero dijo que el Sr. Huang dejó la impresión de que no eran a largo plazo, dijo el informe, agregando que"
+        }
+      ],
+      "fuentes": [
+        "South China Morning Post",
+        "The Hindu"
+      ],
+      "actores_mencionados": [
+        "Taiwán"
+      ],
+      "fuentes_independientes": 2,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 3,
+      "motivos_seleccion": [
+        "Cobertura de fuentes distintas",
+        "Actores relevantes: Taiwán"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-55fbdce93f14ca7801c6",
+      "fecha": "2026-12-15",
+      "titulo_fuente": "Trump to sit for deposition in his US$10 billion defamation suit against BBC",
+      "region": "Estados Unidos",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "55fbdce93f14ca7801c6",
+          "titulo_original": "Trump to sit for deposition in his US$10 billion defamation suit against BBC",
+          "titulo_es": "",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-15T18:28:47+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "A US federal judge on Tuesday scheduled President Donald Trump to sit for a deposition starting January 19 in his US$10 billion defamation lawsuit against the BBC. Federal Judge Jeffrey Kuntz signed off on the plan in court during a 15-minute hearing, after lawyers for both sides agreed on the date. The location of Trump’s January deposition was not announced. In an order issued after the hearing, Kuntz said the deposition would occur January 19-",
+          "resumen_es": ""
+        },
+        {
+          "id": "e78d76caad084674517f",
+          "titulo_original": "Trump set for deposition in his libel suit against BBC - Politico",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWGJqaFBudG9QbG1CbHpIZmRKcTJxcE5SeGs3LXhmM3h4OGJxSktucWFoNTRQaXlmVUZOdm4zU2U0R3kxUmlDRGJ2d1Jvc1ZDZzJnRDN3aFdwWGpNbjZpV2lDT3hvckx6eUNtQUhTTjdEZjdjTDVpNkVVMTUxdFNxOUVVWjZDSHBYQmc2MkpxT3g5WDNYbGFHM1dQUQ?oc=5",
+          "fuente": "POLITICO US",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-15T18:17:00+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Trump set for deposition in his libel suit against BBC Politico",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "POLITICO US",
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 2,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 3,
+      "motivos_seleccion": [
+        "Cobertura de fuentes distintas",
+        "Actores relevantes: Estados Unidos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
