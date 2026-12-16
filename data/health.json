@@ -1,23 +1,23 @@
 {
-  "updated_utc": "2026-12-16T12:28:37.106051+00:00",
+  "updated_utc": "2026-12-16T20:01:42.462397+00:00",
   "results": [
     {
       "source_id": "f16",
       "source_name": "CNN",
-      "status": "ok",
-      "count_recent": 50
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
     },
     {
       "source_id": "f25",
       "source_name": "BBC News",
       "status": "ok",
-      "count_recent": 31
+      "count_recent": 27
     },
     {
       "source_id": "f26",
       "source_name": "Deutsche Welle",
       "status": "ok",
-      "count_recent": 12
+      "count_recent": 11
     },
     {
       "source_id": "f27",
@@ -29,7 +29,7 @@
       "source_id": "f28",
       "source_name": "El País",
       "status": "ok",
-      "count_recent": 49
+      "count_recent": 50
     },
     {
       "source_id": "f29",
@@ -77,7 +77,7 @@
       "source_id": "f64",
       "source_name": "The Guardian",
       "status": "ok",
-      "count_recent": 42
+      "count_recent": 41
     },
     {
       "source_id": "f66",
@@ -95,7 +95,7 @@
       "source_id": "f74",
       "source_name": "Agência Brasil (EBC)",
       "status": "ok",
-      "count_recent": 7
+      "count_recent": 6
     },
     {
       "source_id": "f75",
@@ -113,7 +113,7 @@
       "source_id": "f77",
       "source_name": "The Diplomat",
       "status": "ok",
-      "count_recent": 31
+      "count_recent": 39
     },
     {
       "source_id": "f78",
