@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-16T21:50:18.804991+00:00",
+  "created_utc": "2026-12-16T22:25:24.912517+00:00",
   "events": [
     {
       "id": "a-1f21b1503fdf162fd2e3",
@@ -576,36 +576,80 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-03871bd09af82aab33f9",
+      "id": "a-7a1478ceb6c5e5bf628a",
       "fecha": "2026-12-16",
-      "titulo_fuente": "G20 summit day 2 highlights: Xi-Trump dinner, ‘Doral Declaration’ minus Brazil, and more",
-      "region": "China",
+      "titulo_fuente": "Latvian security guard jailed for spying for Russia",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "7a1478ceb6c5e5bf628a",
+          "titulo_original": "Latvian security guard jailed for spying for Russia",
+          "titulo_es": "Guardia de seguridad letona encarcelado por espiar a Rusia",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-16T22:15:30+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+          "resumen_es": "Igors Andrejevs está encarcelado durante ocho años por reunir información sobre los partidarios de Ucrania y las defensas fronterizas."
+        }
+      ],
+      "fuentes": [
+        "BBC News"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-506e3ae1186e55e61acb",
+      "fecha": "2026-12-16",
+      "titulo_fuente": "EU leaders talk India and Ukraine as they swerve tough budget questions",
+      "region": "Rusia-Ucrania",
       "temas": [
         "Diplomacia",
         "Comercio y finanzas"
       ],
       "noticias": [
         {
-          "id": "03871bd09af82aab33f9",
-          "titulo_original": "G20 summit day 2 highlights: Xi-Trump dinner, ‘Doral Declaration’ minus Brazil, and more",
+          "id": "506e3ae1186e55e61acb",
+          "titulo_original": "EU leaders talk India and Ukraine as they swerve tough budget questions",
           "titulo_es": "",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378280/g20-summit-day-2-highlights-xi-trump-dinner-doral-declaration-minus-brazil-and-more",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-16T08:00:15+00:00",
+          "url": "https://www.politico.eu/article/eu-leaders-summit-india-ukraine-swerve-tough-budget-questions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "fuente": "POLITICO Europe",
+          "pais": "Unión Europea",
+          "fecha": "2026-12-16T22:08:16+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Catch up on our coverage on the second and final day of the 2026 G20 summit in Miami. If you would like to see more of our reporting, please consider subscribing. 1. Beijing says Trump offers Xi more chips, affirms Taiwan stance at private dinner During a private dinner with Chinese President Xi Jinping lasting more than 2.5 hours, US leader Donald Trump signalled that Washington was open to expanding chip exports to China. 2. Xi and Takaichi spe",
+          "resumen_original": "Shortened summit kicks off with India trade deal signing before leaders turn to support for Kyiv.",
           "resumen_es": ""
         }
       ],
       "fuentes": [
-        "South China Morning Post"
+        "POLITICO Europe"
       ],
       "actores_mencionados": [
-        "Estados Unidos",
-        "China",
-        "Brasil",
-        "Taiwán"
+        "Ucrania",
+        "India"
       ],
       "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
@@ -616,11 +660,10 @@
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 8,
+      "prioridad_orientativa": 6,
       "motivos_seleccion": [
-        "Actores relevantes: Brasil, China, Estados Unidos, Taiwán",
-        "Ámbito: Comercio y finanzas, Diplomacia",
-        "Posible decisión institucional o negociación"
+        "Actores relevantes: India, Ucrania",
+        "Ámbito: Comercio y finanzas, Diplomacia"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -2558,6 +2601,108 @@
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
         "Actores relevantes: Estados Unidos, Rusia, Ucrania"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-73bc339de73c24c69cb4",
+      "fecha": "2026-12-16",
+      "titulo_fuente": "A reunified Taiwan could keep its electoral practices, mainland Chinese academics suggest",
+      "region": "China",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "73bc339de73c24c69cb4",
+          "titulo_original": "A reunified Taiwan could keep its electoral practices, mainland Chinese academics suggest",
+          "titulo_es": "Un Taiwán reunificado podría mantener sus prácticas electorales, los académicos chinos continentales sugieren",
+          "url": "https://www.scmp.com/news/china/politics/article/3378308/reunified-taiwan-could-keep-its-electoral-practices-mainland-academics-suggest",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-16T22:00:12+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Taiwan could retain its existing electoral practices and freedom of speech after reunification, under a five-point proposal unveiled at a forum hosted by a top mainland university. The proposal, released as an outcome of a symposium in Beijing on Tuesday, reflects a rare and more detailed public academic exploration of post-reunification governance arrangements for Taiwan – issues that remain under academic deliberation. It builds on Beijing’s br",
+          "resumen_es": "Taiwán podría mantener sus prácticas electorales existentes y su libertad de expresión después de la reunificación, bajo una propuesta de cinco puntos presentada en un foro organizado por una universidad continental superior. La propuesta, presentada como resultado de un simposio en Beij"
+        }
+      ],
+      "fuentes": [
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [
+        "China",
+        "Taiwán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: China, Taiwán"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-29650d4af87c334464aa",
+      "fecha": "2026-12-16",
+      "titulo_fuente": "UN confirms death of four peacekeepers after Israel’s shelling of UN post in Syria",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "29650d4af87c334464aa",
+          "titulo_original": "UN confirms death of four peacekeepers after Israel’s shelling of UN post in Syria",
+          "titulo_es": "ONU confirma la muerte de cuatro efectivos de mantenimiento de la paz después del bombardeo de Israel del puesto de ONU en Siria",
+          "url": "https://tass.com/world/2236547",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-16T22:00:10+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The Israel Defense Forces previously reported that a shell fired by Israeli troops during operations in the security zone in southern Syria had inadvertently hit a UN facility",
+          "resumen_es": "Las Fuerzas de Defensa de Israel informaron anteriormente de que un proyectil disparado por tropas israelíes durante las operaciones en la zona de seguridad en el sur de Siria había golpeado involuntariamente un centro de las Naciones Unidas"
+        },
+        {
+          "id": "6c54e6be9dcedb9bae06",
+          "titulo_original": "Death toll from Israeli shelling of UN post in Syria rises to four — TV",
+          "titulo_es": "El número de muertos del bombardeo israelí del puesto de ONU en Siria asciende a cuatro — TV",
+          "url": "https://tass.com/world/2236515",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-16T18:57:33+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Earlier, the IDF reported that a shell fired by Israeli troops during operations in the security zone in southern Syria had inadvertently hit a UN facility",
+          "resumen_es": "Anteriormente, las FDI informaron de que un proyectil disparado por tropas israelíes durante las operaciones en la zona de seguridad en el sur de Siria había golpeado involuntariamente una instalación de las Naciones Unidas"
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Israel"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Israel",
+        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -6872,141 +7017,6 @@
       "motivos_seleccion": [
         "Actores relevantes: China",
         "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-41c88f1088140e59a439",
-      "fecha": "2026-12-16",
-      "titulo_fuente": "Kashmir reports spike in heart attacks amid sub-zero temperatures; doctors explain the risks - The Indian Express",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "41c88f1088140e59a439",
-          "titulo_original": "Kashmir reports spike in heart attacks amid sub-zero temperatures; doctors explain the risks - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2pSUFB0M2VxUnlMQXZzcFF3TUROTjl4RWhrVDFNY1JHVW5DZlZhVHd2bUFZQVZDOFJOLTRXZUdtQXZIeWViaUExMG5NMHlGNjNndkhVclBzMVhfTHkxM0s1eEdRZUNIZWdzOUJHR3JhY0l4N29UVjBzOXlKaGJXWWt3bWR6ZGNaNmgwbGtCcFZla0N1ZDEzZ0tLa1lSZkNnaE1qOGJMaUJGd1JyaXNJbkkxTlRySUhFcHJnT1g2MTVkYU9jVWkwdDJaUks4MWZkMHhlcVJHRkhoMHMyM0VxRDk2VE5kQVpQcXfSAfABQVVfeXFMTjloZm4zNkFxUGZ1Yl9DMU9DaDhnWV9oai1CVHAxU3JXSHc0UVM2ek9nVHJCVGZOZWdOUFgyWkVfUjB3cmlwYUdvWHV6SkRUWW9hTzAzZlRaRVM5Ml9ZSlh2YkY4TWstbEp5MWRXMmNMM1paSzBCU0NWdGpxRmdUd1NlNTNCNlFNS3Y5YmFVLUktLUZxLVU3UG9RcUJoMjhNb0JDNDM4UHJuZ3JPNHpZNFVlOTQ3RUlkOUpVT3lUc1k3Ymp1WDVYaTdVMEtXMVFiRVhBVUdHcmhKb2Jpb2wzVlJHWV9kd2JWVks4T0x0SU5T?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-16T09:25:35+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Kashmir reports spike in heart attacks amid sub-zero temperatures; doctors explain the risks The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: India",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-7bd39363b18054e27cc3",
-      "fecha": "2026-12-16",
-      "titulo_fuente": "Taipei mayor vows annual Shanghai forum will continue amid cross-strait chill",
-      "region": "China",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "7bd39363b18054e27cc3",
-          "titulo_original": "Taipei mayor vows annual Shanghai forum will continue amid cross-strait chill",
-          "titulo_es": "",
-          "url": "https://www.scmp.com/news/china/politics/article/3378317/taipei-mayor-vows-annual-shanghai-forum-will-continue-amid-cross-strait-chill",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-16T09:19:00+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Taipei mayor Wayne Chiang Wan-an has pledged to continue an annual forum between the city and Shanghai, calling for more dialogue and less military confrontation across the Taiwan Strait. The pledge came despite growing political obstacles to the annual Taipei-Shanghai Twin City Forum, including the Taiwanese authorities’ decision to bar two Shanghai officials from attending this year’s event. Launched in 2010, the forum has assumed greater polit",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [
-        "Taiwán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Taiwán",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-e138b34cf28d4c66044b",
-      "fecha": "2026-12-16",
-      "titulo_fuente": "Trump views Russia as stable, significant partner, says Duma member from Crimea",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "e138b34cf28d4c66044b",
-          "titulo_original": "Trump views Russia as stable, significant partner, says Duma member from Crimea",
-          "titulo_es": "",
-          "url": "https://tass.com/politics/2236023",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-16T09:17:56+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Mikhail Sheremet added that Washington recognized the need to establish a framework for a stable, multipolar world",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, Rusia"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
