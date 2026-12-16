@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-16T04:53:19.813095+00:00",
+  "actualizado_utc": "2026-12-16T05:03:04.637743+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
@@ -7,7 +7,7 @@
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
       "cantidad_archivada": 4764,
       "nuevas_24h": 143,
-      "anteriores_24h": 60,
+      "anteriores_24h": 59,
       "dias_con_registros": 62,
       "fecha_ultima": "2026-12-16T04:49:00+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -258,8 +258,8 @@
       "id": "india-asia",
       "titulo": "India y Asia-Pacífico",
       "cantidad_archivada": 3878,
-      "nuevas_24h": 92,
-      "anteriores_24h": 73,
+      "nuevas_24h": 90,
+      "anteriores_24h": 75,
       "dias_con_registros": 62,
       "fecha_ultima": "2026-12-16T04:30:32+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -509,13 +509,21 @@
     {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 2966,
-      "nuevas_24h": 38,
+      "cantidad_archivada": 2967,
+      "nuevas_24h": 39,
       "anteriores_24h": 34,
       "dias_con_registros": 62,
-      "fecha_ultima": "2026-12-16T04:00:26+00:00",
+      "fecha_ultima": "2026-12-16T05:00:19+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "d50fd3325c7ad4cfe50b",
+          "fecha": "2026-12-16T05:00:19+00:00",
+          "titulo": "Israel’s new government softens tone, keeps old red lines",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/politics/article/3378251/israels-new-government-softens-tone-keeps-old-red-lines",
+          "traducida": false
+        },
         {
           "id": "e2f7c1807cf385d9d1f1",
           "fecha": "2026-12-16T04:00:26+00:00",
@@ -746,14 +754,6 @@
           "titulo": "Russia maintains contact with Turkey on S-400 systems — Kremlin",
           "fuente": "TASS",
           "url": "https://tass.com/politics/2235277",
-          "traducida": false
-        },
-        {
-          "id": "ba33dc6493213bf828db",
-          "fecha": "2026-12-15T10:08:40+00:00",
-          "titulo": "Colombia cuts diplomatic ties with Cuba and Nicaragua, president de la Espriella says",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/2026/12/15/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua-president-de-la-espriella-says",
           "traducida": false
         }
       ]
@@ -1014,7 +1014,7 @@
       "id": "union-europea",
       "titulo": "Unión Europea y relaciones exteriores",
       "cantidad_archivada": 1319,
-      "nuevas_24h": 26,
+      "nuevas_24h": 25,
       "anteriores_24h": 11,
       "dias_con_registros": 61,
       "fecha_ultima": "2026-12-16T03:24:06+00:00",
@@ -1265,13 +1265,21 @@
     {
       "id": "suramerica",
       "titulo": "Sudamérica: integración y política exterior",
-      "cantidad_archivada": 502,
-      "nuevas_24h": 12,
+      "cantidad_archivada": 503,
+      "nuevas_24h": 13,
       "anteriores_24h": 6,
       "dias_con_registros": 60,
-      "fecha_ultima": "2026-12-16T03:21:26+00:00",
+      "fecha_ultima": "2026-12-16T04:54:19+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "11a041da2ee895339656",
+          "fecha": "2026-12-16T04:54:19+00:00",
+          "titulo": "US confirms it has renewed $20 billion currency swap lifeline for Argentina as debt default fears mount",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/2026/12/16/us-confirms-it-has-renewed-20-billion-currency-swap-lifeline-for-argentina-as-debt-default",
+          "traducida": false
+        },
         {
           "id": "f1ba21c3a9499accf334",
           "fecha": "2026-12-16T03:21:26+00:00",
@@ -1503,14 +1511,6 @@
           "fuente": "South China Morning Post",
           "url": "https://www.scmp.com/news/china/article/3377642/brazil-may-break-g20-consensus-miami-and-line-china-canada-tariffs",
           "traducida": false
-        },
-        {
-          "id": "e08521bff20bbebe15ef",
-          "fecha": "2026-12-10T11:52:07+00:00",
-          "titulo": "Mayor from Rio de Janeiro region gunned down on morning walk",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/mayor-from-rio-de-janeiro-region-gunned-down-on-morning-walk/article71799444.ece",
-          "traducida": false
         }
       ]
     },
@@ -1519,7 +1519,7 @@
       "titulo": "Naciones Unidas y multilateralismo",
       "cantidad_archivada": 172,
       "nuevas_24h": 5,
-      "anteriores_24h": 12,
+      "anteriores_24h": 11,
       "dias_con_registros": 51,
       "fecha_ultima": "2026-12-15T21:18:27+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
