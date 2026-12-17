@@ -11928,13 +11928,13 @@
   {
     "id": "ue-india-tlc-firma-prevista-2026-12-16",
     "fecha": "2026-12-16",
-    "actualizado": "2026-12-16",
-    "titulo": "UE e India: firma prevista del TLC en Bruselas, con protección de inversiones aún separada",
+    "actualizado": "2026-12-17",
+    "titulo": "UE e India firman el TLC en Bruselas: entrada en vigor aún no acreditada",
     "region": "Europa / Asia-Pacífico",
     "tipo": "Geoeconomía y derecho comercial",
     "profundidad": "profundo",
-    "importancia": "La autorización europea de firma permite avanzar hacia preferencias comerciales, pero no equivale a vigencia ni a un tratado de protección de inversiones.",
-    "hecho": "El Consejo de la UE autorizó el 9 de diciembre la firma y aplicación provisional del TLC con India. La reunión de líderes del 16 de diciembre en Bruselas contempla la firma. Reuters informó el 15 de diciembre que no se había concluido el pacto separado de protección de inversiones. Al cierre de esta revisión no se acredita la firma efectiva ni el inicio de preferencias.",
+    "importancia": "La firma del 16 de diciembre constituye un avance jurídico material, distinto de la aplicación provisional y la entrada en vigor.",
+    "hecho": "El Consejo de la UE autorizó el 9 de diciembre la firma y aplicación provisional del TLC con India. La reunión de líderes del 16 de diciembre en Bruselas contempla la firma. Reuters informó el 15 de diciembre que no se había concluido el pacto separado de protección de inversiones. Al cierre de esta revisión no se acredita la firma efectiva ni el inicio de preferencias.\nACTUALIZACIÓN 17/12: el registro oficial de tratados del Consejo confirma la firma en Bruselas el 16/12/2026; no consigna fecha de entrada en vigor. Reuters confirma la firma. No se acredita todavía aplicación provisional ni conclusión del pacto separado de inversiones.",
     "antecedentes": "Las negociaciones comenzaron en 2007, se suspendieron en 2013 y se reanudaron en junio de 2022. En enero de 2026 los líderes celebraron la conclusión negociadora. Según el Consejo, el comercio bilateral de bienes en 2025 fue de 118.000 millones de euros y el de servicios de 67.000 millones.",
     "actores": [
       {
@@ -11952,7 +11952,7 @@
     ],
     "lectura": "El institucionalismo liberal explica cómo reglas comerciales comunes pueden reducir costos de transacción. La separación del pacto de inversiones muestra que la cooperación puede avanzar de forma modular cuando los costos políticos o jurídicos de otros compromisos impiden un paquete integral. La diversificación geoeconómica es una hipótesis compatible con la ampliación de socios, no prueba de alineamiento contra terceros.",
     "peru": "Perú debe observar posibles preferencias para competidores indios en el mercado europeo, especialmente textiles y productos agrícolas, y extraer lecciones para su negociación comercial con India. La desviación comercial depende de calendarios, reglas de origen y capacidad exportadora; no se acredita pérdida de exportaciones ni modificación del acuerdo Perú-UE.",
-    "limitaciones": "Los comunicados y agenda del Consejo constituyen una misma cadena institucional. Reuters aporta cobertura independiente sobre inversiones; Al Jazeera aporta contexto negociador. No se ha inspeccionado una declaración india primaria ni se acredita firma efectiva o vigencia.",
+    "limitaciones": "El registro y los comunicados europeos son una misma cadena institucional; Reuters aporta cobertura diferenciada. No se inspeccionó una declaración primaria india. La firma está acreditada; no la aplicación provisional, vigencia ni impacto económico peruano.",
     "fuentes": [
       {
         "organismo": "Consejo de la UE",
@@ -11973,6 +11973,16 @@
         "organismo": "Al Jazeera",
         "tipo": "Contexto periodístico registrado en RSS 16/12",
         "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss"
+      },
+      {
+        "organismo": "Consejo de la UE",
+        "tipo": "Registro oficial de tratados: firma 16/12, sin fecha de vigencia",
+        "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2026023"
+      },
+      {
+        "organismo": "Reuters",
+        "tipo": "Cobertura periodística de la firma en Bruselas",
+        "url": "https://www.reuters.com/world/india/eu-india-sign-free-trade-agreement-2026-12-16/"
       }
     ],
     "cronologia": [
@@ -12025,6 +12035,14 @@
           0,
           1
         ]
+      },
+      {
+        "fecha": "16 diciembre 2026",
+        "evento": "Firma efectiva confirmada posteriormente por el registro oficial y Reuters.",
+        "fuentes": [
+          4,
+          5
+        ]
       }
     ],
     "detalles": [
@@ -12069,7 +12087,7 @@
     },
     "analisis_ia": {
       "autor": "Interpretación ELEVA con asistencia de IA",
-      "actualizado": "2026-12-16",
+      "actualizado": "2026-12-17",
       "conclusiones": [
         {
           "titulo": "Avance comercial diferenciado de inversiones",
@@ -12077,16 +12095,28 @@
           "inferencia": "Las partes pueden priorizar beneficios comerciales sin cerrar todos los capítulos de cooperación económica.",
           "fundamento": "La separación jurídica permite gestionar costos de negociación.",
           "teoria": "Institucionalismo liberal",
-          "limite": "No se acredita firma, aplicación provisional ni impacto en Perú.",
+          "limite": "Firma acreditada; aplicación provisional, vigencia e impacto en Perú no acreditados.",
           "fuentes": [
             0,
             2
+          ]
+        },
+        {
+          "titulo": "Firma efectiva",
+          "evidencia": "Registro oficial y Reuters, 16/12.",
+          "inferencia": "La cooperación comercial supera la etapa de autorización, sin que ello implique preferencias inmediatamente exigibles.",
+          "fundamento": "La firma y la vigencia son etapas jurídicas diferenciadas.",
+          "teoria": "Institucionalismo liberal",
+          "limite": "No se acredita aplicación provisional ni efecto peruano.",
+          "fuentes": [
+            4,
+            5
           ]
         }
       ]
     },
     "preguntas_abiertas": [
-      "¿Cuándo se acredita la firma y aplicación provisional?",
+      "¿Cuándo se acredita la aplicación provisional o entrada en vigor?",
       "¿Qué compromisos quedan pendientes en inversiones?",
       "¿Qué preferencias podrían afectar a Perú?"
     ],
@@ -12094,7 +12124,8 @@
       "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
       "India and EU fail to conclude investment pact",
       "EU-India trade agreement",
-      "EU India free trade agreement"
+      "EU India free trade agreement",
+      "Von der Leyen and Modi sign landmark EU-India trade deal"
     ]
   }
 ]
