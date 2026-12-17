@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-17T18:31:21.268479+00:00",
+  "created_utc": "2026-12-17T19:25:49.747903+00:00",
   "events": [
     {
       "id": "a-dc68086a12ce8cd1de3b",
@@ -425,54 +425,6 @@
       "motivos_seleccion": [
         "Actores relevantes: China, Estados Unidos",
         "Ámbito: Comercio y finanzas",
-        "Posible decisión institucional o negociación"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-d0ecc2c8f228fc2d54d5",
-      "fecha": "2026-12-17",
-      "titulo_fuente": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "region": "Estados Unidos",
-      "temas": [
-        "Seguridad y conflictos",
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "d0ecc2c8f228fc2d54d5",
-          "titulo_original": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-          "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-17T06:22:05+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "BBC News"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 8,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, India",
-        "Ámbito: Comercio y finanzas, Seguridad y conflictos",
         "Posible decisión institucional o negociación"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
@@ -2855,33 +2807,167 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-e9d9f2373ce4750a721b",
+      "id": "a-f35fa84219c0990d2b20",
       "fecha": "2026-12-17",
-      "titulo_fuente": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+      "titulo_fuente": "Russia, Ethiopia discuss expanding nuclear energy cooperation",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "f35fa84219c0990d2b20",
+          "titulo_original": "Russia, Ethiopia discuss expanding nuclear energy cooperation",
+          "titulo_es": "",
+          "url": "https://tass.com/economy/2237407",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-17T18:56:03+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "During the talks, the parties reviewed progress in implementing previously agreed projects, focusing particularly on training specialists for Ethiopia’s nuclear industry",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia y gobernanza global",
+        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia",
+        "Ámbito: Energía y clima"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-64676b3e24e6051cc2ba",
+      "fecha": "2026-12-17",
+      "titulo_fuente": "VIDEO Affaire Epstein : les députés s’opposent au veto de Donald Trump",
+      "region": "Estados Unidos",
+      "temas": [
+        "Organismos multilaterales"
+      ],
+      "noticias": [
+        {
+          "id": "64676b3e24e6051cc2ba",
+          "titulo_original": "VIDEO Affaire Epstein : les députés s’opposent au veto de Donald Trump",
+          "titulo_es": "",
+          "url": "https://www.lemonde.fr/international/video/2026/12/17/affaire-epstein-la-chambre-des-representants-s-est-opposee-au-veto-de-donald-trump_6822613_3210.html",
+          "fuente": "Le Monde",
+          "pais": "Francia",
+          "fecha": "2026-12-17T18:50:38+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Le Sénat doit désormais voter pour l’annulation de ce veto, à la majorité des deux tiers, pour la valider, et alors donner automatiquement force de loi au texte.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Le Monde"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Institucionalismo liberal",
+        "pregunta": "¿Qué reglas, mecanismos de cooperación y límites institucionales afectan la decisión?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Organismos multilaterales"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-18562cf129e2912b98d8",
+      "fecha": "2026-12-17",
+      "titulo_fuente": "Pace of offensive in special military operation and nuclear triad: statements by Putin",
       "region": "Rusia-Ucrania",
       "temas": [
         "Seguridad y conflictos"
       ],
       "noticias": [
         {
-          "id": "e9d9f2373ce4750a721b",
-          "titulo_original": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+          "id": "18562cf129e2912b98d8",
+          "titulo_original": "Pace of offensive in special military operation and nuclear triad: statements by Putin",
           "titulo_es": "",
-          "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
-          "fuente": "The Guardian",
+          "url": "https://tass.com/politics/2237397",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-17T18:39:54+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "According to the head of state, Russian troops will conduct more than five hundred military exercises in 2027",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-01f5ace1845ce5e19faa",
+      "fecha": "2026-12-17",
+      "titulo_fuente": "Key moments: Lutnick grilled in Senate over Nvidia chips",
+      "region": "China",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "01f5ace1845ce5e19faa",
+          "titulo_original": "Key moments: Lutnick grilled in Senate over Nvidia chips",
+          "titulo_es": "",
+          "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
           "pais": "Reino Unido",
-          "fecha": "2026-12-17T07:00:07+00:00",
+          "fecha": "2026-12-17T18:36:14+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Vessels used in centuries-long wars between Russian and Ottoman empires ‘burned to ashes’ during airstrike Three unique 18th-century ships, the jewels of the collection of the Chaika maritime museum in south-eastern Ukraine, have been destroyed by a Russian drone attack. The priceless vessels were “burned to ashes” in the strike, according to the historian and heritage expert Leonid Marushchak, who investigated the scene on Monday. Continue readi",
+          "resumen_original": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.",
           "resumen_es": ""
         }
       ],
       "fuentes": [
-        "The Guardian"
+        "BBC News"
       ],
       "actores_mencionados": [
-        "Rusia",
-        "Ucrania"
+        "China"
       ],
       "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
@@ -2892,116 +2978,81 @@
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
+      "prioridad_orientativa": 4,
       "motivos_seleccion": [
-        "Actores relevantes: Rusia, Ucrania",
+        "Actores relevantes: China",
         "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
     },
     {
-      "id": "a-6d80e4875cadcd267eeb",
+      "id": "a-f2a9fac8ca558f02f526",
       "fecha": "2026-12-17",
-      "titulo_fuente": "How selling Russian missiles to Indonesia could unlock Turkey’s F-35 comeback",
-      "region": "Rusia-Ucrania",
+      "titulo_fuente": "US House of Representatives overrides Trump’s veto on Epstein bill",
+      "region": "Estados Unidos",
       "temas": [
-        "Seguridad y conflictos"
+        "Actualidad"
       ],
       "noticias": [
         {
-          "id": "6d80e4875cadcd267eeb",
-          "titulo_original": "How selling Russian missiles to Indonesia could unlock Turkey’s F-35 comeback",
+          "id": "f2a9fac8ca558f02f526",
+          "titulo_original": "US House of Representatives overrides Trump’s veto on Epstein bill",
           "titulo_es": "",
-          "url": "https://www.scmp.com/week-asia/politics/article/3378437/how-selling-russian-missiles-indonesia-could-unlock-turkeys-f-35-comeback",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-17T06:47:35+00:00",
+          "url": "https://tass.com/world/2237395",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-17T18:33:10+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "President Donald Trump has triggered the approval process to lift US sanctions on Turkey’s defence procurement agency, paving the way for Ankara’s return to the F-35 stealth fighter programme seven years after it was kicked out. To remove the main legal obstacles to returning to the American fold, Turkey was negotiating the sale to Indonesia of the Russian-made S-400 air-defence systems it acquired in 2019, President Recep Tayyip Erdogan disclose",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "Rusia",
-        "Turquía"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, Rusia",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-a380837d05fa995b8a2b",
-      "fecha": "2026-12-17",
-      "titulo_fuente": "Indian-origin man kills wife and daughter before shooting self in California home: reports",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "a380837d05fa995b8a2b",
-          "titulo_original": "Indian-origin man kills wife and daughter before shooting self in California home: reports",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/indian-origin-man-kills-wife-and-daughter-before-shooting-self-in-california-home-reports/article71826071.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-17T07:30:03+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The deaths put a spotlight on the family’s finances, with property records showing the family’s home had entered pre-foreclosure in October, the New York Post reported",
+          "resumen_original": "Forty-one members of the lower chamber of Congress voted to override the veto, while only five lawmakers voted against",
           "resumen_es": ""
         },
         {
-          "id": "e02a63f5a3b5243e0d45",
-          "titulo_original": "Indian-origin man kills wife, daughter before shooting self in US - The Indian Express",
+          "id": "5b5e8094389b9a74732b",
+          "titulo_original": "House defies Trump, overrides veto of Epstein files disclosure bill - Politico",
           "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTVh5STNwLS0zVFo2ZDRsWE55UGYyU0tXcF9vRjljSmxlcFd4WUdoaFQ3WVktLXNnT2plckxhNkd6dnFVSVdqMmdpTXhhTzdLaVpKaVVOVXdHNVhjMlM4cTNnYzc5UDNjRXRUQ0ZJZDBsMnAwSWlHc2t4ZE1QVW9pNGNRY0tMbWFZSHhTTmlTcjZDNlpvdUhXZDgtNl9taUwzbF9KOFZEZHZTSTBjS043YjRWQUPSAbsBQVVfeXFMTWdDYVdzbjgyam9sS1E4YXFJNjkyUXhOeWQ0Qm44UVNoV2JoRENQTDFlZFVNN05URmlENlJFWlVEZmY3R2FrOTAyRDN4TVlQZDJJY1pKNThTalI5czJrSUtxUWRTUEd0bmVTb09hUnZGUEJNQW1wQ2ZKLXNIMEhZR1oxUzhSbHowRDRoc0J6TVlucTlPal9QcHgyU2ZXQVBNUlFoelN2TEtVUzN6cUdaRDYzVThiVUJBM05IRQ?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-17T06:54:19+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMFVSb01BSUhnbTBDbUhleG5MeHA0dGNBem04dE5FMlRhTVAxQkRjQWY0dGdPRWZhTnI1b3VGQlpqRVp6WnIyYU9iUlZTbEw2SmotOGxhMmRaYm1NdjZKeEdCWnYzUFg2aFhHUzJ0elRrZW1qNExkZFkzZjY0ZWY1aWFCUnp2dHlQS3Yw?oc=5",
+          "fuente": "POLITICO US",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-17T15:48:00+00:00",
           "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Indian-origin man kills wife, daughter before shooting self in US The Indian Express",
+          "resumen_original": "House defies Trump, overrides veto of Epstein files disclosure bill Politico",
+          "resumen_es": ""
+        },
+        {
+          "id": "1d2c76783a771a64eaf3",
+          "titulo_original": "Trump defends decision to veto Epstein bill",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-17T08:37:10+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "US President Donald Trump has vetoed a bill mandating the release of more Jeffrey Epstein files.",
           "resumen_es": ""
         }
       ],
       "fuentes": [
-        "The Hindu",
-        "The Indian Express"
+        "Al Jazeera",
+        "POLITICO US",
+        "TASS"
       ],
       "actores_mencionados": [
-        "India"
+        "Estados Unidos"
       ],
-      "fuentes_independientes": 2,
+      "fuentes_independientes": 3,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
       "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
       },
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 5,
+      "prioridad_orientativa": 4,
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
-        "Actores relevantes: India",
-        "Ámbito: Comercio y finanzas"
+        "Actores relevantes: Estados Unidos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -6717,6 +6768,51 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-a380837d05fa995b8a2b",
+      "fecha": "2026-12-17",
+      "titulo_fuente": "Indian-origin man kills wife and daughter before shooting self in California home: reports",
+      "region": "Asia-Pacífico",
+      "temas": [
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "a380837d05fa995b8a2b",
+          "titulo_original": "Indian-origin man kills wife and daughter before shooting self in California home: reports",
+          "titulo_es": "",
+          "url": "https://www.thehindu.com/news/international/indian-origin-man-kills-wife-and-daughter-before-shooting-self-in-california-home-reports/article71826071.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2026-12-17T07:30:03+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The deaths put a spotlight on the family’s finances, with property records showing the family’s home had entered pre-foreclosure in October, the New York Post reported",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Hindu"
+      ],
+      "actores_mencionados": [
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: India",
+        "Ámbito: Comercio y finanzas"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-d06d762f280a8507f3f3",
       "fecha": "2026-12-17",
       "titulo_fuente": "After Warne and MacGill, it took 19 years for this type of cricketer to play on Australian soil for hosts - The Indian Express",
@@ -6763,34 +6859,45 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-df64641599a3716ab854",
+      "id": "a-325ee9dbcf74d075adb0",
       "fecha": "2026-12-17",
-      "titulo_fuente": "China’s pan-Asian railway vision takes shape with Mekong River bridge deal",
-      "region": "China",
+      "titulo_fuente": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
+      "region": "América Latina",
       "temas": [
         "Seguridad y conflictos"
       ],
       "noticias": [
         {
-          "id": "df64641599a3716ab854",
-          "titulo_original": "China’s pan-Asian railway vision takes shape with Mekong River bridge deal",
+          "id": "325ee9dbcf74d075adb0",
+          "titulo_original": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
           "titulo_es": "",
-          "url": "https://www.scmp.com/economy/global-economy/article/3378430/chinas-pan-asian-railway-vision-takes-shape-mekong-river-bridge-deal",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-17T07:00:06+00:00",
+          "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
+          "fuente": "Euronews",
+          "pais": "Unión Europea",
+          "fecha": "2026-12-17T18:46:39+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "China, Laos and Thailand have agreed to finish construction of a railway bridge over the Mekong River by 2030, marking a major step forward in efforts to build a vast cross-regional rail network stretching from southwest China to Singapore. The three countries brokered a deal earlier this month to accelerate plans for the railway bridge connecting Vientiane, the capital of Laos, with Thailand’s Nong Khai province, according to the state-run Lao N",
+          "resumen_original": "The two officials are accused of alleged crimes against humanity including torture, rape and political persecution.",
+          "resumen_es": ""
+        },
+        {
+          "id": "4369feca2b6fef16d4f1",
+          "titulo_original": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-17T16:51:48+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
           "resumen_es": ""
         }
       ],
       "fuentes": [
-        "South China Morning Post"
+        "Al Jazeera",
+        "Euronews"
       ],
-      "actores_mencionados": [
-        "China"
-      ],
-      "fuentes_independientes": 1,
+      "actores_mencionados": [],
+      "fuentes_independientes": 2,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
       "marco_teorico": {
         "nombre": "Realismo y dilema de seguridad",
@@ -6799,54 +6906,9 @@
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
+      "prioridad_orientativa": 3,
       "motivos_seleccion": [
-        "Actores relevantes: China",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-036983ecebf0364e12d5",
-      "fecha": "2026-12-17",
-      "titulo_fuente": "China’s Geely Holding explores 2 Volvo factory deals to widen global footprint",
-      "region": "China",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "036983ecebf0364e12d5",
-          "titulo_original": "China’s Geely Holding explores 2 Volvo factory deals to widen global footprint",
-          "titulo_es": "",
-          "url": "https://www.scmp.com/business/china-business/article/3378416/chinas-geely-holding-explores-two-volvo-factory-deals-widen-global-footprint",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-17T06:04:19+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Geely Holding Group, an automotive conglomerate controlled by Chinese billionaire Li Shufu, has taken a step forward in restructuring its global operations as it holds talks with Swedish subsidiary Volvo Cars over potential deals involving two factories in Europe and China. Volvo said in a statement on Tuesday that it was discussing possible transactions involving its factories in Ghent, Belgium, and Chengdu, China, with Geely Holding, although n",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [
-        "China"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: China",
+        "Cobertura de fuentes distintas",
         "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
@@ -6896,81 +6958,11 @@
           "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
           "resumen_original": "Speaker Mike Johnson on Trump’s veto of the Epstein files bill CNN",
           "resumen_es": ""
-        },
-        {
-          "id": "1d2c76783a771a64eaf3",
-          "titulo_original": "Trump defends decision to veto Epstein bill",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-12-17T08:37:10+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "US President Donald Trump has vetoed a bill mandating the release of more Jeffrey Epstein files.",
-          "resumen_es": ""
         }
       ],
       "fuentes": [
         "Al Jazeera",
         "CNN"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 2,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 3,
-      "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
-        "Actores relevantes: Estados Unidos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-572e85ded1ab54eab5b5",
-      "fecha": "2026-12-17",
-      "titulo_fuente": "Trump rages about Congress amid Epstein veto override threat - Politico",
-      "region": "Estados Unidos",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "572e85ded1ab54eab5b5",
-          "titulo_original": "Trump rages about Congress amid Epstein veto override threat - Politico",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTXVSSllYN1NpU19iQmliSUdSN0N1NnRKTkM0ZTBkd21ZazBGd2cxMndvMW1CQU93SUdjLTRHaGxzMXBzSUtqdld6a3dyRVlhTGpYZ2RMY2w3TkVTYmZaR2hIMWhmc0tTdkdoZ3lDWFRHLWdFNEFPX1h6X0Y5dUh2d3B4VUNpMVhIRkp2TVE5c0ZyaGtXXzRiMTZxazRqYnRiT2hWSDFSTElaUVVZQW9n?oc=5",
-          "fuente": "POLITICO US",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-17T14:07:00+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Trump rages about Congress amid Epstein veto override threat Politico",
-          "resumen_es": ""
-        },
-        {
-          "id": "9bf24fb2991ec6fdb84f",
-          "titulo_original": "Could Congress override Trump's Epstein files veto? - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVUcwbUdseWQ0M1k5ak5zVzU4R294SzNpNlV2XzJ5Vm94V2h5UFJHYVlsRm95TXJUeWs5SU5wMFRFZGF2Y3RULWRqQ0RZbHRTUnN3SzBIZXBaYW9hTk53YXRDMURIME5vS3RneEh1b1BmVkpJV09vSV9QYTRKeHdBTjVRT1QzNkd2QWVYTHFfUDhpR0NQUjlRVkJxQ1lZc2I1Tmc?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-17T08:43:00+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Could Congress override Trump's Epstein files veto? CNN",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "CNN",
-        "POLITICO US"
       ],
       "actores_mencionados": [
         "Estados Unidos"
