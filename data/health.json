@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T12:32:17.604656+00:00",
+  "updated_utc": "2026-12-17T16:55:33.904189+00:00",
   "results": [
     {
       "source_id": "f16",
@@ -11,13 +11,13 @@
       "source_id": "f25",
       "source_name": "BBC News",
       "status": "ok",
-      "count_recent": 28
+      "count_recent": 25
     },
     {
       "source_id": "f26",
       "source_name": "Deutsche Welle",
       "status": "ok",
-      "count_recent": 11
+      "count_recent": 13
     },
     {
       "source_id": "f27",
@@ -77,7 +77,7 @@
       "source_id": "f64",
       "source_name": "The Guardian",
       "status": "ok",
-      "count_recent": 42
+      "count_recent": 40
     },
     {
       "source_id": "f66",
@@ -94,8 +94,8 @@
     {
       "source_id": "f74",
       "source_name": "Agência Brasil (EBC)",
-      "status": "error",
-      "message": "The read operation timed out"
+      "status": "ok",
+      "count_recent": 5
     },
     {
       "source_id": "f75",
@@ -113,7 +113,7 @@
       "source_id": "f77",
       "source_name": "The Diplomat",
       "status": "ok",
-      "count_recent": 35
+      "count_recent": 28
     },
     {
       "source_id": "f78",
