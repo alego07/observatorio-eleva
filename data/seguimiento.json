@@ -1,17 +1,33 @@
 {
-  "actualizado_utc": "2026-12-17T18:02:14.724052+00:00",
+  "actualizado_utc": "2026-12-17T18:31:21.319304+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 5008,
-      "nuevas_24h": 141,
-      "anteriores_24h": 163,
+      "cantidad_archivada": 5010,
+      "nuevas_24h": 137,
+      "anteriores_24h": 166,
       "dias_con_registros": 63,
-      "fecha_ultima": "2026-12-17T17:57:25+00:00",
+      "fecha_ultima": "2026-12-17T18:26:52+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "0b441932a0ff32cd14e0",
+          "fecha": "2026-12-17T18:26:52+00:00",
+          "titulo": "EN DIRECT, guerre en Ukraine : la Russie est « prête » à se défendre contre toute attaque, répète Vladimir Poutine",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-est-prete-a-se-defendre-contre-toute-attaque-repete-vladimir-poutine_6821338_3210.html",
+          "traducida": false
+        },
+        {
+          "id": "4587e7ede7d9f0bf3e7b",
+          "fecha": "2026-12-17T18:08:42+00:00",
+          "titulo": "Russian forces to receive new S-500, Pantsir surface-to-air missile systems — Belousov",
+          "fuente": "TASS",
+          "url": "https://tass.com/defense/2237391",
+          "traducida": false
+        },
         {
           "id": "14bb5253312e0fe74c47",
           "fecha": "2026-12-17T17:57:25+00:00",
@@ -235,31 +251,15 @@
           "fuente": "TASS",
           "url": "https://tass.com/defense/2237207",
           "traducida": false
-        },
-        {
-          "id": "bd1c60d8cb1038c67a9c",
-          "fecha": "2026-12-17T15:26:27+00:00",
-          "titulo": "Russia to continue improving Sarmat ICBM system, says Putin",
-          "fuente": "TASS",
-          "url": "https://tass.com/defense/2237197",
-          "traducida": false
-        },
-        {
-          "id": "0bd62ca56a4cf5f21f5e",
-          "fecha": "2026-12-17T15:22:40+00:00",
-          "titulo": "Europe’s 'deterrence' of Russia amounts to aggressive behavior toward Moscow — Putin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2237183",
-          "traducida": false
         }
       ]
     },
     {
       "id": "india-asia",
       "titulo": "India y Asia-Pacífico",
-      "cantidad_archivada": 4061,
+      "cantidad_archivada": 4062,
       "nuevas_24h": 82,
-      "anteriores_24h": 105,
+      "anteriores_24h": 106,
       "dias_con_registros": 63,
       "fecha_ultima": "2026-12-17T17:24:01+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -401,6 +401,14 @@
           "traducida": false
         },
         {
+          "id": "f1003647bd3435258eed",
+          "fecha": "2026-12-17T11:45:24+00:00",
+          "titulo": "A mall, a phone call and 22 days: How a corruption allegation reached Chief Minister Vijay’s doorstep - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY2s2Q0M5cXpoTEJXSnQ0WVZobmlQaFg3R1dHeXpqeVRlSV82dUswZjlSU0hkRnpCa0V5MElpRzJYbUtNNW10M1RXMnd1dVRNOFJWcHpXQjJoVkczajItdmtYb1lzUW5wMmtIa0dVTDJpV3BtZ0sxUkdYR2h6bTRPczRienlTbzVSb0xRV1FmNTZFeDZBMU5vSmdURDRuVHRQZGlwSFN0VWdnVkhUNmxEYmE0TGZyM2VtZW94YlM2c1Nza1FYa0HSAcwBQVVfeXFMTnduLVU0U01xQnZOR3NGNk5YcmpHVkFIajNCRXlaZ0pwbXZmMFFianprRzdieEMtLWhUZFAzVExpVTFZRFJqNzYyc0Zsdy13VWNUS2otdFFrWlNvVFpXRU1jUXFRWk9OMWw2amdHMzRNTUZYRXdCNHBOX3Mtbl9CVkFTdE1weHdqbEJNQ2FUSWNZS3VGQTdSYWZsbURlU3k2S2VZRGVPdGNfQ3JGTjVyN0hzT3poY1hmNlNOOEt3TWNIZzZRdEhUZ0Y1Q0Qt?oc=5",
+          "traducida": false
+        },
+        {
           "id": "68a9081c4932a2df62df",
           "fecha": "2026-12-17T11:28:13+00:00",
           "titulo": "‘The test can miss quite a lot of cancers’: Experts explain limitations of FDA-approved Galleri - The Indian Express",
@@ -495,27 +503,35 @@
           "fuente": "The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZHNscXlSenNTVEVRNDE2Mk1QVHVMQ2ZJMklQdUU5NWhad0xHd1AwdE84UURyZDhMLUhCTkNwMmtXSFFXdktrOGRLbmd5cF9TaUxzaGFiNmJRQUJCVmVGWExWejRqTjctd2VudU03U3NaMjhHNUZ1dXBnTlo5dzVMTGpfdkRLbk1iTmh6OXhuYWdpV2s1d3d5ZzQ1OF9HNUQzcmdTam5VSUNLQ1NFMFV0OWJYY1E1NXVZ0gG_AUFVX3lxTFBncW1zMlMzSW5mSE50LW10X3ZsSzVBN3piM1k5S3FpaEtFa0RzSV9nUzRCQmlibzhqeE1OOFdvc3lQNlU3OWFBUlVBZlIyeTk2NVNTNldBLXN0S3RKTzBwQXcxQmpyd0N0S3JDNHU4ZzV5N1QzR24zVU01WE91NEFHcWNRZlNJaXloVDVlaXNCeDlva0FrWVQ5cTk5ZHlvSU9CY0JLMS1VbDNlTWFFV2R3b0hHdlJvaC1OU1RKQ1Nz?oc=5",
           "traducida": false
-        },
-        {
-          "id": "d4b066a2cc2d48a46bdd",
-          "fecha": "2026-12-17T09:44:50+00:00",
-          "titulo": "Mumbai civic body cracks down on ‘misuse’ of office hours; bans birthdays, other events - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbWFFNHRyenNXdjJ2SW5GRmlnS050OW1fWU8wMWNqY2lKWnJLd1NYRGRhMDhBb29hNmxiSUNzdzhXMGE0NmtmOEJDMmJMdWM3bEFpUEp4LUV1Z3paT3RETjlGSFhXaldqZnRFeC1YN0NJU0tmYVZmbVVmMGdaajVNNDJfem1GSVNtRmU3elJtdkRmVWdoUnppSy1yeFlnb1Y2cmV5eG1NckNCMXpYX0pycjF4M0F2a1ItNTRESlcxcV94aWdO0gHLAUFVX3lxTE01TElQZFNlY3BKRTNNUEpWejNKamJqZjJxYzdFQTkyeE5yWURtUXdnZ3k2bXdFS0hNMnBkYWhqNklPQmIyTlplLTRCc01rbG92OFRzMVJJcGxIRjd1a2NOV1RUaFFaQVhfdkN6Z0JmWkJhX1lhaFU4VFJsRGx1R21uS0Nkd0xkc05VYTlSVXFsb3RZSS1MQXIwcW9VelZPeUtLYUkyS3ZUYmEzTXBOa25PMGRZVTZROWRFX21qZVJlOTRqa3NaRGNHYjBz?oc=5",
-          "traducida": false
         }
       ]
     },
     {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 3054,
-      "nuevas_24h": 48,
+      "cantidad_archivada": 3056,
+      "nuevas_24h": 49,
       "anteriores_24h": 52,
       "dias_con_registros": 63,
-      "fecha_ultima": "2026-12-17T17:37:09+00:00",
+      "fecha_ultima": "2026-12-17T18:07:28+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "e6cb8e0b4c51ec66f0b7",
+          "fecha": "2026-12-17T18:07:28+00:00",
+          "titulo": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "ac940b5fa0f2a888a4ba",
+          "fecha": "2026-12-17T18:06:10+00:00",
+          "titulo": "Syria records over 5,000 Israeli violations in two years — foreign minister",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2237383",
+          "traducida": false
+        },
         {
           "id": "3d6fd04ec25bfc759e00",
           "fecha": "2026-12-17T17:37:09+00:00",
@@ -739,22 +755,6 @@
           "fuente": "South China Morning Post",
           "url": "https://www.scmp.com/week-asia/politics/article/3378437/how-selling-russian-missiles-indonesia-could-unlock-turkeys-f-35-comeback",
           "traducida": false
-        },
-        {
-          "id": "ec0852d2736d18588aec",
-          "fecha": "2026-12-17T05:01:21+00:00",
-          "titulo": "Following the Netanyahu era, Israel’s new government is hoping to reset its global image. Will it work? - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdTFlQTVhRU5ubUVXTDg5U1BCUkpyZGpycHFVTWpiQTYwSVBKcWJtUjJ1dk1jaDREak9hajhKekV4OXVXc2NnYldhQUVDeG1vZWZscFhDTGJ6S0xLN3haVlVxMXJ3WjBOU0xjRDVKTHFXUm4xS0R3alpvM1RXR2xGTzduWVBvUENQTm1nTW92UElOTGI3YmJqSEVPcnk?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "44c73d095852c8782a71",
-          "fecha": "2026-12-17T04:30:01+00:00",
-          "titulo": "Israel después de Netanyahu",
-          "fuente": "El País",
-          "url": "https://elpais.com/opinion/2026-12-17/israel-despues-de-netanyahu.html",
-          "traducida": false
         }
       ]
     },
@@ -762,7 +762,7 @@
       "id": "union-europea",
       "titulo": "Unión Europea y relaciones exteriores",
       "cantidad_archivada": 1377,
-      "nuevas_24h": 31,
+      "nuevas_24h": 30,
       "anteriores_24h": 39,
       "dias_con_registros": 62,
       "fecha_ultima": "2026-12-17T17:12:38+00:00",
@@ -1013,13 +1013,21 @@
     {
       "id": "eeuu-china",
       "titulo": "Competencia estratégica Estados Unidos–China",
-      "cantidad_archivada": 623,
-      "nuevas_24h": 15,
+      "cantidad_archivada": 624,
+      "nuevas_24h": 16,
       "anteriores_24h": 36,
       "dias_con_registros": 58,
-      "fecha_ultima": "2026-12-17T15:58:10+00:00",
+      "fecha_ultima": "2026-12-17T18:11:21+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "3f61254656d57c1d315d",
+          "fecha": "2026-12-17T18:11:21+00:00",
+          "titulo": "US House votes to approve Chinese car ban, sends to Trump",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump",
+          "traducida": false
+        },
         {
           "id": "e54668a95dd7572c5277",
           "fecha": "2026-12-17T15:58:10+00:00",
@@ -1250,14 +1258,6 @@
           "titulo": "‘Stupid chip’: Trump marvels at Anthropic’s rise at G20 dinner with Xi",
           "fuente": "South China Morning Post",
           "url": "https://www.scmp.com/tech/big-tech/article/3378338/stupid-chip-trump-marvels-anthropics-rise-g20-dinner-xi",
-          "traducida": false
-        },
-        {
-          "id": "e9a8ed24daa401d7d508",
-          "fecha": "2026-12-16T09:27:16+00:00",
-          "titulo": "Xi, Trump agree chip cooperation as AI risks hang over G20 summit",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378323/xi-trump-agree-chip-cooperation-ai-risks-hang-over-g20-summit",
           "traducida": false
         }
       ]
