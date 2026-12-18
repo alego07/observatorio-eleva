@@ -1,17 +1,113 @@
 {
-  "actualizado_utc": "2026-12-18T16:58:26.389599+00:00",
+  "actualizado_utc": "2026-12-18T17:50:13.385706+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 5080,
-      "nuevas_24h": 85,
-      "anteriores_24h": 139,
+      "cantidad_archivada": 5092,
+      "nuevas_24h": 88,
+      "anteriores_24h": 138,
       "dias_con_registros": 64,
-      "fecha_ultima": "2026-12-18T16:34:20+00:00",
+      "fecha_ultima": "2026-12-18T17:47:38+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "c3fd579acdc462eca515",
+          "fecha": "2026-12-18T17:47:38+00:00",
+          "titulo": "Bank of Russia notes gradual easing of tensions related to energy supplies",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2238131",
+          "traducida": false
+        },
+        {
+          "id": "44719d48d7325fddd26b",
+          "fecha": "2026-12-18T17:39:20+00:00",
+          "titulo": "Bolshoi more than just a theater, Putin says on its 250th anniversary",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2238137",
+          "traducida": false
+        },
+        {
+          "id": "a1d6f0f626146f7a458e",
+          "fecha": "2026-12-18T17:36:54+00:00",
+          "titulo": "Bank of Russia gold reserves down 0.1 mln ounces in November",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2238133",
+          "traducida": false
+        },
+        {
+          "id": "a6de5f9b9a31b5d143f5",
+          "fecha": "2026-12-18T17:33:00+00:00",
+          "titulo": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+          "fuente": "Deutsche Welle",
+          "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
+          "traducida": false
+        },
+        {
+          "id": "27c12412e2a8b13bfdf9",
+          "fecha": "2026-12-18T17:29:26+00:00",
+          "titulo": "Putin hails Bolshoi Theater as global cultural icon on 250th anniversary",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2238129",
+          "traducida": false
+        },
+        {
+          "id": "12f04d376ab29e6a626b",
+          "fecha": "2026-12-18T17:26:48+00:00",
+          "titulo": "Russia-Thailand trade turnover expected to exceed $2 bln this year — ambassador",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2238127",
+          "traducida": false
+        },
+        {
+          "id": "cd45add1c4861ebf6ac5",
+          "fecha": "2026-12-18T17:24:50+00:00",
+          "titulo": "Ukraine hits Crimea’s Kerch Bridge again as Zelensky urges extended ceasefire",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire",
+          "traducida": false
+        },
+        {
+          "id": "33f1229a48aca889d077",
+          "fecha": "2026-12-18T17:21:22+00:00",
+          "titulo": "IN BRIEF: President highlights new laws to bring economy out of shadows",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2238123",
+          "traducida": false
+        },
+        {
+          "id": "6fda38780a9f8d583209",
+          "fecha": "2026-12-18T17:18:07+00:00",
+          "titulo": "Russian stock market closes with decline in benchmark indices",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2238121",
+          "traducida": false
+        },
+        {
+          "id": "ea554a06cd6935e04c14",
+          "fecha": "2026-12-18T17:12:07+00:00",
+          "titulo": "Bolshoi Theater to get new stage in central Moscow — Putin",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2238119",
+          "traducida": false
+        },
+        {
+          "id": "3fedee99dcdbde6fa6ae",
+          "fecha": "2026-12-18T17:00:04+00:00",
+          "titulo": "Oleg Orlov, dissident en exil : « Bien qu’opposant à Poutine, en tant que citoyen russe, j’ai ma part de responsabilité dans la guerre atroce contre l’Ukraine »",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/oleg-orlov-dissident-en-exil-bien-qu-opposant-a-poutine-en-tant-que-citoyen-russe-j-ai-ma-part-de-responsabilite-dans-la-guerre-atroce-contre-l-ukraine_6822865_3210.html",
+          "traducida": false
+        },
+        {
+          "id": "29c34932df1a18795333",
+          "fecha": "2026-12-18T16:56:45+00:00",
+          "titulo": "Ukraine, Moldova take new step in EU accession bids",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/ukraine-moldova-take-new-step-in-eu-accession-bids/article71832515.ece",
+          "traducida": false
+        },
         {
           "id": "b054ced0f344acc6ec6b",
           "fecha": "2026-12-18T16:34:20+00:00",
@@ -155,115 +251,35 @@
           "fuente": "The Hindu",
           "url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece",
           "traducida": false
-        },
-        {
-          "id": "5fec17d2dc41a19d4ece",
-          "fecha": "2026-12-18T15:01:02+00:00",
-          "titulo": "NATO engages in anti-Russian activities near Russian borders — General Staff",
-          "fuente": "TASS",
-          "url": "https://tass.com/defense/2238021",
-          "traducida": false
-        },
-        {
-          "id": "e41c8742ad85a09e2e9d",
-          "fecha": "2026-12-18T15:00:08+00:00",
-          "titulo": "Rosatom, le géant du nucléaire russe, conforte sa position de levier d’influence du Kremlin à l’étranger",
-          "fuente": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/rosatom-le-geant-du-nucleaire-russe-conforte-sa-position-de-levier-d-influence-du-kremlin-a-l-etranger_6822843_3210.html",
-          "traducida": false
-        },
-        {
-          "id": "a516e1bbb9e79366e0dd",
-          "fecha": "2026-12-18T14:33:48+00:00",
-          "titulo": "Four civilians killed, 28 wounded this week in Ukrainian attacks on Kherson Region",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2237975",
-          "traducida": false
-        },
-        {
-          "id": "ac0cb3576f0b053c0267",
-          "fecha": "2026-12-18T14:30:01+00:00",
-          "titulo": "Le Japon dévoile une refonte de sa politique sécuritaire, qu’il présente comme « défensive »",
-          "fuente": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/le-japon-devoile-une-refonte-de-sa-politique-securitaire-qu-il-presente-comme-defensive_6822838_3210.html",
-          "traducida": false
-        },
-        {
-          "id": "1163bc53930b39240a77",
-          "fecha": "2026-12-18T14:23:22+00:00",
-          "titulo": "EU wants seat at talks on Ukraine 'at neighbor’s expense' — expert",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2237947",
-          "traducida": false
-        },
-        {
-          "id": "f32e6b21fa6fff5762a4",
-          "fecha": "2026-12-18T14:20:31+00:00",
-          "titulo": "Financing of national projects in Russia proceeding as scheduled — Putin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2237939",
-          "traducida": false
-        },
-        {
-          "id": "0a4c1e3832e82971a899",
-          "fecha": "2026-12-18T14:16:04+00:00",
-          "titulo": "Putin calls for more investment in sectors strengthening Russia’s economic potential",
-          "fuente": "TASS",
-          "url": "https://tass.com/economy/2237903",
-          "traducida": false
-        },
-        {
-          "id": "83df4f84057c274ed89f",
-          "fecha": "2026-12-18T14:07:15+00:00",
-          "titulo": "IAEA probing incident where drone crashed into Zaporozhye NPP training center",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2237859",
-          "traducida": false
-        },
-        {
-          "id": "f0bb8bcb35a2b73f8e64",
-          "fecha": "2026-12-18T14:04:42+00:00",
-          "titulo": "Putin orders assessment of overall import structure",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2237863",
-          "traducida": false
-        },
-        {
-          "id": "c05a21aa0dfd2b1745dd",
-          "fecha": "2026-12-18T14:02:09+00:00",
-          "titulo": "Europe's ceasefire demands on Russia meant to buy time for Kiev again — diplomat",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2237849",
-          "traducida": false
-        },
-        {
-          "id": "06e0ee1a4e83bee7cada",
-          "fecha": "2026-12-18T13:49:49+00:00",
-          "titulo": "Foreign Ministry reiterates what Russian doctrine says about using nuclear weapons",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2237819",
-          "traducida": false
-        },
-        {
-          "id": "14bea035ed57e906a5af",
-          "fecha": "2026-12-18T13:46:42+00:00",
-          "titulo": "Over 40,000 people attend Russian Seasons events in Thailand — ambassador",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2237823",
-          "traducida": false
         }
       ]
     },
     {
       "id": "india-asia",
       "titulo": "India y Asia-Pacífico",
-      "cantidad_archivada": 4128,
-      "nuevas_24h": 63,
-      "anteriores_24h": 90,
+      "cantidad_archivada": 4133,
+      "nuevas_24h": 64,
+      "anteriores_24h": 91,
       "dias_con_registros": 64,
-      "fecha_ultima": "2026-12-18T16:33:01+00:00",
+      "fecha_ultima": "2026-12-18T17:47:49+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "d54174e5dca513f2cbf8",
+          "fecha": "2026-12-18T17:47:49+00:00",
+          "titulo": "Mauritius says it has agreed to Chagos Islands ‘road map’ with UK",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/africa/article/3378678/mauritius-says-it-has-agreed-chagos-islands-road-map-uk",
+          "traducida": false
+        },
+        {
+          "id": "38bcd515347a0c1ae86f",
+          "fecha": "2026-12-18T17:24:50+00:00",
+          "titulo": "Indian Navy, Mauritius Coast Guard seize drugs worth ₹540 crore in joint operation",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/indian-navy-mauritius-coast-guard-seize-drugs-worth-540-crore-in-joint-operation/article71831855.ece",
+          "traducida": false
+        },
         {
           "id": "abd5bd53c40f93860e31",
           "fecha": "2026-12-18T16:33:01+00:00",
@@ -313,6 +329,14 @@
           "traducida": false
         },
         {
+          "id": "733891a6a71aff8054f8",
+          "fecha": "2026-12-18T14:27:46+00:00",
+          "titulo": "How IPL welcomed Bangladesh’s fastest bowler Nahid Rana — 150 kmph — for Rs 15 crore - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd25LTzJqRjhVYVJmU3QzeDR4QlRSb1dMeHFYWGJNb2loeDYzQ3V5eXZYdkpMX1BnNHQzQ01pNTZkM3oxQVlOaXZxTmZUUVRRc29FaE9sZC1XYVJ6Q1ZvQlpveHdUeEx0ZDBzOTQxV0U0YWJCcnN2QnR1V3pzaUEyYm11SkthZXd0N2hLZG5MSmFOaVIzd2cxdzNZODFWcDBqaWxVTGlvQ3BtVE5SRkZGcVF5cHczYmxMRFZOT3ZB0gHEAUFVX3lxTE1YYUhwU2EtdktKM0RKSHFiellvVjNBT1VaNzJYMWVvLW95Z25UZlh0Sk5oVGlYc1YtZWZGeE1wOFhpRUJJNkk3bDh0Q29SV2NrWmsxMllFMGVrQjNRelNRMzVRVUlQWENoQk1OdEhsVmNWTGphNUk5R1BkalBfRndjWkMyTlM1d3RDNkhmWXgtd1BKUzh0TjB2VDBSUzhwOF9nMUY3YkxPWXRzSW1rVnVMN2F5MmVJX2RLT0pPMHp2dHBDX2k?oc=5",
+          "traducida": false
+        },
+        {
           "id": "fc7066d2c6f6a66c14b8",
           "fecha": "2026-12-18T13:39:08+00:00",
           "titulo": "Modi, new Israel PM talk over phone; both reaffirm further strengthening of ties",
@@ -342,6 +366,14 @@
           "titulo": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
           "fuente": "Euronews",
           "url": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
+          "traducida": false
+        },
+        {
+          "id": "6112be1dde960219c1d4",
+          "fecha": "2026-12-18T13:23:51+00:00",
+          "titulo": "100 Nvidia chips stolen from Taiwan’s Foxconn, smuggled to China, Hong Kong - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaV9CUjMxT3JWb1FBN1FqYnZiTEVBdF9HdmNleGtDQmt3cmJXSXNiemFpdkhhWUlzTk15akJGWkxzRm1BdTEyWkZzbDlSdmM4X1ZiV0k3ajhOdVRGQXhMc24yVjZuVEhKQi1GLVZZWTdLNGJ2b2hnTUp4TDJHNFBJLUFQRFZ3TzE4NmZETWVQSk1UQndUVjdjR1ZqVGVZcTNCSm9kdzJ4U3V1a0EtVGVjLWRuSUVyNGk2U1BLaHZ5eWFpSF9OTzNSZkUtYTAxLWlRdWVF0gHaAUFVX3lxTFBTejJMTkdpcmdGTkRMNGo0Q19IeUwweWo1WFBxUU8zbDF2cklWaGl6b1JTeEh2QWtxeEduaUpnUGV5aXY4UTRzVTBCZlhBbF9YaTVTUGZ1aDJJNnpCemd5S00zcTVCWkxHZEwteVBocUNSbVlFZDR5UnB5dElOSWVvX2Y5a3pNUFlrR0YxZHdGeTBfZkIyamJIR0R5UF9jWDR3cEp6WmdOUWhKR0pndEhKVjNpUDZTOG90Q3ktMzN5R0pwei1UMm5GVkp5REVXaVJCRXZDUHNIU1FR?oc=5",
           "traducida": false
         },
         {
@@ -471,51 +503,67 @@
           "fuente": "The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3hlZm1GQUF5dFF3Sk1ualFfYUdqQ2lHY3RsdXZWUGlwOEwxRW1ySThBMk9tRE01RnFGS2JFYURXQmYyLW9fQTNES01YZ3JzQUNqeDhIVm5TcFFmYWZJc1hrQ0p0cjU4WVhOTk5hWWZVcnlGWlI1aE1rcWpMZGE3eW50ei1sbVM0MnpKUWxXUWxULWJwUHVmWjJ4akVXME9yLXh0cmZ2TS1xLVhWc1R5aUh2YnRueF8yVE1BdG8wRU9ZN0RpMElVd9IBzwFBVV95cUxPbURacFB6UktqS0hTM1JvRVlkb2RORUJWcTJ3UjljZUhHTGRiSGh4RVBEaWY3QTRuUzJVRUZKTGF3UWZIN0lHWUN2M0Nkcmp1b1VUNU16SG9vcTkzeFI3eFNnQkNHWjJ2Y1JJbHBMSThmeTNicXplTkV2WElfY1E5ZmtuMnpfeW9UMmd0SmNnZ1ZyTGpGcHZQdmZhck9KbWZUUnhTamZjQlhKSHYta3JFdTlsc1JqckozMEZDQVNYVk55aTZqN0daSElWT2VwaVE?oc=5",
           "traducida": false
-        },
-        {
-          "id": "848162d41ed7c384cb46",
-          "fecha": "2026-12-18T09:39:14+00:00",
-          "titulo": "Kerala’s twin Catholic priests, already in eye of storm, now face another FIR - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb1QxajF1bnNYU0FFZ3JQTlkxaTVPVzl5cHBHbFJ0dEUwQVFOaWdXb3pvTTdROHN0YkdXZFRCdldOSGc5R3BvY2o5eTN3eXE1SDNwZ1JoS29RQ0VNZ0w1YlJQOWpXdW1IS3A1MkRESmMxcnBJZVR3d2gxQlVNckQyVnZSUC1yTVF4V2U3TjlTcHU5SldNakVUSE5aY0tIcG1ZalFwMWE1TFVjTDNlVUFNMUVmWnF3M0RnZ3ZIV3Y4LWhQbmVK0gHLAUFVX3lxTE1Ub0ZRWlo1N2U3SVJITmE2aTRLaTUtN0VCS05hTW5icWNQSmxZRkh2ZHFjbHRNeGpiekhialUwMC02bUJDRFBuRFNaTlRVaE1OQlN5UllydVB2MVMxNk9yNE5vRTJjMWtESm9FemZoOTFCM1NqbUpLalJmcUJ3OGQxdlprMlNwZUpVTWd3ZG1VLUJ4Y1pGOVEzLU90cUFMRGQyQW9vU3E2d2MwX0dKcHY1U0gxdFNZeTA4dHVuU1FaNEdDazNzVVc0czMw?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "dfd581ebfcf4d322ab2f",
-          "fecha": "2026-12-18T09:07:16+00:00",
-          "titulo": "‘Completely made up’: Magnus Carlsen laughs off rumours of $50million showdown against Javokhir Sindarov - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUjdwdGRIYjk0QjdqQW4wWnJxdjB5alhvRERzNUlvNHMyeVhJYUlVdzFhcUpyZU0wWEdNcWVQTW56ZVBmS3Z0NzBoc1I2MmlSU19oX3FTZFpTV0dZb2M1WXdqUnJuMzJVZ0pRVkZjdmVBRTBlVjZWTDVKVERndUFidmdTNzdjbG9ESWM0TWZYZVp0ZmlqYXhqNkNzR2N4aUhUbi1hUnBMcDRFQUHSAbIBQVVfeXFMTTVfeU1wU3ZXaE5PSGxVUUJJaHBSSlowUFZDVkloRVZDMTBJbUtRS0dNNFZsVUctcGtBSWRoRWpRTHZIRUMyT2hBMC1qQU1vRHN1VVo4TTNwcjBIWnQ2Y0g0YjNjZnZtYURYckFZQVEzeGREQkFwS01aNi1JVFhJLXFqb3lsRl9BS05vNjcwUURCakdpUGNsQWtGOGp0NV9kbEduTVR1ck1ENF9HdTJjc2RzZw?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "ac9f5ccf0dd887b76836",
-          "fecha": "2026-12-18T08:29:36+00:00",
-          "titulo": "After dizzying rise and setback, Cockroach Janta Party rethinks strategy - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU3N1UkRJWFNQa2M5X0ZySF9YTnBRaVVpMlRwZEhDbkFHbmZNdTUzOF8wWEl5VUJsbjZCSHZSVUQ3QXctdlhJSFR4cklYSmU0QnU5MWJLWEwxSmZYV2t2cTl1YUhfTXM2aWhnSU9YX0VQREhuMERydW5zSHJNbmJDbDlzdXREUlEtVmRZNS1IN0JYSGNoR05oUE13amt4MnNTYXlWNlBhRW90Y3dBOVA4Y09TcVBVU2pLWEtIdWxKWGpGQzhaRFHSAcwBQVVfeXFMTmRpMko4WjA1eEhrb3R6ZzFhUm9qMGlzaW96RlZidnIwbmU0d0NhdFNHdDUyWjdTU2NRTHhXbXBxR0xZRUctUnlod3hONVFUNHRtS1BVZEJ5ZnJjTnpwWEdoNUtuRmJlb283T1hzWTJkMlVZOTNnM1JfSXVid29ZU2FLSV9qaDBXRkMyOV9leHdqWHQ2SnpRVnhFY2lrQTNDc09FU0FpMWxtbDV1YnRXRVV6VkJVdUN4ZzlFbkN1dTQxVllqUzJ4VC0tT1Z2?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "fde275d74e15846b6102",
-          "fecha": "2026-12-18T08:23:38+00:00",
-          "titulo": "Maharashtra Speaker Narwekar’s controversial climb: From failed Legislative Council nomination to Speaker’s chair - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUVprVkRCUTRYMXlnbkJIZHhFSGp6MXZ0OTdtSnhpeTFteFJZMmVLNjRIWUJVdkNBTWt5blVxTngxZHp0TDYzMW1mV2IzZmJCZEFpVDdrOHg2d2g5VmF1SHA2VHhVbUhvRmxLemZ1ZnFEa3U1YjdieDkwY0lpZWJLUzFUdWU4VkNFZGROemNJMkZKRG13ckx1Q0ZDQmlpTU1MQmlrQ0JsczZfWmFtdkJSN1VkVXZGVGt2MVV0a3RxZTFTckhkU0thMkVmY9IB0gFBVV95cUxNd1hQSWdNb3FyTXhPem93bkpZVURHbWZpRnhTZXFfOWNWQmg4YjEwZTYyVzJsZ1VDemRtdGI5TTI4UEdJQ0htVE1wRnF2R3h5eVV2VXBFWlVoaXhKVmdTQnc2UGlYOHBRZlR2b0h0WGxrNXRpS05vUGR0OVd2M0RhZkhyeGtvWVFCMEZLUURDQ1Y3Nk9wV20yQUpja3VLUy1vNHlHM1hDZFBXU1lYY0ZKY1RZUVdJRUZJLXdTTVFCSk96cHBiZjdaTjVMS3lkSklRbXc?oc=5",
-          "traducida": false
         }
       ]
     },
     {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 3090,
-      "nuevas_24h": 38,
-      "anteriores_24h": 51,
+      "cantidad_archivada": 3096,
+      "nuevas_24h": 42,
+      "anteriores_24h": 49,
       "dias_con_registros": 64,
-      "fecha_ultima": "2026-12-18T16:35:11+00:00",
+      "fecha_ultima": "2026-12-18T17:36:10+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "b2fb09ab586e84bc9606",
+          "fecha": "2026-12-18T17:36:10+00:00",
+          "titulo": "Four killed in Iran after shooter opens fire on people coming out of Friday prayer",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2238135",
+          "traducida": false
+        },
+        {
+          "id": "a6de5f9b9a31b5d143f5",
+          "fecha": "2026-12-18T17:33:00+00:00",
+          "titulo": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+          "fuente": "Deutsche Welle",
+          "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
+          "traducida": false
+        },
+        {
+          "id": "c9094b533276d88f0e32",
+          "fecha": "2026-12-18T17:22:12+00:00",
+          "titulo": "Israel advances approval for more settler homes in the West Bank",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/israel-advances-approval-for-more-settler-homes-in-the-west-bank/article71832529.ece",
+          "traducida": false
+        },
+        {
+          "id": "c0c75ce481783ce1ab73",
+          "fecha": "2026-12-18T17:17:44+00:00",
+          "titulo": "Miliband warns US against renewing hostilities against Iran",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+          "traducida": false
+        },
+        {
+          "id": "0da433588fc01a3c0ee3",
+          "fecha": "2026-12-18T17:00:44+00:00",
+          "titulo": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+          "traducida": false
+        },
+        {
+          "id": "00ff52cd76d240fe410d",
+          "fecha": "2026-12-18T16:58:22+00:00",
+          "titulo": "Houthis launch attacks on Saudi Arabia’s energy sites — military spokesman",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2238117",
+          "traducida": false
+        },
         {
           "id": "1e2af6fbbb3897830d52",
           "fecha": "2026-12-18T16:35:11+00:00",
@@ -707,67 +755,67 @@
           "fuente": "Euronews",
           "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
           "traducida": false
-        },
-        {
-          "id": "aa33617a2785e7bb0a10",
-          "fecha": "2026-12-18T09:25:52+00:00",
-          "titulo": "Iran warns over high gas consumption, extends online classes amid shortages",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/iran-warns-over-high-gas-consumption-extends-online-classes-amid-shortages/article71830468.ece",
-          "traducida": false
-        },
-        {
-          "id": "6d0ab7ba09a59c5a9d35",
-          "fecha": "2026-12-18T08:15:24+00:00",
-          "titulo": "Nepal Foreign Minister to visit Syria, Israel after four peacekeepers killed in strike",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/nepal-foreign-minister-to-visit-syria-israel-after-four-peacekeepers-killed-in-strike/article71830257.ece",
-          "traducida": false
-        },
-        {
-          "id": "f9be0d052871f9486c45",
-          "fecha": "2026-12-18T08:15:17+00:00",
-          "titulo": "Nepalis protest at Israeli embassy against strike that killed peacekeepers",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/nepalis-protest-at-israeli-embassy-against-strike-that-killed-peacekeepers/article71830081.ece",
-          "traducida": false
-        },
-        {
-          "id": "be2f3f05fa62be8a10d3",
-          "fecha": "2026-12-18T07:07:05+00:00",
-          "titulo": "Nepalis demand Israel ‘answer for the attack’ after UN peacekeepers killed in Syria",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria",
-          "traducida": false
-        },
-        {
-          "id": "c8f74c7e16a490f34a0a",
-          "fecha": "2026-12-18T01:34:24+00:00",
-          "titulo": "Two Iranian men jailed for spying on UK-based journalists",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
-          "traducida": false
-        },
-        {
-          "id": "62d6ac48f16929e4d011",
-          "fecha": "2026-12-18T00:02:32+00:00",
-          "titulo": "Air Force officer says missile strike on Iran school led him to become first known conscientious objector to Iran war - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcm9oZTd1dDNFcjJiR0pZQm05RlplNDh0OHEtQWY5UnI0eUFqcVRxR3FOVzJIQ2F2Mk1ndUo2MTUyRGs1MjdmZVdCb2Z2LVQ3WWxURHh2VWNHQTdLMkNmYll6WGdXMkFsN0tmTHFxWEFicENQajMwMUJKdGFUVlViZWg1MV9CTFBNZnczTElxdXVjN0Q5SmxDcjRINmZpaEtLLUZNVlNrYlZtYkNXRHM2YTRFZDR5Yl9aRkpJYkh5NlhUSFJWZVZSZXpEa1dJdlFHTjFBRDkyaXdtTnZYM1VNd1ZtSVY2T0VJUFZOWkNPQW9OaDljRzE5YQ?oc=5",
-          "traducida": false
         }
       ]
     },
     {
       "id": "union-europea",
       "titulo": "Unión Europea y relaciones exteriores",
-      "cantidad_archivada": 1390,
-      "nuevas_24h": 15,
+      "cantidad_archivada": 1396,
+      "nuevas_24h": 19,
       "anteriores_24h": 31,
       "dias_con_registros": 63,
-      "fecha_ultima": "2026-12-18T16:35:14+00:00",
+      "fecha_ultima": "2026-12-18T17:33:00+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "a6de5f9b9a31b5d143f5",
+          "fecha": "2026-12-18T17:33:00+00:00",
+          "titulo": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+          "fuente": "Deutsche Welle",
+          "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
+          "traducida": false
+        },
+        {
+          "id": "03e6b67bb4c40bb6c007",
+          "fecha": "2026-12-18T17:23:41+00:00",
+          "titulo": "Attentat de la rue Copernic : le Canada refuse d’extrader en France Hassan Diab, condamné à perpétuité en 2023 : « On a le coupable et on ne veut pas qu’il paie pour ses actes ? »",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/18/attentat-de-la-rue-copernic-le-canada-refuse-d-extrader-en-france-hassan-diab-condamne-a-perpetuite-en-2023-on-a-le-coupable-et-on-ne-veut-pas-qu-il-paie-pour-ses-actes_6822871_3224.html",
+          "traducida": false
+        },
+        {
+          "id": "c0c75ce481783ce1ab73",
+          "fecha": "2026-12-18T17:17:44+00:00",
+          "titulo": "Miliband warns US against renewing hostilities against Iran",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+          "traducida": false
+        },
+        {
+          "id": "8682156a31fd72038122",
+          "fecha": "2026-12-18T17:02:11+00:00",
+          "titulo": "Denmark in talks with Afghanistan over forced returns, says immigration ministry",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/2026/12/18/denmark-in-talks-with-afghanistan-over-forced-returns-says-immigration-ministry",
+          "traducida": false
+        },
+        {
+          "id": "17bb7ad2d4b7d71f93dd",
+          "fecha": "2026-12-18T17:00:04+00:00",
+          "titulo": "« Qu’ils le veuillent ou non, les partisans du “moins d’Europe” programment sa destruction »",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/18/qu-ils-le-veuillent-ou-non-les-partisans-du-moins-d-europe-programment-sa-destruction_6822864_3232.html",
+          "traducida": false
+        },
+        {
+          "id": "2731e3127124eb8e95b2",
+          "fecha": "2026-12-18T16:45:34+00:00",
+          "titulo": "La proeza del joven Hamza ‘La Douane’: de asustar a los bañistas en París a aprendiz de cocinero en el Elíseo",
+          "fuente": "El País",
+          "url": "https://elpais.com/internacional/2026-12-18/la-proeza-del-joven-hamza-la-douane-de-asustar-a-los-banistas-en-paris-a-aprendiz-de-cocinero-en-el-eliseo.html",
+          "traducida": false
+        },
         {
           "id": "ae239fb0ddcfb3bfeb96",
           "fecha": "2026-12-18T16:35:14+00:00",
@@ -959,54 +1007,6 @@
           "fuente": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
           "traducida": false
-        },
-        {
-          "id": "4431699864578531e16f",
-          "fecha": "2026-12-17T12:17:34+00:00",
-          "titulo": "Danish police seize seven reindeer from van and launch search for owner",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner",
-          "traducida": false
-        },
-        {
-          "id": "0f0eb1532d2c25e5f242",
-          "fecha": "2026-12-17T12:01:08+00:00",
-          "titulo": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-          "traducida": false
-        },
-        {
-          "id": "acfaf22a1286d2e0e5ea",
-          "fecha": "2026-12-17T11:53:58+00:00",
-          "titulo": "PM Modi holds talks with Zelenskyy, focusses on ending Ukraine war",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/pm-modi-ukrainian-president-zelenskyy-meet-in-brussels-updates/article71826799.ece",
-          "traducida": false
-        },
-        {
-          "id": "193a8cec37e4f7705487",
-          "fecha": "2026-12-17T11:34:04+00:00",
-          "titulo": "Macron - Politico",
-          "fuente": "POLITICO US",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rRTkzLW5ZbXBtOENvMGptV3cwaENVZERlMXpBRDVQbEJEMU9oUXU5eWowUFNsNEdwSXktNlZkZUZTclpsY01KWUNXNHR1Zw?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "07879e5bcd0810b7067c",
-          "fecha": "2026-12-17T11:28:24+00:00",
-          "titulo": "China abre una investigación preliminar sobre subsidios a tres empresas de la Unión Europea",
-          "fuente": "El País",
-          "url": "https://elpais.com/economia/2026-12-17/china-abre-una-investigacion-preliminar-sobre-subsidios-a-tres-empresas-de-la-union-europea.html",
-          "traducida": false
-        },
-        {
-          "id": "cb49bab944ef5376446a",
-          "fecha": "2026-12-17T11:20:19+00:00",
-          "titulo": "Star pianist Cho Seong-jin slams repeated racial profiling at German airports",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3378510/star-pianist-cho-seong-jin-slams-repeated-racial-profiling-german-airports",
-          "traducida": false
         }
       ]
     },
@@ -1015,7 +1015,7 @@
       "titulo": "Competencia estratégica Estados Unidos–China",
       "cantidad_archivada": 632,
       "nuevas_24h": 9,
-      "anteriores_24h": 16,
+      "anteriores_24h": 15,
       "dias_con_registros": 59,
       "fecha_ultima": "2026-12-18T13:17:49+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -1263,253 +1263,253 @@
       ]
     },
     {
-      "id": "onu",
-      "titulo": "Naciones Unidas y multilateralismo",
-      "cantidad_archivada": 190,
-      "nuevas_24h": 7,
-      "anteriores_24h": 8,
-      "dias_con_registros": 54,
-      "fecha_ultima": "2026-12-18T08:29:00+00:00",
+      "id": "china-taiwan",
+      "titulo": "China y Taiwán",
+      "cantidad_archivada": 103,
+      "nuevas_24h": 5,
+      "anteriores_24h": 6,
+      "dias_con_registros": 43,
+      "fecha_ultima": "2026-12-18T14:51:00+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
         {
-          "id": "d14f8cdf63582b9c72af",
-          "fecha": "2026-12-18T08:29:00+00:00",
-          "titulo": "Why UN's search for a new leader has proven to be so difficult",
+          "id": "96a7509a4ece194ae30e",
+          "fecha": "2026-12-18T14:51:00+00:00",
+          "titulo": "China warns Japan to 'stop crossing the line' on Taiwan",
           "fuente": "Deutsche Welle",
-          "url": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-world-4025-rdf",
+          "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf",
           "traducida": false
         },
         {
-          "id": "6d0ab7ba09a59c5a9d35",
-          "fecha": "2026-12-18T08:15:24+00:00",
-          "titulo": "Nepal Foreign Minister to visit Syria, Israel after four peacekeepers killed in strike",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/nepal-foreign-minister-to-visit-syria-israel-after-four-peacekeepers-killed-in-strike/article71830257.ece",
+          "id": "6112be1dde960219c1d4",
+          "fecha": "2026-12-18T13:23:51+00:00",
+          "titulo": "100 Nvidia chips stolen from Taiwan’s Foxconn, smuggled to China, Hong Kong - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaV9CUjMxT3JWb1FBN1FqYnZiTEVBdF9HdmNleGtDQmt3cmJXSXNiemFpdkhhWUlzTk15akJGWkxzRm1BdTEyWkZzbDlSdmM4X1ZiV0k3ajhOdVRGQXhMc24yVjZuVEhKQi1GLVZZWTdLNGJ2b2hnTUp4TDJHNFBJLUFQRFZ3TzE4NmZETWVQSk1UQndUVjdjR1ZqVGVZcTNCSm9kdzJ4U3V1a0EtVGVjLWRuSUVyNGk2U1BLaHZ5eWFpSF9OTzNSZkUtYTAxLWlRdWVF0gHaAUFVX3lxTFBTejJMTkdpcmdGTkRMNGo0Q19IeUwweWo1WFBxUU8zbDF2cklWaGl6b1JTeEh2QWtxeEduaUpnUGV5aXY4UTRzVTBCZlhBbF9YaTVTUGZ1aDJJNnpCemd5S00zcTVCWkxHZEwteVBocUNSbVlFZDR5UnB5dElOSWVvX2Y5a3pNUFlrR0YxZHdGeTBfZkIyamJIR0R5UF9jWDR3cEp6WmdOUWhKR0pndEhKVjNpUDZTOG90Q3ktMzN5R0pwei1UMm5GVkp5REVXaVJCRXZDUHNIU1FR?oc=5",
           "traducida": false
         },
         {
-          "id": "18994b330d8d1e7f798d",
-          "fecha": "2026-12-18T07:09:11+00:00",
-          "titulo": "United Nations to vote on drawdown of nearly 50-year peacekeeping force in Lebanon",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/united-nations-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon/article71830143.ece",
+          "id": "3e563204aeebaaa66e4d",
+          "fecha": "2026-12-18T10:14:12+00:00",
+          "titulo": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
           "traducida": false
         },
         {
-          "id": "f1cc051002ce68a6748b",
-          "fecha": "2026-12-17T21:12:56+00:00",
-          "titulo": "The United Kingdom remains committed to ensuring that UN peacekeeping is an effective tool for maintaining international peace and security: UK statement at the UN Security Council",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/government/speeches/the-united-kingdom-remains-committed-to-ensuring-that-un-peacekeeping-is-an-effective-tool-for-maintaining-international-peace-and-security-uk-stateme",
-          "traducida": false
-        },
-        {
-          "id": "99e0490806991bb98cce",
-          "fecha": "2026-12-17T17:40:59+00:00",
-          "titulo": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
+          "id": "519db907d707d6424dde",
+          "fecha": "2026-12-18T04:15:08+00:00",
+          "titulo": "Xi-Trump private dinner at G20; Chinese student’s AI solve claim: SCMP’s 7 highlights",
           "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378531/trump-fires-tammy-bruce-his-deputy-un-ambassador-official-says-following-turmoil",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378541/xi-trump-private-dinner-g20-chinese-students-ai-solve-claim-scmps-7-highlights",
           "traducida": false
         },
         {
-          "id": "b93bf9e7abe89c928f61",
-          "fecha": "2026-12-17T17:32:22+00:00",
-          "titulo": "Trump fires deputy US ambassador to UN after he reportedly grew frustrated with her",
+          "id": "3b1f51cefdf13ed70129",
+          "fecha": "2026-12-18T03:33:59+00:00",
+          "titulo": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
           "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/tammy-bruce-fired-deputy-un-ambassador",
+          "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
           "traducida": false
         },
         {
-          "id": "911571176358585e8356",
-          "fecha": "2026-12-17T17:21:06+00:00",
-          "titulo": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/government/speeches/we-hope-this-can-be-a-moment-to-reinvigorate-the-two-state-solution-and-end-the-humanitarian-crisis-in-gaza-uk-statement-at-the-un-security-council",
+          "id": "d7c1c5ee3c86b947fd40",
+          "fecha": "2026-12-17T12:45:05+00:00",
+          "titulo": "From AI chips to Xi-Trump rapport, the impact of the G20 summit in Miami",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378455/ai-chips-xi-trump-rapport-impact-g20-summit-miami",
           "traducida": false
         },
         {
-          "id": "a62689116950198bb1fa",
-          "fecha": "2026-12-17T15:41:12+00:00",
-          "titulo": "The United Kingdom supports UNDOF's important work and welcomes the renewal of the mandate for another six months: UK Explanation of Vote at the UN Security Council",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-undofs-important-work-and-welcomes-the-renewal-of-the-mandate-for-another-six-months-uk-explanation-of-vote-at-the-un-secu",
+          "id": "f13ef5c49961f4bc3f1a",
+          "fecha": "2026-12-17T11:10:44+00:00",
+          "titulo": "Japan warned to ‘stop crossing the line’ after it signs Taiwan economic pact",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378506/japan-warned-stop-crossing-line-after-it-signs-taiwan-economic-pact",
           "traducida": false
         },
         {
-          "id": "8783a3443b5b906af454",
-          "fecha": "2026-12-17T11:40:21+00:00",
-          "titulo": "Zelensky after Trump opponents’ money as he attacks US leader — Medvedev",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2236849",
+          "id": "43f57150ae8a0724acec",
+          "fecha": "2026-12-17T10:40:53+00:00",
+          "titulo": "Backlash as Japan restaurant bans Singaporeans over last-minute cancellation",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378499/backlash-japan-restaurant-bans-singaporeans-over-last-minute-cancellation",
           "traducida": false
         },
         {
-          "id": "a207bfe4a78b47ab4490",
-          "fecha": "2026-12-17T04:52:43+00:00",
-          "titulo": "UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
+          "id": "09293322a6207c212d18",
+          "fecha": "2026-12-17T08:56:10+00:00",
+          "titulo": "US bid to deny Beijing an element of surprise in Taiwan conflict stalls in Congress",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/military/article/3378458/us-bid-deny-beijing-element-surprise-taiwan-conflict-stalls-congress",
           "traducida": false
         },
         {
-          "id": "4d2884f3199eb29e7108",
-          "fecha": "2026-12-17T03:41:00+00:00",
-          "titulo": "Security Council continues to be in deadlock over next UN chief",
-          "fuente": "Deutsche Welle",
-          "url": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf",
-          "traducida": false
-        },
-        {
-          "id": "79b2e5b2f7b0bc183ffe",
-          "fecha": "2026-12-16T21:41:46+00:00",
-          "titulo": "Prospect of leaderless UN exposes deep divisions and protracted procedures",
+          "id": "2708d71e2723fa86c6f7",
+          "fecha": "2026-12-17T04:40:14+00:00",
+          "titulo": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
           "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures",
+          "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
           "traducida": false
         },
         {
-          "id": "24abd7c60d11ca554f82",
-          "fecha": "2026-12-16T20:39:39+00:00",
-          "titulo": "UN chief advises successor to remain independent",
+          "id": "73bc339de73c24c69cb4",
+          "fecha": "2026-12-16T22:00:12+00:00",
+          "titulo": "A reunified Taiwan could keep its electoral practices, mainland Chinese academics suggest",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/politics/article/3378308/reunified-taiwan-could-keep-its-electoral-practices-mainland-academics-suggest",
+          "traducida": false
+        },
+        {
+          "id": "6e82bf4e61f07ad48391",
+          "fecha": "2026-12-16T16:42:00+00:00",
+          "titulo": "China says Trump pledged chips, slammed Taiwan during Xi dinner - Politico",
+          "fuente": "POLITICO US",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOG1lU0JPcDczWm5BS3cyNWxzaXpZemMtWE8tbGR4Wk1jVkFNcGdNT2pKakZhNnYxdno3MC1XT1pUcHUyYmQ5c0xXYTVEX3ZNdm1pTi1XeGk5ZlhvUy1KU1RxSm43VDlrbnoyVVdRdExqdVYxbUIwQjBCeFRvM0hySjlDS1JseVY0OUxVeTA4UGE1U2ZWYkRKeQ?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "518c6a4a08cd1ab5df55",
+          "fecha": "2026-12-16T14:00:09+00:00",
+          "titulo": "Will Trump’s olive branches on chips and Taiwan survive the new Congress?",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378353/will-trumps-olive-branches-chips-and-taiwan-survive-new-congress",
+          "traducida": false
+        },
+        {
+          "id": "03871bd09af82aab33f9",
+          "fecha": "2026-12-16T08:00:15+00:00",
+          "titulo": "G20 summit day 2 highlights: Xi-Trump dinner, ‘Doral Declaration’ minus Brazil, and more",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378280/g20-summit-day-2-highlights-xi-trump-dinner-doral-declaration-minus-brazil-and-more",
+          "traducida": false
+        },
+        {
+          "id": "1e1e02fff6eb67dc087b",
+          "fecha": "2026-12-16T05:48:36+00:00",
+          "titulo": "Trump-Xi private dinner at G20",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378272/trump-xi-private-dinner-g20",
+          "traducida": false
+        },
+        {
+          "id": "090f28c8b64994659d1f",
+          "fecha": "2026-12-16T05:20:20+00:00",
+          "titulo": "Xi, Trump talk chip exports and Taiwan at dinner: our G20 takeaways",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways",
+          "traducida": false
+        },
+        {
+          "id": "b0d1cd1df2b7f8997e59",
+          "fecha": "2026-12-15T20:40:05+00:00",
+          "titulo": "Xi Jinping and Japan’s Sanae Takaichi speak for 90 seconds in rare encounter at G20 summit",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378227/xi-jinping-and-japans-takaichi-speak-90-seconds-rare-encounter-g20-summit",
+          "traducida": false
+        },
+        {
+          "id": "40ed923a7b965ca60eaf",
+          "fecha": "2026-12-15T14:50:51+00:00",
+          "titulo": "US ‘willing’ to export more chips to China, Trump tells Xi at Miami dinner: Xinhua",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit",
+          "traducida": false
+        },
+        {
+          "id": "8d9c1651ac97700b2de7",
+          "fecha": "2026-12-15T12:28:36+00:00",
+          "titulo": "US will not sacrifice its own interests for Taiwan’s sake, says Chinese Defense Ministry",
           "fuente": "TASS",
-          "url": "https://tass.com/world/2236531",
+          "url": "https://tass.com/world/2235367",
           "traducida": false
         },
         {
-          "id": "1f21b1503fdf162fd2e3",
-          "fecha": "2026-12-16T20:08:52+00:00",
-          "titulo": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+          "id": "b7c77a15d7881b749e00",
+          "fecha": "2026-12-15T01:00:06+00:00",
+          "titulo": "Taiwan investigates 47 rooftop navigation units, flagging potential PLA use",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/politics/article/3378031/taiwan-investigates-47-rooftop-navigation-units-flagging-potential-pla-use",
+          "traducida": false
+        },
+        {
+          "id": "012ef99445f3b56fbf42",
+          "fecha": "2026-12-13T10:02:17+00:00",
+          "titulo": "Taiwan quadruples US advisory budget to embed Pentagon expertise year-round",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/military/article/3377892/taiwan-quadruples-us-advisory-budget-embed-pentagon-expertise-year-round",
+          "traducida": false
+        },
+        {
+          "id": "aabb18b22ecbf6ed8b38",
+          "fecha": "2026-12-11T19:39:46+00:00",
+          "titulo": "US voters want engagement with Beijing, not a war over Taiwan, new poll finds",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/article/3377808/us-voters-want-engagement-beijing-not-war-over-taiwan-new-poll-finds",
+          "traducida": false
+        },
+        {
+          "id": "b2ab2ea3f08e81a875c9",
+          "fecha": "2026-12-09T09:00:09+00:00",
+          "titulo": "Taiwan bars 2 Shanghai officials from Taipei forum, clears vice-mayor",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/politics/article/3377407/taiwan-bars-two-shanghai-officials-taipei-forum-clears-vice-mayor",
+          "traducida": false
+        },
+        {
+          "id": "0b2b56a4231d541ebb18",
+          "fecha": "2026-12-07T11:00:12+00:00",
+          "titulo": "KMT lawmaker sparks row with plans to cut Taiwan’s defence funding",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/military/article/3377113/kmt-lawmaker-sparks-row-plans-cut-taiwans-defence-funding",
+          "traducida": false
+        },
+        {
+          "id": "71c5da69ff66aa1665f8",
+          "fecha": "2026-12-07T10:09:01+00:00",
+          "titulo": "Taiwan mulls tighter chip export controls amid U.S. efforts to curb shipments to China",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/taiwan-mulls-tighter-chip-export-controls-amid-us-efforts-to-curb-shipments-to-china/article71786466.ece",
+          "traducida": false
+        },
+        {
+          "id": "8440a54e9622452aa219",
+          "fecha": "2026-12-06T13:53:35+00:00",
+          "titulo": "Taiwan detects Chinese military aircraft, ships as President vows to protect island's sovereignty",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/taiwan-detects-chinese-military-aircraft-ships-as-president-vows-to-protect-islands-sovereignty/article71783915.ece",
+          "traducida": false
+        },
+        {
+          "id": "2644c6bd0d3ef696cd0c",
+          "fecha": "2026-12-04T21:52:05+00:00",
+          "titulo": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+          "traducida": false
+        },
+        {
+          "id": "c54f5fe30512737c4c3c",
+          "fecha": "2026-12-01T21:30:08+00:00",
+          "titulo": "For Beijing, Taiwan’s election results are both half empty and half full",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/opinion/asia-opinion/article/3376274/beijing-taiwans-election-results-are-both-half-empty-and-half-full",
+          "traducida": false
+        },
+        {
+          "id": "0a864a5599b67b1c5b96",
+          "fecha": "2026-11-30T05:53:11+00:00",
+          "titulo": "La Papouasie-Nouvelle-Guinée ferme le bureau de représentation de Taïwan pour obtenir le soutien de la Chine sur un dossier sensible à l’ONU",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/30/la-papouasie-nouvelle-guinee-ferme-le-bureau-de-representation-de-taiwan-pour-obtenir-le-soutien-de-la-chine-sur-un-dossier-sensible-a-l-onu_6816601_3210.html",
+          "traducida": false
+        },
+        {
+          "id": "4cf16f9b8f2ee9c80d37",
+          "fecha": "2026-11-30T04:47:46+00:00",
+          "titulo": "PNG leader says he closed Taiwan office to win China’s UN backing",
           "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "7ce1b6da6edf3d106962",
-          "fecha": "2026-12-16T17:27:29+00:00",
-          "titulo": "Peace operations need credible exit strategies and clear partnerships from day one: UK statement at the UN Security Council",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/government/speeches/peace-operations-need-credible-exit-strategies-and-clear-partnerships-from-day-one-uk-statement-at-the-un-security-council",
-          "traducida": false
-        },
-        {
-          "id": "7c6378c8f1b4e65a0d30",
-          "fecha": "2026-12-16T16:47:45+00:00",
-          "titulo": "Israeli artillery hits a UN facility in Syria, killing 2 Nepalese peacekeepers",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria",
-          "traducida": false
-        },
-        {
-          "id": "ed6f2b32baa820d2fcfd",
-          "fecha": "2026-12-16T16:31:39+00:00",
-          "titulo": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-          "traducida": false
-        },
-        {
-          "id": "710ef4d342ec47529ba2",
-          "fecha": "2026-12-16T04:45:00+00:00",
-          "titulo": "Se agota el tiempo en la carrera por la ONU: el bloqueo de las potencias aumenta la posibilidad de un liderazgo interino",
-          "fuente": "El País",
-          "url": "https://elpais.com/internacional/2026-12-16/se-agota-el-tiempo-en-la-carrera-por-la-onu-el-bloqueo-de-las-potencias-aumenta-la-posibilidad-de-un-liderazgo-interino.html",
-          "traducida": false
-        },
-        {
-          "id": "2f791121b6cdfcb4b228",
-          "fecha": "2026-12-15T21:18:27+00:00",
-          "titulo": "The challenge before us is not simply to recognise young people's contribution to peace, but to support it: UK statement at the UN Security Council",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/government/speeches/the-challenge-before-us-is-not-simply-to-recognise-young-peoples-contribution-to-peace-but-to-support-it-uk-statement-at-the-un-security-council",
-          "traducida": false
-        },
-        {
-          "id": "805e5098a08f81b65324",
-          "fecha": "2026-12-15T16:32:13+00:00",
-          "titulo": "The Libyan people seek a democratic choice, stability and economic opportunity: UK statement at the UN Security Council",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/government/speeches/the-libyan-people-seek-a-democratic-choice-stability-and-economic-opportunity-uk-statement-at-the-un-security-council",
-          "traducida": false
-        },
-        {
-          "id": "80f6bbbb7347e99fd46b",
-          "fecha": "2026-12-15T15:50:00+00:00",
-          "titulo": "Syria has made substantial progress towards eliminating the Assad regime's chemical weapons programme: UK statement at the UN Security Council",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/government/speeches/syria-has-made-substantial-progress-towards-eliminating-the-assad-regimes-chemical-weapons-programme-uk-statement-at-the-un-security-council",
-          "traducida": false
-        },
-        {
-          "id": "fd98d2425464ec37cc10",
-          "fecha": "2026-12-15T09:26:16+00:00",
-          "titulo": "Iran threatens US warships as it says blockade-breaking has begun",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun",
-          "traducida": false
-        },
-        {
-          "id": "ccefb4bd2c616c5f2300",
-          "fecha": "2026-12-15T09:00:22+00:00",
-          "titulo": "G20 no longer useful platform — Medvedev",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2235191",
-          "traducida": false
-        },
-        {
-          "id": "3293407bf49e5833d1d6",
-          "fecha": "2026-12-15T02:18:29+00:00",
-          "titulo": "Guterres laments deepening conflict and division in farewell to United Nations",
-          "fuente": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
-          "traducida": false
-        },
-        {
-          "id": "2eac13a7ba3edd05b51f",
-          "fecha": "2026-12-15T00:35:00+00:00",
-          "titulo": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – as it happened",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
-          "traducida": false
-        },
-        {
-          "id": "cb593677d3a649a43595",
-          "fecha": "2026-12-14T20:51:41+00:00",
-          "titulo": "UAE to support UN OCHA work in Nepal and Colombia",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/uae-to-support-un-ocha-work-in-nepal-and-colombia/article71815569.ece",
-          "traducida": false
-        },
-        {
-          "id": "73ab91a1e8d4590a72d0",
-          "fecha": "2026-12-14T20:00:04+00:00",
-          "titulo": "Iran has not yet responded to US Vice President’s letter — senior security official",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2235015",
-          "traducida": false
-        },
-        {
-          "id": "5829ff1027bfd4830ac4",
-          "fecha": "2026-12-14T19:03:39+00:00",
-          "titulo": "Ukraine conflict concerns Donbass peoples' right to self-determination — Putin",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2234943",
-          "traducida": false
-        },
-        {
-          "id": "1cd26ad2fdfda82b632f",
-          "fecha": "2026-12-14T18:57:04+00:00",
-          "titulo": "Russian diplomat warns Europe against talking about nuclear standoff with Russia",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2234991",
-          "traducida": false
-        },
-        {
-          "id": "ece7da1cdae411c1528b",
-          "fecha": "2026-12-14T18:52:53+00:00",
-          "titulo": "Russia ready to formalize security guarantees for itself, Ukraine, Europe — diplomat",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2235001",
+          "url": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
           "traducida": false
         }
       ]
@@ -1518,7 +1518,7 @@
       "id": "suramerica",
       "titulo": "Sudamérica: integración y política exterior",
       "cantidad_archivada": 520,
-      "nuevas_24h": 5,
+      "nuevas_24h": 4,
       "anteriores_24h": 5,
       "dias_con_registros": 62,
       "fecha_ultima": "2026-12-18T16:00:12+00:00",
@@ -1767,253 +1767,253 @@
       ]
     },
     {
-      "id": "china-taiwan",
-      "titulo": "China y Taiwán",
-      "cantidad_archivada": 102,
+      "id": "onu",
+      "titulo": "Naciones Unidas y multilateralismo",
+      "cantidad_archivada": 190,
       "nuevas_24h": 4,
-      "anteriores_24h": 6,
-      "dias_con_registros": 43,
-      "fecha_ultima": "2026-12-18T14:51:00+00:00",
+      "anteriores_24h": 10,
+      "dias_con_registros": 54,
+      "fecha_ultima": "2026-12-18T08:29:00+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
         {
-          "id": "96a7509a4ece194ae30e",
-          "fecha": "2026-12-18T14:51:00+00:00",
-          "titulo": "China warns Japan to 'stop crossing the line' on Taiwan",
+          "id": "d14f8cdf63582b9c72af",
+          "fecha": "2026-12-18T08:29:00+00:00",
+          "titulo": "Why UN's search for a new leader has proven to be so difficult",
           "fuente": "Deutsche Welle",
-          "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf",
+          "url": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-world-4025-rdf",
           "traducida": false
         },
         {
-          "id": "3e563204aeebaaa66e4d",
-          "fecha": "2026-12-18T10:14:12+00:00",
-          "titulo": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+          "id": "6d0ab7ba09a59c5a9d35",
+          "fecha": "2026-12-18T08:15:24+00:00",
+          "titulo": "Nepal Foreign Minister to visit Syria, Israel after four peacekeepers killed in strike",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/nepal-foreign-minister-to-visit-syria-israel-after-four-peacekeepers-killed-in-strike/article71830257.ece",
+          "traducida": false
+        },
+        {
+          "id": "18994b330d8d1e7f798d",
+          "fecha": "2026-12-18T07:09:11+00:00",
+          "titulo": "United Nations to vote on drawdown of nearly 50-year peacekeeping force in Lebanon",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/united-nations-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon/article71830143.ece",
+          "traducida": false
+        },
+        {
+          "id": "f1cc051002ce68a6748b",
+          "fecha": "2026-12-17T21:12:56+00:00",
+          "titulo": "The United Kingdom remains committed to ensuring that UN peacekeeping is an effective tool for maintaining international peace and security: UK statement at the UN Security Council",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/the-united-kingdom-remains-committed-to-ensuring-that-un-peacekeeping-is-an-effective-tool-for-maintaining-international-peace-and-security-uk-stateme",
+          "traducida": false
+        },
+        {
+          "id": "99e0490806991bb98cce",
+          "fecha": "2026-12-17T17:40:59+00:00",
+          "titulo": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378531/trump-fires-tammy-bruce-his-deputy-un-ambassador-official-says-following-turmoil",
+          "traducida": false
+        },
+        {
+          "id": "b93bf9e7abe89c928f61",
+          "fecha": "2026-12-17T17:32:22+00:00",
+          "titulo": "Trump fires deputy US ambassador to UN after he reportedly grew frustrated with her",
           "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/tammy-bruce-fired-deputy-un-ambassador",
           "traducida": false
         },
         {
-          "id": "519db907d707d6424dde",
-          "fecha": "2026-12-18T04:15:08+00:00",
-          "titulo": "Xi-Trump private dinner at G20; Chinese student’s AI solve claim: SCMP’s 7 highlights",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378541/xi-trump-private-dinner-g20-chinese-students-ai-solve-claim-scmps-7-highlights",
+          "id": "911571176358585e8356",
+          "fecha": "2026-12-17T17:21:06+00:00",
+          "titulo": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/we-hope-this-can-be-a-moment-to-reinvigorate-the-two-state-solution-and-end-the-humanitarian-crisis-in-gaza-uk-statement-at-the-un-security-council",
           "traducida": false
         },
         {
-          "id": "3b1f51cefdf13ed70129",
-          "fecha": "2026-12-18T03:33:59+00:00",
-          "titulo": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+          "id": "a62689116950198bb1fa",
+          "fecha": "2026-12-17T15:41:12+00:00",
+          "titulo": "The United Kingdom supports UNDOF's important work and welcomes the renewal of the mandate for another six months: UK Explanation of Vote at the UN Security Council",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-undofs-important-work-and-welcomes-the-renewal-of-the-mandate-for-another-six-months-uk-explanation-of-vote-at-the-un-secu",
           "traducida": false
         },
         {
-          "id": "d7c1c5ee3c86b947fd40",
-          "fecha": "2026-12-17T12:45:05+00:00",
-          "titulo": "From AI chips to Xi-Trump rapport, the impact of the G20 summit in Miami",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378455/ai-chips-xi-trump-rapport-impact-g20-summit-miami",
-          "traducida": false
-        },
-        {
-          "id": "f13ef5c49961f4bc3f1a",
-          "fecha": "2026-12-17T11:10:44+00:00",
-          "titulo": "Japan warned to ‘stop crossing the line’ after it signs Taiwan economic pact",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378506/japan-warned-stop-crossing-line-after-it-signs-taiwan-economic-pact",
-          "traducida": false
-        },
-        {
-          "id": "43f57150ae8a0724acec",
-          "fecha": "2026-12-17T10:40:53+00:00",
-          "titulo": "Backlash as Japan restaurant bans Singaporeans over last-minute cancellation",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378499/backlash-japan-restaurant-bans-singaporeans-over-last-minute-cancellation",
-          "traducida": false
-        },
-        {
-          "id": "09293322a6207c212d18",
-          "fecha": "2026-12-17T08:56:10+00:00",
-          "titulo": "US bid to deny Beijing an element of surprise in Taiwan conflict stalls in Congress",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/military/article/3378458/us-bid-deny-beijing-element-surprise-taiwan-conflict-stalls-congress",
-          "traducida": false
-        },
-        {
-          "id": "2708d71e2723fa86c6f7",
-          "fecha": "2026-12-17T04:40:14+00:00",
-          "titulo": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
-          "traducida": false
-        },
-        {
-          "id": "73bc339de73c24c69cb4",
-          "fecha": "2026-12-16T22:00:12+00:00",
-          "titulo": "A reunified Taiwan could keep its electoral practices, mainland Chinese academics suggest",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/politics/article/3378308/reunified-taiwan-could-keep-its-electoral-practices-mainland-academics-suggest",
-          "traducida": false
-        },
-        {
-          "id": "6e82bf4e61f07ad48391",
-          "fecha": "2026-12-16T16:42:00+00:00",
-          "titulo": "China says Trump pledged chips, slammed Taiwan during Xi dinner - Politico",
-          "fuente": "POLITICO US",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOG1lU0JPcDczWm5BS3cyNWxzaXpZemMtWE8tbGR4Wk1jVkFNcGdNT2pKakZhNnYxdno3MC1XT1pUcHUyYmQ5c0xXYTVEX3ZNdm1pTi1XeGk5ZlhvUy1KU1RxSm43VDlrbnoyVVdRdExqdVYxbUIwQjBCeFRvM0hySjlDS1JseVY0OUxVeTA4UGE1U2ZWYkRKeQ?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "518c6a4a08cd1ab5df55",
-          "fecha": "2026-12-16T14:00:09+00:00",
-          "titulo": "Will Trump’s olive branches on chips and Taiwan survive the new Congress?",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378353/will-trumps-olive-branches-chips-and-taiwan-survive-new-congress",
-          "traducida": false
-        },
-        {
-          "id": "03871bd09af82aab33f9",
-          "fecha": "2026-12-16T08:00:15+00:00",
-          "titulo": "G20 summit day 2 highlights: Xi-Trump dinner, ‘Doral Declaration’ minus Brazil, and more",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378280/g20-summit-day-2-highlights-xi-trump-dinner-doral-declaration-minus-brazil-and-more",
-          "traducida": false
-        },
-        {
-          "id": "1e1e02fff6eb67dc087b",
-          "fecha": "2026-12-16T05:48:36+00:00",
-          "titulo": "Trump-Xi private dinner at G20",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378272/trump-xi-private-dinner-g20",
-          "traducida": false
-        },
-        {
-          "id": "090f28c8b64994659d1f",
-          "fecha": "2026-12-16T05:20:20+00:00",
-          "titulo": "Xi, Trump talk chip exports and Taiwan at dinner: our G20 takeaways",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways",
-          "traducida": false
-        },
-        {
-          "id": "b0d1cd1df2b7f8997e59",
-          "fecha": "2026-12-15T20:40:05+00:00",
-          "titulo": "Xi Jinping and Japan’s Sanae Takaichi speak for 90 seconds in rare encounter at G20 summit",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378227/xi-jinping-and-japans-takaichi-speak-90-seconds-rare-encounter-g20-summit",
-          "traducida": false
-        },
-        {
-          "id": "40ed923a7b965ca60eaf",
-          "fecha": "2026-12-15T14:50:51+00:00",
-          "titulo": "US ‘willing’ to export more chips to China, Trump tells Xi at Miami dinner: Xinhua",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit",
-          "traducida": false
-        },
-        {
-          "id": "8d9c1651ac97700b2de7",
-          "fecha": "2026-12-15T12:28:36+00:00",
-          "titulo": "US will not sacrifice its own interests for Taiwan’s sake, says Chinese Defense Ministry",
+          "id": "8783a3443b5b906af454",
+          "fecha": "2026-12-17T11:40:21+00:00",
+          "titulo": "Zelensky after Trump opponents’ money as he attacks US leader — Medvedev",
           "fuente": "TASS",
-          "url": "https://tass.com/world/2235367",
+          "url": "https://tass.com/politics/2236849",
           "traducida": false
         },
         {
-          "id": "b7c77a15d7881b749e00",
-          "fecha": "2026-12-15T01:00:06+00:00",
-          "titulo": "Taiwan investigates 47 rooftop navigation units, flagging potential PLA use",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/politics/article/3378031/taiwan-investigates-47-rooftop-navigation-units-flagging-potential-pla-use",
+          "id": "a207bfe4a78b47ab4490",
+          "fecha": "2026-12-17T04:52:43+00:00",
+          "titulo": "UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
           "traducida": false
         },
         {
-          "id": "012ef99445f3b56fbf42",
-          "fecha": "2026-12-13T10:02:17+00:00",
-          "titulo": "Taiwan quadruples US advisory budget to embed Pentagon expertise year-round",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/military/article/3377892/taiwan-quadruples-us-advisory-budget-embed-pentagon-expertise-year-round",
+          "id": "4d2884f3199eb29e7108",
+          "fecha": "2026-12-17T03:41:00+00:00",
+          "titulo": "Security Council continues to be in deadlock over next UN chief",
+          "fuente": "Deutsche Welle",
+          "url": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf",
           "traducida": false
         },
         {
-          "id": "aabb18b22ecbf6ed8b38",
-          "fecha": "2026-12-11T19:39:46+00:00",
-          "titulo": "US voters want engagement with Beijing, not a war over Taiwan, new poll finds",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/us/article/3377808/us-voters-want-engagement-beijing-not-war-over-taiwan-new-poll-finds",
+          "id": "79b2e5b2f7b0bc183ffe",
+          "fecha": "2026-12-16T21:41:46+00:00",
+          "titulo": "Prospect of leaderless UN exposes deep divisions and protracted procedures",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures",
           "traducida": false
         },
         {
-          "id": "b2ab2ea3f08e81a875c9",
-          "fecha": "2026-12-09T09:00:09+00:00",
-          "titulo": "Taiwan bars 2 Shanghai officials from Taipei forum, clears vice-mayor",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/politics/article/3377407/taiwan-bars-two-shanghai-officials-taipei-forum-clears-vice-mayor",
+          "id": "24abd7c60d11ca554f82",
+          "fecha": "2026-12-16T20:39:39+00:00",
+          "titulo": "UN chief advises successor to remain independent",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2236531",
           "traducida": false
         },
         {
-          "id": "0b2b56a4231d541ebb18",
-          "fecha": "2026-12-07T11:00:12+00:00",
-          "titulo": "KMT lawmaker sparks row with plans to cut Taiwan’s defence funding",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/military/article/3377113/kmt-lawmaker-sparks-row-plans-cut-taiwans-defence-funding",
-          "traducida": false
-        },
-        {
-          "id": "71c5da69ff66aa1665f8",
-          "fecha": "2026-12-07T10:09:01+00:00",
-          "titulo": "Taiwan mulls tighter chip export controls amid U.S. efforts to curb shipments to China",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/taiwan-mulls-tighter-chip-export-controls-amid-us-efforts-to-curb-shipments-to-china/article71786466.ece",
-          "traducida": false
-        },
-        {
-          "id": "8440a54e9622452aa219",
-          "fecha": "2026-12-06T13:53:35+00:00",
-          "titulo": "Taiwan detects Chinese military aircraft, ships as President vows to protect island's sovereignty",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/taiwan-detects-chinese-military-aircraft-ships-as-president-vows-to-protect-islands-sovereignty/article71783915.ece",
-          "traducida": false
-        },
-        {
-          "id": "2644c6bd0d3ef696cd0c",
-          "fecha": "2026-12-04T21:52:05+00:00",
-          "titulo": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
-          "traducida": false
-        },
-        {
-          "id": "c54f5fe30512737c4c3c",
-          "fecha": "2026-12-01T21:30:08+00:00",
-          "titulo": "For Beijing, Taiwan’s election results are both half empty and half full",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/opinion/asia-opinion/article/3376274/beijing-taiwans-election-results-are-both-half-empty-and-half-full",
-          "traducida": false
-        },
-        {
-          "id": "0a864a5599b67b1c5b96",
-          "fecha": "2026-11-30T05:53:11+00:00",
-          "titulo": "La Papouasie-Nouvelle-Guinée ferme le bureau de représentation de Taïwan pour obtenir le soutien de la Chine sur un dossier sensible à l’ONU",
-          "fuente": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/30/la-papouasie-nouvelle-guinee-ferme-le-bureau-de-representation-de-taiwan-pour-obtenir-le-soutien-de-la-chine-sur-un-dossier-sensible-a-l-onu_6816601_3210.html",
-          "traducida": false
-        },
-        {
-          "id": "4cf16f9b8f2ee9c80d37",
-          "fecha": "2026-11-30T04:47:46+00:00",
-          "titulo": "PNG leader says he closed Taiwan office to win China’s UN backing",
+          "id": "1f21b1503fdf162fd2e3",
+          "fecha": "2026-12-16T20:08:52+00:00",
+          "titulo": "Israeli strike kills four UN peacekeepers in Syria: What we know",
           "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
           "traducida": false
         },
         {
-          "id": "54293308dec9b6d271c2",
-          "fecha": "2026-11-30T04:45:09+00:00",
-          "titulo": "Taiwan local elections, Chinese engineers defy Hormuz blockade: 5 weekend reads you missed",
+          "id": "7ce1b6da6edf3d106962",
+          "fecha": "2026-12-16T17:27:29+00:00",
+          "titulo": "Peace operations need credible exit strategies and clear partnerships from day one: UK statement at the UN Security Council",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/peace-operations-need-credible-exit-strategies-and-clear-partnerships-from-day-one-uk-statement-at-the-un-security-council",
+          "traducida": false
+        },
+        {
+          "id": "7c6378c8f1b4e65a0d30",
+          "fecha": "2026-12-16T16:47:45+00:00",
+          "titulo": "Israeli artillery hits a UN facility in Syria, killing 2 Nepalese peacekeepers",
           "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/article/3376239/taiwan-local-elections-chinese-engineers-defy-hormuz-blockade-5-weekend-reads-you-missed",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria",
+          "traducida": false
+        },
+        {
+          "id": "ed6f2b32baa820d2fcfd",
+          "fecha": "2026-12-16T16:31:39+00:00",
+          "titulo": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+          "traducida": false
+        },
+        {
+          "id": "710ef4d342ec47529ba2",
+          "fecha": "2026-12-16T04:45:00+00:00",
+          "titulo": "Se agota el tiempo en la carrera por la ONU: el bloqueo de las potencias aumenta la posibilidad de un liderazgo interino",
+          "fuente": "El País",
+          "url": "https://elpais.com/internacional/2026-12-16/se-agota-el-tiempo-en-la-carrera-por-la-onu-el-bloqueo-de-las-potencias-aumenta-la-posibilidad-de-un-liderazgo-interino.html",
+          "traducida": false
+        },
+        {
+          "id": "2f791121b6cdfcb4b228",
+          "fecha": "2026-12-15T21:18:27+00:00",
+          "titulo": "The challenge before us is not simply to recognise young people's contribution to peace, but to support it: UK statement at the UN Security Council",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/the-challenge-before-us-is-not-simply-to-recognise-young-peoples-contribution-to-peace-but-to-support-it-uk-statement-at-the-un-security-council",
+          "traducida": false
+        },
+        {
+          "id": "805e5098a08f81b65324",
+          "fecha": "2026-12-15T16:32:13+00:00",
+          "titulo": "The Libyan people seek a democratic choice, stability and economic opportunity: UK statement at the UN Security Council",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/the-libyan-people-seek-a-democratic-choice-stability-and-economic-opportunity-uk-statement-at-the-un-security-council",
+          "traducida": false
+        },
+        {
+          "id": "80f6bbbb7347e99fd46b",
+          "fecha": "2026-12-15T15:50:00+00:00",
+          "titulo": "Syria has made substantial progress towards eliminating the Assad regime's chemical weapons programme: UK statement at the UN Security Council",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/syria-has-made-substantial-progress-towards-eliminating-the-assad-regimes-chemical-weapons-programme-uk-statement-at-the-un-security-council",
+          "traducida": false
+        },
+        {
+          "id": "fd98d2425464ec37cc10",
+          "fecha": "2026-12-15T09:26:16+00:00",
+          "titulo": "Iran threatens US warships as it says blockade-breaking has begun",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun",
+          "traducida": false
+        },
+        {
+          "id": "ccefb4bd2c616c5f2300",
+          "fecha": "2026-12-15T09:00:22+00:00",
+          "titulo": "G20 no longer useful platform — Medvedev",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2235191",
+          "traducida": false
+        },
+        {
+          "id": "3293407bf49e5833d1d6",
+          "fecha": "2026-12-15T02:18:29+00:00",
+          "titulo": "Guterres laments deepening conflict and division in farewell to United Nations",
+          "fuente": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+          "traducida": false
+        },
+        {
+          "id": "2eac13a7ba3edd05b51f",
+          "fecha": "2026-12-15T00:35:00+00:00",
+          "titulo": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – as it happened",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+          "traducida": false
+        },
+        {
+          "id": "cb593677d3a649a43595",
+          "fecha": "2026-12-14T20:51:41+00:00",
+          "titulo": "UAE to support UN OCHA work in Nepal and Colombia",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/uae-to-support-un-ocha-work-in-nepal-and-colombia/article71815569.ece",
+          "traducida": false
+        },
+        {
+          "id": "73ab91a1e8d4590a72d0",
+          "fecha": "2026-12-14T20:00:04+00:00",
+          "titulo": "Iran has not yet responded to US Vice President’s letter — senior security official",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2235015",
+          "traducida": false
+        },
+        {
+          "id": "5829ff1027bfd4830ac4",
+          "fecha": "2026-12-14T19:03:39+00:00",
+          "titulo": "Ukraine conflict concerns Donbass peoples' right to self-determination — Putin",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2234943",
+          "traducida": false
+        },
+        {
+          "id": "1cd26ad2fdfda82b632f",
+          "fecha": "2026-12-14T18:57:04+00:00",
+          "titulo": "Russian diplomat warns Europe against talking about nuclear standoff with Russia",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2234991",
+          "traducida": false
+        },
+        {
+          "id": "ece7da1cdae411c1528b",
+          "fecha": "2026-12-14T18:52:53+00:00",
+          "titulo": "Russia ready to formalize security guarantees for itself, Ukraine, Europe — diplomat",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2235001",
           "traducida": false
         }
       ]
