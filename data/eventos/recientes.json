@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-18T16:47:31.818031+00:00",
+  "created_utc": "2026-12-18T16:58:26.330251+00:00",
   "events": [
     {
       "id": "a-44995225fecf231835a0",
@@ -1473,6 +1473,53 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-bcbc55b6dab322d1ac87",
+      "fecha": "2026-12-18",
+      "titulo_fuente": "US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk",
+      "region": "Perú",
+      "temas": [
+        "Seguridad y conflictos",
+        "Comercio y finanzas",
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "bcbc55b6dab322d1ac87",
+          "titulo_original": "US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk",
+          "titulo_es": "",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-18T16:45:20+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "It is one of Congress’s last legislative acts before the Democrats take control of both chambers in the new year The US Senate passed a multibillion-dollar farm bill to aid farmers who have been suffering economic losses for several years due to global conflicts, the climate crisis, rising inflation and Donald Trump’s tariff policy . In one of its final legislative acts before the new Democratic-majority Congress takes office, the Senate voted 88",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Comercio y finanzas, Energía y clima"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-b054ced0f344acc6ec6b",
       "fecha": "2026-12-18",
       "titulo_fuente": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit avoir proposé à Donald Trump d’allonger le cessez-le-feu",
@@ -1648,6 +1695,51 @@
       "motivos_seleccion": [
         "Actores relevantes: Rusia",
         "Ámbito: Diplomacia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-41281fd0f73f29229a77",
+      "fecha": "2026-12-18",
+      "titulo_fuente": "Russian strike sets wooden Ukrainian church ablaze",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "41281fd0f73f29229a77",
+          "titulo_original": "Russian strike sets wooden Ukrainian church ablaze",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-18T16:17:39+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -5109,51 +5201,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-3f61254656d57c1d315d",
-      "fecha": "2026-12-17",
-      "titulo_fuente": "US House votes to approve Chinese car ban, sends to Trump",
-      "region": "China",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "3f61254656d57c1d315d",
-          "titulo_original": "US House votes to approve Chinese car ban, sends to Trump",
-          "titulo_es": "",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-17T18:11:21+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The US ⁠House overwhelmingly passed legislation on Thursday ⁠that would ban Chinese cars until at least 2042 over national security and job concerns, sending the most significant US vehicle legislation in decades to President Donald Trump. The legislation approved by the House on a 405-7 vote was unanimously ‌approved by the Senate on Wednesday. It would allow the Commerce Department to extend the ban indefinitely on national security grounds and",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "China"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: China, Estados Unidos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-ece50441735fabfc2fb1",
       "fecha": "2026-12-18",
       "titulo_fuente": "Luigi Mangione to be sentenced over killing of UnitedHealthcare CEO Brian Thompson – live",
@@ -5375,6 +5422,135 @@
       "prioridad_orientativa": 3,
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-10b15d411f528e8b7c0b",
+      "fecha": "2026-12-18",
+      "titulo_fuente": "L’Union européenne relance sa coopération sécuritaire au Sahel, malgré ses divisions",
+      "region": "África",
+      "temas": [
+        "Organismos multilaterales"
+      ],
+      "noticias": [
+        {
+          "id": "10b15d411f528e8b7c0b",
+          "titulo_original": "L’Union européenne relance sa coopération sécuritaire au Sahel, malgré ses divisions",
+          "titulo_es": "",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/l-union-europeenne-relance-sa-cooperation-securitaire-au-sahel-malgre-ses-divisions_6822862_3210.html",
+          "fuente": "Le Monde",
+          "pais": "Francia",
+          "fecha": "2026-12-18T16:45:44+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Cette nouvelle alliance, baptisée « Eusdi Sahel » n’interviendra pas directement dans les opérations de sécurité, qui resteront du ressort des forces locales, mais elle prévoit de les former et de leur fournir des conseils stratégiques.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Le Monde"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Institucionalismo liberal",
+        "pregunta": "¿Qué reglas, mecanismos de cooperación y límites institucionales afectan la decisión?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Organismos multilaterales"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-1e2af6fbbb3897830d52",
+      "fecha": "2026-12-18",
+      "titulo_fuente": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+      "region": "Oriente Medio",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "1e2af6fbbb3897830d52",
+          "titulo_original": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-18T16:35:11+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Israel",
+        "Palestina"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Israel"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-0b275bd234be7de6925d",
+      "fecha": "2026-12-18",
+      "titulo_fuente": "UK mosques warned to stay vigilant after bomb threats: What we know",
+      "region": "Europa",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "0b275bd234be7de6925d",
+          "titulo_original": "UK mosques warned to stay vigilant after bomb threats: What we know",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-18T16:34:30+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
         "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
@@ -6730,180 +6906,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: Rusia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-a2aaf69f8580b7f0920e",
-      "fecha": "2026-12-18",
-      "titulo_fuente": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "a2aaf69f8580b7f0920e",
-          "titulo_original": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
-          "titulo_es": "",
-          "url": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
-          "fuente": "Euronews",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-18T13:29:15+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Rescuers had advanced about 2.9 kilometres into the mine by early Friday before operations were suspended due to a damaged ventilation system, the company said.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Euronews"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: India"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-3d2a09676dea81898354",
-      "fecha": "2026-12-18",
-      "titulo_fuente": "Israeli forces fire stun grenades at Al Jazeera crew",
-      "region": "Oriente Medio",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "3d2a09676dea81898354",
-          "titulo_original": "Israeli forces fire stun grenades at Al Jazeera crew",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-12-18T13:27:16+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Israeli forces fire stun grenades at Al Jazeera crew",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera"
-      ],
-      "actores_mencionados": [
-        "Israel"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Israel"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-434dc178d9e873446ae4",
-      "fecha": "2026-12-18",
-      "titulo_fuente": "Military activity raises risk of nuclear accident at Zaporozhye plant — IAEA chief",
-      "region": "Internacional",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "434dc178d9e873446ae4",
-          "titulo_original": "Military activity raises risk of nuclear accident at Zaporozhye plant — IAEA chief",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2237813",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-18T13:17:28+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "According to the statement, the IAEA team observed a drone flying over the plant's protected area during an inspection walkdown and quickly took cover while security personnel attempted to shoot it down",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-a31fa80aa520341613ff",
-      "fecha": "2026-12-18",
-      "titulo_fuente": "China developing 'smart' rifle that uses AI aiming — newspaper",
-      "region": "China",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "a31fa80aa520341613ff",
-          "titulo_original": "China developing 'smart' rifle that uses AI aiming — newspaper",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2237809",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-18T13:07:42+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "As long as a target can be seen through the gun’s sight, the gun will detect, identify and lock on to the target, and fire automatically, the newspaper noted",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "China"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: China"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
