@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-18T16:30:56.619683+00:00",
+  "created_utc": "2026-12-18T16:47:31.818031+00:00",
   "events": [
     {
       "id": "a-44995225fecf231835a0",
@@ -1473,24 +1473,69 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-d575a274b8bf1bdffa87",
-      "fecha": "2026-12-17",
-      "titulo_fuente": "Ukraine drafts 230,000 troops, covering half its 2026 losses — Russian defense chief",
+      "id": "a-b054ced0f344acc6ec6b",
+      "fecha": "2026-12-18",
+      "titulo_fuente": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit avoir proposé à Donald Trump d’allonger le cessez-le-feu",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "b054ced0f344acc6ec6b",
+          "titulo_original": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit avoir proposé à Donald Trump d’allonger le cessez-le-feu",
+          "titulo_es": "",
+          "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-volodymyr-zelensky-dit-avoir-propose-a-donald-trump-d-allonger-le-cessez-le-feu_6821338_3210.html",
+          "fuente": "Le Monde",
+          "pais": "Francia",
+          "fecha": "2026-12-18T16:34:20+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Les trois trêves entre la Russie et l’Ukraine prévues entre fin décembre et début janvier offrent une « très bonne chance » pour un cessez-le-feu permanent en Ukraine, à condition que la Russie le souhaite, estime le président ukrainien.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Le Monde"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos, Ucrania"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-fc9b865bd6a42679ad45",
+      "fecha": "2026-12-18",
+      "titulo_fuente": "Coal mining in Russia can reach 444-449 mln tons next year",
       "region": "Rusia-Ucrania",
       "temas": [
         "Seguridad y conflictos"
       ],
       "noticias": [
         {
-          "id": "d575a274b8bf1bdffa87",
-          "titulo_original": "Ukraine drafts 230,000 troops, covering half its 2026 losses — Russian defense chief",
+          "id": "fc9b865bd6a42679ad45",
+          "titulo_original": "Coal mining in Russia can reach 444-449 mln tons next year",
           "titulo_es": "",
-          "url": "https://tass.com/politics/2237373",
+          "url": "https://tass.com/economy/2238113",
           "fuente": "TASS",
           "pais": "Rusia",
-          "fecha": "2026-12-17T17:52:58+00:00",
+          "fecha": "2026-12-18T16:33:46+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "According to Russian army data, Ukrainian forces are currently at 57% of full strength and combat battalions at 45%",
+          "resumen_original": "Production is shifting eastward, with Yakutia moving into second place behind Kuzbass in terms of coal output",
           "resumen_es": ""
         }
       ],
@@ -1498,8 +1543,7 @@
         "TASS"
       ],
       "actores_mencionados": [
-        "Rusia",
-        "Ucrania"
+        "Rusia"
       ],
       "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
@@ -1510,10 +1554,100 @@
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
+      "prioridad_orientativa": 4,
       "motivos_seleccion": [
-        "Actores relevantes: Rusia, Ucrania",
+        "Actores relevantes: Rusia",
         "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-abd5bd53c40f93860e31",
+      "fecha": "2026-12-18",
+      "titulo_fuente": "Saudi-linked oil tanker still afloat but on fire off Djibouti, maritime monitor says",
+      "region": "Oriente Medio",
+      "temas": [
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "abd5bd53c40f93860e31",
+          "titulo_original": "Saudi-linked oil tanker still afloat but on fire off Djibouti, maritime monitor says",
+          "titulo_es": "",
+          "url": "https://www.thehindu.com/news/international/saudi-linked-oil-tanker-still-afloat-but-on-fire-off-djibouti-maritime-monitor-says/article71832453.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2026-12-18T16:33:01+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "India's Ministry of External Affairs said on Thursday (December 17, 2026) that two of the 12 Indian nationals aboard were feared missing and that the Indian Navy was taking part in the search",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Hindu"
+      ],
+      "actores_mencionados": [
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia y gobernanza global",
+        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: India",
+        "Ámbito: Energía y clima"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-e335fc89d89fd1e3c3d0",
+      "fecha": "2026-12-18",
+      "titulo_fuente": "EAEU leaders to discuss Armenia’s future in organization — Russian diplomat",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Diplomacia"
+      ],
+      "noticias": [
+        {
+          "id": "e335fc89d89fd1e3c3d0",
+          "titulo_original": "EAEU leaders to discuss Armenia’s future in organization — Russian diplomat",
+          "titulo_es": "",
+          "url": "https://tass.com/politics/2238111",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-18T16:30:30+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Russian Deputy Foreign Minister Mikhail Galuzin underscored that a final decision would not depend not on Russia alone",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia",
+        "Ámbito: Diplomacia"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -1875,6 +2009,51 @@
       "prioridad_orientativa": 4,
       "motivos_seleccion": [
         "Actores relevantes: Rusia, Ucrania"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-e5bcf89fc1f4ebb71af8",
+      "fecha": "2026-12-18",
+      "titulo_fuente": "Social media hijacked, being threatened, used to attack democracy: Rahul targets PM, Amit Shah - The Indian Express",
+      "region": "Asia-Pacífico",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "e5bcf89fc1f4ebb71af8",
+          "titulo_original": "Social media hijacked, being threatened, used to attack democracy: Rahul targets PM, Amit Shah - The Indian Express",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUG1Wb1hJd2xYdkNrQjV6U0tSWERSdTUzWFJ3MjNMaERWamc4ZVlHRFR2NVFtR0Q5ck5QVlNkQXlQUkxLbmZacDdBRzhMcHBldmxHS2ZkMzA3bDdaVUR3TndXTFNtZkNNWmhaSzhiVFVVc1RtVFRkY2tKdWhCa1lvYkJxTktUXzJvTTh0RW00RkhkWHpSbkJhbU9TRV93R1ltc3RKZlMyMTNRX3RobXU3bGZONmFRbU93N1hIcVNHTTBGb19FeHfSAcwBQVVfeXFMT2QzWHdMaEk2THlwb2lobGVCbTZhVTF2YlFxQVQwX192YmZZN2U2Vl9KaFNhQWlxNFctdHdSRFlFWEJvU25NZ3FyVDAwbUI5aG95eWVCdTU3ZGdhSXUtTlM4ZXYycVE3VjhyX3hBcmlQTHhocDItTldISk9DWThuMkVaZGFKa0g3VUNjRzZrMzRfNWNaRlE5NVFXQ0hMQ1Q1Q3lWakU2RU9pNmpaOTVSeHptaEhXUUtpalNDd2ljaGF5S0VpS0tzdDFMekkw?oc=5",
+          "fuente": "The Indian Express",
+          "pais": "India",
+          "fecha": "2026-12-18T14:50:33+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Social media hijacked, being threatened, used to attack democracy: Rahul targets PM, Amit Shah The Indian Express",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Indian Express"
+      ],
+      "actores_mencionados": [
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: India",
+        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -4975,232 +5154,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-ac940b5fa0f2a888a4ba",
-      "fecha": "2026-12-17",
-      "titulo_fuente": "Syria records over 5,000 Israeli violations in two years — foreign minister",
-      "region": "Oriente Medio",
-      "temas": [
-        "Diplomacia"
-      ],
-      "noticias": [
-        {
-          "id": "ac940b5fa0f2a888a4ba",
-          "titulo_original": "Syria records over 5,000 Israeli violations in two years — foreign minister",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2237383",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-17T18:06:10+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "According to Asaad al-Shaibani, Israel has carried out 772 air and artillery strikes on Syrian territory since December 8, 2024",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Israel"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Israel",
-        "Ámbito: Diplomacia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-14bb5253312e0fe74c47",
-      "fecha": "2026-12-17",
-      "titulo_fuente": "Russian defense chief says army needs to expedite 'digital transformation'",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "14bb5253312e0fe74c47",
-          "titulo_original": "Russian defense chief says army needs to expedite 'digital transformation'",
-          "titulo_es": "",
-          "url": "https://tass.com/defense/2237379",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-17T17:57:25+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The ministry have outlined the framework for the armed forces’ digital architecture in 2026",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-588f1a511fbaeae7e939",
-      "fecha": "2026-12-17",
-      "titulo_fuente": "Russian Defense Ministry launches 15 digital services in 2026, total to reach 27 in 2027",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "588f1a511fbaeae7e939",
-          "titulo_original": "Russian Defense Ministry launches 15 digital services in 2026, total to reach 27 in 2027",
-          "titulo_es": "",
-          "url": "https://tass.com/defense/2237375",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-17T17:54:24+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The services cover medical, transportation, housing, and logistical support, the formulation of the state defense order, property management and control and supervisory activities",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-aec96fab829a933baa8d",
-      "fecha": "2026-12-17",
-      "titulo_fuente": "Russian mobile air defense groups to receive interceptors, laser weapons - defense chief",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "aec96fab829a933baa8d",
-          "titulo_original": "Russian mobile air defense groups to receive interceptors, laser weapons - defense chief",
-          "titulo_es": "",
-          "url": "https://tass.com/defense/2237369",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-17T17:50:45+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Measures are planned to equip combat crews and mobile air defense groups with effective engagement assets on a large scale, Andrey Belousov emphasized",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-e24cfb6b6f9f487be0c6",
-      "fecha": "2026-12-17",
-      "titulo_fuente": "No army in world develops as rapidly as Russia’s — Putin",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos",
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "e24cfb6b6f9f487be0c6",
-          "titulo_original": "No army in world develops as rapidly as Russia’s — Putin",
-          "titulo_es": "",
-          "url": "https://tass.com/politics/2237371",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-17T17:46:51+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The President reiterated that Russia's security is guaranteed by its resilient economy, united people and strong and capable army",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia",
-        "Ámbito: Comercio y finanzas, Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-ece50441735fabfc2fb1",
       "fecha": "2026-12-18",
       "titulo_fuente": "Luigi Mangione to be sentenced over killing of UnitedHealthcare CEO Brian Thompson – live",
@@ -6907,6 +6860,50 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-a31fa80aa520341613ff",
+      "fecha": "2026-12-18",
+      "titulo_fuente": "China developing 'smart' rifle that uses AI aiming — newspaper",
+      "region": "China",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "a31fa80aa520341613ff",
+          "titulo_original": "China developing 'smart' rifle that uses AI aiming — newspaper",
+          "titulo_es": "",
+          "url": "https://tass.com/world/2237809",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-18T13:07:42+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "As long as a target can be seen through the gun’s sight, the gun will detect, identify and lock on to the target, and fire automatically, the newspaper noted",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: China"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
