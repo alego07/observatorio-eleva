@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-19T17:16:08.623566+00:00",
+  "created_utc": "2026-12-19T17:42:48.543078+00:00",
   "events": [
     {
       "id": "a-041a8a88be46b8ec3bfb",
@@ -5794,6 +5794,18 @@
           "resumen_es": ""
         },
         {
+          "id": "52770130121437a1b6f4",
+          "titulo_original": "Luigi Mangione sentenced to just over 35 years in prison - CNN",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONURPTkJSeElxdnNlM1dOTjBsQmIxbGFQdTBBaWk0cWxyeDUyVlpSdkNHSENicDNBUjlXTkl5MWszM2FqLVkwQmVkVS13bmlzRTJCRnhFcTFITEh3WkZSakZXb29pX3daZmlSMnhQQ3VxS0NGd2hIT0xWYUtPOTBzT1I0Ym44N3FsRWFZbnYxVkZKcm9R?oc=5",
+          "fuente": "CNN",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-18T21:31:51+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Luigi Mangione sentenced to just over 35 years in prison CNN",
+          "resumen_es": ""
+        },
+        {
           "id": "28f0103df6026e2c5585",
           "titulo_original": "Luigi Mangione sentenced to 35 years in prison - CNN",
           "titulo_es": "",
@@ -5948,47 +5960,35 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-552e55b78cf668d7fdc4",
-      "fecha": "2026-12-18",
-      "titulo_fuente": "US farm bill passes Senate, heads to Trump for signature",
-      "region": "Estados Unidos",
+      "id": "a-dc9853b36b51ed178615",
+      "fecha": "2026-12-19",
+      "titulo_fuente": "Gaza family mourns mother and daughter killed in Israeli strike",
+      "region": "Oriente Medio",
       "temas": [
         "Actualidad"
       ],
       "noticias": [
         {
-          "id": "552e55b78cf668d7fdc4",
-          "titulo_original": "US farm bill passes Senate, heads to Trump for signature",
+          "id": "dc9853b36b51ed178615",
+          "titulo_original": "Gaza family mourns mother and daughter killed in Israeli strike",
           "titulo_es": "",
-          "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
           "fuente": "Al Jazeera",
           "pais": "Catar",
-          "fecha": "2026-12-18T17:58:07+00:00",
+          "fecha": "2026-12-19T17:20:20+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.",
-          "resumen_es": ""
-        },
-        {
-          "id": "bcbc55b6dab322d1ac87",
-          "titulo_original": "US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-18T16:45:20+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "It is one of Congress’s last legislative acts before the Democrats take control of both chambers in the new year The US Senate passed a multibillion-dollar farm bill to aid farmers who have been suffering economic losses for several years due to global conflicts, the climate crisis, rising inflation and Donald Trump’s tariff policy . In one of its final legislative acts before the new Democratic-majority Congress takes office, the Senate voted 88",
+          "resumen_original": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
           "resumen_es": ""
         }
       ],
       "fuentes": [
-        "Al Jazeera",
-        "The Guardian"
+        "Al Jazeera"
       ],
       "actores_mencionados": [
-        "Estados Unidos"
+        "Israel",
+        "Palestina"
       ],
-      "fuentes_independientes": 2,
+      "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
       "marco_teorico": {
         "nombre": "Marco por determinar",
@@ -5997,10 +5997,51 @@
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 3,
+      "prioridad_orientativa": 2,
       "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
-        "Actores relevantes: Estados Unidos"
+        "Actores relevantes: Israel"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-7035cb76fb8b7d48f839",
+      "fecha": "2026-12-19",
+      "titulo_fuente": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "region": "Oriente Medio",
+      "temas": [
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "7035cb76fb8b7d48f839",
+          "titulo_original": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-19T17:19:35+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia y gobernanza global",
+        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Energía y clima"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -7038,50 +7079,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-71ed4273f20c2a7db03c",
-      "fecha": "2026-12-19",
-      "titulo_fuente": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-      "region": "Oriente Medio",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "71ed4273f20c2a7db03c",
-          "titulo_original": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-12-19T13:29:43+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera"
-      ],
-      "actores_mencionados": [
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
