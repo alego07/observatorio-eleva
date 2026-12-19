@@ -1,12 +1,12 @@
 {
-  "actualizado_utc": "2026-12-19T15:55:46.416928+00:00",
+  "actualizado_utc": "2026-12-19T16:05:53.843351+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
       "cantidad_archivada": 5146,
-      "nuevas_24h": 75,
+      "nuevas_24h": 74,
       "anteriores_24h": 86,
       "dias_con_registros": 65,
       "fecha_ultima": "2026-12-19T15:40:15+00:00",
@@ -257,8 +257,8 @@
     {
       "id": "india-asia",
       "titulo": "India y Asia-Pacífico",
-      "cantidad_archivada": 4195,
-      "nuevas_24h": 62,
+      "cantidad_archivada": 4197,
+      "nuevas_24h": 64,
       "anteriores_24h": 71,
       "dias_con_registros": 65,
       "fecha_ultima": "2026-12-19T14:33:09+00:00",
@@ -509,13 +509,21 @@
     {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 3139,
+      "cantidad_archivada": 3140,
       "nuevas_24h": 51,
       "anteriores_24h": 39,
       "dias_con_registros": 65,
-      "fecha_ultima": "2026-12-19T15:11:58+00:00",
+      "fecha_ultima": "2026-12-19T15:45:05+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "265f613ac6fc764d1591",
+          "fecha": "2026-12-19T15:45:05+00:00",
+          "titulo": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+          "traducida": false
+        },
         {
           "id": "3bead2c0fcbce038eb13",
           "fecha": "2026-12-19T15:11:58+00:00",
@@ -746,14 +754,6 @@
           "titulo": "Inside the Trump administration security scramble amid threats of an Iranian attack in DC - CNN",
           "fuente": "CNN",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjVTdVhyT1NfdHU5TWpOUllnY1VUY0hLVHRoZU1ZX2FNS0tSVUNqN2ozTTcxY085VUl5ZmtqNmtlM1RSeTlfOG44SUw2NVBpYVFISE9IMUhkYXh5QkMyY0RxTUh1NW5aRVpwbXM3YzQyc0VaaVZtbE9ROExFU0NTSmlCNGpTLTZXVnBHVWFYbUd6OHgyZVJiOFlkSzVWZ29LMjdjWUZCODdidTFyb2t6SjJIbXZNMGo5NHU0?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "d9f12d87580853ee61b6",
-          "fecha": "2026-12-19T05:00:19+00:00",
-          "titulo": "Entre la France et Israël, l’amorce d’un dégel diplomatique",
-          "fuente": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/19/entre-la-france-et-israel-l-amorce-d-un-degel-diplomatique_6823352_3210.html",
           "traducida": false
         }
       ]
@@ -1267,7 +1267,7 @@
       "titulo": "Competencia estratégica Estados Unidos–China",
       "cantidad_archivada": 639,
       "nuevas_24h": 7,
-      "anteriores_24h": 10,
+      "anteriores_24h": 9,
       "dias_con_registros": 60,
       "fecha_ultima": "2026-12-19T13:49:50+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -1518,8 +1518,8 @@
       "id": "suramerica",
       "titulo": "Sudamérica: integración y política exterior",
       "cantidad_archivada": 524,
-      "nuevas_24h": 5,
-      "anteriores_24h": 5,
+      "nuevas_24h": 4,
+      "anteriores_24h": 6,
       "dias_con_registros": 63,
       "fecha_ultima": "2026-12-19T11:55:53+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
