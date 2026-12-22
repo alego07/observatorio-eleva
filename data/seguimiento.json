@@ -1,17 +1,33 @@
 {
-  "actualizado_utc": "2026-12-22T18:00:00.501345+00:00",
+  "actualizado_utc": "2026-12-22T18:21:17.197422+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 5267,
-      "nuevas_24h": 99,
+      "cantidad_archivada": 5269,
+      "nuevas_24h": 101,
       "anteriores_24h": 6,
       "dias_con_registros": 68,
-      "fecha_ultima": "2026-12-22T17:48:55+00:00",
+      "fecha_ultima": "2026-12-22T18:03:34+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "97ec02a68de50a277e48",
+          "fecha": "2026-12-22T18:03:34+00:00",
+          "titulo": "Zelensky reports discussing supply of air defense missiles with Trump",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2239621",
+          "traducida": false
+        },
+        {
+          "id": "2f566aba592da69da481",
+          "fecha": "2026-12-22T18:00:08+00:00",
+          "titulo": "En Italie, l’opposition de gauche surmonte ses divisions sur l’Ukraine en vue des élections législatives",
+          "fuente": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/en-italie-l-opposition-de-gauche-surmonte-ses-divisions-sur-l-ukraine-en-vue-des-elections-legislatives_6824552_3210.html",
+          "traducida": false
+        },
         {
           "id": "62992efbf76a7c191cb3",
           "fecha": "2026-12-22T17:48:55+00:00",
@@ -235,30 +251,14 @@
           "fuente": "TASS",
           "url": "https://tass.com/sports/2239417",
           "traducida": false
-        },
-        {
-          "id": "4c0f99a1bab36b9d9f0e",
-          "fecha": "2026-12-22T13:40:53+00:00",
-          "titulo": "Brent oil price up above $94 per barrel on London’s ICE first since December 3",
-          "fuente": "TASS",
-          "url": "https://tass.com/economy/2239405",
-          "traducida": false
-        },
-        {
-          "id": "79b31cb53abd24bf8d98",
-          "fecha": "2026-12-22T13:27:16+00:00",
-          "titulo": "Lavrov, Tunisian foreign minister discuss settlement in Middle East and North Africa",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2239393",
-          "traducida": false
         }
       ]
     },
     {
       "id": "india-asia",
       "titulo": "India y Asia-Pacífico",
-      "cantidad_archivada": 4319,
-      "nuevas_24h": 78,
+      "cantidad_archivada": 4321,
+      "nuevas_24h": 80,
       "anteriores_24h": 29,
       "dias_con_registros": 68,
       "fecha_ultima": "2026-12-22T17:30:41+00:00",
@@ -409,6 +409,14 @@
           "traducida": false
         },
         {
+          "id": "d8c8276351c2ae25ced6",
+          "fecha": "2026-12-22T10:52:09+00:00",
+          "titulo": "‘800 seats to subdue South India’: Karnataka Assembly rejects delimitation Bill - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQW1RaW44bUJUMjVLMjVpYXgtV1IxcF84TU8zZ3NqZ2FPM19Iald6b3FkampRWFYtTFNXNHJhUVJ2M3FYc0REaXpJNWdLTVQ1SG1WWFFHbm5Kd29JZTIxXzAwS0VXZC1KdnZqOEQ3b1BaNVYzZVJZMXcxLUMzRFVCZXlsck1yVFZjM1ZLMDFpNXFTb0hCd1JoUWVUQTlnNk9pLTAwQmNrMkNpSEJqSDNyeER30gG4AUFVX3lxTE9SaVJXTnJ0NkE2bWczLVV6Z3Y4cy1qRExSZWFpOEduVXI1bXA5UWlJOTduTFpvb010cnJtSmFOVTNZSVR6NEhJeGRYR05Wc3VBdk8xZS1CWGRDN0o5eXd3dFd6TDQ1eDFSdGxHWklEbjBralp3SVY2YkF3RkgxYnVrN3JkTVdKQ1VqcERtMmdHcGxGU2dYWGR6RG02cGZzM0UtSG1DWURMS0lidENjbmdtek5FY2dsVHg?oc=5",
+          "traducida": false
+        },
+        {
           "id": "313d8841664b25bea28e",
           "fecha": "2026-12-22T10:40:31+00:00",
           "titulo": "Amazon makes rare exception to let Instinct AI agent browse listings: What it means for users - The Indian Express",
@@ -422,6 +430,14 @@
           "titulo": "School principal loses 25 kgs, son shares what happens when you control your brain: ‘At 51, he decided to take charge of his health’ - The Indian Express",
           "fuente": "The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS2ZUWVpKZ1kzZXY1dDVNa0VmMTNUbUE5ZEdoNlc3ZlNyak1zQUdOTlNvMklrZW9BZW1saWxLOUlkZmE5MnFGbTVUSmp5UVdWUFpfeGdqYXh6YWk1MGVKTnJyZVZ4MEtWR29RamhvbExjZ2k2c2R1c1VmbF9WWEJPQ2phRlJHSFFQTzQzTmY2TlQyak1aYndmbUtzS1BDc29BODBhbjk3LWVXbjBsT1E4YzZDSV9LdGlHbkdiVDUtcEFtWGxDd2g0Skln0gHQAUFVX3lxTE1LWHBNRHRseW9vSzVkb1FLV0EwVXlBSXEzSVczNDg2QVlPN0FSZVZYVm1pSzNMdXZfZVcySDVnbk13QmZuYVZ3S3h0aHpsZ1NGSVNoTktGbWJRRGF6SkVWZWZqR3ozdHMwX3I5UGVxemtIeGR3M3lXWFBYN1dHZ2lDemVsTzVXOC1hanFjTFJ1ZmxkclBadUJZa0tLYngzY0ZTQnFiX0h5Sk1pTlJfY0FNOThvaHJPamhBbmR5VTJ3UVRVVUZnanN2NzI4TkpndDg?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "c8070c2f536a8b8144a9",
+          "fecha": "2026-12-22T10:28:52+00:00",
+          "titulo": "Socialism and populism are reshaping America’s trade politics - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMnlSal9fYkpuUzhRcmJjQWZSN2RsRUlEblU3N3c4WDhkS1dFTEpHb0wyNkZtdzVvQkFvWW00X0FvSTF0YThPSGdfMTUtVjFoZ09aUTRhTnVFYUxRRGJFLWJlX0gxTE5FUnZZQlYtVW9wMEx3OUJiWmtFcFY5WFlxWlVOME5FNTNNQkFvemxFZWNCc1pZUGotRUwxWlI3b0t4b3JBQkpqYzJHSktNVV93MTZmYXF1QVh6QUwtcU9NQjBtRUha0gHLAUFVX3lxTE1peEozaURqZWhxMF9wSjJrYjFYekk0cl9nX2RkLW1KUlRyZEtPVmlDcVU2Z0NMZTVPODZUYW0zemUyUUh6cjFicHBPb3NtZTNsa2FhN0NBSVdwMWhkSXQtWWhkZV80SWd4T1JPTXFRQ3VXeGdTU1hidDVTMDBYSjZtcjljRmV5Zm9yTXl4bDM2cWJ3MEFzTGloRGRCMHBSeW9XbUxlZVNVWkRId1Vobk1vQlZhc1FidFJxSThDZEhjLXdfVmt1UUQ3UU9B?oc=5",
           "traducida": false
         },
         {
@@ -487,35 +503,35 @@
           "fuente": "The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUDM5UjV1OGZTMGFNRFcwdjJhRzJOdFVLQVFyLUUycXhQU1RCdURkMmp1R3N6RGNlZkplNDZybmNLWEc0VHB5Qjc2UVZ0MHpFbTBSYjFRbFFuYWlzYWdiM3o4YXZMTDk0TEtNRTJPRGtkd01kZUdaNmFqT21IUWsxQWZiYTNTREpwenFrMTdOb2RIUUpiWXJ3NmtTdHhpeWVrMzFDc3kzcTZCbUlrZUs1cGRyOTF1WVNaQ2UtRmt3aDR1cmVvNWV4bGhiMGhodVNMSnJFeFVNWUc2OW1GVV9ncll5VDBOeGFL0gHvAUFVX3lxTE9PX29rZ010TllHWHBtLXlwcEhBLWpVdkZrVlRSY0FKdEk1Sjc3bFRBXzFla1NVVW9fazhYdk52aVdsSUNteTJtVkZITlFyOERLUHhTV3BZY1N0bUNtWGs5VzlLNXNOdTJQZ0trbnRCd0hwU3VabmE2YzJSTTU0Zy1sLTNsZGFwdkVTM1p3MVgtbExFaDRHLU1EdTk2Q3poYmdTOFdPRi11eDBpTUR1c0dPYWF5OUJVeWJUYmtYeTBZdmY1VnpKelhNSFVjeEhvMHB3VXppTUozRHhyNmk1WlNkQ3I3VGZxcVZfTDllQnlR?oc=5",
           "traducida": false
-        },
-        {
-          "id": "72122675a9c49a743515",
-          "fecha": "2026-12-22T08:08:37+00:00",
-          "titulo": "Singapore jails Indian man who punched Scoot flier in eye over reclined seat",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378985/singapore-jails-indian-man-who-punched-scoot-flier-eye-over-reclined-seat",
-          "traducida": false
-        },
-        {
-          "id": "efc19485fdf2b22b0c01",
-          "fecha": "2026-12-22T08:00:12+00:00",
-          "titulo": "Japan eyes 18-fold increase in arms exports, further straining ties with China",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/military/article/3378966/japan-eyes-18-fold-increase-arms-exports-further-straining-ties-china",
-          "traducida": false
         }
       ]
     },
     {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 3210,
-      "nuevas_24h": 51,
-      "anteriores_24h": 10,
+      "cantidad_archivada": 3212,
+      "nuevas_24h": 53,
+      "anteriores_24h": 9,
       "dias_con_registros": 68,
-      "fecha_ultima": "2026-12-22T17:15:14+00:00",
+      "fecha_ultima": "2026-12-22T18:01:51+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "69b56e7dec2f9170e194",
+          "fecha": "2026-12-22T18:01:51+00:00",
+          "titulo": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+          "traducida": false
+        },
+        {
+          "id": "fbc80084acc3b4f3671a",
+          "fecha": "2026-12-22T17:50:37+00:00",
+          "titulo": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
+          "traducida": false
+        },
         {
           "id": "786fb9f624731d95c9a3",
           "fecha": "2026-12-22T17:15:14+00:00",
@@ -738,22 +754,6 @@
           "titulo": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
           "fuente": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-          "traducida": false
-        },
-        {
-          "id": "cd1520b1360d61e6009d",
-          "fecha": "2026-12-22T11:41:12+00:00",
-          "titulo": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel",
-          "traducida": false
-        },
-        {
-          "id": "442ac1ab389d207fd804",
-          "fecha": "2026-12-22T10:54:11+00:00",
-          "titulo": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
           "traducida": false
         }
       ]
