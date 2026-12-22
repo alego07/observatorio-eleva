@@ -1,13 +1,13 @@
 {
-  "actualizado_utc": "2026-12-22T19:35:43.238226+00:00",
+  "actualizado_utc": "2026-12-22T19:58:20.833983+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
       "cantidad_archivada": 5278,
-      "nuevas_24h": 109,
-      "anteriores_24h": 5,
+      "nuevas_24h": 108,
+      "anteriores_24h": 6,
       "dias_con_registros": 68,
       "fecha_ultima": "2026-12-22T19:19:27+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -257,9 +257,9 @@
     {
       "id": "india-asia",
       "titulo": "India y Asia-Pacífico",
-      "cantidad_archivada": 4330,
+      "cantidad_archivada": 4331,
       "nuevas_24h": 88,
-      "anteriores_24h": 30,
+      "anteriores_24h": 31,
       "dias_con_registros": 68,
       "fecha_ultima": "2026-12-22T18:30:43+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -509,13 +509,29 @@
     {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 3216,
-      "nuevas_24h": 56,
+      "cantidad_archivada": 3218,
+      "nuevas_24h": 58,
       "anteriores_24h": 10,
       "dias_con_registros": 68,
-      "fecha_ultima": "2026-12-22T19:19:27+00:00",
+      "fecha_ultima": "2026-12-22T19:39:23+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "9636d9f11c3032e7a458",
+          "fecha": "2026-12-22T19:39:23+00:00",
+          "titulo": "Jerusalem Daily: French FM visits Gaza crossing",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "19cecb369419495ed0c3",
+          "fecha": "2026-12-22T19:30:41+00:00",
+          "titulo": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+          "traducida": false
+        },
         {
           "id": "6deb72291cd838d2df5e",
           "fecha": "2026-12-22T19:19:27+00:00",
@@ -739,35 +755,27 @@
           "fuente": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
           "traducida": false
-        },
-        {
-          "id": "32cd92bf900a3665dfa4",
-          "fecha": "2026-12-22T13:00:55+00:00",
-          "titulo": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "9b69f4a36feeff0e3132",
-          "fecha": "2026-12-22T12:47:13+00:00",
-          "titulo": "Iran blames US for deadly drone strike in Iraq",
-          "fuente": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-          "traducida": false
         }
       ]
     },
     {
       "id": "union-europea",
       "titulo": "Unión Europea y relaciones exteriores",
-      "cantidad_archivada": 1443,
-      "nuevas_24h": 25,
+      "cantidad_archivada": 1444,
+      "nuevas_24h": 26,
       "anteriores_24h": 3,
       "dias_con_registros": 67,
-      "fecha_ultima": "2026-12-22T19:21:49+00:00",
+      "fecha_ultima": "2026-12-22T19:39:23+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "9636d9f11c3032e7a458",
+          "fecha": "2026-12-22T19:39:23+00:00",
+          "titulo": "Jerusalem Daily: French FM visits Gaza crossing",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+          "traducida": false
+        },
         {
           "id": "9fb354a7411002da2f2c",
           "fecha": "2026-12-22T19:21:49+00:00",
@@ -998,14 +1006,6 @@
           "titulo": "Jordan executes nine people convicted in church attack",
           "fuente": "The Hindu",
           "url": "https://www.thehindu.com/news/international/jordan-executes-nine-people-convicted-in-church-attack/article71837992.ece",
-          "traducida": false
-        },
-        {
-          "id": "a965539aeb62435824cd",
-          "fecha": "2026-12-20T11:48:45+00:00",
-          "titulo": "Jordan executes nine people convicted of terrorism offences",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences",
           "traducida": false
         }
       ]
@@ -1517,13 +1517,21 @@
     {
       "id": "suramerica",
       "titulo": "Sudamérica: integración y política exterior",
-      "cantidad_archivada": 530,
-      "nuevas_24h": 5,
+      "cantidad_archivada": 531,
+      "nuevas_24h": 6,
       "anteriores_24h": 1,
       "dias_con_registros": 65,
-      "fecha_ultima": "2026-12-22T15:57:53+00:00",
+      "fecha_ultima": "2026-12-22T19:52:41+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "1fa19c13b7af10ff7fcf",
+          "fecha": "2026-12-22T19:52:41+00:00",
+          "titulo": "At least 23 killed in new El Nino-fuelled landslide in Peru",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru",
+          "traducida": false
+        },
         {
           "id": "8732a79ea319d9c7b85d",
           "fecha": "2026-12-22T15:57:53+00:00",
@@ -1754,14 +1762,6 @@
           "titulo": "Brazil’s Lula shrugs off China’s support for G20 text, saying it ‘votes the way it wants’",
           "fuente": "South China Morning Post",
           "url": "https://www.scmp.com/news/china/diplomacy/article/3378245/brazils-lula-shrugs-chinas-support-g20-text-saying-it-votes-way-it-wants",
-          "traducida": false
-        },
-        {
-          "id": "4be8d703cdae5f4a779a",
-          "fecha": "2026-12-16T01:37:23+00:00",
-          "titulo": "Lula criticizes Trump for not acknowledging his election victory",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/lula-criticizes-trump-for-not-acknowledging-his-election-victory/article71820745.ece",
           "traducida": false
         }
       ]
@@ -2021,13 +2021,21 @@
     {
       "id": "peru-mundo",
       "titulo": "Perú en el sistema internacional",
-      "cantidad_archivada": 66,
-      "nuevas_24h": 0,
+      "cantidad_archivada": 67,
+      "nuevas_24h": 1,
       "anteriores_24h": 0,
-      "dias_con_registros": 25,
-      "fecha_ultima": "2026-12-19T06:49:56+00:00",
+      "dias_con_registros": 26,
+      "fecha_ultima": "2026-12-22T19:52:41+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "1fa19c13b7af10ff7fcf",
+          "fecha": "2026-12-22T19:52:41+00:00",
+          "titulo": "At least 23 killed in new El Nino-fuelled landslide in Peru",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru",
+          "traducida": false
+        },
         {
           "id": "041a8a88be46b8ec3bfb",
           "fecha": "2026-12-19T06:49:56+00:00",
@@ -2258,14 +2266,6 @@
           "titulo": "Peruvians honour Pope Leo XIV with procession through Lima",
           "fuente": "Euronews",
           "url": "https://www.euronews.com/video/2026/11/16/peruvians-honour-pope-leo-xiv-with-procession-through-lima",
-          "traducida": false
-        },
-        {
-          "id": "695ee4fc05244ae4186d",
-          "fecha": "2026-11-16T05:10:26+00:00",
-          "titulo": "Pope Leo XIV in visit to Peruvian rainforest demands justice for slain Amazon defenders",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/2026/11/16/pope-leo-xiv-in-visit-to-peruvian-rainforest-demands-justice-for-slain-amazon-defenders",
           "traducida": false
         }
       ]
