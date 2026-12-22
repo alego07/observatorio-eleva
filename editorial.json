@@ -12131,7 +12131,7 @@
   {
     "id": "ue-rusia-paquete-22-sanciones-2026-12-17",
     "fecha": "2026-12-17",
-    "actualizado": "2026-12-20",
+    "actualizado": "2026-12-22",
     "titulo": "UE adopta el 22.º paquete de sanciones contra Rusia",
     "region": "Europa / Rusia-Ucrania",
     "tipo": "Expediente contrastado",
@@ -12155,7 +12155,7 @@
     ],
     "lectura": "La interdependencia instrumentalizada explica el uso de redes financieras para elevar costos y limitar intermediarios. Hipótesis: una duración mayor refuerza la credibilidad de la presión, pero la sustitución de canales puede reducir su eficacia.",
     "peru": "Las sanciones autónomas europeas no obligan automáticamente a Perú; corresponde evaluar nexos jurisdiccionales, contrapartes y riesgos contractuales. No se acredita impacto cuantificado sobre precios o comercio peruano.",
-    "limitaciones": "El Consejo es fuente primaria de adopción; Reuters aporta cobertura diferenciada de una entidad afectada, no prueba de eficacia. No se inspeccionaron todos los actos normativos ni una respuesta rusa primaria.",
+    "limitaciones": "El Consejo es fuente primaria de adopción; Reuters aporta cobertura diferenciada de una entidad afectada, no prueba de eficacia. No se inspeccionaron todos los actos normativos ni una respuesta rusa primaria. Consejo y Comisión comparten cadena institucional.",
     "fuentes": [
       {
         "organismo": "Consejo de la UE",
@@ -12166,9 +12166,33 @@
         "organismo": "Reuters",
         "tipo": "Cobertura 17/12 sobre MBank",
         "url": "https://www.reuters.com/business/finance/eu-sanctions-kyrgyzstans-biggest-private-bank-over-russia-sanctions-evasion-2026-12-17/"
+      },
+      {
+        "organismo": "Comisión Europea",
+        "tipo": "Documentación contrastada",
+        "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
+      },
+      {
+        "organismo": "Comisión Europea, histórico",
+        "tipo": "Documentación contrastada",
+        "url": "https://finance.ec.europa.eu/eu-and-world/sanctions-restrictive-measures/sanctions-adopted-following-russias-military-aggression-against-ukraine_en?prefLang=bg"
       }
     ],
     "cronologia": [
+      {
+        "fecha": "2014-03",
+        "evento": "Inicio de medidas restrictivas tras la anexión de Crimea.",
+        "fuentes": [
+          3
+        ]
+      },
+      {
+        "fecha": "2022-02-24",
+        "evento": "Ampliación sustancial de sanciones tras la invasión rusa.",
+        "fuentes": [
+          3
+        ]
+      },
       {
         "fecha": "2026-12-17",
         "evento": "El Consejo de la UE adoptó el 17/12 nuevas restricciones financieras, energéticas e industriales, añadió 163 personas y entidades y extendió las sanciones económicas hasta diciembre de 2029. Reuters informó ese día de la inclusión del banco kirguís MBank.",
@@ -12185,6 +12209,13 @@
         "fuentes": [
           0,
           1
+        ]
+      },
+      {
+        "titulo": "Finanzas",
+        "texto": "La Comisión documenta prohibiciones de transacciones para otras 64 instituciones financieras rusas.",
+        "fuentes": [
+          2
         ]
       }
     ],
@@ -12214,7 +12245,7 @@
     },
     "analisis_ia": {
       "autor": "Interpretación ELEVA con asistencia de IA",
-      "actualizado": "2026-12-20",
+      "actualizado": "2026-12-22",
       "conclusiones": [
         {
           "titulo": "Interpretación y límites",
@@ -12243,7 +12274,7 @@
   {
     "id": "peru-huancavelica-deslizamiento-2026-12-16",
     "fecha": "2026-12-16",
-    "actualizado": "2026-12-20",
+    "actualizado": "2026-12-22",
     "titulo": "Huancavelica: deslizamiento y gobernanza del riesgo de desastres",
     "region": "Perú",
     "tipo": "Expediente contrastado",
@@ -12266,8 +12297,8 @@
       }
     ],
     "lectura": "La seguridad humana centra la protección en las personas. La gobernanza multinivel permite formular la hipótesis de que convertir alertas en acciones oportunas reduce vulnerabilidad; no prueba negligencia individual.",
-    "peru": "La Ley 29664 y el Marco de Sendái ofrecen un marco de prevención y respuesta. La Cancillería podría coordinar asistencia externa si se solicita; no se acredita activación internacional específica.",
-    "limitaciones": "Defensoría y Reuters son cadenas distintas, aunque Reuters atribuye el balance a autoridades. No se ha establecido causalidad climática específica ni responsabilidad jurídica individual.",
+    "peru": "Para Perú: La Ley 29664 y el Marco de Sendái ofrecen un marco de prevención y respuesta. La Cancillería podría coordinar asistencia externa si se solicita; no se acredita activación internacional específica.",
+    "limitaciones": "Defensoría y Reuters son cadenas distintas, aunque Reuters atribuye el balance a autoridades. No se ha establecido causalidad climática específica ni responsabilidad jurídica individual. La alerta regional no acredita conocimiento previo del punto exacto del desastre.",
     "fuentes": [
       {
         "organismo": "Defensoría del Pueblo",
@@ -12278,14 +12309,40 @@
         "organismo": "Reuters",
         "tipo": "Cobertura 18/12",
         "url": "https://www.reuters.com/business/environment/death-toll-rises-21-perus-andes-landslide-2026-12-18/"
+      },
+      {
+        "organismo": "Reniec",
+        "tipo": "Documentación contrastada",
+        "url": "https://identidad.reniec.gob.pe/b/reniec-inicio-atencion-para-damnificados-por-deslizamiento-en-huancavelica"
       }
     ],
     "cronologia": [
       {
+        "fecha": "2026-12-14",
+        "evento": "Defensoría emite alerta regional sobre movimientos en masa.",
+        "fuentes": [
+          0
+        ]
+      },
+      {
         "fecha": "2026-12-16",
-        "evento": "El 16/12 ocurrió un deslizamiento en el cerro Aparinacu, Ascensión. La Defensoría pidió respuesta urgente el 17/12. Reuters informó el 18/12 de 21 fallecidos, cifra provisional.",
+        "evento": "Deslizamiento en Aparinacu.",
+        "fuentes": [
+          0
+        ]
+      },
+      {
+        "fecha": "2026-12-17",
+        "evento": "Defensoría exige respuesta urgente y Reniec coordina atención con COER.",
         "fuentes": [
           0,
+          2
+        ]
+      },
+      {
+        "fecha": "2026-12-18",
+        "evento": "Reuters informa balance provisional de 21 fallecidos.",
+        "fuentes": [
           1
         ]
       }
@@ -12297,6 +12354,13 @@
         "fuentes": [
           0,
           1
+        ]
+      },
+      {
+        "titulo": "Identidad",
+        "texto": "Reniec coordina restitución de documentos y acceso al registro civil.",
+        "fuentes": [
+          2
         ]
       }
     ],
@@ -12326,7 +12390,7 @@
     },
     "analisis_ia": {
       "autor": "Interpretación ELEVA con asistencia de IA",
-      "actualizado": "2026-12-20",
+      "actualizado": "2026-12-22",
       "conclusiones": [
         {
           "titulo": "Interpretación y límites",
@@ -12355,13 +12419,13 @@
   {
     "id": "eeuu-corea-sur-presion-comercial-defensa-2026-12-18",
     "fecha": "2026-12-18",
-    "actualizado": "2026-12-20",
+    "actualizado": "2026-12-22",
     "titulo": "EE. UU. vincula comercio y costos de defensa con su alianza con Corea del Sur",
     "region": "Asia-Pacífico / Estados Unidos",
     "tipo": "Expediente contrastado",
     "profundidad": "profundo",
     "importancia": "El 18/12 Trump recibió a Lee Jae Myung. Reuters informó que Trump condicionó la continuidad de la presencia militar estadounidense a avances comerciales y de reparto de costos. No se anunció una retirada efectiva.",
-    "hecho": "El 18/12 Trump recibió a Lee Jae Myung. Reuters informó que Trump condicionó la continuidad de la presencia militar estadounidense a avances comerciales y de reparto de costos. No se anunció una retirada efectiva.",
+    "hecho": "El 18/12 Trump recibió a Lee Jae Myung. Reuters informó que Trump condicionó la continuidad de la presencia militar estadounidense a avances comerciales y de reparto de costos. No se anunció una retirada efectiva. El 22/12 Reuters informó de la prevista reanudación de consultas de seguridad según un funcionario anónimo.",
     "antecedentes": "La Casa Blanca destacó ese día acuerdos de inversión, tecnología y modernización de la alianza; la cooperación de seguridad se relaciona con la península coreana.",
     "actores": [
       {
@@ -12379,7 +12443,7 @@
     ],
     "lectura": "La teoría de negociación de alianzas y la vinculación de cuestiones explican cómo una garantía de seguridad puede utilizarse como palanca comercial. Hipótesis: Washington busca concesiones y Seúl preservar previsibilidad; la amenaza no prueba decisión ejecutiva definitiva.",
     "peru": "Perú puede observar efectos indirectos en cadenas tecnológicas y comercio transpacífico; no se acredita modificación del TLC Perú-Corea ni impacto directo.",
-    "limitaciones": "La Casa Blanca confirma el encuentro y su agenda, no el detalle de la amenaza; Reuters aporta ese relato. Al Jazeera reproduce AP y Reuters, no una tercera cadena independiente. No se inspeccionó comunicado primario surcoreano.",
+    "limitaciones": "La Casa Blanca confirma el encuentro y su agenda, no el detalle de la amenaza; Reuters aporta ese relato. Al Jazeera reproduce AP y Reuters, no una tercera cadena independiente. No se inspeccionó comunicado primario surcoreano. Yonhap recoge declaraciones públicas; la actualización de Reuters depende de una fuente anónima.",
     "fuentes": [
       {
         "organismo": "Casa Blanca",
@@ -12395,6 +12459,16 @@
         "organismo": "Al Jazeera",
         "tipo": "AP y Reuters, 19/12",
         "url": "https://www.aljazeera.com/amp/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+      },
+      {
+        "organismo": "Yonhap",
+        "tipo": "Documentación contrastada",
+        "url": "https://en.yna.co.kr/topics/summit/view/AEN20261219000655315"
+      },
+      {
+        "organismo": "Reuters, actualización 22/12",
+        "tipo": "Documentación contrastada",
+        "url": "https://www.reuters.com/world/asia-pacific/south-korea-us-resume-nuclear-submarine-talks-after-summit-seoul-official-says-2026-12-22/"
       }
     ],
     "cronologia": [
@@ -12405,6 +12479,20 @@
           0,
           1
         ]
+      },
+      {
+        "fecha": "2026-12-19",
+        "evento": "Yonhap recoge declaraciones del asesor Wi Sung-lac sobre acelerar consultas de seguridad.",
+        "fuentes": [
+          3
+        ]
+      },
+      {
+        "fecha": "2026-12-22",
+        "evento": "Reuters atribuye a funcionario surcoreano anónimo la prevista reanudación de consultas técnicas.",
+        "fuentes": [
+          4
+        ]
       }
     ],
     "detalles": [
@@ -12414,6 +12502,13 @@
         "fuentes": [
           0,
           1
+        ]
+      },
+      {
+        "titulo": "Actualización 22/12",
+        "texto": "El funcionario citado por Reuters interpreta las amenazas como táctica negociadora; no acredita retirada ni acuerdo definitivo.",
+        "fuentes": [
+          4
         ]
       }
     ],
@@ -12443,7 +12538,7 @@
     },
     "analisis_ia": {
       "autor": "Interpretación ELEVA con asistencia de IA",
-      "actualizado": "2026-12-20",
+      "actualizado": "2026-12-22",
       "conclusiones": [
         {
           "titulo": "Interpretación y límites",
