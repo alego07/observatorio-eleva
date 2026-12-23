@@ -1,17 +1,33 @@
 {
-  "actualizado_utc": "2026-12-23T17:55:21.312636+00:00",
+  "actualizado_utc": "2026-12-23T18:17:01.215687+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 5348,
-      "nuevas_24h": 81,
-      "anteriores_24h": 99,
+      "cantidad_archivada": 5351,
+      "nuevas_24h": 82,
+      "anteriores_24h": 101,
       "dias_con_registros": 69,
-      "fecha_ultima": "2026-12-23T17:42:35+00:00",
+      "fecha_ultima": "2026-12-23T18:10:50+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "8491d2c38b4476eca888",
+          "fecha": "2026-12-23T18:10:50+00:00",
+          "titulo": "Expert estimates weight of meteoroid spotted over Russia's Urals at 700 kg",
+          "fuente": "TASS",
+          "url": "https://tass.com/society/2240253",
+          "traducida": false
+        },
+        {
+          "id": "972fd9825ff1ce7c42b5",
+          "fecha": "2026-12-23T17:58:59+00:00",
+          "titulo": "Foreign ministers of Russia, Syria support more active economic cooperation",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2240247",
+          "traducida": false
+        },
         {
           "id": "63093b111e23d98cfe0c",
           "fecha": "2026-12-23T17:42:35+00:00",
@@ -235,30 +251,14 @@
           "fuente": "BBC News",
           "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
           "traducida": false
-        },
-        {
-          "id": "ff8e2ee8c00ca958dba5",
-          "fecha": "2026-12-23T14:06:04+00:00",
-          "titulo": "IN BRIEF: Kremlin briefing covers ceasefire prospects, dialogue with Europe",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2240085",
-          "traducida": false
-        },
-        {
-          "id": "d8a17d7e0dc31b1363ff",
-          "fecha": "2026-12-23T13:59:51+00:00",
-          "titulo": "First Russia-Arab summit remains on agenda — Lavrov",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2240081",
-          "traducida": false
         }
       ]
     },
     {
       "id": "india-asia",
       "titulo": "India y Asia-Pacífico",
-      "cantidad_archivada": 4387,
-      "nuevas_24h": 57,
+      "cantidad_archivada": 4389,
+      "nuevas_24h": 59,
       "anteriores_24h": 89,
       "dias_con_registros": 69,
       "fecha_ultima": "2026-12-23T16:49:21+00:00",
@@ -366,6 +366,14 @@
           "titulo": "Apple warns iPhone users of security flaw exploited in ‘sophisticated attack’: What to know - The Indian Express",
           "fuente": "The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnVuQ1ZRTm13dVd2akJkVFh6alRyUmhtY2cxMFRWdkl4WlV3dmpzc280dC1RQ0VfNXVXMTNDaGRxMWZlUHJIZkxWQTNNSnItWTMzZU83cjZYd3JvcXFJM3liYmpQNmc4NzViU3ljZmRNVFRKZFJoalIyVkxrMWQtUkNudWJtemxQQzZwZzRNVExUNnVYZk5zaWxneng0UVVtNXBrc3V2WUo1T083ZWlpLTFJYkdaU3U4cTBvVXBSYTVudktCSTRBSkRJcmVZdHFoUWdOT0M5NHhodC0y0gHjAUFVX3lxTE1nV1dTOTUwZm83MXd2YmhPdERaWmhVeDNQSmRQWngwdS1VWUlCUlVLS21HNzg2Wm04S0E1R2cyZDlCYVhkZURuS0JSUUlYSVV2TVpxczJ1QVpCeHk0SXJPa2FmRjNDS1Q3WXhUSjd0WjVaUzZBb21oZVRJay1OeVpGbGxfSEhxNmZPbzhYZ3R3X2ZXV3NaQU5wN3VGYW1JS2hjcDR1QUxGN1Q2WHcwY2tzZlp6YXgzQS0tclNmM0gxd3pOZUhFT0N0emdlSE1oOUtwWmNuTVNJUWQ5SldLV0xvdzlR?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "889eaf75581acb5c97f8",
+          "fecha": "2026-12-23T11:04:52+00:00",
+          "titulo": "Head of ‘demon’ found at London’s Heathrow. You won’t believe its worth - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOG1uQk9LdFAtX214S1VBdk9Uak1oUEl3dTJIcVlYYVFnVFY5bE1QTTZZTzBsTElnTXJuZ3BuV0k2QXllWW0waEdSSkZjbEI2V01iWnZFQ2pTUENvSXVqNDluSHpUWUNjQkxWTGxpbG80OEx4MGZ4Z25FcEM5T09SNlBmZVhqZXpWZl8zMEp3MHdrdGhQZkozcHpxa00zMTly0gGnAUFVX3lxTE9vdVlwMF9FZzE3eVNCT2tjV2FPSUtZMFdsZ3RTNGVQanp2OVhOOGJXZ1FtT21Mc3RNTEwyVm5uZENsTHliWE11ZmZHOVRQMS14WTFnaTU2M0FaUzlWeVNGQ0JEUTFVSlVucm1Ia1phQWI5anhPLThhbHUzaUEtUGNsVDd6dGIwdlpjRUhydWdMTkJYQ1BNZnNVR2ttclhIVTdQQlFJOVRB?oc=5",
           "traducida": false
         },
         {
@@ -481,27 +489,19 @@
           "traducida": false
         },
         {
+          "id": "08c0d33c28be8cd76f4c",
+          "fecha": "2026-12-23T05:30:15+00:00",
+          "titulo": "Sonakshi Sinha reveals father Shatrughan Sinha eats raw green chillies: ‘I still can’t do it’ - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRnlna0F6cERUakpHanhPWDRqanMtdEZYRW9hcUU1NzlMQ2M2VEp2Y2YwZDliZGZMVzhfT3otYzNaZFJfc0I5ZzhfQ3Y0b1VRZGRMOVJ6cWJ6UnhaQllWWHA1b3RGS3VuZEx4VnIwbjZlLXc4Q0Rrc0ljbnhwLVBkcHFsSlo2X19pSUZOYXNSZlNXOG5CdUVWRHh6VW0wRTN5LThUYm9CckJyLVphemhJazNKaUktMUd1UmF4OTlJLTI2dkpZbGRMZ2hvTzVGYnR2RlBzeFBCejdVSjdE0gHjAUFVX3lxTE1McGNESDhvcjZmMzRsNmw4a3R6Y0g1TXEwNkUzdS13UXFVRFZIR1o0ZUgzTkNFVTI3Y1YtYmEyV0wtd3Q2WkF3OE15LVh0bW1KWFczUXBmcnFxTzc1eHJOYWRyb1RtNVdiVGE5ajBBeEp4U25pZFJwMWoweGdxd3gwQmkzUHp0djhUNVdGSUxGdEVmOGtrTkFNWkRldDEyN19xeVZiSVRaTUhHM0E5QU9ja2lLeVlpVkJFMFZBb1FWTFZXWWhtX0NkWjFwQ1ZJaGU5Y3BhcDNYWUc2dHUySnZ1TXAw?oc=5",
+          "traducida": false
+        },
+        {
           "id": "283682ccc5f6d6390e6d",
           "fecha": "2026-12-23T05:12:59+00:00",
           "titulo": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
           "fuente": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-          "traducida": false
-        },
-        {
-          "id": "e1839aa74741c1e7f1b5",
-          "fecha": "2026-12-23T04:59:40+00:00",
-          "titulo": "Schools shut, timings revised across Bihar, UP and Punjab over cold spell - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaFhadlVzMmhkT25scnNsMkJYOXhEZzZLWTY2TjZ5SjlUU3JNZDRaQW1JUkkzZ2dXd0VtQXVRUlZIMERSalhYYzlldVR3LXJqaXNaUWZud0RHbkVDUUlwcHB2eWt6ZHptVkR5NW45QjB5SmZYbzJvc09aUHJxaVJ4ek16Q2ZHYjNDTVNXV3dadk5XRlB1YTByaHBHSkc5TGV2cXJwX2o5UnFubzJvdm52Q2NhcVh2WWhDVEFqXzE1a0pKdkM1RW9DY0R4Z2k3dld1TzMtUGFsenI3VWZoLVhZZ282cUpkYzR0NHUzUk0xajI0b3lE0gH7AUFVX3lxTFB0N1ZGMk1fWUd1REEtNktrendkd1hHbms3OE9nZ1VORVJ3NWlZRW1RejBPVTk0QngtQlJabmhUbFc5S3l1bk50ZTZCbDlhdUlLaDZVQ29IX1hJMjhCUzFnd0tlRkkxSklER1ZTbmNxUDBYSERRVjhuZGhrR2hoMUhzbi01RlNkODJBdm9aRTBGd0pUb3BZMFZrUkNhdkFRT0FBNnp4NzhNNEpJaGFNVjU3UWFNaWdObDJ3VUxBRHZmSUp3VVBoNUI2ZURVWG9kV1NJa3NKcmpqN1hDd0p2R04tLTVkckp2eHV6YXFwd0w2Q09yWHJwMGNXVWxJ?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "b25bdd24d166027b7724",
-          "fecha": "2026-12-23T04:50:50+00:00",
-          "titulo": "Film bodies seek Naseeruddin Shah’s apology over Dhurandhar remarks; Rakesh Bedi questions him - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeVJQdGQ2aVp5ejYxdGQ5bC11bkN5c3NSQWhIT2NHUTRQbkVWbFF4QVhieGxoSVdEUUdFUU51dGVnckJRYTBoUFp3UGpkV2h0R2c5Y1pxSnQ2eUVHUFhScTJzTFEtWlplS0JhWkN1S3p5S2VXc1pFRmZNUW9qdjJ5eHlSY2JGVmtIaUxmUVB1TXpLaXI5ZG03SXVpOHNRaDJnNDNXd19nZnlFa2VFZDdWVS0zTkFNQlpSRktsdVVlV2g5RnVDWmRkOExUanI3MGlwOWFtNFVzZDJEV0RYZ0doNnR0U3N6LXA5dVRPZ3pFUDXSAfcBQVVfeXFMT1drWTRLZnQ3VHEzemVYWnlZTmNxM2JyRW16dnBpcGI5M1loeWNlWmNGajUyTk9WZy1KbWhmR0FnczhudnlUVWJsLW9NVy01Q1RzMF9JMkI4cmhROF84eTZxRmdNNmNMUEpNTHdvaEh0bmVHcElPSm0zelJEbm04MmFKNTdndzJtYmloNHI1M2ZjNjZlb2pXM1lHLUtwVnBWVDVfVVlkbUJ3dWh2bElHanQ2RDBtXzB3aXFrLXBVcl8wN0xiZmtUV01QcUU2OFFtSXhVR2xsRWFGZFlYaWs3cXhHSEgydy0xX3B0Q2ZXZFNtZEN3OUtuZw?oc=5",
           "traducida": false
         }
       ]
@@ -509,13 +509,21 @@
     {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 3261,
+      "cantidad_archivada": 3262,
       "nuevas_24h": 49,
-      "anteriores_24h": 53,
+      "anteriores_24h": 54,
       "dias_con_registros": 69,
-      "fecha_ultima": "2026-12-23T16:59:58+00:00",
+      "fecha_ultima": "2026-12-23T18:00:02+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "c900c2705f00561515f2",
+          "fecha": "2026-12-23T18:00:02+00:00",
+          "titulo": "Number of tankers striking mines in Strait of Hormuz rises to four on Wednesday — IRGC",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2240249",
+          "traducida": false
+        },
         {
           "id": "707d7e9f12f7b2cb72f3",
           "fecha": "2026-12-23T16:59:58+00:00",
@@ -747,14 +755,6 @@
           "fuente": "Euronews",
           "url": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
           "traducida": false
-        },
-        {
-          "id": "f7b66b282dc05d771c6c",
-          "fecha": "2026-12-23T09:17:51+00:00",
-          "titulo": "Bodies of four UN peacekeepers killed by Israeli artillery in Syria arrive in Nepal",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal",
-          "traducida": false
         }
       ]
     },
@@ -762,8 +762,8 @@
       "id": "union-europea",
       "titulo": "Unión Europea y relaciones exteriores",
       "cantidad_archivada": 1464,
-      "nuevas_24h": 24,
-      "anteriores_24h": 22,
+      "nuevas_24h": 23,
+      "anteriores_24h": 23,
       "dias_con_registros": 68,
       "fecha_ultima": "2026-12-23T17:05:23+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -1013,13 +1013,21 @@
     {
       "id": "suramerica",
       "titulo": "Sudamérica: integración y política exterior",
-      "cantidad_archivada": 543,
-      "nuevas_24h": 13,
+      "cantidad_archivada": 544,
+      "nuevas_24h": 14,
       "anteriores_24h": 5,
       "dias_con_registros": 66,
-      "fecha_ultima": "2026-12-23T16:53:15+00:00",
+      "fecha_ultima": "2026-12-23T17:36:55+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "5544383ae2d31edef083",
+          "fecha": "2026-12-23T17:36:55+00:00",
+          "titulo": "Argentina approves tax breaks to attract AI data centre investment",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+          "traducida": false
+        },
         {
           "id": "096bdc5b8385835bdfbc",
           "fecha": "2026-12-23T16:53:15+00:00",
@@ -1250,14 +1258,6 @@
           "titulo": "Landslide in Peru’s Andean region kills at least 13",
           "fuente": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "2db47b1bef31e56fa4c4",
-          "fecha": "2026-12-17T13:00:04+00:00",
-          "titulo": "Au Brésil, Lula dégaine sa taxe contre les plateformes numériques",
-          "fuente": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/17/au-bresil-lula-degaine-sa-taxe-contre-les-plateformes-numeriques_6822545_3234.html",
           "traducida": false
         }
       ]
