@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23T19:14:08.729618+00:00",
+  "updated_utc": "2026-12-23T19:37:52.563790+00:00",
   "results": [
     {
       "source_id": "f16",
@@ -16,8 +16,8 @@
     {
       "source_id": "f26",
       "source_name": "Deutsche Welle",
-      "status": "ok",
-      "count_recent": 12
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
     },
     {
       "source_id": "f27",
@@ -101,7 +101,7 @@
       "source_id": "f75",
       "source_name": "POLITICO US",
       "status": "ok",
-      "count_recent": 50
+      "count_recent": 49
     },
     {
       "source_id": "f76",
