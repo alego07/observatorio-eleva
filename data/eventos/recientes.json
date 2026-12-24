@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-24T17:28:14.541386+00:00",
+  "created_utc": "2026-12-24T17:45:25.092161+00:00",
   "events": [
     {
       "id": "a-8b29a8cb9400fba08d12",
@@ -419,6 +419,65 @@
       "motivos_seleccion": [
         "Actores relevantes: Perú",
         "Mención expresa al Perú"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-9fc048edbc6ad202f44c",
+      "fecha": "2026-12-24",
+      "titulo_fuente": "Gazprom to deliver record high 39.5 bln cubic meters of gas to China",
+      "region": "China",
+      "temas": [
+        "Comercio y finanzas",
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "9fc048edbc6ad202f44c",
+          "titulo_original": "Gazprom to deliver record high 39.5 bln cubic meters of gas to China",
+          "titulo_es": "",
+          "url": "https://tass.com/economy/2240855",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-24T17:40:54+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "\"We are providing our strategic partner, the People’s Republic of China, with reliable gas supplies in the export sphere,\" Gazprom CEO Alexey Miller",
+          "resumen_es": ""
+        },
+        {
+          "id": "f143adb2a39754f68965",
+          "titulo_original": "Gazprom to deliver record high 390 bln cubic meters of gas to Russian consumers in 2026",
+          "titulo_es": "",
+          "url": "https://tass.com/economy/2240823",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-24T17:09:34+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The demand for gas in Russia is very high, Gazprom CEO Alexey Miller said",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "China",
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: China, Rusia",
+        "Ámbito: Comercio y finanzas, Energía y clima"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -1821,52 +1880,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-1c27be735308a14caec1",
-      "fecha": "2026-12-23",
-      "titulo_fuente": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "region": "China",
-      "temas": [
-        "Comercio y finanzas"
-      ],
-      "noticias": [
-        {
-          "id": "1c27be735308a14caec1",
-          "titulo_original": "China reportedly considering rare earth export ban after US curbs on AI chips",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-23T17:14:53+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency s",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "China"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia compleja y economía política internacional",
-        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: China, Estados Unidos",
-        "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-d4103f1083f655b70151",
       "fecha": "2026-12-24",
       "titulo_fuente": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
@@ -1986,6 +1999,96 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-5b261000e0a2aa417295",
+      "fecha": "2026-12-24",
+      "titulo_fuente": "Russia never interfered in US elections, there was meddling by Europe, Ukraine — Putin",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "5b261000e0a2aa417295",
+          "titulo_original": "Russia never interfered in US elections, there was meddling by Europe, Ukraine — Putin",
+          "titulo_es": "",
+          "url": "https://tass.com/politics/2240851",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-24T17:38:58+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The whole story is well known, both in the US and throughout the world, the Russian president said",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-0e6ca66efd31fe30991f",
+      "fecha": "2026-12-24",
+      "titulo_fuente": "Putin calls reburial of Hitler’s accomplices in Ukraine sign of neo-Nazism",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "0e6ca66efd31fe30991f",
+          "titulo_original": "Putin calls reburial of Hitler’s accomplices in Ukraine sign of neo-Nazism",
+          "titulo_es": "",
+          "url": "https://tass.com/politics/2240833",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-24T17:24:09+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The head of state emphasized that Russia will never forget the thousands of victims among the Russian population who died at the hands of Hitler’s henchmen",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-5a5f096f126efeaa9f20",
       "fecha": "2026-12-24",
       "titulo_fuente": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
@@ -2026,51 +2129,6 @@
       "prioridad_orientativa": 4,
       "motivos_seleccion": [
         "Actores relevantes: Rusia, Ucrania"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-f143adb2a39754f68965",
-      "fecha": "2026-12-24",
-      "titulo_fuente": "Gazprom to deliver record high 390 bln cubic meters of gas to Russian consumers in 2026",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Energía y clima"
-      ],
-      "noticias": [
-        {
-          "id": "f143adb2a39754f68965",
-          "titulo_original": "Gazprom to deliver record high 390 bln cubic meters of gas to Russian consumers in 2026",
-          "titulo_es": "",
-          "url": "https://tass.com/economy/2240823",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-24T17:09:34+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The demand for gas in Russia is very high, Gazprom CEO Alexey Miller said",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia y gobernanza global",
-        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia",
-        "Ámbito: Energía y clima"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -5361,97 +5419,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-784f5ed44aa62610d48c",
-      "fecha": "2026-12-23",
-      "titulo_fuente": "Putin presents state awards to Russia's most outstanding citizens",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "784f5ed44aa62610d48c",
-          "titulo_original": "Putin presents state awards to Russia's most outstanding citizens",
-          "titulo_es": "",
-          "url": "https://tass.com/society/2240217",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-23T17:08:18+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The head of state noted that the Russian culture is in good hands",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Rusia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-707d7e9f12f7b2cb72f3",
-      "fecha": "2026-12-23",
-      "titulo_fuente": "Lavrov, top Iraqi diplomat call for preventing military operations in Persian Gulf",
-      "region": "Oriente Medio",
-      "temas": [
-        "Diplomacia",
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "707d7e9f12f7b2cb72f3",
-          "titulo_original": "Lavrov, top Iraqi diplomat call for preventing military operations in Persian Gulf",
-          "titulo_es": "",
-          "url": "https://tass.com/politics/2240209",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-23T16:59:58+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The parties held a thorough exchange of views on key aspects of the international and regional agenda, with a focus on the situation surrounding Iran",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán",
-        "Ámbito: Diplomacia, Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-ae2dbebc89d8574a0bcb",
       "fecha": "2026-12-24",
       "titulo_fuente": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
@@ -5477,6 +5444,18 @@
           "titulo_original": "Dutch court orders Meta to stop selling smart glasses over privacy infringement - CNN",
           "titulo_es": "",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZHZ6YUFEanJmYzdZS0R2dm1CZTlJdHViUXB4SXpFVjlBZHdqejdEN29FbVgzeVp5Uk93MmJVa3llTENhZmtpMkxOYkFmZUR3c29YdmpfTWZOOC0xSndpd2F3RzB2bkx3b1oyYnoyU2VnNDAyNTVJRkFtOWNHOWYyclhWVDRFRlBrNTJ5Uk5jeEw0RGF2blphMkdaYzFwY09DV2kxSHFPZHdUWE5DRkZEa2pYQzB5bDdzNGZTR1BaM2xWMWJfa3JnNnJ3ekZHTlZvQjFuRVdvS1BTemtxcEo2LXJRS3FSdkFYODFnVmYtc3JXUlE?oc=5",
+          "fuente": "CNN",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-24T16:25:50+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Dutch court orders Meta to stop selling smart glasses over privacy infringement CNN",
+          "resumen_es": ""
+        },
+        {
+          "id": "dae66dfddb56811a2bab",
+          "titulo_original": "Dutch court orders Meta to stop selling smart glasses over privacy infringement - CNN",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02amlUTnM4U0JNR09reU5iTDZWRHY1VGVwalBUbmh3OExZeVJ5T3pOSmVWejY4NDFmUkVGeXRLS2p6eDU0TzcyWWY0NmJuaG9IbzBuZ1RXYmRGLTY1UXFNbnZ4M2d6LXh1TUhVd1JqbkNZQzd2eG93V3lsNFYxUQ?oc=5",
           "fuente": "CNN",
           "pais": "Estados Unidos",
           "fecha": "2026-12-24T16:25:50+00:00",
@@ -5644,6 +5623,94 @@
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
         "Actores relevantes: India"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-03dffc7f4415c8871f24",
+      "fecha": "2026-12-24",
+      "titulo_fuente": "UN can function without secretary-general for little while — Russian Foreign Ministry",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "03dffc7f4415c8871f24",
+          "titulo_original": "UN can function without secretary-general for little while — Russian Foreign Ministry",
+          "titulo_es": "",
+          "url": "https://tass.com/politics/2240841",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-24T17:30:19+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "In the short term, the absence of a full-fledged head of the secretariat should not have a devastating or dramatic impact on the effectiveness and operational efficiency of the UN, the statement reads",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-fd57fa048924c0441ff5",
+      "fecha": "2026-12-24",
+      "titulo_fuente": "Russian Foreign Ministry says hopes for regular dialogue with Georgia in 2027",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "fd57fa048924c0441ff5",
+          "titulo_original": "Russian Foreign Ministry says hopes for regular dialogue with Georgia in 2027",
+          "titulo_es": "",
+          "url": "https://tass.com/politics/2240839",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-24T17:27:32+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "According to Russian Foreign Ministry Spokeswoman Maria Zakharova, the dialogue was previously developing quite actively and brought tangible benefits to both sides",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -6895,50 +6962,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: Ucrania"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-16b087192a1f05d8a9c2",
-      "fecha": "2026-12-24",
-      "titulo_fuente": "German companies moving production to other countries due to high energy costs",
-      "region": "Europa",
-      "temas": [
-        "Energía y clima"
-      ],
-      "noticias": [
-        {
-          "id": "16b087192a1f05d8a9c2",
-          "titulo_original": "German companies moving production to other countries due to high energy costs",
-          "titulo_es": "",
-          "url": "https://tass.com/economy/2240637",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-24T13:47:45+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "President of the German Chamber of Commerce and Industry Peter Adrian pointed to ongoing \"creeping deindustrialization\" in Germany",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Alemania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Interdependencia y gobernanza global",
-        "pregunta": "¿Cómo se distribuyen los costos de coordinación y los incentivos para cooperar?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Energía y clima"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
