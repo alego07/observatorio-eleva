@@ -1,17 +1,25 @@
 {
-  "actualizado_utc": "2026-12-24T19:09:00.930966+00:00",
+  "actualizado_utc": "2026-12-24T19:35:46.467772+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 5433,
-      "nuevas_24h": 80,
-      "anteriores_24h": 77,
+      "cantidad_archivada": 5435,
+      "nuevas_24h": 79,
+      "anteriores_24h": 78,
       "dias_con_registros": 70,
-      "fecha_ultima": "2026-12-24T18:31:35+00:00",
+      "fecha_ultima": "2026-12-24T19:19:56+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "582e5db698c439f8b6f9",
+          "fecha": "2026-12-24T19:19:56+00:00",
+          "titulo": "Deals on Ukrainian conflict settlement must be workable — Putin",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2240901",
+          "traducida": false
+        },
         {
           "id": "efdd70ab543e20584ced",
           "fecha": "2026-12-24T18:31:35+00:00",
@@ -243,23 +251,15 @@
           "fuente": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
           "traducida": false
-        },
-        {
-          "id": "c6c5dae44ba0a39e9de5",
-          "fecha": "2026-12-24T14:35:21+00:00",
-          "titulo": "Condoning, aiding Kiev's terrorism undermines Trump's peace efforts — diplomat",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2240673",
-          "traducida": false
         }
       ]
     },
     {
       "id": "india-asia",
       "titulo": "India y Asia-Pacífico",
-      "cantidad_archivada": 4471,
+      "cantidad_archivada": 4472,
       "nuevas_24h": 76,
-      "anteriores_24h": 64,
+      "anteriores_24h": 65,
       "dias_con_registros": 70,
       "fecha_ultima": "2026-12-24T17:56:22+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -318,6 +318,14 @@
           "titulo": "American Express CEO sued by bodyguard over alleged racist remarks about Indians, Jews - The Indian Express",
           "fuente": "The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMFA3UEJqSHBJbW5NY1RQcVdkblhIazg2enlCajZWaWtGVE45RWRKeXBkQUZaMlYtTjlzQ0xJU3ZIRC1qdzdGMC1jZUFpNU1WdnhNQkJtMU0wMlZIckxaWkVTLW5RNXowNlRGdmRnZ3NsTEZDOWdJVjhaalZlZEhQaTVjblhJMmJsdmxDRUJCcDVqeWJQeGpPdVFrVzlieG12bDJOZUkya0VLWkNtaEVQY3BQZ21zOHVlOEp0MnJxM09KeXZOekZudVNldGpNWEZDZXBrMU5n0gHcAUFVX3lxTFBiS09CTy1NWWtHQ0VwRzNyUU0tOVhMTHFiYmFSaGdLc0E1OWJkZ01IOE40VHdvVzlOcWI0VnBCVjJtWU9lWUdJb012SjlGMTUyTnhWZ3JFLVF1QnFaRWN6U0RZQVdkRTkwS2stNkhWX2pMS1pjc3NCT0tMcGMwOXJKQkJjc1gxNHpyVVJoVEtOdFcwaXFjQzVrSjdWN2otU0NuR0QtN3AwWG9YRUJLZDNzUzJxaEN3cmNVb3dGbk5lTkU1YjEwUHczem1HSDR3SC1uUEdpbkpLQkR4cVA?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "f3278d42b6834bffecb1",
+          "fecha": "2026-12-24T16:25:43+00:00",
+          "titulo": "Why did Kishan not come out to the field during India vs Sri Lanka 2nd innings - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ0d4MFRBWW80QTZaNWstUDIybkEyZmtjWlRwbTN5ZkFTNDhlZEh6WVBQYllpU00xS2xnNkZqS3g5TjJVRm90ZEN0d0cwaXBZdDJyZTFkbVU1QUZ6bk9OQi1oS2liUHkwMkY2aUV3eWk0c2REcklvWFZUZEtCRjNTbjQ1Q0lOeDBwMDMyYlRLc2ZOTHpCX0pxbXdHQnVnMUthMURNeFJrSi1UX3ZCaFlHc1RXaHPSAbsBQVVfeXFMTkFpMlhVcGRGSHpQcjF0WDNFNndfcnFKazdxTk9ld3ZFVXlXV2dZYVJZLWVtQ0ZUcENKSzAzQjBlTzJ6eEJfQmRxWXZZZWx6TUU4eDJ1ZFFvRWZOREFxV2wxLXpuTGxsQmhKYkpEWEdsbU9zU1BsdnMzVU1ieWNfTFBLazJjZWx3ZXlGaTVhNWZnbThCWERhbnJvcE9zYVl5REtiRFFlVFVvdUxIc1c2R25xbEkxN3VfMWNYQQ?oc=5",
           "traducida": false
         },
         {
@@ -495,27 +503,27 @@
           "fuente": "The Hindu",
           "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
           "traducida": false
-        },
-        {
-          "id": "d4c248c4e7d5c852c223",
-          "fecha": "2026-12-24T09:36:52+00:00",
-          "titulo": "How Charles Dickens shaped the Christmas we celebrate today - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHpPS09CSGlQR0JxaEZodTBNNHZKZkItSkxEQi1UZldfbzFmUUUwa3JaR3NHU3JFRjdvMEE4eW4tUThBZ2wzY0tCWHRnMEMxdHpTT1dzYW5XRG9lZHFQYWx1Ymx0QVNxN1BHWTduS3dNYndBX3hjUFRWWGpPUzk0MFpKVWkwR3M5bC1DeXJVYlhJZ1BlYVpMRmd6TlgzVUFzLVFXWnAzVXllMkRXcFpyQ05n0gG4AUFVX3lxTE5BcUNEREZ4eXgxTHpibC1TdWJJWktiX0UtVktocGwzRENfTzZqWnRyclp1NnY4RFJRdzdYT2xubzVoMlpxVG1hNkFZRzB6Y3cwU1VEUWdwSi1EV0xfTEZadC1IaDBFT296dnVabGE1aEMyVzYwTUhibE83R2Jub2Jlc1U1V2sxSEJwVU40cnZpVlVIbXhoY2RQMkhpUTdnRmlteUJhb3h2Y0dYeWNNcDdqRm4yUEZid0k?oc=5",
-          "traducida": false
         }
       ]
     },
     {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 3289,
+      "cantidad_archivada": 3290,
       "nuevas_24h": 25,
-      "anteriores_24h": 49,
+      "anteriores_24h": 48,
       "dias_con_registros": 70,
-      "fecha_ultima": "2026-12-24T18:56:57+00:00",
+      "fecha_ultima": "2026-12-24T19:20:30+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "42548b982e9a1cda013f",
+          "fecha": "2026-12-24T19:20:30+00:00",
+          "titulo": "Lebanon on the brink: On the protests by Hezbollah",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
+          "traducida": false
+        },
         {
           "id": "2b78e8bd9b27536451fe",
           "fecha": "2026-12-24T18:56:57+00:00",
@@ -747,14 +755,6 @@
           "fuente": "TASS",
           "url": "https://tass.com/politics/2240209",
           "traducida": false
-        },
-        {
-          "id": "ec28d897be9969efebae",
-          "fecha": "2026-12-23T16:43:49+00:00",
-          "titulo": "Turkey, Saudi Arabia seek joint production of fighter jets and drones",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/turkey-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones/article71850135.ece",
-          "traducida": false
         }
       ]
     },
@@ -763,7 +763,7 @@
       "titulo": "Unión Europea y relaciones exteriores",
       "cantidad_archivada": 1477,
       "nuevas_24h": 13,
-      "anteriores_24h": 21,
+      "anteriores_24h": 19,
       "dias_con_registros": 69,
       "fecha_ultima": "2026-12-24T15:56:02+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
