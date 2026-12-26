@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-26T17:49:49.540894+00:00",
+  "actualizado_utc": "2026-12-26T18:12:11.111393+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
@@ -7,7 +7,7 @@
       "titulo": "India y Asia-Pacífico",
       "cantidad_archivada": 4617,
       "nuevas_24h": 68,
-      "anteriores_24h": 77,
+      "anteriores_24h": 76,
       "dias_con_registros": 72,
       "fecha_ultima": "2026-12-26T16:26:51+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -257,13 +257,21 @@
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 5559,
+      "cantidad_archivada": 5560,
       "nuevas_24h": 58,
-      "anteriores_24h": 71,
+      "anteriores_24h": 68,
       "dias_con_registros": 72,
-      "fecha_ultima": "2026-12-26T17:14:51+00:00",
+      "fecha_ultima": "2026-12-26T17:44:20+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "c9c3d1f35a139697d0da",
+          "fecha": "2026-12-26T17:44:20+00:00",
+          "titulo": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+          "fuente": "El País",
+          "url": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
+          "traducida": false
+        },
         {
           "id": "ee573ad030ed51be35e2",
           "fecha": "2026-12-26T17:14:51+00:00",
@@ -495,27 +503,27 @@
           "fuente": "TASS",
           "url": "https://tass.com/world/2241459",
           "traducida": false
-        },
-        {
-          "id": "226a3c959442c40b69c8",
-          "fecha": "2026-12-26T04:30:00+00:00",
-          "titulo": "Rumania, a la caza de los drones rusos en sus aguas y en su cielo",
-          "fuente": "El País",
-          "url": "https://elpais.com/internacional/2026-12-26/rumania-a-la-caza-de-los-drones-rusos-en-sus-aguas-y-en-su-cielo.html",
-          "traducida": false
         }
       ]
     },
     {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 3345,
-      "nuevas_24h": 27,
-      "anteriores_24h": 33,
+      "cantidad_archivada": 3347,
+      "nuevas_24h": 28,
+      "anteriores_24h": 34,
       "dias_con_registros": 72,
-      "fecha_ultima": "2026-12-26T17:21:52+00:00",
+      "fecha_ultima": "2026-12-26T17:54:47+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "86c9b1da4e3dea58f58f",
+          "fecha": "2026-12-26T17:54:47+00:00",
+          "titulo": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+          "traducida": false
+        },
         {
           "id": "a7b413e71bd011e914dc",
           "fecha": "2026-12-26T17:21:52+00:00",
@@ -530,6 +538,14 @@
           "titulo": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
           "fuente": "Al Jazeera",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "1c774b9e28ab3c9629de",
+          "fecha": "2026-12-26T16:48:15+00:00",
+          "titulo": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says - CNN",
+          "fuente": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMVRydlgxa0xqRjR0TnZHOWVfX0RaYWRQbEd3b1NUVDhpY2hiLWRQLTl0UHgzN253NV90LVlsdmwyVTJkTllpTnRfZDF1V3NVQlVQeE1kdUdXMUtCaU1LLUppOTFGcUQ1SHVjbm9iN3p2NF9EcnBUMlJTNGc0Y1FEejNXMXI?oc=5",
           "traducida": false
         },
         {
@@ -739,35 +755,27 @@
           "fuente": "The Hindu",
           "url": "https://www.thehindu.com/news/international/israeli-pm-eisenkot-speaks-with-top-democrats-to-reset-ties/article71857140.ece",
           "traducida": false
-        },
-        {
-          "id": "133392b9d0b4e85bbfe2",
-          "fecha": "2026-12-25T16:09:00+00:00",
-          "titulo": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-          "fuente": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-          "traducida": false
-        },
-        {
-          "id": "ce3c800399fdf265139a",
-          "fecha": "2026-12-25T15:50:35+00:00",
-          "titulo": "UKMTO reports attack on a tanker off the coast of Saudi Arabia",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2241321",
-          "traducida": false
         }
       ]
     },
     {
       "id": "suramerica",
       "titulo": "Sudamérica: integración y política exterior",
-      "cantidad_archivada": 566,
-      "nuevas_24h": 11,
+      "cantidad_archivada": 567,
+      "nuevas_24h": 12,
       "anteriores_24h": 3,
       "dias_con_registros": 69,
-      "fecha_ultima": "2026-12-26T15:25:56+00:00",
+      "fecha_ultima": "2026-12-26T17:24:30+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "1f79bb96ea575710f8c0",
+          "fecha": "2026-12-26T17:24:30+00:00",
+          "titulo": "Peruvians fight on Christmas Day to settle disputes",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+          "traducida": false
+        },
         {
           "id": "35053f66e614e4f4a490",
           "fecha": "2026-12-26T15:25:56+00:00",
@@ -998,14 +1006,6 @@
           "titulo": "Brazil finally says sorry to 9 Chinese citizens jailed and tortured in 1964 coup",
           "fuente": "South China Morning Post",
           "url": "https://www.scmp.com/news/china/diplomacy/article/3379085/brazil-finally-says-sorry-9-chinese-citizens-jailed-and-tortured-1964-coup",
-          "traducida": false
-        },
-        {
-          "id": "c35c35cba28a46b21876",
-          "fecha": "2026-12-23T00:50:00+00:00",
-          "titulo": "Brasil aceita embaixador dos EUA e países fecham acordo",
-          "fuente": "Agência Brasil (EBC)",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
           "traducida": false
         }
       ]
@@ -1263,6 +1263,258 @@
       ]
     },
     {
+      "id": "peru-mundo",
+      "titulo": "Perú en el sistema internacional",
+      "cantidad_archivada": 82,
+      "nuevas_24h": 4,
+      "anteriores_24h": 1,
+      "dias_con_registros": 30,
+      "fecha_ultima": "2026-12-26T17:24:30+00:00",
+      "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
+      "publicaciones": [
+        {
+          "id": "1f79bb96ea575710f8c0",
+          "fecha": "2026-12-26T17:24:30+00:00",
+          "titulo": "Peruvians fight on Christmas Day to settle disputes",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "c2bb454f567ccd92fc5b",
+          "fecha": "2026-12-26T11:16:16+00:00",
+          "titulo": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+          "traducida": false
+        },
+        {
+          "id": "ee52321c5865f01db37a",
+          "fecha": "2026-12-26T07:27:33+00:00",
+          "titulo": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+          "traducida": false
+        },
+        {
+          "id": "c816ae5fdc60bae15c55",
+          "fecha": "2026-12-26T04:52:59+00:00",
+          "titulo": "Peruvian mudslide death toll reaches 72",
+          "fuente": "TASS",
+          "url": "https://tass.com/emergencies/2241461",
+          "traducida": false
+        },
+        {
+          "id": "173d62e089afedbb1b62",
+          "fecha": "2026-12-25T14:00:56+00:00",
+          "titulo": "Italian town votes on granting rights to bees as sentient beings in European first",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+          "traducida": false
+        },
+        {
+          "id": "32b34391a61465e3f879",
+          "fecha": "2026-12-24T13:07:54+00:00",
+          "titulo": "Peru landslide death toll jumps as rescue efforts continue",
+          "fuente": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+          "traducida": false
+        },
+        {
+          "id": "971fef1bbf73d9d24905",
+          "fecha": "2026-12-24T10:13:54+00:00",
+          "titulo": "Peru: Rescuers search for 60 missing after landslide kills 61",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61",
+          "traducida": false
+        },
+        {
+          "id": "4e5be0e7f7bbc8c59fcc",
+          "fecha": "2026-12-24T06:26:11+00:00",
+          "titulo": "Death toll rises to 61 in Peru mudslide linked to El Nino",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
+          "traducida": false
+        },
+        {
+          "id": "59b73f1df97f6c8064cc",
+          "fecha": "2026-12-24T05:46:50+00:00",
+          "titulo": "Dozens missing in Peru as mountain mudslide death toll passes 60",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
+          "traducida": false
+        },
+        {
+          "id": "38dd41e524ffdb65c257",
+          "fecha": "2026-12-23T19:48:32+00:00",
+          "titulo": "Dozens dead in second landslide to hit Peru in a week",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "f130ec71a4ec4e1bd70f",
+          "fecha": "2026-12-23T13:23:41+00:00",
+          "titulo": "Death toll from landslide in southern Peru climbs to 34",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/death-toll-from-landslide-in-southern-peru-climbs-to-34/article71849104.ece",
+          "traducida": false
+        },
+        {
+          "id": "45dcd58c20fa40fbe9e1",
+          "fecha": "2026-12-23T10:18:51+00:00",
+          "titulo": "Dozens killed in second deadly mudslide in Peru in a week",
+          "fuente": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+          "traducida": false
+        },
+        {
+          "id": "82330e3a65028c9def76",
+          "fecha": "2026-12-22T21:59:45+00:00",
+          "titulo": "At least 23 people die after a landslide in Peru amid warnings about the effects of ‘El Niño’ - CNN",
+          "fuente": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1Bnc0h4QlloY0JkWWJuNG5NWFp6ckNqRUtfMml2SnBWbGNfUzktSHhkTlBMNkZyTE9nQ0NhMWVnWkhrbE5ycWpGLWJVYzd6NUlxSjIzTmJtMmI5ZWZya1NXSUtwbWFRVlJuVEZfR0F6dVd1d2FQaTNJZUlZSl85OGQxNVZ1WlRLbWZmQzlCMGppSkRSOVh3dUJtbw?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "9ad0b9f9bd17c98ccdd7",
+          "fecha": "2026-12-22T21:21:10+00:00",
+          "titulo": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
+          "traducida": false
+        },
+        {
+          "id": "0d1e961d7e0243a45447",
+          "fecha": "2026-12-22T19:57:51+00:00",
+          "titulo": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "1fa19c13b7af10ff7fcf",
+          "fecha": "2026-12-22T19:52:41+00:00",
+          "titulo": "At least 23 killed in new El Nino-fuelled landslide in Peru",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru",
+          "traducida": false
+        },
+        {
+          "id": "041a8a88be46b8ec3bfb",
+          "fecha": "2026-12-19T06:49:56+00:00",
+          "titulo": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+          "traducida": false
+        },
+        {
+          "id": "2c004fa24c67a8b6e8ce",
+          "fecha": "2026-12-18T09:27:59+00:00",
+          "titulo": "At least 19 people killed after mudslide in Peruvian Andes",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/2026/12/18/at-least-19-people-killed-after-mudslide-in-peruvian-andes",
+          "traducida": false
+        },
+        {
+          "id": "44995225fecf231835a0",
+          "fecha": "2026-12-18T08:30:25+00:00",
+          "titulo": "Deadly landslide buries homes in Peru's Andean region",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/18/deadly-landslide-buries-homes-in-perus-andean-region",
+          "traducida": false
+        },
+        {
+          "id": "a949dc5dcee7f35f2a25",
+          "fecha": "2026-12-18T06:06:41+00:00",
+          "titulo": "Peruvian rescuers battle unstable ground in race to find survivors after mudslide",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/americas/article/3378581/peruvian-rescuers-battle-unstable-ground-race-find-survivors-after-mudslide",
+          "traducida": false
+        },
+        {
+          "id": "4c6745f57f2c27c34564",
+          "fecha": "2026-12-17T16:43:08+00:00",
+          "titulo": "Landslide in Peru’s Andean region kills at least 13",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "15e732d63ff023902c59",
+          "fecha": "2026-12-10T01:15:44+00:00",
+          "titulo": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "007fe2a891814ffa8fb1",
+          "fecha": "2026-12-09T16:31:53+00:00",
+          "titulo": "El Ayuntamiento de Madrid propone instalar una cruz de casi 700.000 euros frente al Bernabéu en recuerdo a la visita del Papa",
+          "fuente": "El País",
+          "url": "https://elpais.com/espana/madrid/2026-12-09/el-ayuntamiento-de-madrid-propone-instalar-una-cruz-de-casi-700000-euros-frente-al-bernabeu-en-recuerdo-a-la-visita-del-papa.html",
+          "traducida": false
+        },
+        {
+          "id": "d74c49cd6cd5b0563e5e",
+          "fecha": "2026-12-08T16:42:33+00:00",
+          "titulo": "Ethiopian athlete Frehiwot Gesese found killed at home",
+          "fuente": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+          "traducida": false
+        },
+        {
+          "id": "cbc10221e37883af2f04",
+          "fecha": "2026-12-03T09:23:33+00:00",
+          "titulo": "Workers uncover 700-year-old pre-Hispanic burials in Peru",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/workers-uncover-700-year-old-pre-hispanic-burials-in-peru",
+          "traducida": false
+        },
+        {
+          "id": "4de8d8258c608ac9109f",
+          "fecha": "2026-11-28T21:47:53+00:00",
+          "titulo": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+          "traducida": false
+        },
+        {
+          "id": "9ecf9a52cf4bb3c349a5",
+          "fecha": "2026-11-28T21:42:17+00:00",
+          "titulo": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
+          "traducida": false
+        },
+        {
+          "id": "d9e230d052ddb285271e",
+          "fecha": "2026-11-28T12:21:52+00:00",
+          "titulo": "Tarantulas, scorpions and more found in luggage at Peru airport",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "2a074f49bcae3f01e937",
+          "fecha": "2026-11-28T12:08:15+00:00",
+          "titulo": "Indian man shot as masked gunmen fire 30 rounds at SUV in Peru highway ambush; jewellery stolen - The Indian Express",
+          "fuente": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVE1JZjR5QndtSUo5ek1Sb0p0OEhWTTEydjV6MFM5NEpHTWRZNzJNYzRtb1BHRjhIZlBDN1pOVHk1X1kzYms0a0h0U2lIdzk1cEZUQjNoVlZONnpPMUxxS2I3TlhVQXRaZExqdTVTajd2Mkk5Z21WNjlOSWJ3VUpvUzhzOVB1Sk1rM05zd2plb3dUOV9PVXhCeHljQlBJWWU0cXl6dXQ5Z0lwUlBDNWN4VEhoWmVRbkVobEhJ0gHCAUFVX3lxTFBna0w0NVU1WE94cUdNRWgzWU4yVDMyTWptRU51SDcydjRGQkY5MEdLYkZ1V0RVUzJQZVh0NUcyWVZxc2tvUTBoTC1MSzctaXRxQVB3S0F6UmVIRFZOYVh6WDlKb2JBaTJxTi1Td3Z6QnlFSlBpbUNNVGhyOHJ6NUxTbEkzMlZKS3Z3VksxdGhabENpaTJ4Y2hZR1MyWVJxQ2lYQktmTm0yODZqSG5CRUpZVHdxcFNHZ1A2SHl3UVRfRHV3?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "d554657f159a65f9da14",
+          "fecha": "2026-11-28T09:38:59+00:00",
+          "titulo": "Peru, Ecuador hit by El Nino-linked floods",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/americas/article/3376127/peru-ecuador-hit-el-nino-linked-floods",
+          "traducida": false
+        }
+      ]
+    },
+    {
       "id": "eeuu-china",
       "titulo": "Competencia estratégica Estados Unidos–China",
       "cantidad_archivada": 674,
@@ -1510,258 +1762,6 @@
           "titulo": "El Congreso de Estados Unidos aprueba restricciones al comercio de chips en medio del escándalo de Nvidia",
           "fuente": "El País",
           "url": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
-          "traducida": false
-        }
-      ]
-    },
-    {
-      "id": "peru-mundo",
-      "titulo": "Perú en el sistema internacional",
-      "cantidad_archivada": 81,
-      "nuevas_24h": 3,
-      "anteriores_24h": 1,
-      "dias_con_registros": 30,
-      "fecha_ultima": "2026-12-26T11:16:16+00:00",
-      "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
-      "publicaciones": [
-        {
-          "id": "c2bb454f567ccd92fc5b",
-          "fecha": "2026-12-26T11:16:16+00:00",
-          "titulo": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
-          "traducida": false
-        },
-        {
-          "id": "ee52321c5865f01db37a",
-          "fecha": "2026-12-26T07:27:33+00:00",
-          "titulo": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-          "traducida": false
-        },
-        {
-          "id": "c816ae5fdc60bae15c55",
-          "fecha": "2026-12-26T04:52:59+00:00",
-          "titulo": "Peruvian mudslide death toll reaches 72",
-          "fuente": "TASS",
-          "url": "https://tass.com/emergencies/2241461",
-          "traducida": false
-        },
-        {
-          "id": "173d62e089afedbb1b62",
-          "fecha": "2026-12-25T14:00:56+00:00",
-          "titulo": "Italian town votes on granting rights to bees as sentient beings in European first",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
-          "traducida": false
-        },
-        {
-          "id": "32b34391a61465e3f879",
-          "fecha": "2026-12-24T13:07:54+00:00",
-          "titulo": "Peru landslide death toll jumps as rescue efforts continue",
-          "fuente": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-          "traducida": false
-        },
-        {
-          "id": "971fef1bbf73d9d24905",
-          "fecha": "2026-12-24T10:13:54+00:00",
-          "titulo": "Peru: Rescuers search for 60 missing after landslide kills 61",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61",
-          "traducida": false
-        },
-        {
-          "id": "4e5be0e7f7bbc8c59fcc",
-          "fecha": "2026-12-24T06:26:11+00:00",
-          "titulo": "Death toll rises to 61 in Peru mudslide linked to El Nino",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
-          "traducida": false
-        },
-        {
-          "id": "59b73f1df97f6c8064cc",
-          "fecha": "2026-12-24T05:46:50+00:00",
-          "titulo": "Dozens missing in Peru as mountain mudslide death toll passes 60",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
-          "traducida": false
-        },
-        {
-          "id": "38dd41e524ffdb65c257",
-          "fecha": "2026-12-23T19:48:32+00:00",
-          "titulo": "Dozens dead in second landslide to hit Peru in a week",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "f130ec71a4ec4e1bd70f",
-          "fecha": "2026-12-23T13:23:41+00:00",
-          "titulo": "Death toll from landslide in southern Peru climbs to 34",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/death-toll-from-landslide-in-southern-peru-climbs-to-34/article71849104.ece",
-          "traducida": false
-        },
-        {
-          "id": "45dcd58c20fa40fbe9e1",
-          "fecha": "2026-12-23T10:18:51+00:00",
-          "titulo": "Dozens killed in second deadly mudslide in Peru in a week",
-          "fuente": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-          "traducida": false
-        },
-        {
-          "id": "82330e3a65028c9def76",
-          "fecha": "2026-12-22T21:59:45+00:00",
-          "titulo": "At least 23 people die after a landslide in Peru amid warnings about the effects of ‘El Niño’ - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1Bnc0h4QlloY0JkWWJuNG5NWFp6ckNqRUtfMml2SnBWbGNfUzktSHhkTlBMNkZyTE9nQ0NhMWVnWkhrbE5ycWpGLWJVYzd6NUlxSjIzTmJtMmI5ZWZya1NXSUtwbWFRVlJuVEZfR0F6dVd1d2FQaTNJZUlZSl85OGQxNVZ1WlRLbWZmQzlCMGppSkRSOVh3dUJtbw?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "9ad0b9f9bd17c98ccdd7",
-          "fecha": "2026-12-22T21:21:10+00:00",
-          "titulo": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
-          "traducida": false
-        },
-        {
-          "id": "0d1e961d7e0243a45447",
-          "fecha": "2026-12-22T19:57:51+00:00",
-          "titulo": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "1fa19c13b7af10ff7fcf",
-          "fecha": "2026-12-22T19:52:41+00:00",
-          "titulo": "At least 23 killed in new El Nino-fuelled landslide in Peru",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru",
-          "traducida": false
-        },
-        {
-          "id": "041a8a88be46b8ec3bfb",
-          "fecha": "2026-12-19T06:49:56+00:00",
-          "titulo": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-          "traducida": false
-        },
-        {
-          "id": "2c004fa24c67a8b6e8ce",
-          "fecha": "2026-12-18T09:27:59+00:00",
-          "titulo": "At least 19 people killed after mudslide in Peruvian Andes",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/2026/12/18/at-least-19-people-killed-after-mudslide-in-peruvian-andes",
-          "traducida": false
-        },
-        {
-          "id": "44995225fecf231835a0",
-          "fecha": "2026-12-18T08:30:25+00:00",
-          "titulo": "Deadly landslide buries homes in Peru's Andean region",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/18/deadly-landslide-buries-homes-in-perus-andean-region",
-          "traducida": false
-        },
-        {
-          "id": "a949dc5dcee7f35f2a25",
-          "fecha": "2026-12-18T06:06:41+00:00",
-          "titulo": "Peruvian rescuers battle unstable ground in race to find survivors after mudslide",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/americas/article/3378581/peruvian-rescuers-battle-unstable-ground-race-find-survivors-after-mudslide",
-          "traducida": false
-        },
-        {
-          "id": "4c6745f57f2c27c34564",
-          "fecha": "2026-12-17T16:43:08+00:00",
-          "titulo": "Landslide in Peru’s Andean region kills at least 13",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "15e732d63ff023902c59",
-          "fecha": "2026-12-10T01:15:44+00:00",
-          "titulo": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "007fe2a891814ffa8fb1",
-          "fecha": "2026-12-09T16:31:53+00:00",
-          "titulo": "El Ayuntamiento de Madrid propone instalar una cruz de casi 700.000 euros frente al Bernabéu en recuerdo a la visita del Papa",
-          "fuente": "El País",
-          "url": "https://elpais.com/espana/madrid/2026-12-09/el-ayuntamiento-de-madrid-propone-instalar-una-cruz-de-casi-700000-euros-frente-al-bernabeu-en-recuerdo-a-la-visita-del-papa.html",
-          "traducida": false
-        },
-        {
-          "id": "d74c49cd6cd5b0563e5e",
-          "fecha": "2026-12-08T16:42:33+00:00",
-          "titulo": "Ethiopian athlete Frehiwot Gesese found killed at home",
-          "fuente": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-          "traducida": false
-        },
-        {
-          "id": "cbc10221e37883af2f04",
-          "fecha": "2026-12-03T09:23:33+00:00",
-          "titulo": "Workers uncover 700-year-old pre-Hispanic burials in Peru",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/2026/12/03/workers-uncover-700-year-old-pre-hispanic-burials-in-peru",
-          "traducida": false
-        },
-        {
-          "id": "4de8d8258c608ac9109f",
-          "fecha": "2026-11-28T21:47:53+00:00",
-          "titulo": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-          "traducida": false
-        },
-        {
-          "id": "9ecf9a52cf4bb3c349a5",
-          "fecha": "2026-11-28T21:42:17+00:00",
-          "titulo": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
-          "fuente": "Euronews",
-          "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
-          "traducida": false
-        },
-        {
-          "id": "d9e230d052ddb285271e",
-          "fecha": "2026-11-28T12:21:52+00:00",
-          "titulo": "Tarantulas, scorpions and more found in luggage at Peru airport",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "2a074f49bcae3f01e937",
-          "fecha": "2026-11-28T12:08:15+00:00",
-          "titulo": "Indian man shot as masked gunmen fire 30 rounds at SUV in Peru highway ambush; jewellery stolen - The Indian Express",
-          "fuente": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVE1JZjR5QndtSUo5ek1Sb0p0OEhWTTEydjV6MFM5NEpHTWRZNzJNYzRtb1BHRjhIZlBDN1pOVHk1X1kzYms0a0h0U2lIdzk1cEZUQjNoVlZONnpPMUxxS2I3TlhVQXRaZExqdTVTajd2Mkk5Z21WNjlOSWJ3VUpvUzhzOVB1Sk1rM05zd2plb3dUOV9PVXhCeHljQlBJWWU0cXl6dXQ5Z0lwUlBDNWN4VEhoWmVRbkVobEhJ0gHCAUFVX3lxTFBna0w0NVU1WE94cUdNRWgzWU4yVDMyTWptRU51SDcydjRGQkY5MEdLYkZ1V0RVUzJQZVh0NUcyWVZxc2tvUTBoTC1MSzctaXRxQVB3S0F6UmVIRFZOYVh6WDlKb2JBaTJxTi1Td3Z6QnlFSlBpbUNNVGhyOHJ6NUxTbEkzMlZKS3Z3VksxdGhabENpaTJ4Y2hZR1MyWVJxQ2lYQktmTm0yODZqSG5CRUpZVHdxcFNHZ1A2SHl3UVRfRHV3?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "d554657f159a65f9da14",
-          "fecha": "2026-11-28T09:38:59+00:00",
-          "titulo": "Peru, Ecuador hit by El Nino-linked floods",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/americas/article/3376127/peru-ecuador-hit-el-nino-linked-floods",
-          "traducida": false
-        },
-        {
-          "id": "8f90b6b4714a1ceab303",
-          "fecha": "2026-11-28T08:46:00+00:00",
-          "titulo": "Hundreds of tarantulas seized from travelers’ luggage in Peru - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd3gzNFIyZVY0OHdNV2tQYjA0V3IxRlk1N0t6RHFPU1ZZbllNemFLQVBzTUl5d1hYTE5TVnVVOExLSXJaYWh2clJWU0YzTzVkaG1TZDJPLW91WFB1OFBWYnBHdjQ4cDFUaE9BXzZocVRvb1BqTEZHMXFDdHJlamxpNWdvbUVnQmUzUVNoSU9JV0Vib19vVFF2TGRSZ3JBeHFmMGU0bFlOYUg0ZnBkaHoxb3NOOVQwa3ZzMTc4?oc=5",
           "traducida": false
         }
       ]
