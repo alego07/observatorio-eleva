@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-27T17:07:13.904898+00:00",
+  "created_utc": "2026-12-27T17:24:33.606347+00:00",
   "events": [
     {
       "id": "a-a95a7d459be165660180",
@@ -318,6 +318,53 @@
       "motivos_seleccion": [
         "Actores relevantes: Perú",
         "Mención expresa al Perú"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-540db449d8a63b815ef7",
+      "fecha": "2026-12-27",
+      "titulo_fuente": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Diplomacia",
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "540db449d8a63b815ef7",
+          "titulo_original": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-27T17:00:00+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania",
+        "Ámbito: Diplomacia, Energía y clima"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -1608,53 +1655,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-bae6fef5f448cfada06a",
-      "fecha": "2026-12-26",
-      "titulo_fuente": "Iraqi delegation in Iran for talks on tanker attacks, factions: security source",
-      "region": "Oriente Medio",
-      "temas": [
-        "Diplomacia",
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "bae6fef5f448cfada06a",
-          "titulo_original": "Iraqi delegation in Iran for talks on tanker attacks, factions: security source",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source/article71858951.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-26T12:16:00+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Successive governments in Baghdad have sought to maintain a delicate balance in their relations with the U.S. and Iran, a task that has become harder than ever since the outbreak of war between them",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, Irán",
-        "Ámbito: Diplomacia, Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-c889de364679afc60658",
       "fecha": "2026-12-27",
       "titulo_fuente": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
@@ -1886,6 +1886,51 @@
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
         "Actores relevantes: China, Rusia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-db05e8fc018ba5a402b0",
+      "fecha": "2026-12-27",
+      "titulo_fuente": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says - CNN",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "db05e8fc018ba5a402b0",
+          "titulo_original": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says - CNN",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREV4a2NQdTVDQU5KVVVITkd0WVFIaXRPeW4zZE5EU3RsZkpwVDVMeXNyY2pEbDVEaGdFX2hvSHRyQXZrTzFVSERJcEpRTng5YVJDWHJLT0Z0aGNqODN5bm5VS0RYcW1zR2R5WEJ1TE9xclo3Vll0a1Z4RWRWYmV4dw?oc=5",
+          "fuente": "CNN",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-27T17:06:55+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says CNN",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "CNN"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -4250,89 +4295,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-6e9b0d7b3d9b05160a3a",
-      "fecha": "2026-12-27",
-      "titulo_fuente": "Brazil retirement home fire kills at least 14 on Christmas Day - CNN",
-      "region": "América Latina",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "6e9b0d7b3d9b05160a3a",
-          "titulo_original": "Brazil retirement home fire kills at least 14 on Christmas Day - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVEh6aHBMQlVYOTFVUTFFd3Z3X29iNjROZkV1U2hJWUQ1Q1lCTFI3VXN5aE4yZzFlT1JUS2VpUXlEeUZkeWZ0MGJ2Um9HVU9sUkNkSE5ld2plQmRGYnEtVEE1dk9JSHN0SmpXS2RZQks1NTN6Sk5ERm8zbmNaRHVPRlhaeWlyVW92UngydEVNMGVPazQ0WDZSd19CWWJnSXNsWTNXWjRLbEtsZGY3U1RhV3VYTQ?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-27T03:35:39+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Brazil retirement home fire kills at least 14 on Christmas Day CNN",
-          "resumen_es": ""
-        },
-        {
-          "id": "8cc5fce69f1c9275dce3",
-          "titulo_original": "Brazil retirement home fire kills at least 14 on Christmas Day - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWRsaDdiX2ppdmd2cWQwRDd1VTJtWVBLZDRVSHFCVEtSY0dQOTdYV0h2MDVYdVBfcHlPVnhsb1p5R1NZNHotekZ1OF80ZU1aM0JWbWljT1dTa1FKR2tVWHNxd1RTcjRvYmNsVFlzWmRzazF6OXVZVldTMmdrMjRkcGIxN290NVV5dXVPLXpuNkUxdw?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-26T18:21:28+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Brazil retirement home fire kills at least 14 on Christmas Day CNN",
-          "resumen_es": ""
-        },
-        {
-          "id": "35053f66e614e4f4a490",
-          "titulo_original": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
-          "titulo_es": "",
-          "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-26T15:25:56+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "A fire at a retirement ⁠home killed at least 14 people on Christmas Day in Porto Belo, a coastal city in southern Brazil’s Santa Catarina state, the local authorities said. The fire was reported at 7.24pm local time, according to the state’s fire department, which ‌said seven people had been rescued alive and taken to hospitals. At a press conference on Saturday, Lieutenant Colonel Silva Martins said an initial check of fire department records sh",
-          "resumen_es": ""
-        },
-        {
-          "id": "46fd93d8e7105cd8c395",
-          "titulo_original": "At least 14 elderly people killed in retirement home fire in Brazil",
-          "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-26T12:10:29+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "BBC News",
-        "CNN",
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [
-        "Brasil"
-      ],
-      "fuentes_independientes": 3,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
-        "Actores relevantes: Brasil"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-9775fe1584be8c16d549",
       "fecha": "2026-12-27",
       "titulo_fuente": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June - CNN",
@@ -6002,96 +5964,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-0d796ee504a4888eed20",
-      "fecha": "2026-12-26",
-      "titulo_fuente": "Sheikh Hasina vows to return to Bangladesh, says death warrant will not deter her",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "0d796ee504a4888eed20",
-          "titulo_original": "Sheikh Hasina vows to return to Bangladesh, says death warrant will not deter her",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-26T12:07:51+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Hasina’s remarks came a day after the Awami League announced that she will return home on the morning of December 28 through the Benapole land port on the India-Bangladesh border; however, it is not immediately clear how she will travel without the necessary travel documents",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: India",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-273cef80d5610e4f273a",
-      "fecha": "2026-12-26",
-      "titulo_fuente": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
-      "region": "Estados Unidos",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "273cef80d5610e4f273a",
-          "titulo_original": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-26T12:00:21+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Fox News and Wall Street Journal have ramped up attacks on vice-president – could that open the door to Marco Rubio? Danny Boyle’s new film Ink , a drama about Rupert Murdoch’s first year as owner of Britain’s Sun newspaper, includes a scene in which the Australian media entrepreneur tells his editor Larry Lamb: “Might need to move pieces around. As we expand; keep things fresh.” Fifty-seven years after acquiring the Sun and turning it into Fleet",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-7846631d0c9849116476",
       "fecha": "2026-12-27",
       "titulo_fuente": "100 arrested, 31 police injured in Israel’s anti-government riots",
@@ -6208,6 +6080,76 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-6e9b0d7b3d9b05160a3a",
+      "fecha": "2026-12-27",
+      "titulo_fuente": "Brazil retirement home fire kills at least 14 on Christmas Day - CNN",
+      "region": "América Latina",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "6e9b0d7b3d9b05160a3a",
+          "titulo_original": "Brazil retirement home fire kills at least 14 on Christmas Day - CNN",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVEh6aHBMQlVYOTFVUTFFd3Z3X29iNjROZkV1U2hJWUQ1Q1lCTFI3VXN5aE4yZzFlT1JUS2VpUXlEeUZkeWZ0MGJ2Um9HVU9sUkNkSE5ld2plQmRGYnEtVEE1dk9JSHN0SmpXS2RZQks1NTN6Sk5ERm8zbmNaRHVPRlhaeWlyVW92UngydEVNMGVPazQ0WDZSd19CWWJnSXNsWTNXWjRLbEtsZGY3U1RhV3VYTQ?oc=5",
+          "fuente": "CNN",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-27T03:35:39+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Brazil retirement home fire kills at least 14 on Christmas Day CNN",
+          "resumen_es": ""
+        },
+        {
+          "id": "8cc5fce69f1c9275dce3",
+          "titulo_original": "Brazil retirement home fire kills at least 14 on Christmas Day - CNN",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWRsaDdiX2ppdmd2cWQwRDd1VTJtWVBLZDRVSHFCVEtSY0dQOTdYV0h2MDVYdVBfcHlPVnhsb1p5R1NZNHotekZ1OF80ZU1aM0JWbWljT1dTa1FKR2tVWHNxd1RTcjRvYmNsVFlzWmRzazF6OXVZVldTMmdrMjRkcGIxN290NVV5dXVPLXpuNkUxdw?oc=5",
+          "fuente": "CNN",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-26T18:21:28+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Brazil retirement home fire kills at least 14 on Christmas Day CNN",
+          "resumen_es": ""
+        },
+        {
+          "id": "35053f66e614e4f4a490",
+          "titulo_original": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
+          "titulo_es": "",
+          "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-26T15:25:56+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "A fire at a retirement ⁠home killed at least 14 people on Christmas Day in Porto Belo, a coastal city in southern Brazil’s Santa Catarina state, the local authorities said. The fire was reported at 7.24pm local time, according to the state’s fire department, which ‌said seven people had been rescued alive and taken to hospitals. At a press conference on Saturday, Lieutenant Colonel Silva Martins said an initial check of fire department records sh",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "CNN",
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [
+        "Brasil"
+      ],
+      "fuentes_independientes": 2,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 3,
+      "motivos_seleccion": [
+        "Cobertura de fuentes distintas",
+        "Actores relevantes: Brasil"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-b548e10f6f860923cda3",
       "fecha": "2026-12-26",
       "titulo_fuente": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
@@ -6261,6 +6203,92 @@
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
         "Actores relevantes: Irán"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-53f3e3b430f471f5ef7b",
+      "fecha": "2026-12-27",
+      "titulo_fuente": "Houthis attack power substation in Saudi Arabia’s Jeddah — coalition",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "53f3e3b430f471f5ef7b",
+          "titulo_original": "Houthis attack power substation in Saudi Arabia’s Jeddah — coalition",
+          "titulo_es": "",
+          "url": "https://tass.com/world/2241711",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-27T17:17:38+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Saudi-backed government forces and Houthi rebels have been engaged in an armed conflict in Yemen since August 2014",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Arabia Saudita"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-52ec848bb3075d2f0d41",
+      "fecha": "2026-12-27",
+      "titulo_fuente": "UK mobile giant Vodafone says its digital business was hit by a cyberattack",
+      "region": "Europa",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "52ec848bb3075d2f0d41",
+          "titulo_original": "UK mobile giant Vodafone says its digital business was hit by a cyberattack",
+          "titulo_es": "",
+          "url": "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-27T17:10:11+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Britain’s biggest mobile phone company, Vodafone, said on Sunday that some parts of its digital activities were hit by a cyberattack last week but that its communications services were not affected. The company said “limited information” about some customers was accessed and that affected users were told by email on Sunday. The incident did not affect communications services, it added. Vodafone said it identified on December 22 unauthorised acces",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -7038,50 +7066,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: Ucrania"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-e4c8e33d0c8d7c3f3a57",
-      "fecha": "2026-12-27",
-      "titulo_fuente": "Weekly Horoscope, 21-December to 27-December-2026: Explore our weekly horoscope and navigate the week ahead with confidence - The Indian Express",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "e4c8e33d0c8d7c3f3a57",
-          "titulo_original": "Weekly Horoscope, 21-December to 27-December-2026: Explore our weekly horoscope and navigate the week ahead with confidence - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUlpVY2psTEp5eTY5aW5RcjFnSlJlal9SQVRLOUZYUDFoMzI5Y0tlU1NZU3JWUW4yZkNZVENYX1hSQjVUdEV5ZUtTRHo4NHI5RUt0Mms4OGtJQzRPMDVfQ2U4eHJlSXBEMFUxUnVIc0hCWUc5Tm1xZHcwRk9pTnRtakR1OFo2TzhPNVd3Yl9TWVpMcy1iMVBDSDhoLTlleEp1Q2NKSm5oNkNIVzZuOTI3NFRIbWVCLTdkSzRyS1ExcW5qNHp3Zm5jaDQzd1Bra3BQMnRhTFhmOVhCcFFSVHfSAeQBQVVfeXFMUEgtNl93U3NkcENybU9KZGJROGM2eUxPZy1PdXd1V2NxeTRUc0JXZXhGaG9GWUVuamxrN2QxMk9TVkNWWTV6UUhWNWdpcDN5ZnZfLUNseFVGU3FHRVBrbS1oeDJ5ZkM5X0l4Ukc3VGlWMlpKMXhNODFab3ZVZ29ZMnh0N28xdEJlR2ZpOE43SG1WQi1PajlpQlhvSXV2dDZOb200NE5FYktQZGRyRm5JX2NkTFBLZlBoOFFGWW9yZy1qTFJEbEVkeWVfQmhoNVdpQW9kMUYyVkowaXZFRXJ2QmFyVFZY?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-27T13:27:16+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Weekly Horoscope, 21-December to 27-December-2026: Explore our weekly horoscope and navigate the week ahead with confidence The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: India"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
