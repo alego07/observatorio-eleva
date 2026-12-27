@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-27T18:13:59.454733+00:00",
+  "created_utc": "2026-12-27T18:31:30.010502+00:00",
   "events": [
     {
       "id": "a-a95a7d459be165660180",
@@ -318,6 +318,52 @@
       "motivos_seleccion": [
         "Actores relevantes: Perú",
         "Mención expresa al Perú"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-eb219d29d34de1e63dc7",
+      "fecha": "2026-12-27",
+      "titulo_fuente": "Hezbollah warns commander’s killing will have ‘dangerous consequences’",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "eb219d29d34de1e63dc7",
+          "titulo_original": "Hezbollah warns commander’s killing will have ‘dangerous consequences’",
+          "titulo_es": "",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
+          "fuente": "South China Morning Post",
+          "pais": "Hong Kong",
+          "fecha": "2026-12-27T18:26:19+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Hezbollah warned on Sunday that Israel’s killing of the group’s military commander would have “dangerous consequences”, while also vowing to keep up long-running protests against government efforts to disarm it. Hezbollah’s backer Iran called Saturday’s deadly strike on commander Bilal Abu Issa, also known as Mohammad Ali Sharaf, a “terrorist act”, while Lebanon’s president condemned the latest Israeli attacks as a “dangerous escalation”. The Isr",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "South China Morning Post"
+      ],
+      "actores_mencionados": [
+        "Israel",
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Irán, Israel",
+        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -1563,52 +1609,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-1a50a51f4c0107d9313b",
-      "fecha": "2026-12-26",
-      "titulo_fuente": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "1a50a51f4c0107d9313b",
-          "titulo_original": "Russia resumes strikes across Ukraine after ceasefire ends",
-          "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-26T13:05:14+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "BBC News"
-      ],
-      "actores_mencionados": [
-        "Rusia",
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Rusia, Ucrania",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-c889de364679afc60658",
       "fecha": "2026-12-27",
       "titulo_fuente": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
@@ -1845,6 +1845,97 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-a9d160bfcb3088cddf4d",
+      "fecha": "2026-12-27",
+      "titulo_fuente": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "a9d160bfcb3088cddf4d",
+          "titulo_original": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+          "titulo_es": "",
+          "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-27T18:18:58+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Officials said arms store was among targets in Bekaa region, and strikes followed earlier ones against militant group Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation in Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrikes targeted a building in the village ⁠of Nabi Chit and followed an Israeli military evac",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [
+        "Israel"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Israel",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-694b2beca342327ef609",
+      "fecha": "2026-12-27",
+      "titulo_fuente": "Wartime budget leaves Iranian workers facing runaway inflation",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos",
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "694b2beca342327ef609",
+          "titulo_original": "Wartime budget leaves Iranian workers facing runaway inflation",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-27T17:54:48+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Irán",
+        "Ámbito: Comercio y finanzas, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-be25dc8937c8979425fd",
       "fecha": "2026-12-27",
       "titulo_fuente": "Group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
@@ -2056,6 +2147,51 @@
       "prioridad_orientativa": 4,
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-c963f95139d8632c0220",
+      "fecha": "2026-12-27",
+      "titulo_fuente": "Israel-Hezbollah war - Politico",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "c963f95139d8632c0220",
+          "titulo_original": "Israel-Hezbollah war - Politico",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sWVVLdVNYWGRhSDlDN2hDOUItSHlGNGxGbTlqcXo1MFotbWZaNlNsWDFMRzk1eElueVFZaFRZbktyRzZ4bzJhUlFzcE9NcWNOczRDemlYZXZGVWQ5MUE?oc=5",
+          "fuente": "POLITICO US",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-27T16:41:36+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Israel-Hezbollah war Politico",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "POLITICO US"
+      ],
+      "actores_mencionados": [
+        "Israel"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Israel",
         "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
@@ -5647,143 +5783,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-8e3fcb3943aded2e775e",
-      "fecha": "2026-12-26",
-      "titulo_fuente": "Two tankers supported by US fighter jets hit mines in Hormuz Strait — IRCG",
-      "region": "Oriente Medio",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "8e3fcb3943aded2e775e",
-          "titulo_original": "Two tankers supported by US fighter jets hit mines in Hormuz Strait — IRCG",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2241505",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-26T13:44:45+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The IRGC Navy warned vessel owners and shipping lines that the entire Hormuz Strain is under control of the Iranian military",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-5d176de6f89b61522f19",
-      "fecha": "2026-12-26",
-      "titulo_fuente": "Japan agrees in principle to raise US troop-hosting payments by 57%",
-      "region": "Estados Unidos",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "5d176de6f89b61522f19",
-          "titulo_original": "Japan agrees in principle to raise US troop-hosting payments by 57%",
-          "titulo_es": "",
-          "url": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57",
-          "fuente": "Euronews",
-          "pais": "Unión Europea",
-          "fecha": "2026-12-26T13:34:44+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Tokyo has agreed to contribute up to €9.6 billion towards hosting American forces over five years, as President Donald Trump presses US allies to shoulder more of their defence costs.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Euronews"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "Japón"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-f4d744cfea8a2ffbd76b",
-      "fecha": "2026-12-26",
-      "titulo_fuente": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-      "region": "Oriente Medio",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "f4d744cfea8a2ffbd76b",
-          "titulo_original": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2026-12-26T13:13:59+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera"
-      ],
-      "actores_mencionados": [
-        "Israel",
-        "Palestina"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Israel",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-7846631d0c9849116476",
       "fecha": "2026-12-27",
       "titulo_fuente": "100 arrested, 31 police injured in Israel’s anti-government riots",
@@ -6023,6 +6022,48 @@
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
         "Actores relevantes: Irán"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-d50bd238a0af05cd162c",
+      "fecha": "2026-12-27",
+      "titulo_fuente": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+      "region": "África",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "d50bd238a0af05cd162c",
+          "titulo_original": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2026-12-27T18:04:36+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -7019,50 +7060,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Ámbito: Comercio y finanzas"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-7119c61545cba6c7a228",
-      "fecha": "2026-12-27",
-      "titulo_fuente": "Ten year-old girl killed in Ukrainian shelling of Zaporozhye Region — governor",
-      "region": "Europa",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "7119c61545cba6c7a228",
-          "titulo_original": "Ten year-old girl killed in Ukrainian shelling of Zaporozhye Region — governor",
-          "titulo_es": "",
-          "url": "https://tass.com/defense/2241677",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-27T13:42:08+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The child was traveling in a car with her mother, Governor Yevgeny Balitsky wrote on his channel in the Max messenger",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Ucrania"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Ucrania"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
