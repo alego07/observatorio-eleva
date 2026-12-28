@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-28T21:30:55.028323+00:00",
+  "actualizado_utc": "2026-12-28T21:44:32.626060+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
@@ -259,7 +259,7 @@
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
       "cantidad_archivada": 5651,
       "nuevas_24h": 38,
-      "anteriores_24h": 49,
+      "anteriores_24h": 48,
       "dias_con_registros": 74,
       "fecha_ultima": "2026-12-28T20:55:34+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -511,7 +511,7 @@
       "titulo": "Oriente Medio: seguridad y diplomacia",
       "cantidad_archivada": 3434,
       "nuevas_24h": 24,
-      "anteriores_24h": 61,
+      "anteriores_24h": 58,
       "dias_con_registros": 74,
       "fecha_ultima": "2026-12-28T20:41:40+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -761,13 +761,21 @@
     {
       "id": "eeuu-china",
       "titulo": "Competencia estratégica Estados Unidos–China",
-      "cantidad_archivada": 697,
-      "nuevas_24h": 15,
+      "cantidad_archivada": 698,
+      "nuevas_24h": 16,
       "anteriores_24h": 8,
       "dias_con_registros": 68,
-      "fecha_ultima": "2026-12-28T21:09:39+00:00",
+      "fecha_ultima": "2026-12-28T21:30:07+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "f9bc2017f1624d0ac385",
+          "fecha": "2026-12-28T21:30:07+00:00",
+          "titulo": "Can the G7, Brics and G20 keep the world economy together?",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/opinion/world-opinion/article/3379112/can-g7-brics-and-g20-keep-world-economy-together",
+          "traducida": false
+        },
         {
           "id": "af48a5bdfcf60b50ef53",
           "fecha": "2026-12-28T21:09:39+00:00",
@@ -998,14 +1006,6 @@
           "titulo": "US-China AI rivalry spreads to training data as American suppliers exit market",
           "fuente": "South China Morning Post",
           "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
-          "traducida": false
-        },
-        {
-          "id": "dc98666ec9b52fad85fa",
-          "fecha": "2026-12-25T11:50:02+00:00",
-          "titulo": "China says U.S. should ‘cease threats of force’ against Cuba",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece",
           "traducida": false
         }
       ]
