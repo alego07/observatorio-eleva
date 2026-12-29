@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-28T23:28:09.796940+00:00",
+  "created_utc": "2026-12-29T00:00:10.230836+00:00",
   "events": [
     {
       "id": "a-d496bcd2639b6c6eb978",
@@ -143,6 +143,81 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-7718c7068e14267fada1",
+      "fecha": "2026-12-28",
+      "titulo_fuente": "UN Security Council to hold emergency meeting on Cuba on December 29",
+      "region": "Estados Unidos",
+      "temas": [
+        "Seguridad y conflictos",
+        "Organismos multilaterales"
+      ],
+      "noticias": [
+        {
+          "id": "7718c7068e14267fada1",
+          "titulo_original": "UN Security Council to hold emergency meeting on Cuba on December 29",
+          "titulo_es": "",
+          "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2026-12-28T23:48:39+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The international community has largely condemned the U.S. attack in the wee hours of Monday (December 28, 2026) on a naval shipyard in Havana",
+          "resumen_es": ""
+        },
+        {
+          "id": "7deb144dbf0e6229cb75",
+          "titulo_original": "UN Security Council to hold emergency session on Cuba on December 29 — Russian mission",
+          "titulo_es": "",
+          "url": "https://tass.com/world/2242491",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-28T20:18:20+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The meeting will take place at the request of Russia and China",
+          "resumen_es": ""
+        },
+        {
+          "id": "57a2c83cb8e7d0295e18",
+          "titulo_original": "Russia, China request emergency UN Security Council meeting on Cuba",
+          "titulo_es": "",
+          "url": "https://tass.com/politics/2242439",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-28T18:06:03+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Cuban Foreign Minister Bruno Rodriguez Parilla demanded that the General Assembly and Security Council urgently convene in connection with the US attack on Havana",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS",
+        "The Hindu"
+      ],
+      "actores_mencionados": [
+        "China",
+        "Estados Unidos",
+        "ONU",
+        "Rusia"
+      ],
+      "fuentes_independientes": 2,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 7,
+      "motivos_seleccion": [
+        "Cobertura de fuentes distintas",
+        "Actores relevantes: China, Estados Unidos, ONU, Rusia",
+        "Ámbito: Organismos multilaterales, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-a36df425b3c7aeb60840",
       "fecha": "2026-12-28",
       "titulo_fuente": "Presidents of Argentina, Colombia support US strike on Cuba",
@@ -250,63 +325,48 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-6263e927d1d273a53b76",
+      "id": "a-5da2e3aecea176337ddc",
       "fecha": "2026-12-28",
-      "titulo_fuente": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "region": "China",
+      "titulo_fuente": "Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba",
+      "region": "Estados Unidos",
       "temas": [
-        "Diplomacia",
         "Seguridad y conflictos",
-        "Comercio y finanzas"
+        "Organismos multilaterales"
       ],
       "noticias": [
         {
-          "id": "6263e927d1d273a53b76",
-          "titulo_original": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "id": "5da2e3aecea176337ddc",
+          "titulo_original": "Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba",
           "titulo_es": "",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "fuente": "BBC News",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-28T08:29:23+00:00",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/entidades-de-comunicacao-do-brasil-condenam-ataques-dos-eua-cuba",
+          "fuente": "Agência Brasil (EBC)",
+          "pais": "Brasil",
+          "fecha": "2026-12-28T23:30:00+00:00",
           "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-          "resumen_es": ""
-        },
-        {
-          "id": "8a1488e600ce54b99f0f",
-          "titulo_original": "Trump now says he will not sign bill restricting chip exports - Politico",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc3dDR3d5R2IxWEVwMG55RTc5MTZMVzVaTUx2SERiQzVpS2Q5cjZnR0E2c2gtTjVqOHpzRm1mYlNaX1U4YzdFSkoyWXpkZ3ZpVnk5RGpXRWpfSlNDbldJWVRnRnV1dmFYLTQtMGVEYjNybGZOUGRJLTI1azhoTjcycm4wVWdzQll4SmVQVE1TMFp0cXFxdGRkNEJyTzN3X0FybWpONFRCbWtaSG9qNG5EaA?oc=5",
-          "fuente": "POLITICO US",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-27T22:01:00+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Trump now says he will not sign bill restricting chip exports Politico",
+          "resumen_original": "Entidades de jornalismo e de comunicação brasileiras condenaram, nesta segunda-feira (28), o ataque feito pelos Estados Unidos à Cuba, na última noite. A Associação Brasileira de Imprensa (ABI) classificou a agressão como “ação covarde e injustificável”. Notícias relacionadas: Embaixador apela para países deterem guerra de Trump contra Cuba. Manifestantes queimam bandeira dos EUA em ato contra ataque a Cuba. Oposição quer restringir poder de guer",
           "resumen_es": ""
         }
       ],
       "fuentes": [
-        "BBC News",
-        "POLITICO US"
+        "Agência Brasil (EBC)"
       ],
       "actores_mencionados": [
-        "China",
-        "Estados Unidos"
+        "Estados Unidos",
+        "Brasil"
       ],
-      "fuentes_independientes": 2,
+      "fuentes_independientes": 1,
       "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
       "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
       },
       "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
       "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
       "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 7,
+      "prioridad_orientativa": 6,
       "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
-        "Actores relevantes: China, Estados Unidos",
-        "Ámbito: Comercio y finanzas, Diplomacia"
+        "Actores relevantes: Brasil, Estados Unidos",
+        "Ámbito: Organismos multilaterales, Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -592,53 +652,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-7deb144dbf0e6229cb75",
-      "fecha": "2026-12-28",
-      "titulo_fuente": "UN Security Council to hold emergency session on Cuba on December 29 — Russian mission",
-      "region": "China",
-      "temas": [
-        "Organismos multilaterales"
-      ],
-      "noticias": [
-        {
-          "id": "7deb144dbf0e6229cb75",
-          "titulo_original": "UN Security Council to hold emergency session on Cuba on December 29 — Russian mission",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2242491",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-28T20:18:20+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The meeting will take place at the request of Russia and China",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "China",
-        "Rusia",
-        "ONU"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Institucionalismo liberal",
-        "pregunta": "¿Qué reglas, mecanismos de cooperación y límites institucionales afectan la decisión?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: China, ONU, Rusia",
-        "Ámbito: Organismos multilaterales"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-2201e25c8141e1ffaa93",
       "fecha": "2026-12-28",
       "titulo_fuente": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
@@ -798,55 +811,6 @@
       "motivos_seleccion": [
         "Actores relevantes: ONU, Rusia",
         "Ámbito: Organismos multilaterales"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-57a2c83cb8e7d0295e18",
-      "fecha": "2026-12-28",
-      "titulo_fuente": "Russia, China request emergency UN Security Council meeting on Cuba",
-      "region": "China",
-      "temas": [
-        "Diplomacia",
-        "Seguridad y conflictos",
-        "Organismos multilaterales"
-      ],
-      "noticias": [
-        {
-          "id": "57a2c83cb8e7d0295e18",
-          "titulo_original": "Russia, China request emergency UN Security Council meeting on Cuba",
-          "titulo_es": "",
-          "url": "https://tass.com/politics/2242439",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2026-12-28T18:06:03+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Cuban Foreign Minister Bruno Rodriguez Parilla demanded that the General Assembly and Security Council urgently convene in connection with the US attack on Havana",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "China",
-        "Rusia",
-        "ONU"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: China, ONU, Rusia",
-        "Ámbito: Diplomacia, Organismos multilaterales"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -1931,6 +1895,54 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-6263e927d1d273a53b76",
+      "fecha": "2026-12-28",
+      "titulo_fuente": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "region": "China",
+      "temas": [
+        "Diplomacia",
+        "Seguridad y conflictos",
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "6263e927d1d273a53b76",
+          "titulo_original": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "titulo_es": "",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "fuente": "BBC News",
+          "pais": "Reino Unido",
+          "fecha": "2026-12-28T08:29:23+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "BBC News"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: China, Estados Unidos",
+        "Ámbito: Comercio y finanzas, Diplomacia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-eec5d6e8a4f46330fd84",
       "fecha": "2026-12-28",
       "titulo_fuente": "China’s rise as a tech power can make America stronger",
@@ -2207,6 +2219,65 @@
       "motivos_seleccion": [
         "Actores relevantes: Rusia, Ucrania",
         "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-066f77c971bfed38cc16",
+      "fecha": "2026-12-28",
+      "titulo_fuente": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister",
+      "region": "Estados Unidos",
+      "temas": [
+        "Diplomacia"
+      ],
+      "noticias": [
+        {
+          "id": "066f77c971bfed38cc16",
+          "titulo_original": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister",
+          "titulo_es": "",
+          "url": "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2026-12-28T23:53:15+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "President Miguel Diaz-Canel, writing on X, sought to downplay the impact of the strike, calling it \"limited,\" and urged Cubans to go about their business as usual",
+          "resumen_es": ""
+        },
+        {
+          "id": "65dc8ebf24ca54105ae5",
+          "titulo_original": "Why Cuba cut diplomatic ties with US - CNN",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZlBoU1BjQUFEVk9vT1prMDExNUFqeTJxNDFMbTZnUUs0RDRRa1Q5ZXlpanp5OTlFUENRUmpHRkZUZmQ0UHlGUFk0NzFvVXlNMVRvWnZvMXdFS05vZkFVWnpjaUd5enl0cDNsdXA0SXpTOHhoWC0zZ3FQaW00VlBQNFAxQmhBM1Roc1ZqMFl0WFQ?oc=5",
+          "fuente": "CNN",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-28T15:07:57+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Why Cuba cut diplomatic ties with US CNN",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "CNN",
+        "The Hindu"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 2,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 5,
+      "motivos_seleccion": [
+        "Cobertura de fuentes distintas",
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Diplomacia"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -2529,6 +2600,96 @@
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
         "Actores relevantes: India",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-c674d80c9d8f68f85110",
+      "fecha": "2026-12-28",
+      "titulo_fuente": "Strike on Havana first step, new aggression possible — expert",
+      "region": "Estados Unidos",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "c674d80c9d8f68f85110",
+          "titulo_original": "Strike on Havana first step, new aggression possible — expert",
+          "titulo_es": "",
+          "url": "https://tass.com/world/2242535",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-28T23:51:24+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Jennifer Kavanagh, a senior fellow and director of military analysis at Defense Priorities, said that the US President Donald Trump administration's goal is to force Cuba's leaders to step down, and that, to this end, the escalation will continue",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-5317d72fe88febd8ff75",
+      "fecha": "2026-12-28",
+      "titulo_fuente": "Thousands of Cubans march in Havana to oppose U.S. attack",
+      "region": "Estados Unidos",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "5317d72fe88febd8ff75",
+          "titulo_original": "Thousands of Cubans march in Havana to oppose U.S. attack",
+          "titulo_es": "",
+          "url": "https://www.thehindu.com/news/international/thousands-of-cubans-march-in-havana-to-oppose-us-attack/article71867181.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2026-12-28T23:45:18+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The march began after a speech by President Miguel Diaz-Canel. Wearing a military ‌uniform, ⁠the 66-year-old leader called on the public to be calm and prepared to ⁠fight in the event of an invasion",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Hindu"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
         "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
@@ -6915,141 +7076,6 @@
       "prioridad_orientativa": 4,
       "motivos_seleccion": [
         "Actores relevantes: India, Rusia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-1f46305ef4d34e214c5f",
-      "fecha": "2026-12-28",
-      "titulo_fuente": "What to know about rising tensions between the U.S. and Cuba",
-      "region": "Estados Unidos",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "1f46305ef4d34e214c5f",
-          "titulo_original": "What to know about rising tensions between the U.S. and Cuba",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-28T01:57:49+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The U.S. Military is conducting maritime and amphibious training exercises in the Caribbean Sea and has announced plans to send additional personnel and resources to the U.S. naval base at Guantanamo Bay",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-196af07c31d90c1bcf3d",
-      "fecha": "2026-12-28",
-      "titulo_fuente": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
-      "region": "Estados Unidos",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "196af07c31d90c1bcf3d",
-          "titulo_original": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
-          "titulo_es": "",
-          "url": "https://www.thehindu.com/news/international/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/article71863798.ece",
-          "fuente": "The Hindu",
-          "pais": "India",
-          "fecha": "2026-12-28T01:52:25+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "House Minority Leader Hakeem Jeffries, a New York Democrat who will become House speaker when ​his party takes control of Congress on January 3, ‌called any military strike against Cuba a war of aggression",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Hindu"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-21572e40a06aafc7b5e6",
-      "fecha": "2026-12-28",
-      "titulo_fuente": "China has spent 14 years fighting corruption under Xi Jinping. Why does the problem persist? - The Indian Express",
-      "region": "China",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "21572e40a06aafc7b5e6",
-          "titulo_original": "China has spent 14 years fighting corruption under Xi Jinping. Why does the problem persist? - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNDVDc01RdWp3ZnJyN21qQ09sVEVLQjhlVGRSYmt6TkkwQUdUVGUzSldZNmRfUTJFUzBFZVNNWGFGRllzbHdOdHBuT3BxUzNpS2NSc2lEemxnVjdvRmRZYzVyTmpSMWJ2eXpmRW96WXRtSTU1OG1XYk4zVW9hTjVNXzJrWE1kdHhrcGdKVlhPUG1WaUJRWHluM1FESUhQR3F4TU51aFVNNGoycVJMSkM0MXlzNW15OW1Qd1kxX1hXNzcwRGRxa2fSAcwBQVVfeXFMTzhaUlR2LTFJMlpURHpSQVM0MDhVaVVlSFl2R1ppNHFodUdsLXpiVTZwbkRkaHF0YXQtZzNQeWRuMndUNUhsY0FBcXY2Mnc4SXZWUHVDUFZzOTEzMWl2MVdJSW1Gei1nY1B1Y1dicEROdEplbTV0UjJCTHhuY0g1V1BiR3ZROXFyM21FNHhEbk5VNFhScVZtajkyUFhtam9OUkhraWNXOG1EdHg5c3Z3R2RORHgzb19xZ3JKRVdxTGlCWFpVb0xiSy1GZG9M?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2026-12-28T01:30:52+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "China has spent 14 years fighting corruption under Xi Jinping. Why does the problem persist? The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "China",
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: China, India"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
