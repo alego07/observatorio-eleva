@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-29T18:18:43.108415+00:00",
+  "created_utc": "2026-12-29T18:51:11.016863+00:00",
   "events": [
     {
       "id": "a-14c437e9737da98ec005",
@@ -166,6 +166,54 @@
       "motivos_seleccion": [
         "Actores relevantes: Perú",
         "Mención expresa al Perú"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-15b94b954b4e32b0134c",
+      "fecha": "2026-12-29",
+      "titulo_fuente": "Na ONU, potências globais questionam agressão dos EUA contra Cuba",
+      "region": "China",
+      "temas": [
+        "Seguridad y conflictos",
+        "Organismos multilaterales"
+      ],
+      "noticias": [
+        {
+          "id": "15b94b954b4e32b0134c",
+          "titulo_original": "Na ONU, potências globais questionam agressão dos EUA contra Cuba",
+          "titulo_es": "",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba",
+          "fuente": "Agência Brasil (EBC)",
+          "pais": "Brasil",
+          "fecha": "2026-12-29T18:42:00+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Com exceção do próprio Estados Unidos (EUA), os demais membros permanentes do Conselho de Segurança das Nações Unidas (ONU) – China, Rússia, França e Reino Unido - questionaram a agressão militar americana contra Cuba e apontaram que a ação do governo Donald Trump violou o direito internacional. O governo dos EUA, por sua vez, voltou a defender que Cuba seria uma ameaça à segurança dos norte-americanos e acusou o país de buscar se tornarem os “ho",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Agência Brasil (EBC)"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "China",
+        "Rusia"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: China, Estados Unidos, Rusia",
+        "Ámbito: Organismos multilaterales, Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -2548,52 +2596,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-f8646b198c7a340de132",
-      "fecha": "2026-12-28",
-      "titulo_fuente": "Manifestantes queimam bandeira dos EUA em ato contra ataque a Cuba",
-      "region": "Estados Unidos",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "f8646b198c7a340de132",
-          "titulo_original": "Manifestantes queimam bandeira dos EUA em ato contra ataque a Cuba",
-          "titulo_es": "",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-queimam-bandeira-dos-eua-em-ato-contra-ataque-cuba",
-          "fuente": "Agência Brasil (EBC)",
-          "pais": "Brasil",
-          "fecha": "2026-12-28T19:49:00+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Manifestantes queimaram uma bandeira dos Estados Unidos em frente à Embaixada norte-americana em Brasília, na manhã desta segunda-feira (28), durante o ato de repúdio à ofensiva militar norte-americana contra Havana, anunciada horas antes pelo presidente Donald Trump . No ato observado à distância pela Polícia militar do Distrito Federal, a dirigente da Associação de Cubanos Residentes no Brasil (Ancreb), Sol Elena Rodriguez, que vive há 30 anos ",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Agência Brasil (EBC)"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "Brasil"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Brasil, Estados Unidos",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-9c9a43d28fc8b9719fca",
       "fecha": "2026-12-29",
       "titulo_fuente": "Cuba defiant as Trump threatens more U.S. attacks",
@@ -2646,6 +2648,231 @@
       "prioridad_orientativa": 5,
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-d6dc7b0f9a3a2de9987e",
+      "fecha": "2026-12-29",
+      "titulo_fuente": "US agreed plans for strike on Cuba this spring — Axios",
+      "region": "Estados Unidos",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "d6dc7b0f9a3a2de9987e",
+          "titulo_original": "US agreed plans for strike on Cuba this spring — Axios",
+          "titulo_es": "",
+          "url": "https://tass.com/world/2243109",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-29T18:37:56+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "According to the portal, Donald Trump \"seemed more aggressive about attacking Cuba and seeking regime change than Rubio\"",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-5ced7b1991cff3d37171",
+      "fecha": "2026-12-29",
+      "titulo_fuente": "Albanese draws a line on Cuba — after backing Trump on Iran - Politico",
+      "region": "Oriente Medio",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "5ced7b1991cff3d37171",
+          "titulo_original": "Albanese draws a line on Cuba — after backing Trump on Iran - Politico",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbUVldmtXUG1tNUlZbmhIaGtOMEpxRHhYOGJ3M0xxbGI0R2VPR29LQk1ITzl0bmFFXy1ENGJzY1NEVG1nd3FSYjdHdm1ha0ptTlpvYmtGVUxRTEJPdXRQOU9HTVVPdllGQ1ZVRkJ4SjJmcW91ZmllQV92T2VSTnI5djNPOThKUUhpcjBSVkltQ3J0V1BSeXhFeXQ3bF96azMzemZ3d3hoLUFYanFya1YwRTEzSkNSbmVRNXhtN3hNOXYydnBrczNZUzUxVVI?oc=5",
+          "fuente": "POLITICO US",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-29T18:30:00+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Albanese draws a line on Cuba — after backing Trump on Iran Politico",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "POLITICO US"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos, Irán"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-84f2c62882aba2bd10d0",
+      "fecha": "2026-12-29",
+      "titulo_fuente": "Segezha Group plans to boost exports to Middle East, North Africa in 2027",
+      "region": "China",
+      "temas": [
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "84f2c62882aba2bd10d0",
+          "titulo_original": "Segezha Group plans to boost exports to Middle East, North Africa in 2027",
+          "titulo_es": "",
+          "url": "https://tass.com/economy/2243107",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-29T18:25:49+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Segezha Group also plans to boost supplies to China by expanding production capacities",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "China"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: China",
+        "Ámbito: Comercio y finanzas"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-f2a8dd55903bdd113ead",
+      "fecha": "2026-12-29",
+      "titulo_fuente": "Iraq PM orders dismantling of Iran-backed brigade",
+      "region": "Oriente Medio",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "f2a8dd55903bdd113ead",
+          "titulo_original": "Iraq PM orders dismantling of Iran-backed brigade",
+          "titulo_es": "",
+          "url": "https://www.thehindu.com/news/international/iraq-pm-orders-dismantling-of-iran-backed-brigade/article71870147.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2026-12-29T18:20:39+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The order is the latest move against a Tehran-backed faction as the United States pressures Iraq to curb Iranian influence and rein in such groups in the country.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Hindu"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos, Irán"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-5bb2d7581863142a2eb4",
+      "fecha": "2026-12-29",
+      "titulo_fuente": "Cuba never acquired or developed weapons to attack US — envoy to UN",
+      "region": "Estados Unidos",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "5bb2d7581863142a2eb4",
+          "titulo_original": "Cuba never acquired or developed weapons to attack US — envoy to UN",
+          "titulo_es": "",
+          "url": "https://tass.com/world/2243103",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2026-12-29T18:20:15+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The pretext voiced by the United States to justify the attack is highly offensive and false, the country’s Permanent Representative to the UN Ernesto Soberon Guzman said",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
         "Actores relevantes: Estados Unidos",
         "Ámbito: Seguridad y conflictos"
       ],
@@ -3864,6 +4091,51 @@
       "prioridad_orientativa": 4,
       "motivos_seleccion": [
         "Actores relevantes: Rusia",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-e52224a2bec093db60d6",
+      "fecha": "2026-12-29",
+      "titulo_fuente": "December 29, 2026 Dear President Trump, We write to demand you halt any further illegal military action against Cuba and provide - Politico",
+      "region": "Estados Unidos",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "e52224a2bec093db60d6",
+          "titulo_original": "December 29, 2026 Dear President Trump, We write to demand you halt any further illegal military action against Cuba and provide - Politico",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kSEwwcXpmQ29pdXNoSldkVS1CaHRJVHVaRnAtckQtZi1VNTVZenk2dFZzN0pydmRJam5mMkw3WGRqam95SVdwSWZ0NmpQd2hnN2JjR3JJTDFkMWhVS0c2eE16dHI1dW1QdDBOUzNsWGU5a2N2RWc?oc=5",
+          "fuente": "POLITICO US",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-29T14:18:01+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "December 29, 2026 Dear President Trump, We write to demand you halt any further illegal military action against Cuba and provide Politico",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "POLITICO US"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
         "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
@@ -6040,278 +6312,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-115cde67ed6e21349772",
-      "fecha": "2026-12-28",
-      "titulo_fuente": "‘Lacks credibility’: Democratic lawmakers vow to stop Trump’s war on Cuba",
-      "region": "Estados Unidos",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "115cde67ed6e21349772",
-          "titulo_original": "‘Lacks credibility’: Democratic lawmakers vow to stop Trump’s war on Cuba",
-          "titulo_es": "",
-          "url": "https://www.scmp.com/news/world/article/3379602/lacks-credibility-democratic-lawmakers-vow-stop-trumps-war-cuba",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-28T19:53:49+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "US Democratic lawmakers vowed on Monday to challenge President Donald Trump’s military action against Cuba, just six days before their party takes control of both chambers of Congress, setting the stage for a showdown over presidential war powers. The strikes also prompted questions from members of Trump’s own Republican Party about the justification for the operation and his decision to proceed without congressional authorisation. Trump announce",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-77112a0506492fdbcc3f",
-      "fecha": "2026-12-28",
-      "titulo_fuente": "Democrats vow to rein in Trump’s military might abroad after Cuba strikes - CNN",
-      "region": "Estados Unidos",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "77112a0506492fdbcc3f",
-          "titulo_original": "Democrats vow to rein in Trump’s military might abroad after Cuba strikes - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRnlvbUthTm5TQng2TnFFWERIeTRNNVVKT1R0a2RtQ1cyMHNuWU5KeVBqNlJWclFfN3pLZEpOLVJxRTl0SWlCZFp5YUlzWXFEbUstSmZ4cGU2Y3hWYkFqd3k0aUtuanhwMGJObmRadGczVW9IMEtnRmw3ekRySHdfYWVsaw?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2026-12-28T19:51:20+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Democrats vow to rein in Trump’s military might abroad after Cuba strikes CNN",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "CNN"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-2201e25c8141e1ffaa93",
-      "fecha": "2026-12-28",
-      "titulo_fuente": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-      "region": "Estados Unidos",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "2201e25c8141e1ffaa93",
-          "titulo_original": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-28T19:50:09+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he declared “all options” to be on the table. In a press conference at his Mar-a-Lago resort in Florida on Monday morning, the US president warned his offi",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-51dd50ab5365b4e5df40",
-      "fecha": "2026-12-28",
-      "titulo_fuente": "Secretário-Geral da ONU condena agressão militar dos EUA contra Cuba",
-      "region": "Estados Unidos",
-      "temas": [
-        "Seguridad y conflictos",
-        "Organismos multilaterales"
-      ],
-      "noticias": [
-        {
-          "id": "51dd50ab5365b4e5df40",
-          "titulo_original": "Secretário-Geral da ONU condena agressão militar dos EUA contra Cuba",
-          "titulo_es": "",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/secretario-geral-da-onu-condena-agressao-militar-dos-eua-contra-cuba",
-          "fuente": "Agência Brasil (EBC)",
-          "pais": "Brasil",
-          "fecha": "2026-12-28T19:44:00+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "O secretário-geral das Nações Unidas (ONU), António Guterres, condenou a agressão militar dos Estados Unidos (EUA) contra Cuba realizada nesta segunda-feira (28). Em pronunciamento oficial, o chefe da ONU disse que a ação viola o direito internacional. “Condeno este ataque, que viola o direito internacional. A Carta da ONU proíbe a ameaça ou o uso da força contra a integridade territorial ou a independência política de qualquer Estado. Agora é es",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Agência Brasil (EBC)"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Organismos multilaterales, Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-add8032fd9ba9939a4de",
-      "fecha": "2026-12-28",
-      "titulo_fuente": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-      "region": "Estados Unidos",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "add8032fd9ba9939a4de",
-          "titulo_original": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2026-12-28T19:41:14+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has expressed “concern” about the US strike on Cuba , saying it is “vital to uphold international law”. The statement stopped short of condemning the US actions or accusing Donald Trump of violating international law, as France’s Emmanuel Macron h",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "Francia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-a1e5e073e615a74af885",
-      "fecha": "2026-12-28",
-      "titulo_fuente": "EN DIRECT, Cuba : « Cuba n’attaquera jamais les Etats-Unis, mais nous ne renoncerons jamais à notre droit souverain de nous défendre », affirme le président Miguel Diaz-Canel",
-      "region": "Estados Unidos",
-      "temas": [
-        "Organismos multilaterales"
-      ],
-      "noticias": [
-        {
-          "id": "a1e5e073e615a74af885",
-          "titulo_original": "EN DIRECT, Cuba : « Cuba n’attaquera jamais les Etats-Unis, mais nous ne renoncerons jamais à notre droit souverain de nous défendre », affirme le président Miguel Diaz-Canel",
-          "titulo_es": "",
-          "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-cuba-n-attaquera-jamais-les-etats-unis-mais-nous-ne-renoncerons-jamais-a-notre-droit-souverain-de-nous-defendre-affirme-le-president-miguel-diaz-canel_6826037_3210.html",
-          "fuente": "Le Monde",
-          "pais": "Francia",
-          "fecha": "2026-12-28T19:39:50+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Le chef de l’Etat cubain s’est exprimé à la télévision cubaine avant de rejoindre une manifestation devant l’ambassade américaine à La Havane. Lors d’une conférence de presse, Donald Trump a justifié les bombardements de lundi matin sur La Havane et envisagé de « ne pas en rester là ».",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Le Monde"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Institucionalismo liberal",
-        "pregunta": "¿Qué reglas, mecanismos de cooperación y límites institucionales afectan la decisión?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos",
-        "Ámbito: Organismos multilaterales"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-0528056fec38607e1944",
       "fecha": "2026-12-29",
       "titulo_fuente": "Eleven-year-old becomes Mongolia's top Buddhist leader",
@@ -6480,6 +6480,50 @@
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
         "Actores relevantes: Israel"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-590ed04322dbe3a8df08",
+      "fecha": "2026-12-29",
+      "titulo_fuente": "EU-U.S. Privacy Shield - Politico",
+      "region": "Estados Unidos",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "590ed04322dbe3a8df08",
+          "titulo_original": "EU-U.S. Privacy Shield - Politico",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wWlU3SzRwMlFXTEJYNThNQlExaHhRUDNNVUdqSkZCcldxd2l3Nm00dU1MZEFxLTBxNlJmVTZQZlUyam9rR0t4ODlJTk1URnYzeFdLSl9KSXBqZ24yb0s0?oc=5",
+          "fuente": "POLITICO US",
+          "pais": "Estados Unidos",
+          "fecha": "2026-12-29T18:11:38+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "EU-U.S. Privacy Shield Politico",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "POLITICO US"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -6865,48 +6909,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: India"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-17708baf058e40383003",
-      "fecha": "2026-12-29",
-      "titulo_fuente": "El euro se hunde a mínimos de 21 meses frente al dólar mientras las Bolsas mantienen la calma",
-      "region": "Internacional",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "17708baf058e40383003",
-          "titulo_original": "El euro se hunde a mínimos de 21 meses frente al dólar mientras las Bolsas mantienen la calma",
-          "titulo_es": "",
-          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/la-bolsa-y-el-ibex-35.html",
-          "fuente": "El País",
-          "pais": "España",
-          "fecha": "2026-12-29T17:09:53+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "La distancia entre los tipos de la Fed y del BCE lastra la moneda única. Los inversores restan importancia al ataque a Cuba y el Ibex sube un 0,07%, hasta los 19.551,8 puntos",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "El País"
-      ],
-      "actores_mencionados": [],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
