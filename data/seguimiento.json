@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-29T20:52:19.992798+00:00",
+  "actualizado_utc": "2026-12-29T21:38:43.158085+00:00",
   "nota": "Series de publicaciones por tema; no prueba evolución de políticas ni intención de actores",
   "temas": [
     {
@@ -257,13 +257,21 @@
     {
       "id": "rusia-ucrania",
       "titulo": "Guerra y diplomacia Rusia–Ucrania",
-      "cantidad_archivada": 5713,
+      "cantidad_archivada": 5714,
       "nuevas_24h": 63,
-      "anteriores_24h": 37,
+      "anteriores_24h": 38,
       "dias_con_registros": 75,
-      "fecha_ultima": "2026-12-29T20:37:29+00:00",
+      "fecha_ultima": "2026-12-29T20:50:03+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "274bf9122257c995e537",
+          "fecha": "2026-12-29T20:50:03+00:00",
+          "titulo": "Ukraine to allocate 1 billion euros from EU loan to weapons production — PM",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2243139",
+          "traducida": false
+        },
         {
           "id": "f7c0706055937b63e4ee",
           "fecha": "2026-12-29T20:37:29+00:00",
@@ -495,27 +503,27 @@
           "fuente": "TASS",
           "url": "https://tass.com/economy/2242939",
           "traducida": false
-        },
-        {
-          "id": "d3c535e0e020f2e43410",
-          "fecha": "2026-12-29T15:18:30+00:00",
-          "titulo": "Trade turnover between Russia, Belarus gains 19% in ten months — Russian first deputy PM",
-          "fuente": "TASS",
-          "url": "https://tass.com/economy/2242997",
-          "traducida": false
         }
       ]
     },
     {
       "id": "oriente-medio",
       "titulo": "Oriente Medio: seguridad y diplomacia",
-      "cantidad_archivada": 3462,
-      "nuevas_24h": 28,
+      "cantidad_archivada": 3463,
+      "nuevas_24h": 29,
       "anteriores_24h": 24,
       "dias_con_registros": 75,
-      "fecha_ultima": "2026-12-29T20:01:00+00:00",
+      "fecha_ultima": "2026-12-29T20:59:58+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
       "publicaciones": [
+        {
+          "id": "547fb6797772831431e2",
+          "fecha": "2026-12-29T20:59:58+00:00",
+          "titulo": "Trump eyes new military operation against Iran soon — Israeli TV",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2243143",
+          "traducida": false
+        },
         {
           "id": "6cb393f5c1440dadd3c2",
           "fecha": "2026-12-29T20:01:00+00:00",
@@ -747,13 +755,257 @@
           "fuente": "TASS",
           "url": "https://tass.com/politics/2242501",
           "traducida": false
+        }
+      ]
+    },
+    {
+      "id": "onu",
+      "titulo": "Naciones Unidas y multilateralismo",
+      "cantidad_archivada": 244,
+      "nuevas_24h": 18,
+      "anteriores_24h": 4,
+      "dias_con_registros": 62,
+      "fecha_ultima": "2026-12-29T21:04:43+00:00",
+      "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
+      "publicaciones": [
+        {
+          "id": "d35d64e8f757ccf62bcd",
+          "fecha": "2026-12-29T21:04:43+00:00",
+          "titulo": "UN Security Council meeting reveals broad condemnation of US aggression — Cuban MFA",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2243145",
+          "traducida": false
         },
         {
-          "id": "df0b98ebdd0abafa7b0d",
-          "fecha": "2026-12-28T20:23:36+00:00",
-          "titulo": "After Trump’s return to White House, US delivered strikes on 8 countries — NYT",
+          "id": "86f2e60989c6264f9db9",
+          "fecha": "2026-12-29T20:55:59+00:00",
+          "titulo": "In terms of security, countries should rely on UN Security Council, not US — Sachs",
           "fuente": "TASS",
-          "url": "https://tass.com/world/2242495",
+          "url": "https://tass.com/world/2243141",
+          "traducida": false
+        },
+        {
+          "id": "1c1f8c38e482cb72eeaa",
+          "fecha": "2026-12-29T20:28:13+00:00",
+          "titulo": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
+          "traducida": false
+        },
+        {
+          "id": "56f2303350f1a0e388a2",
+          "fecha": "2026-12-29T20:06:46+00:00",
+          "titulo": "Mexico urges not to apply veto during Security Council discussions on attack against Cuba",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2243129",
+          "traducida": false
+        },
+        {
+          "id": "b127edc901ed68f457ae",
+          "fecha": "2026-12-29T19:40:13+00:00",
+          "titulo": "UN Security Council’s inaction on US weakens collective security — Iranian envoy",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2243125",
+          "traducida": false
+        },
+        {
+          "id": "bf3dda5e5a49c7267496",
+          "fecha": "2026-12-29T19:24:29+00:00",
+          "titulo": "Iran warns UN of 'dangerous' unchecked use of military force by US",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2243119",
+          "traducida": false
+        },
+        {
+          "id": "96046f0a1810e3b552f4",
+          "fecha": "2026-12-29T19:20:19+00:00",
+          "titulo": "La ONU escenifica el aislamiento internacional de Trump en su ataque a Cuba",
+          "fuente": "El País",
+          "url": "https://elpais.com/america/2026-12-29/la-onu-escenifica-el-aislamiento-internacional-de-trump-en-su-ataque-a-cuba.html",
+          "traducida": false
+        },
+        {
+          "id": "bd2982694290745bceb4",
+          "fecha": "2026-12-29T19:15:05+00:00",
+          "titulo": "UN Security Council members spar over US strike on Cuba, international law",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "a7ba407d7aabfd020870",
+          "fecha": "2026-12-29T19:06:27+00:00",
+          "titulo": "US isolated as UN security council members condemn attack on Cuba",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "traducida": false
+        },
+        {
+          "id": "a9edff66866dc7d1e34d",
+          "fecha": "2026-12-29T19:05:12+00:00",
+          "titulo": "Brazil calls US justification for Cuba strike fiction at UN Security Council",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2243117",
+          "traducida": false
+        },
+        {
+          "id": "cfc8ca37321898061dc8",
+          "fecha": "2026-12-29T18:52:52+00:00",
+          "titulo": "US envoy likens Cuba to Houthis at emergency UN meeting",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "33c47b27788642ed3afb",
+          "fecha": "2026-12-29T17:56:12+00:00",
+          "titulo": "Ataque de EE UU a Cuba, en vivo | Cuba acusa en la ONU a EE UU de entrar en otra “guerra sin sentido de consecuencias incalculables”",
+          "fuente": "El País",
+          "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
+          "traducida": false
+        },
+        {
+          "id": "1e3c1030067d4e47b51b",
+          "fecha": "2026-12-29T17:48:20+00:00",
+          "titulo": "World powers urge US to halt Cuba strikes at emergency UN Security Council session",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
+          "traducida": false
+        },
+        {
+          "id": "f62e353a0084327afa27",
+          "fecha": "2026-12-29T16:32:38+00:00",
+          "titulo": "Use of force on world stage only opens Pandora's box — China's UN envoy on Cuba",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2243059",
+          "traducida": false
+        },
+        {
+          "id": "73de80719e8a60d52b57",
+          "fecha": "2026-12-29T16:25:00+00:00",
+          "titulo": "The United Kingdom is concerned by developments in Cuba: UK statement at the UN Security Council",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/the-united-kingdom-is-concerned-by-developments-in-cuba-uk-statement-at-the-un-security-council",
+          "traducida": false
+        },
+        {
+          "id": "766cd8e6106bf42d78b8",
+          "fecha": "2026-12-29T12:46:45+00:00",
+          "titulo": "What ties does Cuba have to Russia and China, and could they act?",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "7718c7068e14267fada1",
+          "fecha": "2026-12-28T23:48:39+00:00",
+          "titulo": "UN Security Council to hold emergency meeting on Cuba on December 29",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+          "traducida": false
+        },
+        {
+          "id": "ed9b0ebecad0c9fe7cee",
+          "fecha": "2026-12-28T23:18:13+00:00",
+          "titulo": "Lula sends letter to UN Security Council blasting US strike on Cuba",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2242531",
+          "traducida": false
+        },
+        {
+          "id": "c007a889dec233c51607",
+          "fecha": "2026-12-28T20:41:40+00:00",
+          "titulo": "US ‘gamble’ in Cuba to rally Cuban society around its leadership — Medvedev",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2242501",
+          "traducida": false
+        },
+        {
+          "id": "7deb144dbf0e6229cb75",
+          "fecha": "2026-12-28T20:18:20+00:00",
+          "titulo": "UN Security Council to hold emergency session on Cuba on December 29 — Russian mission",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2242491",
+          "traducida": false
+        },
+        {
+          "id": "04da91086f71c993b20d",
+          "fecha": "2026-12-28T19:14:07+00:00",
+          "titulo": "Putin held meeting with standing Security Council members",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2242441",
+          "traducida": false
+        },
+        {
+          "id": "57a2c83cb8e7d0295e18",
+          "fecha": "2026-12-28T18:06:03+00:00",
+          "titulo": "Russia, China request emergency UN Security Council meeting on Cuba",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2242439",
+          "traducida": false
+        },
+        {
+          "id": "373763b455cd44229785",
+          "fecha": "2026-12-25T14:32:38+00:00",
+          "titulo": "Sudan calls on African Union, Arab League to intervene due to Ethiopian attacks",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2241271",
+          "traducida": false
+        },
+        {
+          "id": "2614f0ca41f35e0af447",
+          "fecha": "2026-12-25T02:05:53+00:00",
+          "titulo": "Three dead as Syria security source reports Damascus car bomb",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/damascus-car-bombing-incident-updates/article71855452.ece",
+          "traducida": false
+        },
+        {
+          "id": "1e490d52699e5c49d2c6",
+          "fecha": "2026-12-24T03:37:28+00:00",
+          "titulo": "India voices support for Catherine Pollard; criticises UNSC’s inability to name Guterres’ successor in time",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece",
+          "traducida": false
+        },
+        {
+          "id": "7febbca2c3d403fd9fcc",
+          "fecha": "2026-12-24T02:14:36+00:00",
+          "titulo": "Catherine Pollard sworn in as interim UN chief amid deadlock",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
+          "traducida": false
+        },
+        {
+          "id": "768d2e3d2ed02da2ff44",
+          "fecha": "2026-12-23T17:47:45+00:00",
+          "titulo": "We are committed to continuing to work with Council members to ensure the legacy of the IRMCT as a cornerstone of international justice is maintained: UK Explanation of Vote at the UN Security Council",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/we-are-committed-to-continuing-to-work-with-council-members-to-ensure-the-legacy-of-the-irmct-as-a-cornerstone-of-international-justice-is-maintained-",
+          "traducida": false
+        },
+        {
+          "id": "63093b111e23d98cfe0c",
+          "fecha": "2026-12-23T17:42:35+00:00",
+          "titulo": "Russia eyes creation of petroleum products center in Egypt — Shoigu",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2240235",
+          "traducida": false
+        },
+        {
+          "id": "3f501d00a1e7d57a87a0",
+          "fecha": "2026-12-23T17:40:30+00:00",
+          "titulo": "Russia considering cooperation with Egypt in nuclear sphere — Security Council",
+          "fuente": "TASS",
+          "url": "https://tass.com/politics/2240233",
+          "traducida": false
+        },
+        {
+          "id": "b6ce931df16c6ea1998c",
+          "fecha": "2026-12-23T16:10:23+00:00",
+          "titulo": "This resolution ensures AUSSOM can continue its vital role supporting the Somali security forces to counter Al-Shabaab: UK Explanation of Vote at the UN Security Council",
+          "fuente": "GOV.UK FCDO",
+          "url": "https://www.gov.uk/government/speeches/this-resolution-ensures-aussom-can-continue-its-vital-role-supporting-the-somali-security-forces-to-counter-al-shabaab-uk-explanation-of-vote-at-the-u",
           "traducida": false
         }
       ]
@@ -762,8 +1014,8 @@
       "id": "eeuu-china",
       "titulo": "Competencia estratégica Estados Unidos–China",
       "cantidad_archivada": 715,
-      "nuevas_24h": 20,
-      "anteriores_24h": 13,
+      "nuevas_24h": 17,
+      "anteriores_24h": 16,
       "dias_con_registros": 69,
       "fecha_ultima": "2026-12-29T19:24:37+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
@@ -1006,510 +1258,6 @@
           "titulo": "China’s rise as a tech power can make America stronger",
           "fuente": "South China Morning Post",
           "url": "https://www.scmp.com/opinion/world-opinion/article/3379438/chinas-rise-tech-power-can-make-america-stronger",
-          "traducida": false
-        }
-      ]
-    },
-    {
-      "id": "onu",
-      "titulo": "Naciones Unidas y multilateralismo",
-      "cantidad_archivada": 242,
-      "nuevas_24h": 16,
-      "anteriores_24h": 4,
-      "dias_con_registros": 62,
-      "fecha_ultima": "2026-12-29T20:28:13+00:00",
-      "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
-      "publicaciones": [
-        {
-          "id": "1c1f8c38e482cb72eeaa",
-          "fecha": "2026-12-29T20:28:13+00:00",
-          "titulo": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
-          "traducida": false
-        },
-        {
-          "id": "56f2303350f1a0e388a2",
-          "fecha": "2026-12-29T20:06:46+00:00",
-          "titulo": "Mexico urges not to apply veto during Security Council discussions on attack against Cuba",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2243129",
-          "traducida": false
-        },
-        {
-          "id": "b127edc901ed68f457ae",
-          "fecha": "2026-12-29T19:40:13+00:00",
-          "titulo": "UN Security Council’s inaction on US weakens collective security — Iranian envoy",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2243125",
-          "traducida": false
-        },
-        {
-          "id": "bf3dda5e5a49c7267496",
-          "fecha": "2026-12-29T19:24:29+00:00",
-          "titulo": "Iran warns UN of 'dangerous' unchecked use of military force by US",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2243119",
-          "traducida": false
-        },
-        {
-          "id": "96046f0a1810e3b552f4",
-          "fecha": "2026-12-29T19:20:19+00:00",
-          "titulo": "La ONU escenifica el aislamiento internacional de Trump en su ataque a Cuba",
-          "fuente": "El País",
-          "url": "https://elpais.com/america/2026-12-29/la-onu-escenifica-el-aislamiento-internacional-de-trump-en-su-ataque-a-cuba.html",
-          "traducida": false
-        },
-        {
-          "id": "bd2982694290745bceb4",
-          "fecha": "2026-12-29T19:15:05+00:00",
-          "titulo": "UN Security Council members spar over US strike on Cuba, international law",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "a7ba407d7aabfd020870",
-          "fecha": "2026-12-29T19:06:27+00:00",
-          "titulo": "US isolated as UN security council members condemn attack on Cuba",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-          "traducida": false
-        },
-        {
-          "id": "a9edff66866dc7d1e34d",
-          "fecha": "2026-12-29T19:05:12+00:00",
-          "titulo": "Brazil calls US justification for Cuba strike fiction at UN Security Council",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2243117",
-          "traducida": false
-        },
-        {
-          "id": "cfc8ca37321898061dc8",
-          "fecha": "2026-12-29T18:52:52+00:00",
-          "titulo": "US envoy likens Cuba to Houthis at emergency UN meeting",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "33c47b27788642ed3afb",
-          "fecha": "2026-12-29T17:56:12+00:00",
-          "titulo": "Ataque de EE UU a Cuba, en vivo | Cuba acusa en la ONU a EE UU de entrar en otra “guerra sin sentido de consecuencias incalculables”",
-          "fuente": "El País",
-          "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
-          "traducida": false
-        },
-        {
-          "id": "1e3c1030067d4e47b51b",
-          "fecha": "2026-12-29T17:48:20+00:00",
-          "titulo": "World powers urge US to halt Cuba strikes at emergency UN Security Council session",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
-          "traducida": false
-        },
-        {
-          "id": "f62e353a0084327afa27",
-          "fecha": "2026-12-29T16:32:38+00:00",
-          "titulo": "Use of force on world stage only opens Pandora's box — China's UN envoy on Cuba",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2243059",
-          "traducida": false
-        },
-        {
-          "id": "73de80719e8a60d52b57",
-          "fecha": "2026-12-29T16:25:00+00:00",
-          "titulo": "The United Kingdom is concerned by developments in Cuba: UK statement at the UN Security Council",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/government/speeches/the-united-kingdom-is-concerned-by-developments-in-cuba-uk-statement-at-the-un-security-council",
-          "traducida": false
-        },
-        {
-          "id": "766cd8e6106bf42d78b8",
-          "fecha": "2026-12-29T12:46:45+00:00",
-          "titulo": "What ties does Cuba have to Russia and China, and could they act?",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "7718c7068e14267fada1",
-          "fecha": "2026-12-28T23:48:39+00:00",
-          "titulo": "UN Security Council to hold emergency meeting on Cuba on December 29",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
-          "traducida": false
-        },
-        {
-          "id": "ed9b0ebecad0c9fe7cee",
-          "fecha": "2026-12-28T23:18:13+00:00",
-          "titulo": "Lula sends letter to UN Security Council blasting US strike on Cuba",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2242531",
-          "traducida": false
-        },
-        {
-          "id": "c007a889dec233c51607",
-          "fecha": "2026-12-28T20:41:40+00:00",
-          "titulo": "US ‘gamble’ in Cuba to rally Cuban society around its leadership — Medvedev",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2242501",
-          "traducida": false
-        },
-        {
-          "id": "7deb144dbf0e6229cb75",
-          "fecha": "2026-12-28T20:18:20+00:00",
-          "titulo": "UN Security Council to hold emergency session on Cuba on December 29 — Russian mission",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2242491",
-          "traducida": false
-        },
-        {
-          "id": "04da91086f71c993b20d",
-          "fecha": "2026-12-28T19:14:07+00:00",
-          "titulo": "Putin held meeting with standing Security Council members",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2242441",
-          "traducida": false
-        },
-        {
-          "id": "57a2c83cb8e7d0295e18",
-          "fecha": "2026-12-28T18:06:03+00:00",
-          "titulo": "Russia, China request emergency UN Security Council meeting on Cuba",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2242439",
-          "traducida": false
-        },
-        {
-          "id": "373763b455cd44229785",
-          "fecha": "2026-12-25T14:32:38+00:00",
-          "titulo": "Sudan calls on African Union, Arab League to intervene due to Ethiopian attacks",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2241271",
-          "traducida": false
-        },
-        {
-          "id": "2614f0ca41f35e0af447",
-          "fecha": "2026-12-25T02:05:53+00:00",
-          "titulo": "Three dead as Syria security source reports Damascus car bomb",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/damascus-car-bombing-incident-updates/article71855452.ece",
-          "traducida": false
-        },
-        {
-          "id": "1e490d52699e5c49d2c6",
-          "fecha": "2026-12-24T03:37:28+00:00",
-          "titulo": "India voices support for Catherine Pollard; criticises UNSC’s inability to name Guterres’ successor in time",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece",
-          "traducida": false
-        },
-        {
-          "id": "7febbca2c3d403fd9fcc",
-          "fecha": "2026-12-24T02:14:36+00:00",
-          "titulo": "Catherine Pollard sworn in as interim UN chief amid deadlock",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
-          "traducida": false
-        },
-        {
-          "id": "768d2e3d2ed02da2ff44",
-          "fecha": "2026-12-23T17:47:45+00:00",
-          "titulo": "We are committed to continuing to work with Council members to ensure the legacy of the IRMCT as a cornerstone of international justice is maintained: UK Explanation of Vote at the UN Security Council",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/government/speeches/we-are-committed-to-continuing-to-work-with-council-members-to-ensure-the-legacy-of-the-irmct-as-a-cornerstone-of-international-justice-is-maintained-",
-          "traducida": false
-        },
-        {
-          "id": "63093b111e23d98cfe0c",
-          "fecha": "2026-12-23T17:42:35+00:00",
-          "titulo": "Russia eyes creation of petroleum products center in Egypt — Shoigu",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2240235",
-          "traducida": false
-        },
-        {
-          "id": "3f501d00a1e7d57a87a0",
-          "fecha": "2026-12-23T17:40:30+00:00",
-          "titulo": "Russia considering cooperation with Egypt in nuclear sphere — Security Council",
-          "fuente": "TASS",
-          "url": "https://tass.com/politics/2240233",
-          "traducida": false
-        },
-        {
-          "id": "b6ce931df16c6ea1998c",
-          "fecha": "2026-12-23T16:10:23+00:00",
-          "titulo": "This resolution ensures AUSSOM can continue its vital role supporting the Somali security forces to counter Al-Shabaab: UK Explanation of Vote at the UN Security Council",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/government/speeches/this-resolution-ensures-aussom-can-continue-its-vital-role-supporting-the-somali-security-forces-to-counter-al-shabaab-uk-explanation-of-vote-at-the-u",
-          "traducida": false
-        },
-        {
-          "id": "eaface6430b81f88fdcf",
-          "fecha": "2026-12-22T14:37:59+00:00",
-          "titulo": "Shoigu emphasizes priority of timely threat neutralization in 2027",
-          "fuente": "TASS",
-          "url": "https://tass.com/defense/2239461",
-          "traducida": false
-        },
-        {
-          "id": "58e0d8bb60d8466ade18",
-          "fecha": "2026-12-22T14:15:38+00:00",
-          "titulo": "The International Residual Mechanism for Criminal Tribunals must transition towards a substantially smaller, more efficient framework: UK Explanation of Vote at the UN Security Council",
-          "fuente": "GOV.UK FCDO",
-          "url": "https://www.gov.uk/government/speeches/the-international-residual-mechanism-for-criminal-tribunals-must-transition-towards-a-substantially-smaller-more-efficient-framework-uk-explanation-of",
-          "traducida": false
-        }
-      ]
-    },
-    {
-      "id": "suramerica",
-      "titulo": "Sudamérica: integración y política exterior",
-      "cantidad_archivada": 595,
-      "nuevas_24h": 13,
-      "anteriores_24h": 7,
-      "dias_con_registros": 72,
-      "fecha_ultima": "2026-12-29T20:10:37+00:00",
-      "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
-      "publicaciones": [
-        {
-          "id": "1c2a9b8d98a405b20888",
-          "fecha": "2026-12-29T20:10:37+00:00",
-          "titulo": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "dc41c07d0a9b9cdbb175",
-          "fecha": "2026-12-29T19:26:59+00:00",
-          "titulo": "Brazil calls at UN for end to aggression against Cuba, lifting of blockade",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2243121",
-          "traducida": false
-        },
-        {
-          "id": "a9edff66866dc7d1e34d",
-          "fecha": "2026-12-29T19:05:12+00:00",
-          "titulo": "Brazil calls US justification for Cuba strike fiction at UN Security Council",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2243117",
-          "traducida": false
-        },
-        {
-          "id": "8f9c361e5548f6f54d39",
-          "fecha": "2026-12-29T18:01:22+00:00",
-          "titulo": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "c5c2ea838e1efa608466",
-          "fecha": "2026-12-29T13:44:00+00:00",
-          "titulo": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
-          "fuente": "Agência Brasil (EBC)",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba",
-          "traducida": false
-        },
-        {
-          "id": "def20c60b178da5b940f",
-          "fecha": "2026-12-29T12:19:00+00:00",
-          "titulo": "Em carta conjunta, Brasil, Canadá e México defendem soberania cubana",
-          "fuente": "Agência Brasil (EBC)",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana",
-          "traducida": false
-        },
-        {
-          "id": "368e4620d856173e6194",
-          "fecha": "2026-12-29T11:49:00+00:00",
-          "titulo": "Militante do MST conta como está Havana após ataque dos EUA",
-          "fuente": "Agência Brasil (EBC)",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/militante-do-mst-conta-como-esta-havana-apos-ataque-dos-eua",
-          "traducida": false
-        },
-        {
-          "id": "7de92473ef030f332341",
-          "fecha": "2026-12-29T04:30:01+00:00",
-          "titulo": "El apoyo sin fisuras al ataque a Cuba distancia a Abascal de sus socios de la ultraderecha europea",
-          "fuente": "El País",
-          "url": "https://elpais.com/espana/2026-12-29/el-apoyo-sin-fisuras-al-ataque-a-cuba-distancia-a-abascal-de-sus-socios-de-la-ultraderecha-europea.html",
-          "traducida": false
-        },
-        {
-          "id": "579456330df87d9c35a0",
-          "fecha": "2026-12-29T00:23:00+00:00",
-          "titulo": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
-          "fuente": "Agência Brasil (EBC)",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
-          "traducida": false
-        },
-        {
-          "id": "5da2e3aecea176337ddc",
-          "fecha": "2026-12-28T23:30:00+00:00",
-          "titulo": "Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba",
-          "fuente": "Agência Brasil (EBC)",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/entidades-de-comunicacao-do-brasil-condenam-ataques-dos-eua-cuba",
-          "traducida": false
-        },
-        {
-          "id": "ed9b0ebecad0c9fe7cee",
-          "fecha": "2026-12-28T23:18:13+00:00",
-          "titulo": "Lula sends letter to UN Security Council blasting US strike on Cuba",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2242531",
-          "traducida": false
-        },
-        {
-          "id": "6fc7d008de9044e0ebaf",
-          "fecha": "2026-12-28T23:15:00+00:00",
-          "titulo": "Embaixador apela para países deterem guerra de Trump contra Cuba",
-          "fuente": "Agência Brasil (EBC)",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/embaixador-apela-para-paises-deterem-guerra-de-trump-contra-cuba",
-          "traducida": false
-        },
-        {
-          "id": "a36df425b3c7aeb60840",
-          "fecha": "2026-12-28T21:12:59+00:00",
-          "titulo": "Presidents of Argentina, Colombia support US strike on Cuba",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2242515",
-          "traducida": false
-        },
-        {
-          "id": "f8646b198c7a340de132",
-          "fecha": "2026-12-28T19:49:00+00:00",
-          "titulo": "Manifestantes queimam bandeira dos EUA em ato contra ataque a Cuba",
-          "fuente": "Agência Brasil (EBC)",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-queimam-bandeira-dos-eua-em-ato-contra-ataque-cuba",
-          "traducida": false
-        },
-        {
-          "id": "ca26b53b2c63ff162b51",
-          "fecha": "2026-12-28T18:00:26+00:00",
-          "titulo": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
-          "fuente": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
-          "traducida": false
-        },
-        {
-          "id": "88c657763f92e8221419",
-          "fecha": "2026-12-28T16:52:23+00:00",
-          "titulo": "US aggression against Cuba violates international law, says Lula da Silva’s adviser",
-          "fuente": "TASS",
-          "url": "https://tass.com/world/2242417",
-          "traducida": false
-        },
-        {
-          "id": "a3d78789b2c8c5637746",
-          "fecha": "2026-12-28T15:00:00+00:00",
-          "titulo": "Cuba rompe relações diplomáticas com os EUA e pede ação da ONU",
-          "fuente": "Agência Brasil (EBC)",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-rompe-relacoes-diplomaticas-com-os-eua-e-pede-acao-da-onu",
-          "traducida": false
-        },
-        {
-          "id": "34306a6e626e6cf73bbd",
-          "fecha": "2026-12-28T14:04:00+00:00",
-          "titulo": "Lideranças do governo Lula repudiam ataques dos EUA contra Cuba",
-          "fuente": "Agência Brasil (EBC)",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/liderancas-do-governo-lula-repudiam-ataques-dos-eua-contra-cuba",
-          "traducida": false
-        },
-        {
-          "id": "a0e34747ee1254ea4365",
-          "fecha": "2026-12-28T13:28:00+00:00",
-          "titulo": "Líderes mundiais condenam ataques dos EUA contra Cuba",
-          "fuente": "Agência Brasil (EBC)",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lideres-mundiais-condenam-ataques-dos-eua-contra-cuba",
-          "traducida": false
-        },
-        {
-          "id": "6e013cbd280a7e5da5ce",
-          "fecha": "2026-12-28T12:36:05+00:00",
-          "titulo": "América Latina, dividida por el ataque a Cuba: Argentina y Colombia lo defienden, Brasil y México lo condenan",
-          "fuente": "El País",
-          "url": "https://elpais.com/america/2026-12-28/america-latina-dividida-por-el-ataque-a-cuba-argentina-lo-defiende-brasil-y-mexico-lo-condenan.html",
-          "traducida": false
-        },
-        {
-          "id": "9e3332a94aed0f32d88c",
-          "fecha": "2026-12-27T18:56:00+00:00",
-          "titulo": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia",
-          "fuente": "Agência Brasil (EBC)",
-          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia",
-          "traducida": false
-        },
-        {
-          "id": "f598d13c002d21f1336a",
-          "fecha": "2026-12-27T15:23:21+00:00",
-          "titulo": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "6e9b0d7b3d9b05160a3a",
-          "fecha": "2026-12-27T03:35:39+00:00",
-          "titulo": "Brazil retirement home fire kills at least 14 on Christmas Day - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVEh6aHBMQlVYOTFVUTFFd3Z3X29iNjROZkV1U2hJWUQ1Q1lCTFI3VXN5aE4yZzFlT1JUS2VpUXlEeUZkeWZ0MGJ2Um9HVU9sUkNkSE5ld2plQmRGYnEtVEE1dk9JSHN0SmpXS2RZQks1NTN6Sk5ERm8zbmNaRHVPRlhaeWlyVW92UngydEVNMGVPazQ0WDZSd19CWWJnSXNsWTNXWjRLbEtsZGY3U1RhV3VYTQ?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "9fccf21c5e0b56e310b2",
-          "fecha": "2026-12-27T02:43:01+00:00",
-          "titulo": "Brazil, Argentina to continue develop relations despite disagreements between leaders",
-          "fuente": "TASS",
-          "url": "https://tass.com/economy/2241583",
-          "traducida": false
-        },
-        {
-          "id": "ac5cf55e5347a260b234",
-          "fecha": "2026-12-26T21:01:20+00:00",
-          "titulo": "Make time for the ‘sobremesa,’ the post-meal tradition that stops time from Mexico City to Buenos Aires - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWnVJRVUxem5iY3l5RG44Y3hlLV9mTkdyR21lMHZCNzVSNkZUS1RmMmdBb0V2OW1rRzZ6NWJfa2cxbkNKQjhMc2cydC1ubXVvM2JsX3lKX01hdXBsT1ZEbUhIa21wMzg3TjVUMWptbm1LTjlrU2RGSnUwcTNnM1hGa2Foa2Y?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "d3e4dc1c1d982c4d6091",
-          "fecha": "2026-12-26T18:40:20+00:00",
-          "titulo": "Brazil’s Lula to return to Davos after 20 years in push for multilateralism",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/americas/article/3379418/brazils-lula-return-davos-after-20-years-push-multilateralism",
-          "traducida": false
-        },
-        {
-          "id": "8cc5fce69f1c9275dce3",
-          "fecha": "2026-12-26T18:21:28+00:00",
-          "titulo": "Brazil retirement home fire kills at least 14 on Christmas Day - CNN",
-          "fuente": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWRsaDdiX2ppdmd2cWQwRDd1VTJtWVBLZDRVSHFCVEtSY0dQOTdYV0h2MDVYdVBfcHlPVnhsb1p5R1NZNHotekZ1OF80ZU1aM0JWbWljT1dTa1FKR2tVWHNxd1RTcjRvYmNsVFlzWmRzazF6OXVZVldTMmdrMjRkcGIxN290NVV5dXVPLXpuNkUxdw?oc=5",
-          "traducida": false
-        },
-        {
-          "id": "8efa39c2a4f27f58d7a5",
-          "fecha": "2026-12-26T18:20:13+00:00",
-          "titulo": "Brazil’s Lula to return to Davos after 20 years, push for multilateralism",
-          "fuente": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism/article71860184.ece",
-          "traducida": false
-        },
-        {
-          "id": "1f79bb96ea575710f8c0",
-          "fecha": "2026-12-26T17:24:30+00:00",
-          "titulo": "Peruvians fight on Christmas Day to settle disputes",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
-          "traducida": false
-        },
-        {
-          "id": "35053f66e614e4f4a490",
-          "fecha": "2026-12-26T15:25:56+00:00",
-          "titulo": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
-          "fuente": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
           "traducida": false
         }
       ]
@@ -1762,6 +1510,258 @@
           "titulo": "Western public opinion towards AI defined by distrust, survey finds",
           "fuente": "The Guardian",
           "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+          "traducida": false
+        }
+      ]
+    },
+    {
+      "id": "suramerica",
+      "titulo": "Sudamérica: integración y política exterior",
+      "cantidad_archivada": 595,
+      "nuevas_24h": 12,
+      "anteriores_24h": 8,
+      "dias_con_registros": 72,
+      "fecha_ultima": "2026-12-29T20:10:37+00:00",
+      "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
+      "publicaciones": [
+        {
+          "id": "1c2a9b8d98a405b20888",
+          "fecha": "2026-12-29T20:10:37+00:00",
+          "titulo": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "dc41c07d0a9b9cdbb175",
+          "fecha": "2026-12-29T19:26:59+00:00",
+          "titulo": "Brazil calls at UN for end to aggression against Cuba, lifting of blockade",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2243121",
+          "traducida": false
+        },
+        {
+          "id": "a9edff66866dc7d1e34d",
+          "fecha": "2026-12-29T19:05:12+00:00",
+          "titulo": "Brazil calls US justification for Cuba strike fiction at UN Security Council",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2243117",
+          "traducida": false
+        },
+        {
+          "id": "8f9c361e5548f6f54d39",
+          "fecha": "2026-12-29T18:01:22+00:00",
+          "titulo": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "c5c2ea838e1efa608466",
+          "fecha": "2026-12-29T13:44:00+00:00",
+          "titulo": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
+          "fuente": "Agência Brasil (EBC)",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba",
+          "traducida": false
+        },
+        {
+          "id": "def20c60b178da5b940f",
+          "fecha": "2026-12-29T12:19:00+00:00",
+          "titulo": "Em carta conjunta, Brasil, Canadá e México defendem soberania cubana",
+          "fuente": "Agência Brasil (EBC)",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana",
+          "traducida": false
+        },
+        {
+          "id": "368e4620d856173e6194",
+          "fecha": "2026-12-29T11:49:00+00:00",
+          "titulo": "Militante do MST conta como está Havana após ataque dos EUA",
+          "fuente": "Agência Brasil (EBC)",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/militante-do-mst-conta-como-esta-havana-apos-ataque-dos-eua",
+          "traducida": false
+        },
+        {
+          "id": "7de92473ef030f332341",
+          "fecha": "2026-12-29T04:30:01+00:00",
+          "titulo": "El apoyo sin fisuras al ataque a Cuba distancia a Abascal de sus socios de la ultraderecha europea",
+          "fuente": "El País",
+          "url": "https://elpais.com/espana/2026-12-29/el-apoyo-sin-fisuras-al-ataque-a-cuba-distancia-a-abascal-de-sus-socios-de-la-ultraderecha-europea.html",
+          "traducida": false
+        },
+        {
+          "id": "579456330df87d9c35a0",
+          "fecha": "2026-12-29T00:23:00+00:00",
+          "titulo": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
+          "fuente": "Agência Brasil (EBC)",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
+          "traducida": false
+        },
+        {
+          "id": "5da2e3aecea176337ddc",
+          "fecha": "2026-12-28T23:30:00+00:00",
+          "titulo": "Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba",
+          "fuente": "Agência Brasil (EBC)",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/entidades-de-comunicacao-do-brasil-condenam-ataques-dos-eua-cuba",
+          "traducida": false
+        },
+        {
+          "id": "ed9b0ebecad0c9fe7cee",
+          "fecha": "2026-12-28T23:18:13+00:00",
+          "titulo": "Lula sends letter to UN Security Council blasting US strike on Cuba",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2242531",
+          "traducida": false
+        },
+        {
+          "id": "6fc7d008de9044e0ebaf",
+          "fecha": "2026-12-28T23:15:00+00:00",
+          "titulo": "Embaixador apela para países deterem guerra de Trump contra Cuba",
+          "fuente": "Agência Brasil (EBC)",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/embaixador-apela-para-paises-deterem-guerra-de-trump-contra-cuba",
+          "traducida": false
+        },
+        {
+          "id": "a36df425b3c7aeb60840",
+          "fecha": "2026-12-28T21:12:59+00:00",
+          "titulo": "Presidents of Argentina, Colombia support US strike on Cuba",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2242515",
+          "traducida": false
+        },
+        {
+          "id": "f8646b198c7a340de132",
+          "fecha": "2026-12-28T19:49:00+00:00",
+          "titulo": "Manifestantes queimam bandeira dos EUA em ato contra ataque a Cuba",
+          "fuente": "Agência Brasil (EBC)",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-queimam-bandeira-dos-eua-em-ato-contra-ataque-cuba",
+          "traducida": false
+        },
+        {
+          "id": "ca26b53b2c63ff162b51",
+          "fecha": "2026-12-28T18:00:26+00:00",
+          "titulo": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+          "fuente": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+          "traducida": false
+        },
+        {
+          "id": "88c657763f92e8221419",
+          "fecha": "2026-12-28T16:52:23+00:00",
+          "titulo": "US aggression against Cuba violates international law, says Lula da Silva’s adviser",
+          "fuente": "TASS",
+          "url": "https://tass.com/world/2242417",
+          "traducida": false
+        },
+        {
+          "id": "a3d78789b2c8c5637746",
+          "fecha": "2026-12-28T15:00:00+00:00",
+          "titulo": "Cuba rompe relações diplomáticas com os EUA e pede ação da ONU",
+          "fuente": "Agência Brasil (EBC)",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-rompe-relacoes-diplomaticas-com-os-eua-e-pede-acao-da-onu",
+          "traducida": false
+        },
+        {
+          "id": "34306a6e626e6cf73bbd",
+          "fecha": "2026-12-28T14:04:00+00:00",
+          "titulo": "Lideranças do governo Lula repudiam ataques dos EUA contra Cuba",
+          "fuente": "Agência Brasil (EBC)",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/liderancas-do-governo-lula-repudiam-ataques-dos-eua-contra-cuba",
+          "traducida": false
+        },
+        {
+          "id": "a0e34747ee1254ea4365",
+          "fecha": "2026-12-28T13:28:00+00:00",
+          "titulo": "Líderes mundiais condenam ataques dos EUA contra Cuba",
+          "fuente": "Agência Brasil (EBC)",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lideres-mundiais-condenam-ataques-dos-eua-contra-cuba",
+          "traducida": false
+        },
+        {
+          "id": "6e013cbd280a7e5da5ce",
+          "fecha": "2026-12-28T12:36:05+00:00",
+          "titulo": "América Latina, dividida por el ataque a Cuba: Argentina y Colombia lo defienden, Brasil y México lo condenan",
+          "fuente": "El País",
+          "url": "https://elpais.com/america/2026-12-28/america-latina-dividida-por-el-ataque-a-cuba-argentina-lo-defiende-brasil-y-mexico-lo-condenan.html",
+          "traducida": false
+        },
+        {
+          "id": "9e3332a94aed0f32d88c",
+          "fecha": "2026-12-27T18:56:00+00:00",
+          "titulo": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia",
+          "fuente": "Agência Brasil (EBC)",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia",
+          "traducida": false
+        },
+        {
+          "id": "f598d13c002d21f1336a",
+          "fecha": "2026-12-27T15:23:21+00:00",
+          "titulo": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "6e9b0d7b3d9b05160a3a",
+          "fecha": "2026-12-27T03:35:39+00:00",
+          "titulo": "Brazil retirement home fire kills at least 14 on Christmas Day - CNN",
+          "fuente": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVEh6aHBMQlVYOTFVUTFFd3Z3X29iNjROZkV1U2hJWUQ1Q1lCTFI3VXN5aE4yZzFlT1JUS2VpUXlEeUZkeWZ0MGJ2Um9HVU9sUkNkSE5ld2plQmRGYnEtVEE1dk9JSHN0SmpXS2RZQks1NTN6Sk5ERm8zbmNaRHVPRlhaeWlyVW92UngydEVNMGVPazQ0WDZSd19CWWJnSXNsWTNXWjRLbEtsZGY3U1RhV3VYTQ?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "9fccf21c5e0b56e310b2",
+          "fecha": "2026-12-27T02:43:01+00:00",
+          "titulo": "Brazil, Argentina to continue develop relations despite disagreements between leaders",
+          "fuente": "TASS",
+          "url": "https://tass.com/economy/2241583",
+          "traducida": false
+        },
+        {
+          "id": "ac5cf55e5347a260b234",
+          "fecha": "2026-12-26T21:01:20+00:00",
+          "titulo": "Make time for the ‘sobremesa,’ the post-meal tradition that stops time from Mexico City to Buenos Aires - CNN",
+          "fuente": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWnVJRVUxem5iY3l5RG44Y3hlLV9mTkdyR21lMHZCNzVSNkZUS1RmMmdBb0V2OW1rRzZ6NWJfa2cxbkNKQjhMc2cydC1ubXVvM2JsX3lKX01hdXBsT1ZEbUhIa21wMzg3TjVUMWptbm1LTjlrU2RGSnUwcTNnM1hGa2Foa2Y?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "d3e4dc1c1d982c4d6091",
+          "fecha": "2026-12-26T18:40:20+00:00",
+          "titulo": "Brazil’s Lula to return to Davos after 20 years in push for multilateralism",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/americas/article/3379418/brazils-lula-return-davos-after-20-years-push-multilateralism",
+          "traducida": false
+        },
+        {
+          "id": "8cc5fce69f1c9275dce3",
+          "fecha": "2026-12-26T18:21:28+00:00",
+          "titulo": "Brazil retirement home fire kills at least 14 on Christmas Day - CNN",
+          "fuente": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWRsaDdiX2ppdmd2cWQwRDd1VTJtWVBLZDRVSHFCVEtSY0dQOTdYV0h2MDVYdVBfcHlPVnhsb1p5R1NZNHotekZ1OF80ZU1aM0JWbWljT1dTa1FKR2tVWHNxd1RTcjRvYmNsVFlzWmRzazF6OXVZVldTMmdrMjRkcGIxN290NVV5dXVPLXpuNkUxdw?oc=5",
+          "traducida": false
+        },
+        {
+          "id": "8efa39c2a4f27f58d7a5",
+          "fecha": "2026-12-26T18:20:13+00:00",
+          "titulo": "Brazil’s Lula to return to Davos after 20 years, push for multilateralism",
+          "fuente": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism/article71860184.ece",
+          "traducida": false
+        },
+        {
+          "id": "1f79bb96ea575710f8c0",
+          "fecha": "2026-12-26T17:24:30+00:00",
+          "titulo": "Peruvians fight on Christmas Day to settle disputes",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+          "traducida": false
+        },
+        {
+          "id": "35053f66e614e4f4a490",
+          "fecha": "2026-12-26T15:25:56+00:00",
+          "titulo": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
+          "fuente": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
           "traducida": false
         }
       ]
@@ -2022,8 +2022,8 @@
       "id": "peru-mundo",
       "titulo": "Perú en el sistema internacional",
       "cantidad_archivada": 83,
-      "nuevas_24h": 1,
-      "anteriores_24h": 0,
+      "nuevas_24h": 0,
+      "anteriores_24h": 1,
       "dias_con_registros": 31,
       "fecha_ultima": "2026-12-28T21:12:59+00:00",
       "estado": "Seguimiento de publicaciones; no verifica cambios de postura oficial",
