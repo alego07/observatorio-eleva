@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2027-01-01T19:05:05.516269+00:00",
+  "updated_utc": "2027-01-01T20:18:05.456126+00:00",
   "results": [
     {
       "source_id": "f16",
       "source_name": "CNN",
-      "status": "error",
-      "message": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count_recent": 49
     },
     {
       "source_id": "f25",
@@ -41,7 +41,7 @@
       "source_id": "f31",
       "source_name": "TASS",
       "status": "ok",
-      "count_recent": 46
+      "count_recent": 47
     },
     {
       "source_id": "f34",
@@ -113,7 +113,7 @@
       "source_id": "f77",
       "source_name": "The Diplomat",
       "status": "ok",
-      "count_recent": 30
+      "count_recent": 29
     },
     {
       "source_id": "f78",
