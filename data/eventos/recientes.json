@@ -1,5 +1,5 @@
 {
-  "created_utc": "2027-01-01T20:56:10.087769+00:00",
+  "created_utc": "2027-01-01T21:30:58.991878+00:00",
   "events": [
     {
       "id": "a-a2f9c763bce552509c6c",
@@ -532,6 +532,52 @@
       "motivos_seleccion": [
         "Actores relevantes: Estados Unidos, Irán",
         "Ámbito: Diplomacia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-e885be1676be7ade72c0",
+      "fecha": "2027-01-01",
+      "titulo_fuente": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks - CNN",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "e885be1676be7ade72c0",
+          "titulo_original": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks - CNN",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnNOb3BDMXZEQU96V3VoSXdLU01CQkpnb3JTRm1US25zTERLOUgxMDdaZXFrOURDeFZwZUJKanFoak1IaklNd1k4dDFXaEZveTRMMWlROVlJVFVVOHprQ0JTWDdmMnItSlE1TmRYMkU1NVc1S0tBSlI0YUQxVFA1dUY5b3BRV0JZR0FHLWxBVTJMMFRVbVdLbENFY3BvckdDZWRLeEV1U1BrRUQtTE1heg?oc=5",
+          "fuente": "CNN",
+          "pais": "Estados Unidos",
+          "fecha": "2027-01-01T19:28:04+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks CNN",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "CNN"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania",
+        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -2035,6 +2081,51 @@
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
         "Actores relevantes: Estados Unidos, Irán"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-721bd368409a77817923",
+      "fecha": "2027-01-01",
+      "titulo_fuente": "Trump intensifica la presión comercial en vísperas de perder el control del Congreso",
+      "region": "Estados Unidos",
+      "temas": [
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "721bd368409a77817923",
+          "titulo_original": "Trump intensifica la presión comercial en vísperas de perder el control del Congreso",
+          "titulo_es": "",
+          "url": "https://elpais.com/us/2027-01-01/trump-intensifica-la-presion-comercial-en-visperas-de-perder-el-control-del-congreso.html",
+          "fuente": "El País",
+          "pais": "España",
+          "fecha": "2027-01-01T20:52:31+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "El mandatario anuncia un alza a los aranceles de vehículos y componentes de Canadá. Esto tras firmar una ley para prohibir la importación de automóviles chinos durante 15 años",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "El País"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Interdependencia compleja y economía política internacional",
+        "pregunta": "¿Quién gana, quién asume los costos y qué dependencias económicas condicionan las opciones de los Estados?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos",
+        "Ámbito: Comercio y finanzas"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -4906,97 +4997,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-59b9ca62118047688df2",
-      "fecha": "2026-12-31",
-      "titulo_fuente": "Macron invoca la “resistencia” ante el auge ultra en las próximas elecciones de Francia",
-      "region": "Rusia-Ucrania",
-      "temas": [
-        "Organismos multilaterales"
-      ],
-      "noticias": [
-        {
-          "id": "59b9ca62118047688df2",
-          "titulo_original": "Macron invoca la “resistencia” ante el auge ultra en las próximas elecciones de Francia",
-          "titulo_es": "",
-          "url": "https://elpais.com/internacional/2026-12-31/macron-invoca-la-resistencia-ante-el-auge-ultra-en-las-proximas-elecciones-de-francia.html",
-          "fuente": "El País",
-          "pais": "España",
-          "fecha": "2026-12-31T20:21:15+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "El jefe del Estado pronuncia su último discurso de fin de año con referencias a la “unidad”, al apoyo a Ucrania y a sus mandatos: “La historia juzgará”",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "El País"
-      ],
-      "actores_mencionados": [
-        "Ucrania",
-        "Francia"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Institucionalismo liberal",
-        "pregunta": "¿Qué reglas, mecanismos de cooperación y límites institucionales afectan la decisión?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Ucrania",
-        "Ámbito: Organismos multilaterales"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-16fd364b8ecd9a7e07ba",
-      "fecha": "2026-12-31",
-      "titulo_fuente": "‘I often dream of him’: 5 years on, Chinese graduate’s killing in Chicago still unresolved",
-      "region": "China",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "16fd364b8ecd9a7e07ba",
-          "titulo_original": "‘I often dream of him’: 5 years on, Chinese graduate’s killing in Chicago still unresolved",
-          "titulo_es": "",
-          "url": "https://www.scmp.com/news/us/article/3379999/i-often-dream-him-5-years-chinese-graduates-killing-chicago-still-unresolved",
-          "fuente": "South China Morning Post",
-          "pais": "Hong Kong",
-          "fecha": "2026-12-31T20:03:41+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Li Rong still pictures her son’s smiling, youthful face as it was when she last saw him before he left China to study in the United States. Nowadays, when she hears about his classmates’ weddings, she thinks about how he might have been married by now, perhaps even a father. “It has been five years. As Shaoxiong’s mother, I often dream of him,” Li said in an interview. “His passing was the cruellest blow, one that devastated our whole family.” On",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "South China Morning Post"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "China"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: China, Estados Unidos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-c572713bfba63fe8521e",
       "fecha": "2027-01-01",
       "titulo_fuente": "Virginia governor declares state of emergency to tackle cyber threats",
@@ -5346,6 +5346,92 @@
       "motivos_seleccion": [
         "Cobertura de fuentes distintas",
         "Actores relevantes: Estados Unidos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-6e1ae4534427d0b286e3",
+      "fecha": "2027-01-01",
+      "titulo_fuente": "New Year ceasefire ends",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "6e1ae4534427d0b286e3",
+          "titulo_original": "New Year ceasefire ends",
+          "titulo_es": "",
+          "url": "https://tass.com/defense/2244141",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2027-01-01T21:25:26+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "As of January 1, Ukraine violated the ceasefire 4,007 times",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Actores relevantes: Ucrania"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-29fd53550ff2a8e7b75a",
+      "fecha": "2027-01-01",
+      "titulo_fuente": "Cuba never had drones meant for attacks — head of Port of Havana",
+      "region": "Internacional",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "29fd53550ff2a8e7b75a",
+          "titulo_original": "Cuba never had drones meant for attacks — head of Port of Havana",
+          "titulo_es": "",
+          "url": "https://tass.com/world/2244139",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2027-01-01T21:07:11+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Lazaro Hernandez explained that Cuban drones are designed for surveillance \"and cannot travel more than ten kilometers\"",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -5989,6 +6075,48 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: India"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-58cc965ef3ef42f12f03",
+      "fecha": "2027-01-01",
+      "titulo_fuente": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
+      "region": "Internacional",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "58cc965ef3ef42f12f03",
+          "titulo_original": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
+          "titulo_es": "",
+          "url": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html",
+          "fuente": "El País",
+          "pais": "España",
+          "fecha": "2027-01-01T17:32:52+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Las autoridades informan que 16 bombas destruyeron completamente el complejo militar",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "El País"
+      ],
+      "actores_mencionados": [],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 2,
+      "motivos_seleccion": [
+        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -6819,138 +6947,6 @@
       "prioridad_orientativa": 2,
       "motivos_seleccion": [
         "Actores relevantes: Estados Unidos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-046a186def553f0da78c",
-      "fecha": "2027-01-01",
-      "titulo_fuente": "Kashmiri man mourns 28 family members killed in avalanche",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "046a186def553f0da78c",
-          "titulo_original": "Kashmiri man mourns 28 family members killed in avalanche",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2027-01-01T15:42:13+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: India"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-0d84bd39726fa53fd37b",
-      "fecha": "2027-01-01",
-      "titulo_fuente": "Trump calls on representatives of US Republican, Democratic parties to unite",
-      "region": "Estados Unidos",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "0d84bd39726fa53fd37b",
-          "titulo_original": "Trump calls on representatives of US Republican, Democratic parties to unite",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2244113",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2027-01-01T15:39:08+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "On December 24, 2026, The Washington Post reported, citing administration officials, that Trump was preparing to compromise with the newly elected Congress, controlled by his political opponents in the Democratic Party",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-6c023b65d6a133746b4b",
-      "fecha": "2027-01-01",
-      "titulo_fuente": "From Dhaka, a Jamdani kurta and a message: Past Hasina row, Rahman reaches out, calls for ties reset - The Indian Express",
-      "region": "Asia-Pacífico",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "6c023b65d6a133746b4b",
-          "titulo_original": "From Dhaka, a Jamdani kurta and a message: Past Hasina row, Rahman reaches out, calls for ties reset - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONXJ5ZHI1bUM1RDhadzZKTXJkVDMtQi1qR21QV1ZnbDVYSFNDdEVqVEtkdzY4bUJrOE4tNkZfN3Rlcmd6TFBldEpBVFpZRVdpeEphT0RiMXY2LWs0NnlXN3NJVjFrRVUycUlQOFMyd3k5NDY3U2kydktkRWpnTHp6T1RaSmZ2MzY0QmJHa1c0N2ZEOGlYWjRQMlB1NHFfdE8zd2N4MWtpZEl2dUtNZDByODJtbUpyeXRPUUxTZ1F1Nm96QXhZQkRkbGhPQlJOQkxmRTctbnRSR2ZxU0p2eG50Y9IB5wFBVV95cUxNQ0xTVDFmMXNTaGFnNEtNZkhReFZySkVTaDFSSk5oMDJfOGdRYm5KRjBmOGdYWERtSDNXLU1oaU9WRFFDUHBuZGE4SVJzSXhiQlMyMlJwcHRRaDAtWFRHZkZpY2FIeWZaZ1FNcXRkbTFBUnNkbXVETTQ3VGEzd3FoM1hmN0hQWVJMMzVBUHBrQWlEU2JyOU1xeDZuYngyR2RsOGZYU1BWNkJlR3h6dXgtQ1NuUTNtd1F6SUFzRWtFVENNYVk1ZlpYLXcyTEN1bWlZbHJmQ0JmOVVYWmNXd2N6T19oNzBPbjQ?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2027-01-01T15:34:24+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "From Dhaka, a Jamdani kurta and a message: Past Hasina row, Rahman reaches out, calls for ties reset The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "India"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 2,
-      "motivos_seleccion": [
-        "Actores relevantes: India"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
