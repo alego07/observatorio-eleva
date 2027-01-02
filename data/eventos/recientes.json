@@ -1,5 +1,5 @@
 {
-  "created_utc": "2027-01-02T18:41:07.888698+00:00",
+  "created_utc": "2027-01-02T19:00:13.275616+00:00",
   "events": [
     {
       "id": "a-6bcd5f897e34cb2150f0",
@@ -449,6 +449,137 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-695a59899e0f030e92f4",
+      "fecha": "2027-01-02",
+      "titulo_fuente": "Trump says Iran’s Supreme Leader Mojtaba Khamenei is dead - CNN",
+      "region": "Oriente Medio",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "695a59899e0f030e92f4",
+          "titulo_original": "Trump says Iran’s Supreme Leader Mojtaba Khamenei is dead - CNN",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWUMwbVV2X2pRcHg2azMyRGtRT1ZQX3FFSVZfR3dLY0lOSm9Fa0toZmViOE9QYThvS1ZEUXRNVExtcHBPT3V3b091Yjc1bWZTRXc0eElHXzBCUkxXdWY0MHBuY2hRWk5yX2dsMTdtWFZZVWVzVlNpVVVRM0FXbWY4eXVrYkdndlJmWFI0ZFFPanJZSXdtTVBuRmx2aTM4dTRpbUdfcE1EOTc0UQ?oc=5",
+          "fuente": "CNN",
+          "pais": "Estados Unidos",
+          "fecha": "2027-01-02T18:49:00+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Trump says Iran’s Supreme Leader Mojtaba Khamenei is dead CNN",
+          "resumen_es": ""
+        },
+        {
+          "id": "a58c579319927bc63201",
+          "titulo_original": "Trump says Iran’s supreme leader is dead and vows to continue US strikes",
+          "titulo_es": "",
+          "url": "https://www.euronews.com/2027/01/02/trump-says-irans-supreme-leader-is-dead-and-vows-to-continue-us-strikes",
+          "fuente": "Euronews",
+          "pais": "Unión Europea",
+          "fecha": "2027-01-02T18:43:55+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The US President claims Iran’s Supreme Leader Mojtaba Khamenei and several senior military commanders have been killed, adding that the US will continue its military campaign and is “not leaving” Iran.",
+          "resumen_es": ""
+        },
+        {
+          "id": "e9a5d47c4fd4ce32107e",
+          "titulo_original": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2027-01-02T18:05:07+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Iran has yet to confirm the death of Iran's supreme leader after US President Donald Trump said he was killed in strike.",
+          "resumen_es": ""
+        },
+        {
+          "id": "b41eb846046df7647d32",
+          "titulo_original": "Trump claims Iran’s Supreme Leader Mojtaba Khamenei killed in strikes",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2027-01-02T17:55:42+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Iran has not confirmed the death.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera",
+        "CNN",
+        "Euronews"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "Irán",
+        "Israel"
+      ],
+      "fuentes_independientes": 3,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Cobertura de fuentes distintas",
+        "Actores relevantes: Estados Unidos, Irán, Israel"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-e4a47430e270118f4a43",
+      "fecha": "2027-01-02",
+      "titulo_fuente": "Israel announces start of new wave of strikes on military targets in Iran",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "e4a47430e270118f4a43",
+          "titulo_original": "Israel announces start of new wave of strikes on military targets in Iran",
+          "titulo_es": "",
+          "url": "https://tass.com/world/2244561",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2027-01-02T18:40:42+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "According to the IDF, the attacks are targeting military infrastructure across Iran",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Israel",
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Irán, Israel",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-a35f6dce05df5d3a313b",
       "fecha": "2027-01-02",
       "titulo_fuente": "Reconstrucción visual de los ataques de EE UU e Israel a Irán: de la “madre de todas las bombas” a la muerte de Jameneí",
@@ -491,92 +622,6 @@
       "motivos_seleccion": [
         "Actores relevantes: Estados Unidos, Irán, Israel",
         "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-e9a5d47c4fd4ce32107e",
-      "fecha": "2027-01-02",
-      "titulo_fuente": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
-      "region": "Oriente Medio",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "e9a5d47c4fd4ce32107e",
-          "titulo_original": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2027-01-02T18:05:07+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Iran has yet to confirm the death of Iran's supreme leader after US President Donald Trump said he was killed in strike.",
-          "resumen_es": ""
-        },
-        {
-          "id": "b41eb846046df7647d32",
-          "titulo_original": "Trump claims Iran’s Supreme Leader Mojtaba Khamenei killed in strikes",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2027-01-02T17:55:42+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Iran has not confirmed the death.",
-          "resumen_es": ""
-        },
-        {
-          "id": "f958953ef6ee44f1c478",
-          "titulo_original": "Israel’s TV Channel 12 claims Iran’s Supreme Leader Khamenei killed in airstrikes",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2244423",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2027-01-02T12:56:45+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The TV Channel referred to Israeli sources, however",
-          "resumen_es": ""
-        },
-        {
-          "id": "990b417518f81d4ae291",
-          "titulo_original": "Iran Supreme Leader Mojtaba Khamenei was target of fresh US-Israel attack in Iran: Report - The Indian Express",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUGYzbDg4alFLOWtZOVFkQlRGVkNLMFRtNDJYZWV4YklWM25xVUhxUTI5QlNKVjBGVEYzUzR0dFJWdmVDNTlnaTU0NG9qb1JVcUNzNFhYT1o2Y2NCRzF4LVVYRGY3amVsRWRuRVZLNkh2Si1yYV94QVhaN2ZqdTBrOVUzWFFTUmNrUzdlbWlzQzFjb1pJSFFPOTh3eHJQV1BDZnRxR1dCY2JZNkhIS1F5NElaaGN3aUFyM3Y5MWJ0aERYbW91MHMwR0V30gHQAUFVX3lxTE5VU3MtX3RhOXZGMGlQLUVRYjBZLUUza3F5WnBjMXFBOEdaQkdMNF8xVDNUNDhQRGhsWGlMZ3JoRWJDTU9JVUJnYTVRSGVlRjdhazdVbENmNGhhZmIwenY3M3M0LWRYZVl4NUY0RlozMlJMdWhhcjFqZWZaRTkya1NrYzktVnJLcnJYcHExc0t6RTk4cnVWclBWZWpiM3ZjZ245dDNGaHF1SWdQRDQ0akNmc3NsNE5qVWlSOTVXOThISG1pd2FtcC0wZkpUUDBsanE?oc=5",
-          "fuente": "The Indian Express",
-          "pais": "India",
-          "fecha": "2027-01-02T01:47:25+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Iran Supreme Leader Mojtaba Khamenei was target of fresh US-Israel attack in Iran: Report The Indian Express",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera",
-        "TASS",
-        "The Indian Express"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "India",
-        "Irán",
-        "Israel"
-      ],
-      "fuentes_independientes": 3,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Cobertura de fuentes distintas",
-        "Actores relevantes: Estados Unidos, India, Irán, Israel"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -807,6 +852,53 @@
       "prioridad_orientativa": 6,
       "motivos_seleccion": [
         "Actores relevantes: Irán, Israel",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-9b3f8bfc3a1b4e910d26",
+      "fecha": "2027-01-02",
+      "titulo_fuente": "‘Mojtaba Khamenei is dead’: Trump as Rubio, Hegseth explain why US attacked Iran again - The Indian Express",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "9b3f8bfc3a1b4e910d26",
+          "titulo_original": "‘Mojtaba Khamenei is dead’: Trump as Rubio, Hegseth explain why US attacked Iran again - The Indian Express",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdE84M2RneWFwV21LMW5yckdGMFhLTjJ1X2hvY21WSGlPNXVsTnhqRnNTZlZ0d0dtdUxuSlAwaFFnNGNsVUdfMi1mSU9iNVFXZUxsSllFUTQ1LTRpeDAyLVZ4Wmxwc01abWtyTXFHSkE2YnE2MWE2Q2cydFRoMkRtQ3BQdjg2R0RrWDMwdmxvaVdSSGRvRnNzdFVHNGlSUHE5ZjRJcnlyUXdyNkJBaVQ5OFVibk03cHFxUDhxTlB2cDRJRXhvVVhZcWVvZ2J0R0I5Q2hz0gHaAUFVX3lxTE5Xb01JSnF1OFg5U05GRDI4NFV6OGNQY2lpMGdJMWl1T1VRX0U1S29jNlgwd0JiazVpYmJjUnNHR0dzN3QxbTlnLWdLWUg1RnZKSTNqZFZZZDhkT0hBbGlhenh0eG1jMnlhUTR3SGFJWUF1ajd6OWJ3V0hoMENJSzJCNjRLMklZdmhSWlpsWHNRak43WjhQWTFCdUNXdmFWckVkUFIyY2I2SUNza0xxLUpvbjlvc3RrUmluZnl4RXRQNXB5Um1zbmJfal9ubmhBdzFzYnpGQzJJVXZR?oc=5",
+          "fuente": "The Indian Express",
+          "pais": "India",
+          "fecha": "2027-01-02T17:30:39+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "‘Mojtaba Khamenei is dead’: Trump as Rubio, Hegseth explain why US attacked Iran again The Indian Express",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Indian Express"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "Irán",
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos, India, Irán",
         "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
@@ -5275,6 +5367,53 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-990b417518f81d4ae291",
+      "fecha": "2027-01-02",
+      "titulo_fuente": "Iran Supreme Leader Mojtaba Khamenei was target of fresh US-Israel attack in Iran: Report - The Indian Express",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "990b417518f81d4ae291",
+          "titulo_original": "Iran Supreme Leader Mojtaba Khamenei was target of fresh US-Israel attack in Iran: Report - The Indian Express",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUGYzbDg4alFLOWtZOVFkQlRGVkNLMFRtNDJYZWV4YklWM25xVUhxUTI5QlNKVjBGVEYzUzR0dFJWdmVDNTlnaTU0NG9qb1JVcUNzNFhYT1o2Y2NCRzF4LVVYRGY3amVsRWRuRVZLNkh2Si1yYV94QVhaN2ZqdTBrOVUzWFFTUmNrUzdlbWlzQzFjb1pJSFFPOTh3eHJQV1BDZnRxR1dCY2JZNkhIS1F5NElaaGN3aUFyM3Y5MWJ0aERYbW91MHMwR0V30gHQAUFVX3lxTE5VU3MtX3RhOXZGMGlQLUVRYjBZLUUza3F5WnBjMXFBOEdaQkdMNF8xVDNUNDhQRGhsWGlMZ3JoRWJDTU9JVUJnYTVRSGVlRjdhazdVbENmNGhhZmIwenY3M3M0LWRYZVl4NUY0RlozMlJMdWhhcjFqZWZaRTkya1NrYzktVnJLcnJYcHExc0t6RTk4cnVWclBWZWpiM3ZjZ245dDNGaHF1SWdQRDQ0akNmc3NsNE5qVWlSOTVXOThISG1pd2FtcC0wZkpUUDBsanE?oc=5",
+          "fuente": "The Indian Express",
+          "pais": "India",
+          "fecha": "2027-01-02T01:47:25+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Iran Supreme Leader Mojtaba Khamenei was target of fresh US-Israel attack in Iran: Report The Indian Express",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Indian Express"
+      ],
+      "actores_mencionados": [
+        "Israel",
+        "Irán",
+        "India"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: India, Irán, Israel",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-fc00164f0dbc6fb3193c",
       "fecha": "2027-01-02",
       "titulo_fuente": "Los demócratas plantean abrir un juicio político a Trump tras el nuevo ataque a Irán",
@@ -5557,100 +5696,6 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-5694595192a53d21720f",
-      "fecha": "2027-01-01",
-      "titulo_fuente": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-      "region": "Oriente Medio",
-      "temas": [
-        "Diplomacia",
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "5694595192a53d21720f",
-          "titulo_original": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-          "titulo_es": "",
-          "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-          "fuente": "The Guardian",
-          "pais": "Reino Unido",
-          "fecha": "2027-01-01T20:35:00+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and top White House advisers met last week to discuss options for renewed military action. The diplomatic developments include a decision by Britain to withdraw all Foreign Of",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "The Guardian"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "Israel",
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, Irán, Israel",
-        "Ámbito: Diplomacia, Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-e269a0e1c17bb4b8c59f",
-      "fecha": "2027-01-01",
-      "titulo_fuente": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
-      "region": "Oriente Medio",
-      "temas": [
-        "Diplomacia"
-      ],
-      "noticias": [
-        {
-          "id": "e269a0e1c17bb4b8c59f",
-          "titulo_original": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
-          "titulo_es": "",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html",
-          "fuente": "Le Monde",
-          "pais": "Francia",
-          "fecha": "2027-01-01T20:33:00+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Plusieurs médias américains ont rapporté mercredi que le président américain, Donald Trump, envisagerait de lancer une nouvelle série de frappes sur l’Iran.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Le Monde"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 6,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, Irán",
-        "Ámbito: Diplomacia"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
       "id": "a-b0cdaf25ad5f21c7ec74",
       "fecha": "2027-01-02",
       "titulo_fuente": "Death toll from US-Israeli strikes on Iran rises to 216, with 1,029 others injured",
@@ -5764,6 +5809,143 @@
         "Cobertura de fuentes distintas",
         "Actores relevantes: Estados Unidos",
         "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-2e54f3a2d5d33c646a3f",
+      "fecha": "2027-01-02",
+      "titulo_fuente": "Azerbaijan shoots down several Iranian drones as Baku warns Tehran over airspace violations",
+      "region": "Oriente Medio",
+      "temas": [
+        "Diplomacia",
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "2e54f3a2d5d33c646a3f",
+          "titulo_original": "Azerbaijan shoots down several Iranian drones as Baku warns Tehran over airspace violations",
+          "titulo_es": "",
+          "url": "https://www.euronews.com/2027/01/02/azerbaijan-shoots-down-several-iranian-drones-as-baku-warns-tehran-over-airspace-violation",
+          "fuente": "Euronews",
+          "pais": "Unión Europea",
+          "fecha": "2027-01-02T18:47:45+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Foreign ministers Jeyhun Bayramov and Abbas Araghchi held an urgent call on Saturday evening after a drones incursion disrupted civilian flights around Baku, with Tehran denying responsibility and Azerbaijan rejecting allegations that its territory is used by third parties for attacks against Iran.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Euronews"
+      ],
+      "actores_mencionados": [
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Irán",
+        "Ámbito: Diplomacia, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-80b4465e891c0fc2e59b",
+      "fecha": "2027-01-02",
+      "titulo_fuente": "Why Iran is targeting Gulf economies and civilians",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos",
+        "Comercio y finanzas"
+      ],
+      "noticias": [
+        {
+          "id": "80b4465e891c0fc2e59b",
+          "titulo_original": "Why Iran is targeting Gulf economies and civilians",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-why-iran-is-targeting-gulf-countries?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2027-01-02T18:41:42+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Regional analyst Rashid Al-Mohannadi speaks to Al Jazeera on Iran’s attacks on Gulf states.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Irán",
+        "Ámbito: Comercio y finanzas, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-e2a63f8a40c72280e0f9",
+      "fecha": "2027-01-02",
+      "titulo_fuente": "Trump announces new wave of strikes on Iran overnight into Sunday",
+      "region": "Oriente Medio",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "e2a63f8a40c72280e0f9",
+          "titulo_original": "Trump announces new wave of strikes on Iran overnight into Sunday",
+          "titulo_es": "",
+          "url": "https://tass.com/world/2244557",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2027-01-02T18:38:16+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "\"Tonight is going to be brutal,\" the US leader said",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos, Irán"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -6989,187 +7171,6 @@
       "motivos_seleccion": [
         "Actores relevantes: Ucrania",
         "Ámbito: Organismos multilaterales"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-14c337e556fe35271a5f",
-      "fecha": "2027-01-02",
-      "titulo_fuente": "Iraq’s US embassy targeted in Iranian drone attacks",
-      "region": "Oriente Medio",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "14c337e556fe35271a5f",
-          "titulo_original": "Iraq’s US embassy targeted in Iranian drone attacks",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2027-01-02T14:35:18+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Smoke and flames rose from the US embassy in Baghdad after it was targeted in five Iranian drone attacks.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera"
-      ],
-      "actores_mencionados": [
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-dd31c7a9f239946bdf4a",
-      "fecha": "2027-01-02",
-      "titulo_fuente": "Iran attacks school for students with disabilities, other civilian sites and US embassy in Doha",
-      "region": "Oriente Medio",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "dd31c7a9f239946bdf4a",
-          "titulo_original": "Iran attacks school for students with disabilities, other civilian sites and US embassy in Doha",
-          "titulo_es": "",
-          "url": "https://www.euronews.com/2027/01/02/iran-attacks-school-for-students-with-disabilities-in-doha",
-          "fuente": "Euronews",
-          "pais": "Unión Europea",
-          "fecha": "2027-01-02T14:34:51+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Qatar condemned “in strongest terms” an Iranian drone attack on a school in Doha, calling the targeting of civilian infrastructure as “a dangerous pattern.” Iran also attacked a logistics facility and the US embassy in Doha on Saturday, after Qatar acted as the main mediator of US-Iran peace talks.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Euronews"
-      ],
-      "actores_mencionados": [
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-3ca7dac6848c18dc1ac8",
-      "fecha": "2027-01-02",
-      "titulo_fuente": "Jerusalem Daily: Israel kills people in Gaza and Iran",
-      "region": "Oriente Medio",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "3ca7dac6848c18dc1ac8",
-          "titulo_original": "Jerusalem Daily: Israel kills people in Gaza and Iran",
-          "titulo_es": "",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
-          "fuente": "Al Jazeera",
-          "pais": "Catar",
-          "fecha": "2027-01-02T14:29:26+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Israelis partied in a car park as sirens sounded. Earlier in the day, Israel killed at least 20 people in Gaza.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "Al Jazeera"
-      ],
-      "actores_mencionados": [
-        "Israel",
-        "Irán",
-        "Palestina"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán, Israel"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-800de68265586eedceaa",
-      "fecha": "2027-01-02",
-      "titulo_fuente": "Iran’s foreign minister tells CNN he is confident supreme leader is ‘fine’ - CNN",
-      "region": "Oriente Medio",
-      "temas": [
-        "Diplomacia"
-      ],
-      "noticias": [
-        {
-          "id": "800de68265586eedceaa",
-          "titulo_original": "Iran’s foreign minister tells CNN he is confident supreme leader is ‘fine’ - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeVByTWR5cXNCdFpqc1ZwdEpBOEtFZUExTi1FdnBzMTlYQjZHZG05QnRyM0tYZXlubXY2UndvSzJVeC1hQ2R1LVJlcmQ3bmZYdFhobkxDRHFIMEdfWjRaQkJING1nZm5Ybm45dWNzN085ZVViSVVLaVAwXzBMSkJqY3pvWTZxQk5mSnI3TUZkblBUSUNVV19WZQ?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2027-01-02T14:24:00+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Iran’s foreign minister tells CNN he is confident supreme leader is ‘fine’ CNN",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "CNN"
-      ],
-      "actores_mencionados": [
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Liberalismo institucional y negociación",
-        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán",
-        "Ámbito: Diplomacia"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
