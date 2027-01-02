@@ -1,5 +1,5 @@
 {
-  "created_utc": "2027-01-02T17:06:50.565662+00:00",
+  "created_utc": "2027-01-02T17:26:47.789519+00:00",
   "events": [
     {
       "id": "a-6bcd5f897e34cb2150f0",
@@ -145,14 +145,26 @@
       "fecha_analisis": null
     },
     {
-      "id": "a-3e368d43f10072b3d696",
+      "id": "a-8ae4492a365da160c434",
       "fecha": "2027-01-02",
-      "titulo_fuente": "U.S., Israel launch new strikes on Iran; Tehran retaliates across region",
+      "titulo_fuente": "Tehran retaliates: which countries have been targeted by Iran after US-Israel strikes?",
       "region": "Oriente Medio",
       "temas": [
         "Seguridad y conflictos"
       ],
       "noticias": [
+        {
+          "id": "8ae4492a365da160c434",
+          "titulo_original": "Tehran retaliates: which countries have been targeted by Iran after US-Israel strikes?",
+          "titulo_es": "",
+          "url": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2027-01-02T17:07:59+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "US embassies and military bases among targets in countries including Saudi Arabia, Oman and Bahrain US-Israel attacks on Iran – latest updates A huge wave of US-Israeli strikes on Iran has prompted a fierce backlash from Iran, with at least eight countries in the Middle East targeted in retaliatory drone and missile attacks. The joint strikes against Iran overnight on Saturday are a significant escalation in the war after a months-long lull. Cont",
+          "resumen_es": ""
+        },
         {
           "id": "3e368d43f10072b3d696",
           "titulo_original": "U.S., Israel launch new strikes on Iran; Tehran retaliates across region",
@@ -164,25 +176,14 @@
           "estado": "publicación periodística; corroboración pendiente",
           "resumen_original": "The joint strikes, which began the third phase of the war launched on February 28, hit leaders, nuclear sites and military infrastructure, and Iran responded with missiles and drones at Israel and U.S. installations in six Gulf countries",
           "resumen_es": ""
-        },
-        {
-          "id": "a1638c8150518998ae16",
-          "titulo_original": "US and Israel launch strikes against Iran as war resumes across region",
-          "titulo_es": "",
-          "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
-          "fuente": "Euronews",
-          "pais": "Unión Europea",
-          "fecha": "2027-01-01T23:43:42+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The International Atomic Energy Agency said it had \"officially been informed\" by the Iran Nuclear Regulatory Authority that Iran's Fordow nuclear facility had been “subjected to aerial and missile attacks” on Saturday morning.",
-          "resumen_es": ""
         }
       ],
       "fuentes": [
-        "Euronews",
+        "The Guardian",
         "The Hindu"
       ],
       "actores_mencionados": [
+        "Arabia Saudita",
         "Estados Unidos",
         "Irán",
         "Israel"
@@ -327,6 +328,206 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-a1638c8150518998ae16",
+      "fecha": "2027-01-01",
+      "titulo_fuente": "US and Israel launch strikes against Iran as war resumes across region",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos",
+        "Energía y clima"
+      ],
+      "noticias": [
+        {
+          "id": "a1638c8150518998ae16",
+          "titulo_original": "US and Israel launch strikes against Iran as war resumes across region",
+          "titulo_es": "",
+          "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+          "fuente": "Euronews",
+          "pais": "Unión Europea",
+          "fecha": "2027-01-01T23:43:42+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The International Atomic Energy Agency said it had \"officially been informed\" by the Iran Nuclear Regulatory Authority that Iran's Fordow nuclear facility had been “subjected to aerial and missile attacks” on Saturday morning.",
+          "resumen_es": ""
+        },
+        {
+          "id": "1c80da5ce08300166b06",
+          "titulo_original": "Source: US and Israel launch major strikes against Iran - CNN",
+          "titulo_es": "",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3dLSkc3TU9vYURLM2E3QVU3QktZdHdZYTFMSjJYTkJDekw0Nnh2aXVVV05pOVdTMXJqbldHZUpQVjVPeXR6bWw0WFJodTlFQVBPeUF3ZTl0NUlCT1B3U1pxcUdIWnJrdG83ZmJHdldWeGV2akJrYldwZG12dEUzZFBLQ1RidjY3?oc=5",
+          "fuente": "CNN",
+          "pais": "Estados Unidos",
+          "fecha": "2027-01-01T23:15:56+00:00",
+          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
+          "resumen_original": "Source: US and Israel launch major strikes against Iran CNN",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "CNN",
+        "Euronews"
+      ],
+      "actores_mencionados": [
+        "Irán",
+        "Israel"
+      ],
+      "fuentes_independientes": 2,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 7,
+      "motivos_seleccion": [
+        "Cobertura de fuentes distintas",
+        "Actores relevantes: Irán, Israel",
+        "Ámbito: Energía y clima, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-be8e3e9b055bbefca332",
+      "fecha": "2027-01-02",
+      "titulo_fuente": "Lavrov strongly condemns US-Israel aggression in phone call with top Iranian diplomat",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Diplomacia"
+      ],
+      "noticias": [
+        {
+          "id": "be8e3e9b055bbefca332",
+          "titulo_original": "Lavrov strongly condemns US-Israel aggression in phone call with top Iranian diplomat",
+          "titulo_es": "",
+          "url": "https://tass.com/politics/2244543",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2027-01-02T17:24:01+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The Russian top diplomat also conveyed his condolences over the deaths of a number of prominent statesmen and civilians, including children",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Israel",
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Liberalismo institucional y negociación",
+        "pregunta": "¿Qué incentivos crean los acuerdos, instituciones y canales diplomáticos para gestionar la controversia?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Irán, Israel, Rusia",
+        "Ámbito: Diplomacia"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-d6e3bd213ab8a8d9e7fb",
+      "fecha": "2027-01-02",
+      "titulo_fuente": "Ukraine conflict unlikely to end in near future — Finnish president",
+      "region": "Rusia-Ucrania",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "d6e3bd213ab8a8d9e7fb",
+          "titulo_original": "Ukraine conflict unlikely to end in near future — Finnish president",
+          "titulo_es": "",
+          "url": "https://tass.com/world/2244539",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2027-01-02T17:12:52+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Alexander Stubb earlier stated that \"the realist\" in him believed it would be impossible to settle the Ukraine conflict without a conversation with the Russian President",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Rusia",
+        "Ucrania"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Rusia, Ucrania",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-d2d916d6ff7c5ff80e38",
+      "fecha": "2027-01-02",
+      "titulo_fuente": "Iran refuses direct dialogue with US — White House",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "d2d916d6ff7c5ff80e38",
+          "titulo_original": "Iran refuses direct dialogue with US — White House",
+          "titulo_es": "",
+          "url": "https://tass.com/world/2244537",
+          "fuente": "TASS",
+          "pais": "Rusia",
+          "fecha": "2027-01-02T17:11:08+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "White House Press Secretary Mike Waltz said that Iran had put forward \"ridiculous terms\" for ending the conflict",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "TASS"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos, Irán",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-e5362ff0803bb0a5ec13",
       "fecha": "2027-01-02",
       "titulo_fuente": "Última hora del ataque de EE UU e Israel contra Irán, en directo | Trump promete continuar los ataques hasta cumplir “todos los objetivos militares” y lograr una “victoria total”",
@@ -424,6 +625,53 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-1b449dbb955a55167be9",
+      "fecha": "2027-01-02",
+      "titulo_fuente": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "1b449dbb955a55167be9",
+          "titulo_original": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+          "titulo_es": "",
+          "url": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2027-01-02T16:57:35+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "The US leader has targeted an Iranian military only strengthened by previous attacks, and put Gulf states at risk again US-Israel attacks on Iran – latest updates Full report: US and Israel launch airstrikes against Iran As Donald Trump launched his third attempt in 19 months to wipe out Iran’s leadership, he likened the entire Islamic Revolutionary Guards Corps to a cancer that had to be eradicated. Judging by the lengthy list of those targeted,",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "Israel",
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos, Irán, Israel",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-1f10024c85599f60ebad",
       "fecha": "2027-01-02",
       "titulo_fuente": "Lavrov discusses situation surrounding Iran with top diplomats of Saudi Arabia, UAE, Qatar",
@@ -515,6 +763,52 @@
       "motivos_seleccion": [
         "Actores relevantes: China, Irán, Israel, Rusia",
         "Ámbito: Diplomacia, Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
+      "id": "a-88dbb059a690324dd2d3",
+      "fecha": "2027-01-02",
+      "titulo_fuente": "Republicans slow to back new Iran strikes as Democrats set to lead Congress",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "88dbb059a690324dd2d3",
+          "titulo_original": "Republicans slow to back new Iran strikes as Democrats set to lead Congress",
+          "titulo_es": "",
+          "url": "https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress?traffic_source=rss",
+          "fuente": "Al Jazeera",
+          "pais": "Catar",
+          "fecha": "2027-01-02T16:47:11+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Trump's party increasingly divided over renewed strikes as Democrats pledge to challenge president's military campaign.",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "Al Jazeera"
+      ],
+      "actores_mencionados": [
+        "Estados Unidos",
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 6,
+      "motivos_seleccion": [
+        "Actores relevantes: Estados Unidos, Irán",
+        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -795,18 +1089,6 @@
           "fecha": "2027-01-02T04:53:00+00:00",
           "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
           "resumen_original": "US and Israel launch new strikes against Iran CNN",
-          "resumen_es": ""
-        },
-        {
-          "id": "1c80da5ce08300166b06",
-          "titulo_original": "Source: US and Israel launch major strikes against Iran - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3dLSkc3TU9vYURLM2E3QVU3QktZdHdZYTFMSjJYTkJDekw0Nnh2aXVVV05pOVdTMXJqbldHZUpQVjVPeXR6bWw0WFJodTlFQVBPeUF3ZTl0NUlCT1B3U1pxcUdIWnJrdG83ZmJHdldWeGV2akJrYldwZG12dEUzZFBLQ1RidjY3?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2027-01-01T23:15:56+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "Source: US and Israel launch major strikes against Iran CNN",
           "resumen_es": ""
         }
       ],
@@ -5006,6 +5288,51 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-f39993110579b65fbf2a",
+      "fecha": "2027-01-02",
+      "titulo_fuente": "Netanyahu says backs Israeli PM Eisenkot on Iran strikes, goal should be to 'topple regime'",
+      "region": "Oriente Medio",
+      "temas": [
+        "Actualidad"
+      ],
+      "noticias": [
+        {
+          "id": "f39993110579b65fbf2a",
+          "titulo_original": "Netanyahu says backs Israeli PM Eisenkot on Iran strikes, goal should be to 'topple regime'",
+          "titulo_es": "",
+          "url": "https://www.thehindu.com/news/international/netanyahu-says-backs-israeli-pm-eisenkot-on-iran-strikes-goal-should-be-to-topple-regime/article71884541.ece",
+          "fuente": "The Hindu",
+          "pais": "India",
+          "fecha": "2027-01-02T17:10:30+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Hindu"
+      ],
+      "actores_mencionados": [
+        "Israel",
+        "Irán"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Marco por determinar",
+        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Irán, Israel"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-db2eaf40795b83b9167f",
       "fecha": "2027-01-02",
       "titulo_fuente": "En Iran, les frappes israélo-américaines ciblent les ressorts du pouvoir",
@@ -5137,149 +5464,6 @@
       "motivos_seleccion": [
         "Actores relevantes: Irán",
         "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-e93e9b872f4c3f58c03d",
-      "fecha": "2027-01-02",
-      "titulo_fuente": "Azerbaijan travel advice",
-      "region": "Internacional",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "e93e9b872f4c3f58c03d",
-          "titulo_original": "Azerbaijan travel advice",
-          "titulo_es": "",
-          "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan",
-          "fuente": "GOV.UK FCDO",
-          "pais": "Reino Unido",
-          "fecha": "2027-01-02T16:39:37+00:00",
-          "estado": "declaración de la fuente; corroboración independiente pendiente",
-          "resumen_original": "FCDO travel advice for Azerbaijan. Includes safety and security, insurance, entry requirements and legal differences.",
-          "resumen_es": ""
-        },
-        {
-          "id": "bc97a9829d8d3b61427e",
-          "titulo_original": "Oman travel advice",
-          "titulo_es": "",
-          "url": "https://www.gov.uk/foreign-travel-advice/oman",
-          "fuente": "GOV.UK FCDO",
-          "pais": "Reino Unido",
-          "fecha": "2027-01-02T01:30:26+00:00",
-          "estado": "declaración de la fuente; corroboración independiente pendiente",
-          "resumen_original": "FCDO travel advice for Oman. Includes safety and security, insurance, entry requirements and legal differences.",
-          "resumen_es": ""
-        },
-        {
-          "id": "574a88e2d08395ad7acb",
-          "titulo_original": "Lebanon travel advice",
-          "titulo_es": "",
-          "url": "https://www.gov.uk/foreign-travel-advice/lebanon",
-          "fuente": "GOV.UK FCDO",
-          "pais": "Reino Unido",
-          "fecha": "2027-01-02T01:26:51+00:00",
-          "estado": "declaración de la fuente; corroboración independiente pendiente",
-          "resumen_original": "FCDO travel advice for Lebanon. Includes safety and security, insurance, entry requirements and legal differences.",
-          "resumen_es": ""
-        },
-        {
-          "id": "e94eb1cae8c77cf72006",
-          "titulo_original": "Jordan travel advice",
-          "titulo_es": "",
-          "url": "https://www.gov.uk/foreign-travel-advice/jordan",
-          "fuente": "GOV.UK FCDO",
-          "pais": "Reino Unido",
-          "fecha": "2027-01-02T01:24:54+00:00",
-          "estado": "declaración de la fuente; corroboración independiente pendiente",
-          "resumen_original": "FCDO travel advice for Jordan. Includes safety and security, insurance, entry requirements and legal differences.",
-          "resumen_es": ""
-        },
-        {
-          "id": "4c1c02d41c286e4efaee",
-          "titulo_original": "Palestine travel advice",
-          "titulo_es": "Asesoramiento sobre viajes de Palestina",
-          "url": "https://www.gov.uk/foreign-travel-advice/palestine",
-          "fuente": "GOV.UK FCDO",
-          "pais": "Reino Unido",
-          "fecha": "2027-01-02T01:24:49+00:00",
-          "estado": "declaración de la fuente; corroboración independiente pendiente",
-          "resumen_original": "",
-          "resumen_es": ""
-        },
-        {
-          "id": "73524780b56708610205",
-          "titulo_original": "Qatar travel advice",
-          "titulo_es": "Asesoramiento sobre viajes de Qatar",
-          "url": "https://www.gov.uk/foreign-travel-advice/qatar",
-          "fuente": "GOV.UK FCDO",
-          "pais": "Reino Unido",
-          "fecha": "2027-01-02T01:23:19+00:00",
-          "estado": "declaración de la fuente; corroboración independiente pendiente",
-          "resumen_original": "Latest FCDO travel advice for Qatar. Includes safety and security, insurance, entry requirements and legal differences.",
-          "resumen_es": "Último consejo de viaje de FCDO para Qatar. Incluye seguridad, seguros, requisitos de entrada y diferencias legales."
-        },
-        {
-          "id": "415d0f2b05d694b9d526",
-          "titulo_original": "Israel travel advice",
-          "titulo_es": "Israel viaje consejo",
-          "url": "https://www.gov.uk/foreign-travel-advice/israel",
-          "fuente": "GOV.UK FCDO",
-          "pais": "Reino Unido",
-          "fecha": "2027-01-02T01:22:49+00:00",
-          "estado": "declaración de la fuente; corroboración independiente pendiente",
-          "resumen_original": "FCDO travel advice for Israel and Palestine. Includes safety and security, insurance, entry requirements and legal differences (Warnings and Insurance).",
-          "resumen_es": "Consejos de viaje de FCDO para Israel y Palestina. Incluye seguridad, seguros, requisitos de entrada y diferencias legales (Advertencias y Seguros)."
-        },
-        {
-          "id": "59d7ea7087be46e83570",
-          "titulo_original": "Bahrain travel advice",
-          "titulo_es": "Consejos de viaje de Bahrein",
-          "url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-          "fuente": "GOV.UK FCDO",
-          "pais": "Reino Unido",
-          "fecha": "2027-01-02T01:21:45+00:00",
-          "estado": "declaración de la fuente; corroboración independiente pendiente",
-          "resumen_original": "FCDO travel advice for Bahrain. Includes safety and security, insurance, entry requirements and legal differences.",
-          "resumen_es": "Consejos de viaje de FCDO para Bahréin. Incluye seguridad, seguros, requisitos de entrada y diferencias legales."
-        },
-        {
-          "id": "cce53d5ed3e34e917573",
-          "titulo_original": "Kuwait travel advice",
-          "titulo_es": "",
-          "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
-          "fuente": "GOV.UK FCDO",
-          "pais": "Reino Unido",
-          "fecha": "2027-01-02T01:20:13+00:00",
-          "estado": "declaración de la fuente; corroboración independiente pendiente",
-          "resumen_original": "FCDO travel advice for Kuwait. Includes safety and security, insurance, entry requirements and legal differences.",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "GOV.UK FCDO"
-      ],
-      "actores_mencionados": [
-        "Irán",
-        "Israel",
-        "Palestina",
-        "Turquía"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán, Israel"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
@@ -6687,6 +6871,52 @@
       "fecha_analisis": null
     },
     {
+      "id": "a-392e27c0506f24e2149f",
+      "fecha": "2027-01-02",
+      "titulo_fuente": "Democrat who treated wounded children in Gaza seeks answers on US weapons to Israel",
+      "region": "Oriente Medio",
+      "temas": [
+        "Seguridad y conflictos"
+      ],
+      "noticias": [
+        {
+          "id": "392e27c0506f24e2149f",
+          "titulo_original": "Democrat who treated wounded children in Gaza seeks answers on US weapons to Israel",
+          "titulo_es": "",
+          "url": "https://www.theguardian.com/us-news/2027/jan/02/adam-hamawy-democrat-congress",
+          "fuente": "The Guardian",
+          "pais": "Reino Unido",
+          "fecha": "2027-01-02T12:00:48+00:00",
+          "estado": "publicación periodística; corroboración pendiente",
+          "resumen_original": "Adam Hamawy, who hopes to lead delegation to Gaza, to use oversight powers to test whether US transfers are legal Adam Hamawy, the army combat surgeon who treated wounded children in Gaza before winning a House seat in New Jersey , says he intends to use Congress’s oversight powers to test whether US weapons transfers to Israel comply with US and international law – and hopes to lead a congressional delegation into the Gaza Strip itself. In an in",
+          "resumen_es": ""
+        }
+      ],
+      "fuentes": [
+        "The Guardian"
+      ],
+      "actores_mencionados": [
+        "Israel",
+        "Palestina"
+      ],
+      "fuentes_independientes": 1,
+      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
+      "marco_teorico": {
+        "nombre": "Realismo y dilema de seguridad",
+        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
+      },
+      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
+      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
+      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
+      "prioridad_orientativa": 4,
+      "motivos_seleccion": [
+        "Actores relevantes: Israel",
+        "Ámbito: Seguridad y conflictos"
+      ],
+      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
+      "fecha_analisis": null
+    },
+    {
       "id": "a-94682b21008b22e0e816",
       "fecha": "2027-01-02",
       "titulo_fuente": "US pressure in South China Sea will not ease despite Cuba strikes, leading scholar says",
@@ -6864,322 +7094,6 @@
       "prioridad_orientativa": 4,
       "motivos_seleccion": [
         "Actores relevantes: Irán, Israel"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-2f59426ef2e104d9a27a",
-      "fecha": "2027-01-02",
-      "titulo_fuente": "Iran to expand retaliatory strikes if attacks against country continue — Reuters",
-      "region": "Oriente Medio",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "2f59426ef2e104d9a27a",
-          "titulo_original": "Iran to expand retaliatory strikes if attacks against country continue — Reuters",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2244389",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2027-01-02T11:38:39+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "Tehran will expand the scope of its retaliatory strikes if attacks against it continue",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-4db87138c20b5ad1bb8f",
-      "fecha": "2027-01-02",
-      "titulo_fuente": "US suspends security measures for ships sailing through Hormuz — Bloomberg",
-      "region": "Oriente Medio",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "4db87138c20b5ad1bb8f",
-          "titulo_original": "US suspends security measures for ships sailing through Hormuz — Bloomberg",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2244377",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2027-01-02T11:37:10+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "The statement was made after the United States carried out new strikes on Iran",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, Irán"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-b4491c0183f93643a57a",
-      "fecha": "2027-01-02",
-      "titulo_fuente": "EU leaders call for ‘maximum restraint’ after US-Israel strikes on Iran - Politico",
-      "region": "Oriente Medio",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "b4491c0183f93643a57a",
-          "titulo_original": "EU leaders call for ‘maximum restraint’ after US-Israel strikes on Iran - Politico",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbWRVRktrUzJxdHpKSGZLRDYwMXdBeHJKcXlTYXRTX0tvWjlkdTEzOTRlSzl5OUtDbUFlcm9NUU9mX2g5cWdjNUVySDJOOGN4WG5objA1ZHFod1ZoSzdyVzMxVnlDQU1sVHA2ay1FbFVmTFVyWVVsYUFpNzNmSks1WXpfR3B6a2NraTFQOGlLeVduMjVfbjd5TzdfV3hHQ1FVeTNjRWUyWlB6SHNfSW5J?oc=5",
-          "fuente": "POLITICO US",
-          "pais": "Estados Unidos",
-          "fecha": "2027-01-02T11:02:00+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "EU leaders call for ‘maximum restraint’ after US-Israel strikes on Iran Politico",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "POLITICO US"
-      ],
-      "actores_mencionados": [
-        "Israel",
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán, Israel"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-a713dc6fe9738e4e9af3",
-      "fecha": "2027-01-02",
-      "titulo_fuente": "US leader, Israeli PM agree on operation against Iran last week — news outlet",
-      "region": "Oriente Medio",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "a713dc6fe9738e4e9af3",
-          "titulo_original": "US leader, Israeli PM agree on operation against Iran last week — news outlet",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2244361",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2027-01-02T10:59:57+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "According to the news outlet, Trump was the \"driving force\" behind the decision to launch the operation",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Estados Unidos",
-        "Israel",
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Estados Unidos, Irán, Israel"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-5cfb0a726af8d8cc06df",
-      "fecha": "2027-01-02",
-      "titulo_fuente": "US fires Tomahawk missiles against targets in Iran - military command",
-      "region": "Oriente Medio",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "5cfb0a726af8d8cc06df",
-          "titulo_original": "US fires Tomahawk missiles against targets in Iran - military command",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2244357",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2027-01-02T10:41:56+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán",
-        "Ámbito: Seguridad y conflictos"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-ca60a3cb8e06d99f025e",
-      "fecha": "2027-01-02",
-      "titulo_fuente": "Iran’s former minister killed alongside his family in US-Israeli strikes",
-      "region": "Oriente Medio",
-      "temas": [
-        "Actualidad"
-      ],
-      "noticias": [
-        {
-          "id": "ca60a3cb8e06d99f025e",
-          "titulo_original": "Iran’s former minister killed alongside his family in US-Israeli strikes",
-          "titulo_es": "",
-          "url": "https://tass.com/world/2244347",
-          "fuente": "TASS",
-          "pais": "Rusia",
-          "fecha": "2027-01-02T10:33:14+00:00",
-          "estado": "publicación periodística; corroboración pendiente",
-          "resumen_original": "According to its information, Kamran Daneshjoo was killed last night",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "TASS"
-      ],
-      "actores_mencionados": [
-        "Israel",
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Marco por determinar",
-        "pregunta": "¿Cuál es el fenómeno internacional que debe explicarse y qué teoría resulta pertinente?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán, Israel"
-      ],
-      "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
-      "fecha_analisis": null
-    },
-    {
-      "id": "a-5f2da132d5e51de648ba",
-      "fecha": "2027-01-02",
-      "titulo_fuente": "US releases footage of missiles fired at Iranian military targets - CNN",
-      "region": "Oriente Medio",
-      "temas": [
-        "Seguridad y conflictos"
-      ],
-      "noticias": [
-        {
-          "id": "5f2da132d5e51de648ba",
-          "titulo_original": "US releases footage of missiles fired at Iranian military targets - CNN",
-          "titulo_es": "",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY05uU1A1WGJwQ0ctTGpnUFJHRURyZDFfeF8wWVE0YkFCN0dFczViOWc0YXJvUUdQeGFUbENlRXdQemVDSTA2dmZ0dml2S2VpWXp1d2RHTXlicnJ2UDQ0dGh1aGd3VTZkMnRvVEFTeGNKdVhEQlJjLTVjMGdDZUsxajBHS2dZdmNwMllodkdyckRpeUVZZ3Q3NS1sRjJidW1JRkUyd1dSV2RvdG9EbFhzV2F2UUpkZThUbUg2Q3NBNWE?oc=5",
-          "fuente": "CNN",
-          "pais": "Estados Unidos",
-          "fecha": "2027-01-02T10:29:00+00:00",
-          "estado": "Referencia indexada por Google News; no es corroboración independiente. Consulte la publicación original antes de afirmar hechos.",
-          "resumen_original": "US releases footage of missiles fired at Iranian military targets CNN",
-          "resumen_es": ""
-        }
-      ],
-      "fuentes": [
-        "CNN"
-      ],
-      "actores_mencionados": [
-        "Irán"
-      ],
-      "fuentes_independientes": 1,
-      "estado": "publicaciones agrupadas; afirmaciones pendientes de corroboración",
-      "marco_teorico": {
-        "nombre": "Realismo y dilema de seguridad",
-        "pregunta": "¿Cómo influyen la seguridad, las percepciones de amenaza y el equilibrio de poder en las decisiones de las partes?"
-      },
-      "relevancia_peru": "Por analizar; no se debe presumir un efecto sobre Perú.",
-      "intereses": "Pendiente de identificar mediante declaraciones de las partes, documentos y evidencia independiente.",
-      "analisis": "Pendiente de análisis editorial. La agrupación temática no permite deducir motivaciones estatales.",
-      "prioridad_orientativa": 4,
-      "motivos_seleccion": [
-        "Actores relevantes: Irán",
-        "Ámbito: Seguridad y conflictos"
       ],
       "nota_prioridad": "Ordenación automática, no evaluación de veracidad ni relevancia diplomática definitiva.",
       "fecha_analisis": null
